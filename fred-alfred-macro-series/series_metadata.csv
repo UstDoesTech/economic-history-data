@@ -32,6 +32,7 @@ GDP,output,Gross Domestic Product,Billions of Dollars,Quarterly,1947-01-01,2026-
 GDPC1,output,Real Gross Domestic Product,Billions of Chained 2017 Dollars,Quarterly,1947-01-01,2026-07-01,2026-11-25 07:57:22-06,319,yes
 A191RL1Q225SBEA,output,Real Gross Domestic Product,Percent Change from Preceding Period,Quarterly,1947-04-01,2026-07-01,2026-11-25 07:55:45-06,318,
 INDPRO,output,Industrial Production: Total Index,Index 2022=100,Monthly,1919-01-01,2026-11-01,2026-12-16 08:21:09-06,1295,yes
+TCU,output,Capacity Utilization: Total Index,Percent,Monthly,1967-01-01,2026-11-01,2026-12-16 08:20:16-06,719,
 RSAFS,output,Advance Retail Sales: Retail Trade and Food Services,Millions of Dollars,Monthly,1992-01-01,2026-11-01,2026-12-16 07:37:29-06,419,
 HOUST,output,New Privately-Owned Housing Units Started: Total Units,Thousands of Units,Monthly,1959-01-01,2026-11-01,2026-12-17 07:33:32-06,815,
 UNRATE,labour,Unemployment Rate,Percent,Monthly,1948-01-01,2026-11-01,2026-12-04 07:50:37-06,947,yes
