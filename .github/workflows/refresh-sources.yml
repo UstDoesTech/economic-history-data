@@ -41,14 +41,21 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          echo "::group::Working tree before staging"
+          git status --short
+          echo "::endgroup::"
           for f in */sources.csv; do git add "$(dirname "$f")"; done
           if [ "${{ steps.build.outcome }}" = "success" ]; then git add weathervane-factor-panel; fi
+          echo "::group::Left unstaged (not committed)"
+          git status --short | grep -v '^[AMDR] ' || true
+          echo "::endgroup::"
           if git diff --cached --quiet; then
             echo "No changes"
             exit 0
           fi
+          git diff --cached --stat
           git commit -m "Refresh open sources and rebuild the Weathervane factor panel"
-          git pull --rebase
+          git pull --rebase --autostash
           git push
       - name: Report failures
         if: steps.fetch.outcome == 'failure' || steps.build.outcome == 'failure'
