@@ -36,7 +36,7 @@ GDP,output,yes
 GDPC1,output,yes
 A191RL1Q225SBEA,output,
 INDPRO,output,yes
-TCUN,output,
+TCU,output,
 RSAFS,output,
 HOUST,output,
 UNRATE,labour,yes

@@ -2,7 +2,7 @@
 
 Selected US interest rate, yield and macro series from FRED (Federal Reserve Bank of St. Louis), plus full vintage histories from ALFRED for the series that get revised.
 
-**Status: not yet populated.** The data arrives when the refresh workflow first runs (see Setup). Until then this folder holds only the script and series list.
+**Status: populated.** The refresh workflow ran successfully on 2026-12-22 and re-runs every Monday, so the data is a snapshot as of the last commit (see `LAST_REFRESH.txt`).
 
 ## What it fetches
 
@@ -24,9 +24,9 @@ To run it locally: `FRED_API_KEY=... python fetch_fred.py` (standard library onl
 ## Licence and terms
 
 - FRED's terms of use do not explicitly grant a right to store or redistribute copies, and say third-party owners' restrictions apply: https://fred.stlouisfed.org/docs/api/terms_of_use.html. Check before reuse beyond personal or research use.
-- The script skips any series whose FRED notes contain "Copyright" (for example the University of Michigan sentiment index). These are listed in `SKIPPED.csv` after a run. Moody's AAA and BAA yields are in the list and are skipped if their notes carry the notice.
+- The script skips any series whose FRED notes contain "Copyright". On the first run these were Moody's AAA and BAA yields, the Freddie Mac 30-year and 15-year mortgage rates (MORTGAGE30US, MORTGAGE15US) and the University of Michigan sentiment index (UMCSENT). `SKIPPED.csv` has the current list.
 - This product uses the FRED API but is not endorsed or certified by the Federal Reserve Bank of St. Louis.
-- Retrieved: not yet (see `LAST_REFRESH.txt` after the first run).
+- Retrieved: 2026-12-22 first run; weekly after that.
 
 ## Notes
 
