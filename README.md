@@ -19,6 +19,7 @@ Public economic history datasets, kept as downloaded from their original sources
 | [`riksbank-historical-monetary-statistics-sweden`](riksbank-historical-monetary-statistics-sweden/) | Sveriges Riksbank: Historical Monetary and Financial Statistics for Sweden | 22 | 8 | Not stated on page; check |
 | [`slavevoyages-transatlantic-slave-trade`](slavevoyages-transatlantic-slave-trade/) | SlaveVoyages: Trans-Atlantic Slave Trade Database | 5 | 37 | Not stated on page; check |
 | [`nber-macrohistory-database`](nber-macrohistory-database/) | NBER Macrohistory Database | 3494 | 14 | Not stated on page; check |
+| [`escoe-historical-data-uk`](escoe-historical-data-uk/) | ESCoE Historical Data UK | 105 | 133 | Not stated; check source |
 
 ## Not included
 
