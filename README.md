@@ -32,7 +32,7 @@ Public economic history datasets, kept as downloaded from their original sources
 | [`bank-of-england-database-rates-and-fx`](bank-of-england-database-rates-and-fx/) | Bank of England Database: gilt par yields, Bank Rate, SONIA and sterling exchange rates, daily (refreshed weekly) | 8 | 1 | Check Bank of England terms |
 | [`world-bank-commodity-prices-pink-sheet`](world-bank-commodity-prices-pink-sheet/) | World Bank Commodity Price Data (Pink Sheet), monthly from 1960 (refreshed weekly) | 1 | 1 | CC BY 4.0 |
 
-Folders marked "refreshed weekly" (other than FRED) are re-downloaded every Monday by the "Refresh open sources" workflow, which runs `scripts/fetch_sources.py` over each folder's `sources.csv`. `WEATHERVANE.md` maps the datasets used by the Weathervane scenario engine to these folders and lists what is still missing.
+Folders marked "refreshed weekly" (other than FRED) are re-downloaded every Monday by the "Refresh open sources" workflow, which runs `scripts/fetch_sources.py` over each folder's `sources.csv`. A download replaces the stored file only if it matches the file's type and is at least half its size; otherwise the stored file is kept and the run is marked failed. `WEATHERVANE.md` maps the datasets used by the Weathervane scenario engine to these folders and lists what is still missing.
 
 ## Not included
 

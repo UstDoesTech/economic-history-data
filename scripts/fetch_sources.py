@@ -15,6 +15,13 @@ Files are saved unmodified (a zip member is written byte-for-byte). After a
 full run the script rewrites the folder's MANIFEST.csv (file, bytes, sha256)
 and LAST_REFRESH.txt. Standard library only.
 
+Before replacing a stored file, each download is checked: its first bytes must
+match its file type (zip, xlsx, xls, or text rather than an HTML page for csv),
+and it must be at least MIN_SIZE_RATIO of the stored file's size. A download
+that fails either check is reported as a failure and the stored file is kept.
+Sources sometimes answer with an error page or a truncated file and a success
+status.
+
 Usage:
   python scripts/fetch_sources.py FOLDER [FOLDER ...]
   python scripts/fetch_sources.py --all     # every folder with a sources.csv
@@ -24,6 +31,22 @@ from datetime import date
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UA = "economic-history-data refresh (https://github.com/UstDoesTech/economic-history-data)"
+MIN_SIZE_RATIO = 0.5
+MAGIC = {".zip": b"PK\x03\x04", ".xlsx": b"PK\x03\x04", ".xls": b"\xd0\xcf\x11\xe0"}
+
+
+def check(name, data, base):
+    """Raise ValueError if `data` does not look like a good copy of file `name`."""
+    ext = os.path.splitext(name)[1].lower()
+    if ext in MAGIC and not data.startswith(MAGIC[ext]):
+        raise ValueError(f"not a {ext} file (starts {data[:16]!r})")
+    if ext == ".csv" and data.lstrip()[:1] == b"<":
+        raise ValueError("looks like an HTML page, not CSV")
+    old = os.path.join(base, name)
+    if os.path.exists(old):
+        size = os.path.getsize(old)
+        if size and len(data) < MIN_SIZE_RATIO * size:
+            raise ValueError(f"download is {len(data)} bytes against {size} stored; kept the stored file")
 
 
 def download(url):
@@ -63,6 +86,7 @@ def refresh(folder):
                     data = z.read(r["extract"])
             if not data:
                 raise ValueError("empty download")
+            check(r["file"], data, base)
             with open(os.path.join(base, r["file"]), "wb") as out:
                 out.write(data)
             print("ok", folder, r["file"], len(data), flush=True)
