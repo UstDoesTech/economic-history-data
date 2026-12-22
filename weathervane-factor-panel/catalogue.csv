@@ -1,0 +1,60 @@
+factor_id,frequency,group,units,change,first_level,last_level,n_levels,sources,copyright_in_notes,construction
+EQ_US,daily,equity,"index, 100 at start",log change,1926-06-30,2026-10-30,26361,kenneth-french-data-library/F-F_Research_Data_Factors_daily_CSV.zip: Mkt-RF + RF,,US total market total return in US dollars; Mkt-RF + RF cumulated from the first day
+EQ_DEVELOPED,daily,equity,"index, 100 at start",log change,1990-06-29,2026-10-30,9481,kenneth-french-data-library/Developed_3_Factors_Daily_CSV.zip: Mkt-RF + RF,,developed markets total return in US dollars; Mkt-RF + RF cumulated from the first day
+EQ_EUROPE,daily,equity,"index, 100 at start",log change,1990-06-29,2026-10-30,9481,kenneth-french-data-library/Europe_3_Factors_Daily_CSV.zip: Mkt-RF + RF,,Europe total return in US dollars; Mkt-RF + RF cumulated from the first day
+RATE_US_3M,daily,rates,percent,change in percentage points,1954-01-04,2026-12-18,18232,"fred: DTB3, DGS3MO",,"DTB3 converted from bank-discount to bond-equivalent yield, BEY = 365d/(360-91d), to 1982-07-30; DGS3MO from 1982-08-02"
+RATE_US_2Y,daily,rates,percent,change in percentage points,1976-06-01,2026-12-18,12634,fred: DGS2,,
+RATE_US_5Y,daily,rates,percent,change in percentage points,1962-01-02,2026-12-18,16226,fred: DGS5,,
+RATE_US_10Y,daily,rates,percent,change in percentage points,1962-01-02,2026-12-18,16226,fred: DGS10,,
+RATE_US_30Y,daily,rates,percent,change in percentage points,1977-02-15,2026-12-18,12456,fred: DGS30,,
+RATE_US_10Y_REAL,daily,rates,percent,change in percentage points,2003-01-02,2026-12-18,5995,fred: DFII10,,
+RATE_US_FED_FUNDS,daily,rates,percent,change in percentage points,1954-07-01,2026-12-18,26469,fred: DFF,,
+RATE_UK_5Y,daily,rates,percent,change in percentage points,1993-12-01,2026-12-17,8351,bank-of-england: IUDSNPY,,
+RATE_UK_10Y,daily,rates,percent,change in percentage points,1993-11-01,2026-12-17,8373,bank-of-england: IUDMNPY,,
+RATE_UK_20Y,daily,rates,percent,change in percentage points,2000-01-04,2026-12-17,6814,bank-of-england: IUDLNPY,,
+RATE_UK_BANK_RATE,daily,rates,percent,change in percentage points,1975-01-02,2026-12-21,13139,bank-of-england: IUDBEDR,,
+RATE_UK_SONIA,daily,rates,percent,change in percentage points,1997-01-02,2026-12-18,7573,bank-of-england: IUDSOIA,,
+CR_US_BAA_10Y,daily,credit,percent,change in percentage points,1986-01-02,2026-12-18,10241,fred: BAA10Y,yes,
+CR_US_AAA_10Y,daily,credit,percent,change in percentage points,1983-01-03,2026-12-18,10988,fred: AAA10Y,yes,
+CR_US_IG_OAS,daily,credit,percent,change in percentage points,2023-12-22,2026-12-18,783,fred: BAMLC0A0CM,yes,FRED serves only the latest three years of ICE BofA series
+CR_US_BBB_OAS,daily,credit,percent,change in percentage points,2023-12-22,2026-12-18,784,fred: BAMLC0A4CBBB,yes,FRED serves only the latest three years of ICE BofA series
+CR_US_HY_OAS,daily,credit,percent,change in percentage points,2023-12-22,2026-12-18,784,fred: BAMLH0A0HYM2,yes,FRED serves only the latest three years of ICE BofA series
+CR_EUR_HY_OAS,daily,credit,percent,change in percentage points,2023-12-22,2026-12-18,784,fred: BAMLHE00EHYIOAS,yes,FRED serves only the latest three years of ICE BofA series
+CR_EM_CORP_OAS,daily,credit,percent,change in percentage points,2023-12-22,2026-12-18,784,fred: BAMLEMCBPIOAS,yes,FRED serves only the latest three years of ICE BofA series
+CR_US_BAA_AAA,daily,credit,percent,change in percentage points,1986-01-02,2026-12-18,10241,fred: BAA10Y minus AAA10Y,yes,Moody's Baa minus Aaa yield (quality spread)
+FX_GBPUSD,daily,fx,as quoted by FRED,log change,1971-01-04,2026-12-18,14033,fred: DEXUSUK,,
+FX_EURUSD,daily,fx,as quoted by FRED,log change,1999-01-04,2026-12-18,7012,fred: DEXUSEU,,
+FX_USDJPY,daily,fx,as quoted by FRED,log change,1971-01-04,2026-12-18,14027,fred: DEXJPUS,,
+FX_USDCHF,daily,fx,as quoted by FRED,log change,1971-01-04,2026-12-18,14033,fred: DEXSZUS,,
+FX_USDCNY,daily,fx,as quoted by FRED,log change,1981-01-02,2026-12-18,11473,fred: DEXCHUS,,
+FX_USD_ADVANCED,daily,fx,as quoted by FRED,log change,2006-01-02,2026-12-18,5255,fred: DTWEXAFEGS,,
+FX_USD_EMERGING,daily,fx,as quoted by FRED,log change,2006-01-02,2026-12-18,5255,fred: DTWEXEMEGS,,
+FX_GBPEUR,daily,fx,euro per pound,log change,1999-01-04,2026-12-21,7068,bank-of-england: XUDLERS,,
+FX_GBP_EFFECTIVE,daily,fx,index,log change,1990-01-02,2026-12-21,9345,bank-of-england: XUDLBK67,,
+FX_USD_BROAD,daily,fx,"index, 100 at 1973-01-02",log change,1973-01-02,2026-12-18,13574,"fred: DTWEXM, DTWEXBGS",,"DTWEXM log changes to 2006-01-02, DTWEXBGS after; level rebuilt from the spliced changes. Basket changes at 2006-01-02."
+CM_BRENT,daily,commodities,US dollars per barrel,log change,1987-05-20,2026-12-15,9152,fred: DCOILBRENTEU,,
+CM_WTI,daily,commodities,US dollars per barrel,log change,1986-01-02,2026-12-15,9566,fred: DCOILWTICO,,"Level kept as published, including -36.98 on 2020-04-20. Log changes for 2020-04-20 and 2020-04-21 are left out."
+CM_HENRY_HUB,daily,commodities,US dollars per million Btu,log change,1997-01-07,2026-12-15,5751,fred: DHHNGSP,,
+VOL_US_EQUITY,daily,volatility,index points,log change,1986-01-02,2026-12-18,10352,"fred: VXOCLS, VIXCLS",yes,"VIX from 1990-01-02; before that VXO rescaled by VIX = 1.8757 + 0.8638 * VXO (OLS, 1990-2003)"
+VOL_OIL,daily,volatility,index points,log change,2007-05-10,2026-12-18,4937,fred: OVXCLS,yes,
+VOL_GOLD,daily,volatility,index points,log change,2008-06-03,2026-12-18,4669,fred: GVZCLS,yes,
+VOL_EM_EQUITY,daily,volatility,index points,log change,2011-03-16,2026-12-18,3964,fred: VXEEMCLS,yes,
+EQ_US,monthly,equity,index,log change,1926-07-01,2026-10-01,1204,"kenneth-french-data-library: Mkt-RF + RF, compounded by month",,Month-end total return index from the daily French data; the first month is July 1926
+EQ_US_SP_COMPOSITE,monthly,equity,index (monthly average),log change,1871-01-01,2026-12-01,1872,shiller: ie_data.xls P,,"S&P Composite, monthly average of daily closes, price only; from 1871"
+RATE_US_10Y,monthly,rates,percent,change in percentage points,1953-04-01,2026-11-01,884,fred: GS10,,
+RATE_US_10Y_LONG,monthly,rates,percent,change in percentage points,1871-01-01,2026-12-01,1872,shiller: ie_data.xls GS10,,"Shiller's long-term government bond yield, from 1871"
+RATE_US_3M,monthly,rates,percent,change in percentage points,1934-01-01,2026-11-01,1115,fred: TB3MS,,"Secondary market, discount basis"
+CR_US_BAA_YIELD,monthly,credit,percent,change in percentage points,1919-01-01,2026-11-01,1295,fred: BAA,yes,
+CR_US_AAA_YIELD,monthly,credit,percent,change in percentage points,1919-01-01,2026-11-01,1295,fred: AAA,yes,
+CR_US_BAA_AAA,monthly,credit,percent,change in percentage points,1919-01-01,2026-11-01,1295,fred: BAA minus AAA,yes,"Moody's quality spread, from 1919"
+CR_US_BAA_GS10,monthly,credit,percent,change in percentage points,1953-04-01,2026-11-01,884,fred: BAA minus GS10,yes,
+CR_US_GZ_SPREAD,monthly,credit,percent,change in percentage points,1973-01-01,2026-11-01,647,fed-excess-bond-premium: gz_spread,,
+CM_WTI,monthly,commodities,US dollars per barrel,log change,1946-01-01,2026-11-01,971,fred: WTISPLC,,"Monthly average spot price, from 1946"
+CM_CRUDE_AVERAGE,monthly,commodities,US dollars per barrel,log change,1960-01-01,2026-11-01,803,"world-bank-pink-sheet: Crude oil, average",,Monthly average price
+CM_BRENT,monthly,commodities,US dollars per barrel,log change,1960-01-01,2026-11-01,803,"world-bank-pink-sheet: Crude oil, Brent",,Monthly average price
+CM_GAS_EUROPE,monthly,commodities,US dollars per million Btu,log change,1960-01-01,2026-11-01,803,"world-bank-pink-sheet: Natural gas, Europe",,Monthly average price
+CM_GAS_US,monthly,commodities,US dollars per million Btu,log change,1960-01-01,2026-11-01,803,"world-bank-pink-sheet: Natural gas, US",,Monthly average price
+CM_GOLD,monthly,commodities,US dollars per troy ounce,log change,1960-01-01,2026-11-01,803,world-bank-pink-sheet: Gold,,Monthly average price
+CM_SILVER,monthly,commodities,US dollars per troy ounce,log change,1960-01-01,2026-11-01,803,world-bank-pink-sheet: Silver,,Monthly average price
+CM_COPPER,monthly,commodities,US dollars per tonne,log change,1960-01-01,2026-11-01,803,world-bank-pink-sheet: Copper,,Monthly average price
+CM_WHEAT,monthly,commodities,US dollars per tonne,log change,1960-01-01,2026-11-01,803,"world-bank-pink-sheet: Wheat, US HRW",,Monthly average price

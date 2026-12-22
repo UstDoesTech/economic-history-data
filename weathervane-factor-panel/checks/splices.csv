@@ -1,0 +1,4 @@
+splice,inputs,splice_date,overlap,n,statistic,value,statistic_2,value_2,statistic_3,value_3
+RATE_US_3M,DTB3 (converted to bond-equivalent) -> DGS3MO,1982-08-02,1982-08-02 to 1983-12-31,354,"mean difference, pp (DTB3 BEY minus DGS3MO)",-0.0119498,"mean absolute difference, pp",0.0182331,"mean absolute difference before the splice, 1981-09-01 to 1982-07-30, pp",0.0663393
+FX_USD_BROAD,DTWEXM -> DTWEXBGS (daily log changes),2006-01-02,2006-01-03 to 2019-12-31,3513,correlation of daily log changes,0.926023,ratio of standard deviations (DTWEXBGS / DTWEXM),0.768876,,
+VOL_US_EQUITY,VXOCLS (rescaled) -> VIXCLS,1990-01-02,1990-01-02 to 2003-12-31,3527,VIX = a + b * VXO: a,1.87568,b,0.863769,R squared,0.966778

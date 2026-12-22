@@ -1,0 +1,2 @@
+check,n,first,last,mean_abs_diff,max_abs_diff,corr_log_changes,note
+GBPUSD: FRED DEXUSUK vs Bank of England XUDLUSS,12754,1975-01-02,2026-12-18,0.00185621,0.0357,0.917003,FRED H.10 is the New York noon buying rate; the Bank of England rate is taken at 4pm London

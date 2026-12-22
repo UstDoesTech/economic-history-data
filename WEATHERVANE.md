@@ -1,6 +1,6 @@
 # Datasets for the Weathervane scenario engine
 
-Weathervane's factor model, regime masks, event corpus and calibration use open data only. This file maps each input to the folder that holds it in this repo and lists what is still missing. The data in each folder stays as downloaded; the splices and masks described below are applied in Weathervane's own ingestion layer, not here.
+Weathervane's factor model, regime masks, event corpus and calibration use open data only. This file maps each input to the folder that holds it in this repo and lists what is still missing. The data in each source folder stays as downloaded. The splices and masks below are applied in [`weathervane-factor-panel/`](weathervane-factor-panel/), a derived folder rebuilt from the source folders every week: 40 daily factors from 1926, 19 monthly factors from 1871, conditioning series and regime flags, in Weathervane's change conventions.
 
 ## Coverage
 
@@ -29,16 +29,17 @@ Weathervane's factor model, regime masks, event corpus and calibration use open 
 
 Series whose FRED notes carry a copyright notice are included and flagged `copyright_in_notes` in `fred-alfred-macro-series/series_metadata.csv`; their owners' terms apply to reuse (see that folder's README). FRED serves only the most recent three years of the ICE BofA series, so each weekly refresh drops the oldest observations from the file; the git history of each `fred/BAML…csv` file keeps them.
 
-## Rules for Weathervane's ingestion layer
+## Splice and mask rules
 
-These close the open items that blocked the first clean data snapshot. Each produces a derived series and leaves the downloaded files unchanged.
+These close the open items that blocked the first clean data snapshot. `weathervane-factor-panel/code/build_panel.py` applies them; `weathervane-factor-panel/checks/` holds the diagnostics. The downloaded files are left unchanged.
 
 - **Long daily US equity history.** Daily total-market return = Mkt-RF + RF (both in percent) from `F-F_Research_Data_Factors_daily`, cumulated to an index from 1 July 1926. FRED's SP500 is limited to ten years and is tagged pre-approval required.
-- **DTB3 and DGS3MO.** DTB3 is quoted on a bank-discount basis and DGS3MO on a bond-equivalent basis. Convert DTB3 to bond-equivalent yield (BEY = 365·d / (360 − 91·d), with d as a decimal) before splicing at 1981-09-01, and report the mean gap over the overlap rather than adjusting for it.
+- **DTB3 and DGS3MO.** DTB3 is quoted on a bank-discount basis and DGS3MO on a bond-equivalent basis. Convert DTB3 to bond-equivalent yield (BEY = 365·d / (360 − 91·d), with d as a decimal) and use it to 1982-07-30, with DGS3MO from 1982-08-02. DGS3MO starts on 1981-09-01, but until August 1982 its gap to the converted DTB3 averages 6.6bp, with months up to 14bp; from August 1982 it is about 1bp. Report the gap rather than adjusting for it.
 - **DTWEXM and DTWEXBGS.** Different currency baskets. Splice daily log changes at 2006-01-02 and flag the basket change.
-- **VXOCLS and VIXCLS.** VXO (S&P 100, pre-2003 method) runs higher than VIX. Splice daily log changes at 1990-01-02. If a level series is needed, rescale VXO by the regression of VIX on VXO over 1990-2003 and record the coefficients. VXOCLS ends in September 2021.
+- **VXOCLS and VIXCLS.** VXO (S&P 100, pre-2003 method) runs higher than VIX. Before 1990-01-02, use VXO rescaled by the regression of VIX on VXO over 1990-2003 (VIX = 1.876 + 0.864 × VXO, R² 0.97 on the 2026-12-22 build), and take log changes of the spliced level so that levels and changes agree. VXOCLS ends in September 2021.
 - **WTI on 2020-04-20.** DCOILWTICO is −36.98. Keep the raw value and mask the log returns for 2020-04-20 and 2020-04-21. Brent is the oil factor in the engine.
-- **NFCI vintages.** Not fetched from ALFRED (the full history is re-estimated weekly). Stress masks record the commit of `fred/NFCI.csv` they were built from, so mask membership cannot change after the fact.
+- **VXEEMCLS on 2021-04-22.** 53.51, between 20.16 and 19.42, with no matching move in other volatility indices. Dropped as an error in the source.
+- **NFCI vintages.** Not fetched from ALFRED (the full history is re-estimated weekly). Stress masks record the exact NFCI file they were built from (`weathervane-factor-panel/BUILD_INFO.json` gives its SHA-256), so mask membership cannot change after the fact.
 
 ## Not yet in the repo
 
