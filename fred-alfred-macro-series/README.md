@@ -11,7 +11,7 @@ Selected US interest rate, yield and macro series from FRED (Federal Reserve Ban
 - `alfred/<ID>_vintages.csv` has every vintage: `realtime_start`, `realtime_end`, `observation_date`, `value`. It shows what the series looked like at any past date, so revisions are visible.
 - `series_metadata.csv` has title, units, frequency, date range and last-updated per series. `MANIFEST.csv` has file sizes and SHA-256. `SKIPPED.csv` lists series left out and why.
 
-Groups: Treasury yields (1M to 30Y), corporate yields, yield spreads and breakevens, policy and money-market rates, mortgage rates, inflation, output, labour, money, FX, fiscal and recession dates.
+Groups: Treasury yields (1M to 30Y), corporate yields, yield spreads and breakevens, policy and money-market rates, mortgage rates, inflation, output, labour, money, FX, fiscal and recession dates. Added for Weathervane (see `WEATHERVANE.md` at the repo root): credit spreads, more FX and the dollar indices, oil and gas spot prices, implied volatility indices and financial conditions indices.
 
 ## Setup
 
@@ -32,3 +32,5 @@ To run it locally: `FRED_API_KEY=... python fetch_fred.py` (standard library onl
 
 - Values are as FRED publishes them; missing observations are the string ".", as the FRED API returns them.
 - Daily series are not fetched with vintages: their histories are mostly unrevised and the files would be very large.
+- The Chicago Fed NFCI and ANFCI are re-estimated in full every week, so an ALFRED vintage file would hold the whole history once per week since publication began. They are not fetched with vintages. The weekly commits of `fred/NFCI.csv` record each vintage from the first refresh onwards.
+- FRED tags each series as public domain, "copyrighted: citation required" or "copyrighted: pre-approval required". The ICE BofA credit spread series (`BAML…`) are pre-approval required. The CBOE volatility indices, the NFCI family, STLFSI4 and the Moody's spreads are citation required. The skip rule above reads the series notes, not these tags, so `SKIPPED.csv` after each refresh is the record of which of them were left out.

@@ -1,0 +1,46 @@
+name: Refresh open sources
+
+# Re-downloads every folder that has a sources.csv (see scripts/fetch_sources.py)
+# and commits any files that changed. Runs after the FRED refresh on Mondays.
+
+on:
+  schedule:
+    - cron: "47 6 * * 1"   # Mondays 06:47 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-sources
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Download sources
+        id: fetch
+        continue-on-error: true
+        run: python scripts/fetch_sources.py --all
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for f in */sources.csv; do git add "$(dirname "$f")"; done
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git commit -m "Refresh open sources"
+          git pull --rebase
+          git push
+      - name: Report download failures
+        if: steps.fetch.outcome == 'failure'
+        run: |
+          echo "One or more downloads failed; see the 'Download sources' step log."
+          exit 1
