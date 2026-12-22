@@ -21,7 +21,7 @@ Public economic history datasets, kept as downloaded from their original sources
 | [`nber-macrohistory-database`](nber-macrohistory-database/) | NBER Macrohistory Database | 3494 | 14 | Not stated on page; check |
 | [`escoe-historical-data-uk`](escoe-historical-data-uk/) | ESCoE Historical Data UK | 105 | 133 | Not stated; check source |
 | [`shiller-us-stock-housing-and-long-term-data`](shiller-us-stock-housing-and-long-term-data/) | Shiller: US stock market, housing and long-term data | 3 | 2 | Not stated; check source |
-| [`fred-alfred-macro-series`](fred-alfred-macro-series/) | FRED and ALFRED: US rates, yields, credit, FX, commodities, volatility, financial conditions and macro series (refreshed weekly by a GitHub Action) | 76 | 12 | Terms apply; check source |
+| [`fred-alfred-macro-series`](fred-alfred-macro-series/) | FRED and ALFRED: US rates, yields, credit, FX, commodities, volatility, financial conditions and macro series (refreshed weekly by a GitHub Action) | 92 | 13 | Terms apply; check source |
 | [`macro-events`](macro-events/) | Derived: 126 macro-events with tail lengths and cascade links (from the JST, Reinhart-Rogoff, Maddison and FRED folders) | 2 | 0 | CC BY-NC-SA 4.0 (follows JST) |
 | [`kenneth-french-data-library`](kenneth-french-data-library/) | Kenneth R. French Data Library: daily US factors from 1926, US industry portfolios, developed, Europe and emerging factors (refreshed weekly) | 8 | 6 | Not stated; check source |
 | [`fed-excess-bond-premium`](fed-excess-bond-premium/) | Federal Reserve Board: GZ credit spread, excess bond premium and recession probability, monthly from 1973 (refreshed weekly) | 1 | 0 | Not stated; check source |
