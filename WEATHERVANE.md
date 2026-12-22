@@ -1,0 +1,57 @@
+# Datasets for the Weathervane scenario engine
+
+Weathervane's factor model, regime masks, event corpus and calibration use open data only. This file maps each input to the folder that holds it in this repo and lists what is still missing. The data in each source folder stays as downloaded. The splices and masks below are applied in [`weathervane-factor-panel/`](weathervane-factor-panel/), a derived folder rebuilt from the source folders every week: 40 daily factors from 1926, 19 monthly factors from 1871, conditioning series and regime flags, in Weathervane's change conventions.
+
+## Coverage
+
+| Weathervane input | Role | Folder | Series or file | Daily from |
+|---|---|---|---|---|
+| US total equity market | factor | `kenneth-french-data-library` | Mkt-RF + RF | 1926-07 |
+| US sector returns | sector grain, connectedness | `kenneth-french-data-library` | 12 and 49 industry portfolios | 1926-07 |
+| Developed and Europe equity | factor | `kenneth-french-data-library` | Developed and Europe 3 factors | 1990-07 |
+| Emerging markets equity | factor | `kenneth-french-data-library` | Emerging 5 factors | monthly, 1989-07 |
+| US Treasury yields | factor | `fred-alfred-macro-series` | DTB3, DGS1MO to DGS30, DFII10 | 1954-01 (DTB3) |
+| UK gilt yields, Bank Rate, SONIA | factor | `bank-of-england-database-rates-and-fx` | IUDSNPY, IUDMNPY, IUDLNPY, IUDBEDR, IUDSOIA | 1993-11 (10y) |
+| US credit spreads, long history | factor | `fred-alfred-macro-series` | BAA10Y, AAA10Y (daily); BAA, AAA (monthly from 1919-01) | 1983-01 (AAA10Y), 1986-01 (BAA10Y) |
+| US credit spreads, ICE BofA | factor | `fred-alfred-macro-series` | BAMLC0A0CM, BAMLC0A4CBBB, BAMLH0A0HYM2 | 2023-12 (FRED serves three years) |
+| Euro and EM credit spreads | factor | `fred-alfred-macro-series` | BAMLHE00EHYIOAS, BAMLEMCBPIOAS | 2023-12 (FRED serves three years) |
+| US credit spread, long history | factor (monthly), identification | `fed-excess-bond-premium` | gz_spread, ebp | monthly, 1973-01 |
+| Sterling and other FX | factor | `bank-of-england-database-rates-and-fx`, `fred-alfred-macro-series` | XUDLUSS, XUDLERS, XUDLBK67; DEXUSUK, DEXUSEU, DEXJPUS, DEXSZUS, DEXCHUS | 1971-01 (DEXUSUK) |
+| Dollar indices | factor | `fred-alfred-macro-series` | DTWEXM (to 2019), DTWEXBGS, DTWEXAFEGS, DTWEXEMEGS | 1973-01 (DTWEXM) |
+| Oil and gas | factor | `fred-alfred-macro-series` | DCOILBRENTEU, DCOILWTICO, DHHNGSP; WTISPLC (monthly from 1946) | 1986-01 |
+| Commodities, long history | factor (monthly), corpus | `world-bank-commodity-prices-pink-sheet` | Monthly Prices sheet, including gold | monthly, 1960-01 |
+| Implied volatility | factor | `fred-alfred-macro-series` | VXOCLS (to 2021-09), VIXCLS, OVXCLS, GVZCLS, VXEEMCLS | 1986-01 (VXO), 1990-01 (VIX), 2007-05 (OVX), 2008-06 (GVZ) |
+| Financial conditions and stress | regime masks, skew calibration | `fred-alfred-macro-series`, `ofr-financial-stress-index` | NFCI, ANFCI and sub-indices, STLFSI4; OFR FSI | weekly 1971 (NFCI); daily 2000 (OFR) |
+| Geopolitical risk | corpus dating, shock typing | `caldara-iacoviello-geopolitical-risk` | GPR daily; GPRH monthly from 1900 | 1985-01 |
+| Policy uncertainty | corpus dating, shock typing | `baker-bloom-davis-economic-policy-uncertainty` | US daily EPU; US, UK, Europe, global monthly | 1985-01 |
+| Macro conditioning, recession dates | regime tagging | `fred-alfred-macro-series` | USREC, CPIAUCSL, UNRATE, INDPRO, PAYEMS (with vintages) | monthly |
+| Long-run context | corpus, pre-1926 events | `shiller-us-stock-housing-and-long-term-data`, `jorda-schularick-taylor-macrohistory-r6`, `reinhart-rogoff-this-time-is-different`, `bank-of-england-millennium-of-macroeconomic-data`, `macro-events` | as described in each folder | monthly or annual |
+
+Series whose FRED notes carry a copyright notice are included and flagged `copyright_in_notes` in `fred-alfred-macro-series/series_metadata.csv`; their owners' terms apply to reuse (see that folder's README). FRED serves only the most recent three years of the ICE BofA series, so each weekly refresh drops the oldest observations from the file; the git history of each `fred/BAML…csv` file keeps them.
+
+## Splice and mask rules
+
+These close the open items that blocked the first clean data snapshot. `weathervane-factor-panel/code/build_panel.py` applies them; `weathervane-factor-panel/checks/` holds the diagnostics. The downloaded files are left unchanged.
+
+- **Long daily US equity history.** Daily total-market return = Mkt-RF + RF (both in percent) from `F-F_Research_Data_Factors_daily`, cumulated to an index from 1 July 1926. FRED's SP500 is limited to ten years and is tagged pre-approval required.
+- **DTB3 and DGS3MO.** DTB3 is quoted on a bank-discount basis and DGS3MO on a bond-equivalent basis. Convert DTB3 to bond-equivalent yield (BEY = 365·d / (360 − 91·d), with d as a decimal) and use it to 1982-07-30, with DGS3MO from 1982-08-02. DGS3MO starts on 1981-09-01, but until August 1982 its gap to the converted DTB3 averages 6.6bp, with months up to 14bp; from August 1982 it is about 1bp. Report the gap rather than adjusting for it.
+- **DTWEXM and DTWEXBGS.** Different currency baskets. Splice daily log changes at 2006-01-02 and flag the basket change.
+- **VXOCLS and VIXCLS.** VXO (S&P 100, pre-2003 method) runs higher than VIX. Before 1990-01-02, use VXO rescaled by the regression of VIX on VXO over 1990-2003 (VIX = 1.876 + 0.864 × VXO, R² 0.97 on the 2026-12-22 build), and take log changes of the spliced level so that levels and changes agree. VXOCLS ends in September 2021.
+- **WTI on 2020-04-20.** DCOILWTICO is −36.98. Keep the raw value and mask the log returns for 2020-04-20 and 2020-04-21. Brent is the oil factor in the engine.
+- **VXEEMCLS on 2021-04-22.** 53.51, between 20.16 and 19.42, with no matching move in other volatility indices. Dropped as an error in the source.
+- **NFCI vintages.** Not fetched from ALFRED (the full history is re-estimated weekly). Stress masks record the exact NFCI file they were built from (`weathervane-factor-panel/BUILD_INFO.json` gives its SHA-256), so mask membership cannot change after the fact.
+
+## Not yet in the repo
+
+| Dataset | Use | Status |
+|---|---|---|
+| Daily gold spot price | factor | FRED dropped the LBMA series. Monthly gold is in the Pink Sheet; GVZCLS covers gold volatility only. No open daily source found. |
+| Daily non-US equity index levels (FTSE, DAX) and non-US sector indices | factor, sector grain | Stooq did not respond from the build workspace. To be tested from the GitHub Actions runner. |
+| ECB rates and the CISS stress index | factor, euro-area regime masks | The ECB Data Portal API did not respond from the build workspace. To be tested from the runner. |
+| ICE BofA credit spreads before 2023-12 | factor | FRED serves three years only. Long credit history is covered by Moody's BAA10Y/AAA10Y (daily) and BAA/AAA (monthly from 1919) and the GZ spread (monthly from 1973). |
+| Dutch gas (TTF) | factor | No open source. Proxy only. |
+| ONS Business Insights and Conditions Survey; BoE Decision Maker Panel | firm adaptation evidence | Not started. |
+| IMF PortWatch chokepoint transits | corpus, monitoring | Not started. |
+| Philadelphia Fed Survey of Professional Forecasters | calibration benchmark | Not started; the source responds. |
+| UCDP conflict data | corpus | Not started. |
+| EM-DAT disasters | corpus | Free for non-commercial use only. Not to be automated until the licence is reviewed. |

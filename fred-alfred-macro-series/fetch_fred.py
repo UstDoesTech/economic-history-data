@@ -3,7 +3,8 @@
 
 Needs a free FRED API key in the FRED_API_KEY environment variable.
 Standard library only. Series whose FRED notes contain "Copyright" are
-skipped, because their owners' restrictions apply (see README.md).
+fetched and flagged in series_metadata.csv (column copyright_in_notes),
+because their owners' terms apply to reuse (see README.md).
 
 Usage: python fetch_fred.py [--only ID,ID] [--no-vintages]
 """
@@ -76,9 +77,7 @@ def main(argv):
         except urllib.error.HTTPError as e:
             skipped.append((sid, f"metadata HTTP {e.code}"))
             continue
-        if "copyright" in (s.get("notes") or "").lower():
-            skipped.append((sid, "FRED notes say Copyright; owner restrictions apply"))
-            continue
+        copyrighted = "yes" if "copyright" in (s.get("notes") or "").lower() else ""
         rows = [(d, v) for _, _, d, v in observations(sid, False)]
         write_csv(os.path.join(HERE, "fred", f"{sid}.csv"), ["observation_date", sid], rows)
         has_v = row["vintages"] == "yes" and "--no-vintages" not in argv
@@ -88,7 +87,7 @@ def main(argv):
                       observations(sid, True))
         meta.append([sid, row["group"], s["title"], s["units"], s["frequency"],
                      s["observation_start"], s["observation_end"], s["last_updated"],
-                     len(rows), "yes" if has_v else ""])
+                     len(rows), "yes" if has_v else "", copyrighted])
         print("ok", sid, len(rows), "vintages" if has_v else "", flush=True)
 
     if only:  # partial run: don't overwrite the full metadata or manifest
@@ -96,7 +95,8 @@ def main(argv):
         return
     write_csv(os.path.join(HERE, "series_metadata.csv"),
               ["series_id", "group", "title", "units", "frequency", "observation_start",
-               "observation_end", "last_updated", "observations", "alfred_vintages"], meta)
+               "observation_end", "last_updated", "observations", "alfred_vintages",
+               "copyright_in_notes"], meta)
     write_csv(os.path.join(HERE, "SKIPPED.csv"), ["series_id", "reason"], skipped)
 
     files = []

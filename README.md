@@ -21,8 +21,18 @@ Public economic history datasets, kept as downloaded from their original sources
 | [`nber-macrohistory-database`](nber-macrohistory-database/) | NBER Macrohistory Database | 3494 | 14 | Not stated on page; check |
 | [`escoe-historical-data-uk`](escoe-historical-data-uk/) | ESCoE Historical Data UK | 105 | 133 | Not stated; check source |
 | [`shiller-us-stock-housing-and-long-term-data`](shiller-us-stock-housing-and-long-term-data/) | Shiller: US stock market, housing and long-term data | 3 | 2 | Not stated; check source |
-| [`fred-alfred-macro-series`](fred-alfred-macro-series/) | FRED and ALFRED: US rates, yields and macro series (refreshed weekly by a GitHub Action) | 59 | 10 | Terms apply; check source |
+| [`fred-alfred-macro-series`](fred-alfred-macro-series/) | FRED and ALFRED: US rates, yields, credit, FX, commodities, volatility, financial conditions and macro series (refreshed weekly by a GitHub Action) | 92 | 13 | Terms apply; check source |
 | [`macro-events`](macro-events/) | Derived: 126 macro-events with tail lengths and cascade links (from the JST, Reinhart-Rogoff, Maddison and FRED folders) | 2 | 0 | CC BY-NC-SA 4.0 (follows JST) |
+| [`weathervane-factor-panel`](weathervane-factor-panel/) | Derived: daily and monthly factor panel for the Weathervane scenario engine, with splices, masks, conditioning series, regime flags and checks (rebuilt weekly from the folders above) | 45 | 16 | Follows each input; see folder README |
+| [`kenneth-french-data-library`](kenneth-french-data-library/) | Kenneth R. French Data Library: daily US factors from 1926, US industry portfolios, developed, Europe and emerging factors (refreshed weekly) | 8 | 6 | Not stated; check source |
+| [`fed-excess-bond-premium`](fed-excess-bond-premium/) | Federal Reserve Board: GZ credit spread, excess bond premium and recession probability, monthly from 1973 (refreshed weekly) | 1 | 0 | Not stated; check source |
+| [`ofr-financial-stress-index`](ofr-financial-stress-index/) | Office of Financial Research Financial Stress Index, daily from 2000 (refreshed weekly) | 1 | 1 | Not stated; check source |
+| [`caldara-iacoviello-geopolitical-risk`](caldara-iacoviello-geopolitical-risk/) | Caldara-Iacoviello Geopolitical Risk Index: daily from 1985, monthly historical from 1900 (refreshed weekly) | 2 | 6 | Not stated; check source |
+| [`baker-bloom-davis-economic-policy-uncertainty`](baker-bloom-davis-economic-policy-uncertainty/) | Baker-Bloom-Davis Economic Policy Uncertainty: US daily, US, UK, Europe and global monthly (refreshed weekly) | 5 | 0 | Not stated; check source |
+| [`bank-of-england-database-rates-and-fx`](bank-of-england-database-rates-and-fx/) | Bank of England Database: gilt par yields, Bank Rate, SONIA and sterling exchange rates, daily (refreshed weekly) | 8 | 1 | Check Bank of England terms |
+| [`world-bank-commodity-prices-pink-sheet`](world-bank-commodity-prices-pink-sheet/) | World Bank Commodity Price Data (Pink Sheet), monthly from 1960 (refreshed weekly) | 1 | 1 | CC BY 4.0 |
+
+Folders marked "refreshed weekly" (other than FRED) are re-downloaded every Monday by the "Refresh open sources" workflow, which runs `scripts/fetch_sources.py` over each folder's `sources.csv`. `WEATHERVANE.md` maps the datasets used by the Weathervane scenario engine to these folders and lists what is still missing.
 
 ## Not included
 

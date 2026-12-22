@@ -1,52 +1,85 @@
-series_id,group,title,units,frequency,observation_start,observation_end,last_updated,observations,alfred_vintages
-DGS1MO,yields,"Market Yield on U.S. Treasury Securities at 1-Month Constant Maturity, Quoted on an Investment Basis",Percent,Daily,2001-07-31,2026-12-18,2026-12-21 15:17:16-06,6624,
-DGS3MO,yields,"Market Yield on U.S. Treasury Securities at 3-Month Constant Maturity, Quoted on an Investment Basis",Percent,Daily,1981-09-01,2026-12-18,2026-12-21 15:17:20-06,11819,
-DGS6MO,yields,"Market Yield on U.S. Treasury Securities at 6-Month Constant Maturity, Quoted on an Investment Basis",Percent,Daily,1981-09-01,2026-12-18,2026-12-21 15:17:21-06,11819,
-DGS1,yields,"Market Yield on U.S. Treasury Securities at 1-Year Constant Maturity, Quoted on an Investment Basis",Percent,Daily,1962-01-02,2026-12-18,2026-12-21 15:16:51-06,16949,
-DGS2,yields,"Market Yield on U.S. Treasury Securities at 2-Year Constant Maturity, Quoted on an Investment Basis",Percent,Daily,1976-06-01,2026-12-18,2026-12-21 15:17:10-06,13189,
-DGS3,yields,"Market Yield on U.S. Treasury Securities at 3-Year Constant Maturity, Quoted on an Investment Basis",Percent,Daily,1962-01-02,2026-12-18,2026-12-21 15:17:21-06,16949,
-DGS5,yields,"Market Yield on U.S. Treasury Securities at 5-Year Constant Maturity, Quoted on an Investment Basis",Percent,Daily,1962-01-02,2026-12-18,2026-12-21 15:17:09-06,16949,
-DGS7,yields,"Market Yield on U.S. Treasury Securities at 7-Year Constant Maturity, Quoted on an Investment Basis",Percent,Daily,1969-07-01,2026-12-18,2026-12-21 15:17:22-06,14994,
-DGS10,yields,"Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity, Quoted on an Investment Basis",Percent,Daily,1962-01-02,2026-12-18,2026-12-21 15:17:16-06,16949,
-DGS20,yields,"Market Yield on U.S. Treasury Securities at 20-Year Constant Maturity, Quoted on an Investment Basis",Percent,Daily,1962-01-02,2026-12-18,2026-12-21 15:17:11-06,16949,
-DGS30,yields,"Market Yield on U.S. Treasury Securities at 30-Year Constant Maturity, Quoted on an Investment Basis",Percent,Daily,1977-02-15,2026-12-18,2026-12-21 15:17:23-06,13004,
-GS10,yields,"Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity, Quoted on an Investment Basis",Percent,Monthly,1953-04-01,2026-11-01,2026-12-01 15:16:47-06,884,
-TB3MS,yields,"3-Month Treasury Bill Secondary Market Rate, Discount Basis",Percent,Monthly,1934-01-01,2026-11-01,2026-12-01 15:16:55-06,1115,
-T10Y2Y,yields,10-Year Treasury Constant Maturity Minus 2-Year Treasury Constant Maturity,Percent,Daily,1976-06-01,2026-12-21,2026-12-21 16:02:56-06,13190,
-T10Y3M,yields,10-Year Treasury Constant Maturity Minus 3-Month Treasury Constant Maturity,Percent,Daily,1982-01-04,2026-12-21,2026-12-21 16:02:55-06,11731,
-DFII10,yields,"Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity, Quoted on an Investment Basis, Inflation-Indexed",Percent,Daily,2003-01-02,2026-12-18,2026-12-21 15:17:17-06,6252,
-T10YIE,yields,10-Year Breakeven Inflation Rate,Percent,Daily,2003-01-02,2026-12-21,2026-12-21 16:02:54-06,6253,
-T5YIE,yields,5-Year Breakeven Inflation Rate,Percent,Daily,2003-01-02,2026-12-21,2026-12-21 16:02:57-06,6253,
-DFF,rates,Federal Funds Effective Rate,Percent,"Daily, 7-Day",1954-07-01,2026-12-18,2026-12-21 15:16:50-06,26469,
-FEDFUNDS,rates,Federal Funds Effective Rate,Percent,Monthly,1954-07-01,2026-11-01,2026-12-01 15:16:55-06,869,
-DFEDTARU,rates,Federal Funds Target Range - Upper Limit,Percent,"Daily, 7-Day",2008-12-16,2026-12-21,2026-12-21 07:01:28-06,6580,
-DFEDTARL,rates,Federal Funds Target Range - Lower Limit,Percent,"Daily, 7-Day",2008-12-16,2026-12-21,2026-12-21 07:01:28-06,6580,
-SOFR,rates,Secured Overnight Financing Rate,Percent,Daily,2018-04-03,2026-12-18,2026-12-21 07:02:34-06,2274,
-DPRIME,rates,Bank Prime Loan Rate,Percent,Daily,1955-08-04,2026-12-14,2026-12-15 15:16:50-06,18618,
-CPIAUCSL,inflation,Consumer Price Index for All Urban Consumers: All Items in U.S. City Average,Index 1982-1984=100,Monthly,1947-01-01,2026-11-01,2026-12-10 08:03:39-06,959,yes
-CPILFESL,inflation,Consumer Price Index for All Urban Consumers: All Items Less Food and Energy in U.S. City Average,Index 1982-1984=100,Monthly,1957-01-01,2026-11-01,2026-12-10 08:04:16-06,839,
-PCEPI,inflation,Personal Consumption Expenditures: Chain-type Price Index,Index 2017=100,Monthly,1959-01-01,2026-10-01,2026-11-25 07:42:50-06,814,yes
-PCEPILFE,inflation,Personal Consumption Expenditures Excluding Food and Energy (Chain-Type Price Index),Index 2017=100,Monthly,1959-01-01,2026-10-01,2026-11-25 07:42:53-06,814,
-PPIACO,inflation,Producer Price Index by Commodity: All Commodities,Index 1982=100,Monthly,1913-01-01,2026-11-01,2026-12-15 09:10:06-06,1367,
-GDP,output,Gross Domestic Product,Billions of Dollars,Quarterly,1947-01-01,2026-07-01,2026-11-25 07:57:17-06,323,yes
-GDPC1,output,Real Gross Domestic Product,Billions of Chained 2017 Dollars,Quarterly,1947-01-01,2026-07-01,2026-11-25 07:57:22-06,319,yes
-A191RL1Q225SBEA,output,Real Gross Domestic Product,Percent Change from Preceding Period,Quarterly,1947-04-01,2026-07-01,2026-11-25 07:55:45-06,318,
-INDPRO,output,Industrial Production: Total Index,Index 2022=100,Monthly,1919-01-01,2026-11-01,2026-12-16 08:21:09-06,1295,yes
-TCU,output,Capacity Utilization: Total Index,Percent,Monthly,1967-01-01,2026-11-01,2026-12-16 08:20:16-06,719,
-RSAFS,output,Advance Retail Sales: Retail Trade and Food Services,Millions of Dollars,Monthly,1992-01-01,2026-11-01,2026-12-16 07:37:29-06,419,
-HOUST,output,New Privately-Owned Housing Units Started: Total Units,Thousands of Units,Monthly,1959-01-01,2026-11-01,2026-12-17 07:33:32-06,815,
-UNRATE,labour,Unemployment Rate,Percent,Monthly,1948-01-01,2026-11-01,2026-12-04 07:50:37-06,947,yes
-PAYEMS,labour,"All Employees, Total Nonfarm",Thousands of Persons,Monthly,1939-01-01,2026-11-01,2026-12-04 07:50:38-06,1055,yes
-CIVPART,labour,Labor Force Participation Rate,Percent,Monthly,1948-01-01,2026-11-01,2026-12-04 07:49:52-06,947,
-ICSA,labour,Initial Claims,Number,"Weekly, Ending Saturday",1967-01-07,2026-12-12,2026-12-17 07:34:27-06,3128,
-M1SL,money,M1,Billions of Dollars,Monthly,1959-01-01,2026-10-01,2026-11-24 12:02:07-06,814,
-M2SL,money,M2,Billions of Dollars,Monthly,1959-01-01,2026-10-01,2026-11-24 12:02:08-06,814,yes
-BOGMBASE,money,Monetary Base: Total,Billions of Dollars,Monthly,1959-01-01,2026-10-01,2026-11-24 12:01:34-06,814,
-WALCL,money,Assets: Total Assets: Total Assets (Less Eliminations from Consolidation): Wednesday Level,Millions of U.S. Dollars,"Weekly, As of Wednesday",2002-12-18,2026-12-16,2026-12-17 15:32:34-06,1253,
-DEXUSEU,fx,U.S. Dollars to Euro Spot Exchange Rate,U.S. Dollars to One Euro,Daily,1999-01-04,2026-12-18,2026-12-21 15:17:03-06,7295,
-DEXUSUK,fx,U.S. Dollars to U.K. Pound Sterling Spot Exchange Rate,U.S. Dollars to One U.K. Pound Sterling,Daily,1971-01-04,2026-12-18,2026-12-21 15:17:01-06,14600,
-DEXJPUS,fx,Japanese Yen to U.S. Dollar Spot Exchange Rate,Japanese Yen to One U.S. Dollar,Daily,1971-01-04,2026-12-18,2026-12-21 15:16:45-06,14600,
-DTWEXBGS,fx,Nominal Broad U.S. Dollar Index,Index Jan 2006=100,Daily,2006-01-02,2026-12-18,2026-12-21 15:17:06-06,5470,
-GFDEBTN,fiscal,Federal Debt: Total Public Debt,Millions of Dollars,"Quarterly, End of Period",1966-01-01,2026-07-01,2026-12-17 15:01:25-06,243,
-GFDEGDQ188S,fiscal,Federal Debt: Total Public Debt as Percent of Gross Domestic Product,Percent of GDP,Quarterly,1966-01-01,2026-07-01,2026-12-17 15:05:33-06,243,
-USREC,cycle,NBER based Recession Indicators for the United States from the Period following the Peak through the Trough,+1 or 0,Monthly,1854-12-01,2026-11-01,2026-12-01 18:02:58-06,2064,
+series_id,group,title,units,frequency,observation_start,observation_end,last_updated,observations,alfred_vintages,copyright_in_notes
+DGS1MO,yields,"Market Yield on U.S. Treasury Securities at 1-Month Constant Maturity, Quoted on an Investment Basis",Percent,Daily,2001-07-31,2026-12-18,2026-12-21 15:17:16-06,6624,,
+DGS3MO,yields,"Market Yield on U.S. Treasury Securities at 3-Month Constant Maturity, Quoted on an Investment Basis",Percent,Daily,1981-09-01,2026-12-18,2026-12-21 15:17:20-06,11819,,
+DGS6MO,yields,"Market Yield on U.S. Treasury Securities at 6-Month Constant Maturity, Quoted on an Investment Basis",Percent,Daily,1981-09-01,2026-12-18,2026-12-21 15:17:21-06,11819,,
+DGS1,yields,"Market Yield on U.S. Treasury Securities at 1-Year Constant Maturity, Quoted on an Investment Basis",Percent,Daily,1962-01-02,2026-12-18,2026-12-21 15:16:51-06,16949,,
+DGS2,yields,"Market Yield on U.S. Treasury Securities at 2-Year Constant Maturity, Quoted on an Investment Basis",Percent,Daily,1976-06-01,2026-12-18,2026-12-21 15:17:10-06,13189,,
+DGS3,yields,"Market Yield on U.S. Treasury Securities at 3-Year Constant Maturity, Quoted on an Investment Basis",Percent,Daily,1962-01-02,2026-12-18,2026-12-21 15:17:21-06,16949,,
+DGS5,yields,"Market Yield on U.S. Treasury Securities at 5-Year Constant Maturity, Quoted on an Investment Basis",Percent,Daily,1962-01-02,2026-12-18,2026-12-21 15:17:09-06,16949,,
+DGS7,yields,"Market Yield on U.S. Treasury Securities at 7-Year Constant Maturity, Quoted on an Investment Basis",Percent,Daily,1969-07-01,2026-12-18,2026-12-21 15:17:22-06,14994,,
+DGS10,yields,"Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity, Quoted on an Investment Basis",Percent,Daily,1962-01-02,2026-12-18,2026-12-21 15:17:16-06,16949,,
+DGS20,yields,"Market Yield on U.S. Treasury Securities at 20-Year Constant Maturity, Quoted on an Investment Basis",Percent,Daily,1962-01-02,2026-12-18,2026-12-21 15:17:11-06,16949,,
+DGS30,yields,"Market Yield on U.S. Treasury Securities at 30-Year Constant Maturity, Quoted on an Investment Basis",Percent,Daily,1977-02-15,2026-12-18,2026-12-21 15:17:23-06,13004,,
+GS10,yields,"Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity, Quoted on an Investment Basis",Percent,Monthly,1953-04-01,2026-11-01,2026-12-01 15:16:47-06,884,,
+TB3MS,yields,"3-Month Treasury Bill Secondary Market Rate, Discount Basis",Percent,Monthly,1934-01-01,2026-11-01,2026-12-01 15:16:55-06,1115,,
+AAA,yields,Moody's Seasoned Aaa Corporate Bond Yield,Percent,Monthly,1919-01-01,2026-11-01,2026-12-01 10:32:30-06,1295,,yes
+BAA,yields,Moody's Seasoned Baa Corporate Bond Yield,Percent,Monthly,1919-01-01,2026-11-01,2026-12-01 10:32:30-06,1295,,yes
+T10Y2Y,yields,10-Year Treasury Constant Maturity Minus 2-Year Treasury Constant Maturity,Percent,Daily,1976-06-01,2026-12-21,2026-12-21 16:02:56-06,13190,,
+T10Y3M,yields,10-Year Treasury Constant Maturity Minus 3-Month Treasury Constant Maturity,Percent,Daily,1982-01-04,2026-12-21,2026-12-21 16:02:55-06,11731,,
+DFII10,yields,"Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity, Quoted on an Investment Basis, Inflation-Indexed",Percent,Daily,2003-01-02,2026-12-18,2026-12-21 15:17:17-06,6252,,
+T10YIE,yields,10-Year Breakeven Inflation Rate,Percent,Daily,2003-01-02,2026-12-21,2026-12-21 16:02:54-06,6253,,
+T5YIE,yields,5-Year Breakeven Inflation Rate,Percent,Daily,2003-01-02,2026-12-21,2026-12-21 16:02:57-06,6253,,
+DFF,rates,Federal Funds Effective Rate,Percent,"Daily, 7-Day",1954-07-01,2026-12-18,2026-12-21 15:16:50-06,26469,,
+FEDFUNDS,rates,Federal Funds Effective Rate,Percent,Monthly,1954-07-01,2026-11-01,2026-12-01 15:16:55-06,869,,
+DFEDTARU,rates,Federal Funds Target Range - Upper Limit,Percent,"Daily, 7-Day",2008-12-16,2026-12-22,2026-12-22 07:01:45-06,6581,,
+DFEDTARL,rates,Federal Funds Target Range - Lower Limit,Percent,"Daily, 7-Day",2008-12-16,2026-12-22,2026-12-22 07:01:44-06,6581,,
+SOFR,rates,Secured Overnight Financing Rate,Percent,Daily,2018-04-03,2026-12-21,2026-12-22 07:02:36-06,2275,,
+DPRIME,rates,Bank Prime Loan Rate,Percent,Daily,1955-08-04,2026-12-14,2026-12-15 15:16:50-06,18618,,
+MORTGAGE30US,rates,30-Year Fixed Rate Mortgage Average in the United States,Percent,"Weekly, Ending Thursday",1971-04-02,2026-12-17,2026-12-17 11:02:32-06,2908,,yes
+MORTGAGE15US,rates,15-Year Fixed Rate Mortgage Average in the United States,Percent,"Weekly, Ending Thursday",1991-08-30,2026-12-17,2026-12-17 11:02:33-06,1843,,yes
+CPIAUCSL,inflation,Consumer Price Index for All Urban Consumers: All Items in U.S. City Average,Index 1982-1984=100,Monthly,1947-01-01,2026-11-01,2026-12-10 08:03:39-06,959,yes,
+CPILFESL,inflation,Consumer Price Index for All Urban Consumers: All Items Less Food and Energy in U.S. City Average,Index 1982-1984=100,Monthly,1957-01-01,2026-11-01,2026-12-10 08:04:16-06,839,,
+PCEPI,inflation,Personal Consumption Expenditures: Chain-type Price Index,Index 2017=100,Monthly,1959-01-01,2026-10-01,2026-11-25 07:42:50-06,814,yes,
+PCEPILFE,inflation,Personal Consumption Expenditures Excluding Food and Energy (Chain-Type Price Index),Index 2017=100,Monthly,1959-01-01,2026-10-01,2026-11-25 07:42:53-06,814,,
+PPIACO,inflation,Producer Price Index by Commodity: All Commodities,Index 1982=100,Monthly,1913-01-01,2026-11-01,2026-12-15 09:10:06-06,1367,,
+GDP,output,Gross Domestic Product,Billions of Dollars,Quarterly,1947-01-01,2026-07-01,2026-11-25 07:57:17-06,323,yes,
+GDPC1,output,Real Gross Domestic Product,Billions of Chained 2017 Dollars,Quarterly,1947-01-01,2026-07-01,2026-11-25 07:57:22-06,319,yes,
+A191RL1Q225SBEA,output,Real Gross Domestic Product,Percent Change from Preceding Period,Quarterly,1947-04-01,2026-07-01,2026-11-25 07:55:45-06,318,,
+INDPRO,output,Industrial Production: Total Index,Index 2022=100,Monthly,1919-01-01,2026-11-01,2026-12-16 08:21:09-06,1295,yes,
+TCU,output,Capacity Utilization: Total Index,Percent,Monthly,1967-01-01,2026-11-01,2026-12-16 08:20:16-06,719,,
+RSAFS,output,Advance Retail Sales: Retail Trade and Food Services,Millions of Dollars,Monthly,1992-01-01,2026-11-01,2026-12-16 07:37:29-06,419,,
+HOUST,output,New Privately-Owned Housing Units Started: Total Units,Thousands of Units,Monthly,1959-01-01,2026-11-01,2026-12-17 07:33:32-06,815,,
+UNRATE,labour,Unemployment Rate,Percent,Monthly,1948-01-01,2026-11-01,2026-12-04 07:50:37-06,947,yes,
+PAYEMS,labour,"All Employees, Total Nonfarm",Thousands of Persons,Monthly,1939-01-01,2026-11-01,2026-12-04 07:50:38-06,1055,yes,
+CIVPART,labour,Labor Force Participation Rate,Percent,Monthly,1948-01-01,2026-11-01,2026-12-04 07:49:52-06,947,,
+ICSA,labour,Initial Claims,Number,"Weekly, Ending Saturday",1967-01-07,2026-12-12,2026-12-17 07:34:27-06,3128,,
+M1SL,money,M1,Billions of Dollars,Monthly,1959-01-01,2026-10-01,2026-11-24 12:02:07-06,814,,
+M2SL,money,M2,Billions of Dollars,Monthly,1959-01-01,2026-10-01,2026-11-24 12:02:08-06,814,yes,
+BOGMBASE,money,Monetary Base: Total,Billions of Dollars,Monthly,1959-01-01,2026-10-01,2026-11-24 12:01:34-06,814,,
+WALCL,money,Assets: Total Assets: Total Assets (Less Eliminations from Consolidation): Wednesday Level,Millions of U.S. Dollars,"Weekly, As of Wednesday",2002-12-18,2026-12-16,2026-12-17 15:32:34-06,1253,,
+DEXUSEU,fx,U.S. Dollars to Euro Spot Exchange Rate,U.S. Dollars to One Euro,Daily,1999-01-04,2026-12-18,2026-12-21 15:17:03-06,7295,,
+DEXUSUK,fx,U.S. Dollars to U.K. Pound Sterling Spot Exchange Rate,U.S. Dollars to One U.K. Pound Sterling,Daily,1971-01-04,2026-12-18,2026-12-21 15:17:01-06,14600,,
+DEXJPUS,fx,Japanese Yen to U.S. Dollar Spot Exchange Rate,Japanese Yen to One U.S. Dollar,Daily,1971-01-04,2026-12-18,2026-12-21 15:16:45-06,14600,,
+DTWEXBGS,fx,Nominal Broad U.S. Dollar Index,Index Jan 2006=100,Daily,2006-01-02,2026-12-18,2026-12-21 15:17:06-06,5470,,
+GFDEBTN,fiscal,Federal Debt: Total Public Debt,Millions of Dollars,"Quarterly, End of Period",1966-01-01,2026-07-01,2026-12-17 15:01:25-06,243,,
+GFDEGDQ188S,fiscal,Federal Debt: Total Public Debt as Percent of Gross Domestic Product,Percent of GDP,Quarterly,1966-01-01,2026-07-01,2026-12-17 15:05:33-06,243,,
+USREC,cycle,NBER based Recession Indicators for the United States from the Period following the Peak through the Trough,+1 or 0,Monthly,1854-12-01,2026-11-01,2026-12-01 18:02:58-06,2064,,
+UMCSENT,sentiment,University of Michigan: Consumer Sentiment,Index 1966:Q1=100,Monthly,1952-11-01,2026-11-01,2026-12-18 10:40:28-06,889,,yes
+DTB3,yields,"3-Month Treasury Bill Secondary Market Rate, Discount Basis",Percent,Daily,1954-01-04,2026-12-18,2026-12-21 15:17:24-06,19035,,
+BAA10Y,credit,Moody's Seasoned Baa Corporate Bond Yield Relative to Yield on 10-Year Treasury Constant Maturity,Percent,Daily,1986-01-02,2026-12-18,2026-12-21 16:02:53-06,10687,,yes
+AAA10Y,credit,Moody's Seasoned Aaa Corporate Bond Yield Relative to Yield on 10-Year Treasury Constant Maturity,Percent,Daily,1983-01-03,2026-12-18,2026-12-21 16:02:54-06,11470,,yes
+BAMLC0A0CM,credit,ICE BofA US Corporate Index Option-Adjusted Spread,Percent,"Daily, Close",2023-12-22,2026-12-18,2026-12-21 09:06:50-06,792,,yes
+BAMLC0A4CBBB,credit,ICE BofA BBB US Corporate Index Option-Adjusted Spread,Percent,"Daily, Close",2023-12-22,2026-12-18,2026-12-21 09:10:39-06,792,,yes
+BAMLH0A0HYM2,credit,ICE BofA US High Yield Index Option-Adjusted Spread,Percent,"Daily, Close",2023-12-22,2026-12-18,2026-12-21 09:10:42-06,792,,yes
+BAMLHE00EHYIOAS,credit,ICE BofA Euro High Yield Index Option-Adjusted Spread,Percent,"Daily, Close",2023-12-22,2026-12-18,2026-12-21 09:11:50-06,792,,yes
+BAMLEMCBPIOAS,credit,ICE BofA Emerging Markets Corporate Plus Index Option-Adjusted Spread,Percent,Daily,2023-12-22,2026-12-18,2026-12-21 09:09:50-06,792,,yes
+DEXSZUS,fx,Swiss Francs to U.S. Dollar Spot Exchange Rate,Swiss Francs to One U.S. Dollar,Daily,1971-01-04,2026-12-18,2026-12-21 15:16:54-06,14600,,
+DEXCHUS,fx,Chinese Yuan Renminbi to U.S. Dollar Spot Exchange Rate,Chinese Yuan Renminbi to One U.S. Dollar,Daily,1981-01-02,2026-12-18,2026-12-21 15:16:42-06,11991,,
+DTWEXM,fx,Nominal Major Currencies U.S. Dollar Index (Goods Only) (DISCONTINUED),Index Mar 1973=100,Daily,1973-01-02,2019-12-31,2020-01-06 15:49:01-06,12261,,
+DTWEXAFEGS,fx,Nominal Advanced Foreign Economies U.S. Dollar Index,Index Jan 2006=100,Daily,2006-01-02,2026-12-18,2026-12-21 15:17:15-06,5470,,
+DTWEXEMEGS,fx,Nominal Emerging Market Economies U.S. Dollar Index,Index Jan 2006=100,Daily,2006-01-02,2026-12-18,2026-12-21 15:17:05-06,5470,,
+DCOILBRENTEU,commodities,Crude Oil Prices: Brent - Europe,Dollars per Barrel,Daily,1987-05-20,2026-12-15,2026-12-16 14:35:32-06,10325,,
+DCOILWTICO,commodities,"Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",Dollars per Barrel,Daily,1986-01-02,2026-12-15,2026-12-16 14:35:33-06,10684,,
+DHHNGSP,commodities,Henry Hub Natural Gas Spot Price,Dollars per Million BTU,Daily,1997-01-07,2026-12-15,2026-12-16 12:33:23-06,7810,,
+WTISPLC,commodities,Spot Crude Oil Price: West Texas Intermediate (WTI),Dollars per Barrel,Monthly,1946-01-01,2026-11-01,2026-12-02 12:23:22-06,971,,
+VIXCLS,volatility,CBOE Volatility Index: VIX,Index,"Daily, Close",1990-01-02,2026-12-18,2026-12-21 08:37:36-06,9644,,yes
+VXOCLS,volatility,CBOE S&P 100 Volatility Index: VXO (DISCONTINUED),Index,"Daily, Close",1986-01-02,2021-09-23,2021-09-24 08:36:03-05,9321,,
+OVXCLS,volatility,CBOE Crude Oil ETF Volatility Index,Index,"Daily, Close",2007-05-10,2026-12-18,2026-12-21 08:37:36-06,5116,,yes
+GVZCLS,volatility,CBOE Gold ETF Volatility Index,Index,"Daily, Close",2008-06-03,2026-12-18,2026-12-21 08:37:35-06,4838,,yes
+VXEEMCLS,volatility,CBOE Emerging Markets ETF Volatility Index,Index,"Daily, Close",2011-03-16,2026-12-18,2026-12-21 08:37:38-06,4112,,yes
+NFCI,financial_conditions,Chicago Fed National Financial Conditions Index,Index,"Weekly, Ending Friday",1971-01-08,2026-12-11,2026-12-16 07:35:43-06,2919,,
+ANFCI,financial_conditions,Chicago Fed Adjusted National Financial Conditions Index,Index,"Weekly, Ending Friday",1971-01-08,2026-12-11,2026-12-16 07:34:36-06,2919,,
+NFCIRISK,financial_conditions,Chicago Fed National Financial Conditions Risk Subindex,Index,"Weekly, Ending Friday",1971-01-08,2026-12-11,2026-12-16 07:37:07-06,2919,,
+NFCICREDIT,financial_conditions,Chicago Fed National Financial Conditions Credit Subindex,Index,"Weekly, Ending Friday",1971-01-08,2026-12-11,2026-12-16 07:36:28-06,2919,,
+NFCILEVERAGE,financial_conditions,Chicago Fed National Financial Conditions Leverage Subindex,Index,"Weekly, Ending Friday",1971-01-08,2026-12-11,2026-12-16 07:36:52-06,2919,,
+STLFSI4,financial_conditions,St. Louis Fed Financial Stress Index,Index,"Weekly, Ending Friday",1993-12-31,2026-12-11,2026-12-16 10:39:29-06,1720,,

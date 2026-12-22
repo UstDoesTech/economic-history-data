@@ -1,0 +1,2 @@
+file,url,extract,link_pattern
+CMO-Historical-Data-Monthly.xlsx,https://www.worldbank.org/en/research/commodity-markets,,https://thedocs\.worldbank\.org/[^"' ]*/CMO-Historical-Data-Monthly\.xlsx

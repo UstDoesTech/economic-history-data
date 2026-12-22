@@ -1,0 +1,58 @@
+name: Refresh open sources
+
+# Re-downloads every folder that has a sources.csv (see scripts/fetch_sources.py),
+# rebuilds the Weathervane factor panel from the refreshed folders, and commits any
+# files that changed. Runs after the FRED refresh on Mondays.
+
+on:
+  schedule:
+    - cron: "47 6 * * 1"   # Mondays 06:47 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-sources
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+      - name: Download sources
+        id: fetch
+        continue-on-error: true
+        run: python scripts/fetch_sources.py --all
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Build the Weathervane factor panel
+        id: build
+        continue-on-error: true
+        run: |
+          python -m pip install --quiet -r weathervane-factor-panel/code/requirements.txt
+          python weathervane-factor-panel/code/build_panel.py
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for f in */sources.csv; do git add "$(dirname "$f")"; done
+          if [ "${{ steps.build.outcome }}" = "success" ]; then git add weathervane-factor-panel; fi
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git commit -m "Refresh open sources and rebuild the Weathervane factor panel"
+          git pull --rebase
+          git push
+      - name: Report failures
+        if: steps.fetch.outcome == 'failure' || steps.build.outcome == 'failure'
+        run: |
+          echo "Download outcome: ${{ steps.fetch.outcome }}; panel build outcome: ${{ steps.build.outcome }}."
+          echo "See the step logs. A failed build leaves the previous panel in place."
+          exit 1
