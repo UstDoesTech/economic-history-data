@@ -1,0 +1,29 @@
+name: Refresh FRED and ALFRED data
+
+on:
+  schedule:
+    - cron: "17 6 * * 1"   # Mondays 06:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Fetch series
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+        run: python fred-alfred-macro-series/fetch_fred.py
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add fred-alfred-macro-series
+          git diff --cached --quiet || git commit -m "Refresh FRED and ALFRED data"
+          git push
