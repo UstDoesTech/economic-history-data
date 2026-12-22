@@ -30,5 +30,5 @@ To run it locally: `FRED_API_KEY=... python fetch_fred.py` (standard library onl
 
 ## Notes
 
-- Values are as FRED publishes them; missing observations are empty strings.
+- Values are as FRED publishes them; missing observations are the string ".", as the FRED API returns them.
 - Daily series are not fetched with vintages: their histories are mostly unrevised and the files would be very large.
