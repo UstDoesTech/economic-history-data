@@ -1,0 +1,121 @@
+"c           VAR 0050      08276 FARM INC S 946-968               MD= 1E-37   "
+"c           REF 0050         LOC  411 WIDTH  9             DK   7 COL 35-43  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              FARM INCOME, SEASONALLY ADJUSTED                              "
+"c              --------------------------------                              "
+"c                                                                            "
+"c              NBER SERIES:  08276                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1946-SECOND, 1968                 "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY SOURCE           "
+"c              SOURCE:  DATA THROUGH 1962 ARE FROM SURVEY OF CURRENT         "
+"c              BUSINESS, AUGUST 1965; DATA FOR 1963-1968 ARE FROM JULY       "
+"c              ISSUES OF SURVEY OF CURRENT BUSINESS.                         "
+"c                                                                            "
+"c              NOTES:  SERIES 08276 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1939-1945 (2)--SEASONALLY      " 
+"c              ADJUSTED DATA, 1946-1968.                                     "
+"c                   DATA ARE BILLIONS OF DOLLARS AT ANNUAL RATES.            "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1946.1
+1968.4
+13.0000
+13.7000
+16.2000
+16.7000
+16.8000
+13.5000
+14.9000
+15.6000
+15.7000
+18.8000
+18.5000
+17.1000
+13.4000
+12.7000
+12.1000
+12.4000
+12.8000
+12.7000
+13.7000
+14.8000
+15.4000
+15.8000
+15.8000
+16.3000
+14.6000
+15.2000
+16.7000
+13.5000
+13.5000
+13.0000
+12.6000
+13.1000
+13.4000
+11.9000
+12.6000
+11.8000
+11.7000
+11.7000
+11.3000
+11.0000
+11.1000
+11.0000
+11.8000
+11.7000
+10.9000
+11.0000
+11.7000
+11.6000
+13.9000
+13.5000
+13.3000
+13.0000
+12.4000
+11.7000
+10.7000
+10.9000
+10.7000
+12.1000
+12.4000
+12.7000
+12.8000
+12.7000
+12.7000
+13.2000
+13.5000
+13.3000
+12.7000
+12.6000
+13.4000
+13.1000
+13.0000
+12.9000
+12.0000
+12.0000
+12.0000
+12.6000
+13.8000
+15.1000
+15.2000
+15.2000
+16.9000
+16.1000
+15.5000
+15.1000
+14.4000
+14.4000
+14.6000
+14.3000
+14.6000
+14.8000
+NA
+NA

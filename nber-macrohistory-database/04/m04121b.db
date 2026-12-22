@@ -1,0 +1,103 @@
+"c           VAR 0154      04121 WP TURP  R 945-952               MD= 1E-37   "
+"c           REF 0154         LOC 1347 WIDTH  9             DK  22 COL 26-34  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              WHOLESALE PRICE OF GUM TURPENTINE, SAVANNAH, BUREAU OF LABOR  "
+"c              STATISTICS                                                    "
+"c              ------------------------------------------------------------  "
+"c                                                                            "
+"c              NBER SERIES:  04121                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  CENTS PER GALLON                                      "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1947-03/1952                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE: 1945-1946, 1951: BLS BULLETINS NO. 877, 920, 1143,    "
+"c              AND"WHOLESALE PRICES"; 1947-1950: "PRICES AND PRICE           "
+"c              RELATIVES FOR INDUSTRIAL COMMODITIES IN THE REVISED INDEX:    "
+"c              1947-50"; 1952: MONTHLY"WHOLESALE PRICES AND INDEXES"         "
+"c                                                                            "
+"c              NOTES: SERIES 04121 HAS BEEN SUBDIVIDED INTO TWO VARIABLES:   "
+"c              (1)-- ORIGINAL DATA, 1945-1952; (2) ORIGINAL DATA,            "
+"c              1951-1957.                                                    "
+"c                   DATA ARE BULK, MID-MONTH PRICES.                         "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1947.01
+1952.12
+121.100
+114.600
+99.5000
+84.7000
+59.1000
+61.3000
+58.5000
+58.6000
+61.6000
+62.3000
+63.8000
+64.1000
+63.0000
+63.0000
+63.6000
+62.4000
+57.6000
+41.6000
+39.1000
+37.5000
+37.9000
+38.7000
+39.0000
+36.8000
+36.9000
+40.0000
+40.6000
+40.2000
+38.8000
+37.0000
+36.2000
+37.7000
+39.1000
+38.9000
+38.7000
+39.8000
+41.2000
+42.8000
+43.0000
+41.0000
+40.0000
+40.0000
+41.1000
+45.9000
+64.3000
+71.2000
+86.6000
+79.8000
+87.3000
+92.0000
+92.0000
+92.0000
+79.0000
+78.0000
+73.2000
+68.1000
+74.8000
+80.0000
+80.0000
+80.0000
+80.0000
+76.0000
+80.0000
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

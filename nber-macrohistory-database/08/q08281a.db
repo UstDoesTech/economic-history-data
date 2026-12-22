@@ -1,0 +1,57 @@
+"c           VAR 0026      08281 NATL INC R 939-945               MD= 1E-37   "
+"c           REF 0026         LOC  195 WIDTH  9             DK   3 COL 71-79  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              NATIONAL INCOME                                               "
+"c              ---------------                                               "
+"c                                                                            "
+"c              NBER SERIES:  08281                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1939 - FOURTH, 1945               "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FOR 1939-1945 DATA: SURVEY OF CURRENT BUSINESS,      "
+"c              SUPPLEMENT: NATIONAL INCOME, 1954 EDITION.                    "
+"c                                                                            "
+"c              NOTES:  SERIES 08281 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1939-1945  (2)--SEASONALLY     "
+"c              ADJUSTED DATA, 1946-1968.                                     "
+"c                   UNADJUSTED FIGURES WERE MULTIPLIED BY FOUR TO DERIVE     "
+"c              QUARTERLY TOTALS AT ANNUAL RATES.                             "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1939.1
+1945.4
+69.6000
+70.8000
+72.4000
+78.0000
+75.6000
+79.6000
+80.8000
+90.4000
+91.6000
+102.400
+108.800
+116.400
+118.000
+131.600
+144.400
+156.800
+161.600
+170.000
+172.400
+177.200
+179.200
+183.200
+182.400
+186.000
+188.000
+189.600
+176.800
+170.800

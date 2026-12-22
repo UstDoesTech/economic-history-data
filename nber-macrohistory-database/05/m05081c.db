@@ -1,0 +1,101 @@
+"c           VAR 0168      05081 IN LARD 3R 949-954               MD= 1E-37   "
+"c           REF 0168         LOC 1473 WIDTH  9             DK  24 COL 26-34  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              STORAGE HOLDINGS OF REFINED LARD, COLD AND DRY, END OF THE    "
+"c              MONTH                                                         "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  05081                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF POUNDS OF LARD                            "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1949-12/1954                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. BUREAU OF THE CENSUS, FACTS FOR INDUSTRY,       "
+"c              SERIES M-17,"ANIMAL AND VEGETABLE FATS AND OILS," VARIOUS     "
+"c              ANNUAL ISSUES                                                 "
+"c                                                                            "
+"c              NOTES:  SERIES 05081 IS PRESENTED HERE AS FOUR                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1915-1952 (2)--ORIGINAL,       " 
+"c              1946-1954 (3)--ORIGINAL, 1949-1954 (4)--SEASONALLY            "
+"c              ADJUSTED, 1916-1930.                                          "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+-12
+1949.01
+1954.12
+46.8000
+42.6000
+40.5000
+37.9000
+32.9000
+24.4000
+24.7000
+23.4000
+16.8000
+19.3000
+24.0000
+30.9000
+35.5000
+30.8000
+34.4000
+38.8000
+36.4000
+35.7000
+22.4000
+22.3000
+24.6000
+20.5000
+31.5000
+43.4000
+52.5000
+48.3000
+46.8000
+41.0000
+41.5000
+41.0000
+31.8000
+27.5000
+21.4000
+22.3000
+24.6000
+37.7000
+34.5000
+40.3000
+46.2000
+48.9000
+47.0000
+56.0000
+49.2000
+42.9000
+37.1000
+31.2000
+39.8000
+56.8000
+68.3000
+69.4000
+70.9000
+65.5000
+53.9000
+45.1000
+28.5000
+20.3000
+18.3000
+17.4000
+20.2000
+28.6000
+29.0000
+27.8000
+28.7000
+24.9000
+24.1000
+24.7000
+22.4000
+21.5000
+19.6000
+19.6000
+27.5000
+38.7000

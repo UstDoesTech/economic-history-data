@@ -1,0 +1,129 @@
+"c           VAR 0068      02116 PVT CNST R 956-963               MD= 1E-37   "
+"c           REF 0068         LOC  592 WIDTH  9             DK  10 COL 35-43  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              TOTAL PRIVATE CONSTRUCTION, VALUE, F. W. DODGE CORP. (DODGE   "
+"c              DEFINITION)                                                   "
+"c              -----------------------------------------------------------   "
+"c                                                                            "
+"c              NBER SERIES:  02116                                           "
+"c              AREA COVERED:  U.S., 48 STATES                                "
+"c              UNITS:  MILLION CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1956-12/1963                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE: "CONSTRUCTION CONTRACTS, UNITED STATES SUMMARY" (F.   "
+"c              W. DODGE CORP.), TABLE ON"PUBLIC VS. PRIVATE OWNERSHIP"       "
+"c                                                                            "
+"c              NOTES: THIS SERIES HAS BEEN DECOMPOSED INTO 6 VARIABLES: (1)  "
+"c              ORIGINAL DATA, 27 STATES, NBER DEFINITION, 1919-25; (2)       "
+"c              ORIGINAL DATA, 36 STATES, NBER DEFINITION, 1923-28; (3)       "
+"c              ORIGINAL DATA, 37 STATES, NBER DEFINITION, 1925-56; (4)       "
+"c              ORIGINAL DATA, 37 STATES, DODGE DEFINITION, 1932-1956; (5)    "
+"c              ORIGINAL DATA, DODGE DEFINITION, 48 STATES, 1956-63; (6)      "
+"c              SEASONALLY ADJUSTED DATA, DODGE DEFINITION WITH               "
+"c              EXTRAPOLATION TO 1919, RAISED TO 48 STATE LEVEL, 1919-63.     "
+"c                  SEE V116                                                  "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-12
+1956.01
+1963.12
+1373.20
+1486.00
+1959.30
+2083.00
+2064.10
+1972.00
+2009.20
+1926.30
+1733.90
+1643.90
+1515.30
+1179.60
+1407.30
+1323.30
+2060.40
+1897.40
+2119.20
+1900.10
+1898.30
+2015.80
+1733.90
+1827.10
+1503.80
+1248.80
+1312.90
+1193.90
+1701.50
+1837.50
+1942.00
+2105.50
+2064.30
+2240.60
+2175.40
+2247.00
+1674.20
+1403.60
+1519.30
+1507.30
+2470.50
+2571.00
+2447.40
+2492.50
+2470.20
+2233.50
+2218.10
+2220.10
+1671.70
+1513.00
+1466.40
+1537.40
+1970.90
+2292.50
+2311.70
+2235.60
+2183.90
+2277.10
+2124.10
+2194.30
+1814.70
+1500.10
+1646.60
+1503.90
+2075.30
+2127.70
+2374.20
+2367.50
+2263.40
+2384.20
+2050.50
+2269.70
+2066.20
+1620.80
+1736.00
+1871.40
+2511.00
+2649.80
+2781.70
+2568.90
+2515.80
+2591.10
+2173.60
+2422.40
+2088.80
+2008.70
+1847.10
+1824.90
+2401.20
+2814.40
+3283.10
+3018.60
+2805.40
+2743.90
+2552.40
+2992.30
+2591.70
+2257.20

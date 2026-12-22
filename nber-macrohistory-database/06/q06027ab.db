@@ -1,0 +1,91 @@
+"c           VAR 0117      06027A OF CAR 3R 941-964               MD= 1E-37   "
+"c           REF 0117         LOC 1014 WIDTH  9             DK  16 COL 71-79  "
+"c                                                                            "
+"c                                                                            "
+"c              NEW ORDERS OF FREIGHT CARS                                    "
+"c              --------------------------                                    "
+"c                                                                            "
+"c              NBER SERIES:  06027A                                          "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  NUMBER OF CARS                                        "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1941-SECOND, 1953; FOURTH,        "
+"c              1953-FIRST, 1955                                              "
+"c              MONTHLY COVERAGE:  01/1941-07/1964                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  STEEL TRADE REVIEW; RAILROAD CAR FACTS, STATISTICS   "
+"c              ON CAR BUILDING AND REPAIRING:  1952, AMERICAN RAILWAY CAR    "
+"c              INSTITUTE, SEPTEMBER 1953, FOR DATA THROUGH 1951; 1957        "
+"c              EDITION (OCTOBER, 1958) FOR DATA THROUGH AUGUST, 1957;        "
+"c              MONTHLY PRESS RELEASES THEREAFTER.                            "
+"c                                                                            "
+"c              NOTES:  SERIES 06027A IS PRESENTED HERE AS TWO                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1913-1941  (2)--ORIGINAL DATA, "
+"c              1941-1964.                                                    "
+"c                   DATA COVER DOMESTIC NEW ORDERS.                          "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+-4
+1941.1
+1955.4
+29292.0
+57511.0
+11284.0
+8810.00
+13907.0
+4902.00
+3164.00
+6587.00
+10963.0
+2033.00
+18373.0
+5661.00
+16982.0
+10381.0
+4450.00
+22668.0
+6160.00
+4805.00
+20006.0
+6891.00
+8321.00
+9799.00
+35465.0
+13608.0
+34994.0
+29359.0
+27109.0
+28701.0
+32541.0
+24714.0
+14490.0
+21030.0
+2169.00
+772.000
+716.000
+2566.00
+24646.0
+17028.0
+78983.0
+35075.0
+50212.0
+16079.0
+13011.0
+12929.0
+16902.0
+4992.00
+7333.00
+5142.00
+12937.0
+5275.00
+NA
+6172.00
+4496.00
+3149.00
+5389.00
+8942.00
+9919.00
+NA
+NA
+NA

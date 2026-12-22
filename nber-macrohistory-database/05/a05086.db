@@ -1,0 +1,65 @@
+"c           VAR 0096      05086 IRON OR 1R 911-946               MD= 1E-37   "
+"c           REF 0096         LOC  825 WIDTH  9             DK  13 COL 71-79  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              IRON ORE STOCKS AT MINES, TOTAL UNITED STATES, END OF YEAR    "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  05086                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF LONG TONS                                 "
+"c              ANNUAL COVERAGE:  1911-1946                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. BUREAU OF MINES, MINERAL RESOURCES AND          "
+"c              MINERALS YEARBOOK                                             "
+"c                                                                            "
+"c              NOTES:  SERIES 05086 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1889-1915  (2)--ORIGINAL       "
+"c              DATA, 1911-1946  (3)--ORIGINAL DATA, 1943-1955.               "
+"c                   COVERAGE DOES NOT INCLUDE ORE CONTAINING FIVE PERCENT    "
+"c              OR MORE MANGANESE.                                            "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1911.
+1946.
+12.2100
+10.6200
+12.7600
+13.7600
+13.5800
+10.8400
+11.0000
+8.57000
+13.1000
+11.3800
+13.8400
+10.5200
+10.1700
+12.4100
+10.8000
+9.57000
+10.1000
+9.19000
+7.07000
+10.3800
+13.0600
+17.6000
+10.9500
+10.3400
+7.79000
+5.44000
+5.53000
+7.61000
+4.75000
+3.61000
+3.59000
+3.37000
+5.17000
+4.14000
+4.43000
+5.34000

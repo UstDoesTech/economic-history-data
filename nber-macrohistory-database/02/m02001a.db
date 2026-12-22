@@ -1,0 +1,119 @@
+"c           VAR 0167      02001 TTL BLD  R 919-925               MD= 1E-37   "
+"c           REF 0167         LOC 1483 WIDTH  9             DK  24 COL 44-52  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              TOTAL BUILDING CONTRACTS EXCLUDING PUBLIC WORKS AND           "
+"c              UTILITIES, VALUE, F.W. DODGE CORP.                            "
+"c              ---------------------------------------------------           "
+"c                                                                            "
+"c              NBER SERIES:  02001                                           "
+"c              AREA COVERED:  U.S., 27 STATES                                "
+"c              UNITS:  MILLION CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1919-12/1925                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  F.W. DODGE CORP.                                     "
+"c                                                                            "
+"c              NOTES:  SERIES 02001 HAS BEEN DECOMPOSED INTO 4 VARIABLES:    "
+"c              (1) ORIGINAL DATA, 27 STATES, 1919-25; (2) ORIGINAL DATA, 36  "
+"c              STATES, 1923-28; (3) ORIGINAL DATA, 37 STATES, 1925-56; (4)   "
+"c              ORIGINAL DATA, 48 STATES, 1956-63.                            "
+"c                  THE 27, 36, AND 37 STATE SEGMENTS INCLUDE ALL             "
+"c              CONSTRUCTION EXCEPT PUBLIC WORKS, AS DEFINED IN SERIES        "
+"c              02113, AND PUBLIC UTILITIES AS DEFINED IN SERIES 02114. THE   "
+"c              48-STATE SEGMENT INCLUDES THE SAME, PLUS RAILROAD, BUS, AND   "
+"c              AIR TERMINAL BUILDINGS, MINUS PARKS AND PLAYGROUNDS, PIPE     "
+"c              LINES, AND OIL AND GAS WELLS.                                 "
+"c                  FOR FURTHER INFORMATION SEE INTRODUCTORY NOTES ON DODGE   "
+"c              CORP. DATA, AND LIPSEY & PRESTON, PP. 229-233.                "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-12
+1919.01
+1925.12
+48.0000
+55.7000
+91.2000
+141.800
+193.100
+243.400
+265.000
+254.200
+196.500
+277.100
+209.300
+207.000
+202.400
+173.400
+255.200
+252.400
+213.600
+186.900
+159.700
+138.000
+138.700
+130.200
+108.200
+76.3000
+87.0000
+84.8000
+132.700
+177.400
+166.700
+164.800
+160.900
+172.000
+206.200
+181.100
+158.700
+162.600
+141.900
+146.500
+231.700
+272.400
+289.200
+282.000
+261.300
+256.600
+213.200
+201.600
+213.500
+186.600
+184.700
+192.100
+286.900
+299.600
+287.200
+236.000
+214.600
+197.400
+191.900
+253.800
+239.600
+234.100
+233.600
+231.200
+347.200
+314.100
+295.600
+264.300
+227.700
+241.900
+244.000
+261.900
+279.800
+259.100
+231.800
+206.100
+343.700
+400.700
+364.400
+391.800
+351.300
+440.500
+392.300
+362.800
+347.100
+370.600

@@ -1,0 +1,126 @@
+"c           VAR 0007      04126 GNP DEFL S 947-970               MD= 1E-37   "
+"c           REF 0007         LOC   24 WIDTH  9             DK   1 COL 26-34  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              GROSS NATIONAL PRODUCT IMPLICIT DEFLATOR, TOTAL, SEASONALLY   "
+"c              ADJUSTED                                                      "
+"c              -----------------------------------------------------------   "
+"c                                                                            "
+"c              NBER SERIES:  04216                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  1958=100                                              "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1947-FIRST, 1970                  "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY SOURCES          "
+"c              SOURCE:  NATIONAL INCOME AND PRODUCT ACCOUNTS OF THE UNITED   "
+"c              STATES, 1929-65, STATISTICAL TABLES, FOR 1947-61; 1962,       "
+"c              SURVEY OF CURRENT BUSINESS, JULY, 1967; 1963-1966, SURVEY OF  "
+"c              CURRENT BUSINESS, JULY 1967; 1967, CURRENT ISSUES.            "
+"c                                                                            "
+"c              NOTES:  SERIES 04216 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)-- SEASONALLY ADJUSTED DATA, 1921-1946          "
+"c              (2)--SEASONALLY ADJUSTED DATA, 1947-1970.                     "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 2/6/94.                           "
+"c                                                                            "
+"c                                                                            "
+-4
+1947.1
+1970.4
+73.0000
+73.7000
+74.9000
+77.0000
+78.2000
+79.2000
+80.6000
+80.3000
+79.7000
+79.1000
+78.8000
+78.9000
+78.3000
+79.0000
+80.8000
+82.3000
+84.8000
+85.4000
+85.6000
+86.7000
+86.7000
+87.1000
+87.7000
+88.3000
+88.4000
+88.3000
+88.4000
+88.4000
+89.5000
+89.6000
+89.5000
+89.8000
+90.2000
+90.6000
+91.0000
+91.6000
+92.6000
+93.4000
+94.6000
+95.4000
+96.4000
+97.1000
+98.0000
+98.5000
+99.3000
+99.7000
+100.100
+100.600
+101.100
+101.500
+101.900
+102.100
+102.600
+103.100
+103.500
+104.000
+104.300
+104.500
+104.500
+105.100
+105.500
+105.600
+105.800
+106.300
+106.700
+107.000
+107.200
+107.800
+108.200
+108.500
+109.100
+109.600
+110.200
+110.700
+111.000
+111.500
+112.400
+113.500
+114.500
+115.400
+116.200
+116.900
+118.100
+119.400
+120.500
+121.700
+122.900
+124.200
+125.700
+127.300
+129.000
+130.500
+132.500
+NA
+NA
+NA

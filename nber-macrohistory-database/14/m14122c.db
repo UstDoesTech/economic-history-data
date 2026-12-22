@@ -1,0 +1,102 @@
+"c           VAR 0411      14122 WIN FED 3R 944-949               MD= 1E-37   "
+"c           REF 0411         LOC 3660 WIDTH  9             DK  58 COL 71-79  "
+"c                                                                            "
+"c                                                                            "
+"c              BORROWINGS AT FEDERAL RESERVE BANKS, MEMBER BANKS IN NEW      "
+"c              YORK CITY                                                     "
+"c              --------------------------------------------------------      "
+"c                                                                            "
+"c              NBER SERIES:  14122                                           "
+"c              AREA COVERED:  U.S.-- NEW YORK CITY                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1944-04/1949                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FEDERAL RESERVE BOARD, FEDERAL RESERVE BULLETINS,    "
+"c              MONTHLY ISSUES BEGINNING IN 1944.                             "
+"c                                                                            "
+"c              NOTES:  SERIES 14122 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1918-1934  (2)--ORIGINAL DATA, "
+"c              1929-1941  (3)--ORIGINAL DATA, 1944-1949.                     "
+"c                                                                            "
+"c                   DATA ARE MONTHLY AVERAGES OF DAILY FIGURES.              "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1944.01
+1949.12
+13.0000
+17.0000
+32.0000
+35.0000
+53.0000
+59.0000
+6.00000
+24.0000
+55.0000
+119.000
+261.000
+186.000
+39.0000
+82.0000
+109.000
+127.000
+330.000
+399.000
+76.0000
+149.000
+111.000
+93.0000
+216.000
+192.000
+94.0000
+134.000
+297.000
+139.000
+7.00000
+6.00000
+7.00000
+19.0000
+29.0000
+2.00000
+28.0000
+6.00000
+2.00000
+27.0000
+21.0000
+4.00000
+8.00000
+11.0000
+2.00000
+26.0000
+44.0000
+70.0000
+60.0000
+38.0000
+28.0000
+34.0000
+43.0000
+7.00000
+50.0000
+23.0000
+31.0000
+17.0000
+55.0000
+30.0000
+25.0000
+50.0000
+98.0000
+23.0000
+52.0000
+19.0000
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

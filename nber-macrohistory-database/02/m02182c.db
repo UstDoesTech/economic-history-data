@@ -1,0 +1,124 @@
+"c           VAR 0076      02182 PVT FM   A 939-946               MD= 1E-37   "
+"c           REF 0076         LOC  664 WIDTH  9             DK  11 COL 44-52  "
+"c                                                                            "
+"c                                                                            "
+"c              PRIVATE FARM CONSTRUCTION, SEASONALLY ADJUSTED, BLS-DEPT. OF  "
+"c              COMMERCE (CURRENT DOLLARS)                                    "
+"c              ------------------------------------------------------------  "
+"c                                                                            "
+"c              NBER SERIES:  02182                                           "
+"c              AREA COVERED:  U.S. (SEE NOTE)                                "
+"c              UNITS:  MILLION CURRENT DOLLARS, ANNUAL RATE                  "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1939-12/1946                            "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY SOURCE           "
+"c              SOUCE:  BUSINESS & DEFENSE SERVICES ADMINISTRATION AND        "
+"c              BUREAU OF LABOR STATISTICS PUBLICATIONS (SEE V074)            "
+"c                                                                            "
+"c              NOTES: SERIES 02182 IS PRESENTED HERE AS 3 VARIABLES:  (1)    "
+"c              ORIGINAL DATA, 1915-46; (2) ORIGINAL DATA 1946-63; (3)        "
+"c              SEASONALLY ADJUSTED DATA, 1939-46.                            "
+"c                  SEE V182                                                  "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-12
+1939.01
+1946.12
+204.000
+204.000
+204.000
+204.000
+204.000
+204.000
+216.000
+216.000
+216.000
+216.000
+228.000
+228.000
+228.000
+228.000
+240.000
+240.000
+240.000
+240.000
+240.000
+240.000
+240.000
+240.000
+252.000
+252.000
+264.000
+276.000
+288.000
+300.000
+312.000
+324.000
+336.000
+336.000
+324.000
+324.000
+324.000
+312.000
+300.000
+288.000
+276.000
+264.000
+252.000
+252.000
+240.000
+240.000
+240.000
+252.000
+252.000
+264.000
+264.000
+276.000
+276.000
+288.000
+288.000
+288.000
+288.000
+288.000
+288.000
+288.000
+288.000
+288.000
+288.000
+288.000
+288.000
+288.000
+288.000
+288.000
+288.000
+276.000
+276.000
+276.000
+276.000
+276.000
+264.000
+252.000
+240.000
+228.000
+228.000
+240.000
+264.000
+276.000
+276.000
+300.000
+312.000
+324.000
+360.000
+420.000
+480.000
+600.000
+720.000
+840.000
+960.000
+1080.00
+1176.00
+1200.00
+1212.00
+1224.00

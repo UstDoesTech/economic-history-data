@@ -1,0 +1,57 @@
+"c           VAR 0207      10091 PER SON 2R 939-945               MD= 1E-37   "
+"c           REF 0207         LOC 1824 WIDTH  9             DK  29 COL 62-70  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              PERSONAL SAVING                                               "
+"c              ---------------                                               "
+"c                                                                            "
+"c              NBER SERIES:  10091                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS AT ANNUAL RATE                    "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST,1939 - FOURTH,1945                 "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. DEPARTMENT OF COMMERCE, NATIONAL INCOME, 1954   "
+"c              EDITION, A SUPPLEMENT TO THE SURVEY OF CURRENT BUSINESS       "
+"c                                                                            "
+"c              NOTES:  SERIES 10091 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1939-1945  (2)--SEASONALLY     " 
+"c              ADJUSTED, 1945-1966.                                          "
+"c                   RAW QUARTERLY FIGURES WERE MULTIPLIED BY FOUR TO DERIVE  "
+"c              TOTALS AT ANNUAL RATES.                                       "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1939.1
+1945.4
+5.20000
+2.00000
+3.20000
+1.20000
+4.00000
+3.20000
+6.00000
+3.60000
+8.40000
+9.20000
+14.0000
+12.8000
+16.4000
+26.4000
+34.4000
+34.0000
+36.0000
+36.0000
+33.6000
+26.4000
+39.6000
+34.0000
+38.8000
+35.2000
+25.2000
+38.0000
+34.4000
+17.2000

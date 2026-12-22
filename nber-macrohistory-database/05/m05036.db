@@ -1,0 +1,325 @@
+"c           VAR 0195      05036 RAW WAR 3R 920-941               MD= 1E-37   "
+"c           REF 0195         LOC 1716 WIDTH  9             DK  28 COL 17-25  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              RAW SILK STOCKS AT WAREHOUSES, END OF THE MONTH               "
+"c              -----------------------------------------------               "
+"c                                                                            "
+"c              NBER SERIES:  05036                                           "
+"c              AREA COVERED:  U.S.-- NEW YORK AND HOBOKEN N.J.               "
+"c              UNITS:  THOUSANDS OF PICUL BALES (APPROXIMATELY 132.25 LBS)   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  12/1919-08/1941                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DATA FOR 1919-NOVEMBER 1922 WERE ESTIMATED WITH NO   "
+"c              INFORMATION GIVEN; DATA FOR 1922-1930:  THE SILK ASSOCIATION  "
+"c              OF AMERICA, THE SILKWORM; DATA FOR 1931-1941:  COMMODITY      "
+"c              EXCHANGE, INC., MONTHLY STATISTICAL SUPPLEMENT TO THE DAILY   "
+"c              MARKET REPORT,"RAW SILK"; FIGURES WERE CHECKED THROUGHOUT     "
+"c              WITH THE SURVEY OF CURRENT BUSINESS, U.S. DEPARTMENT OF       "
+"c              COMMERCE                                                      "
+"c                                                                            "
+"c              NOTES: "STOCKS INCLUDE THOSE IN PRINCIPAL WAREHOUSES IN NEW   "
+"c              YORK AND HOBOKEN, NEW JERSEY.                                 "
+"c                   THE COMMODITY EXCHANGE STATISTICAL SUPPLEMENT BEGINNING  "
+"c              NOVEMBER 1934 GIVES THE NATIONAL FEDERATION OF TEXTILES,      "
+"c              INC. AS THE SUCCESSOR OF THE SILK ASSOCIATION OF AMERICA;     "
+"c              THE COMMODITY EXCHANGE BECOMES THE PRIMARY COLLECTOR OF DATA  "
+"c              AFTER JANUARY 1, 1936.                                        "
+"c                   THE APRIL 1926 ISSUE OF THE SILKWORM NOTES THAT DATA     "
+"c              BEGINNING IN 1924 INCLUDE GOODS HELD AT RAILROAD TERMINALS;   "
+"c              THE DECEMBER 1928 ISSUE NOTES FOR THE FIRST TIME THAT STOCKS  "
+"c              IN WAREHOUSES INCLUDE NATIONAL RAW SILK EXCHANGE CERTIFIED    "
+"c              STOCKS.                                                       "
+"c                   ORIGINAL DATA FOR THE MONTHS OF JANUARY AND APRIL 1928   "
+"c              ARE GIVEN IN SCB AS 37.5 AND 45.5 RESPECTIVELY.  HOWEVER,     "
+"c              THESE FIGURES NEVER APPEAR IN THE ORIGINAL SOURCE NOR IN THE  "
+"c              SILK ASSOCIATION FILES.                                       "
+"c                   1929-NOVEMBER 1933 FIGURES WERE CHECKED FROM THE SILK    "
+"c              ASSOCIATION LEAFLETS.  FIGURES THROUGH 1935 WERE CHECKED      "
+"c              FROM THE NATIONAL FEDERATION OF TEXTILES.  BOTH SETS OF       "
+"c              FIGURES ARE IN FILES AT THE COMMODITIES EXCHANGE.             "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1919.01
+1941.12
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+77.6000
+68.0000
+65.0000
+52.8000
+44.5000
+42.4000
+45.8000
+52.3000
+51.1000
+51.5000
+49.8000
+48.4000
+44.5000
+31.9000
+27.9000
+16.4000
+20.0000
+20.5000
+15.5000
+17.9000
+18.9000
+23.0000
+19.3000
+19.6000
+24.8000
+31.1000
+29.0000
+22.1000
+19.3000
+20.8000
+26.9000
+27.5000
+32.5000
+36.8000
+45.9000
+47.2000
+49.2000
+47.1000
+44.6000
+39.4000
+28.7000
+30.0000
+25.9000
+22.9000
+25.5000
+27.4000
+32.7000
+35.4000
+41.0000
+44.4000
+40.2000
+30.4000
+25.7000
+27.1000
+24.8000
+23.2000
+30.1000
+42.3000
+44.4000
+55.5000
+61.5000
+58.7000
+60.2000
+46.7000
+39.3000
+42.5000
+44.0000
+35.6000
+32.0000
+42.7000
+39.4000
+46.8000
+49.8000
+47.3000
+43.4000
+35.9000
+30.1000
+31.1000
+29.1000
+27.5000
+28.0000
+34.5000
+35.1000
+47.1000
+52.5000
+52.6000
+43.8000
+33.1000
+31.7000
+35.5000
+37.0000
+43.8000
+56.6000
+59.0000
+62.4000
+52.1000
+53.5000
+47.5000
+41.7000
+40.2000
+35.5000
+42.1000
+41.1000
+38.9000
+51.0000
+50.5000
+49.4000
+49.8000
+48.9000
+49.9000
+47.0000
+45.2000
+39.1000
+39.9000
+47.4000
+42.6000
+48.4000
+55.1000
+64.1000
+76.5000
+90.8000
+76.3000
+68.6000
+57.8000
+53.7000
+35.5000
+28.4000
+35.6000
+45.0000
+47.6000
+51.3000
+49.2000
+58.4000
+51.8000
+45.4000
+47.4000
+35.5000
+32.7000
+37.4000
+29.9000
+41.9000
+36.1000
+49.9000
+67.3000
+69.5000
+62.9000
+70.6000
+62.7000
+57.8000
+59.2000
+53.0000
+50.7000
+52.2000
+49.4000
+54.5000
+57.9000
+62.8000
+69.7000
+60.5000
+43.8000
+43.0000
+40.1000
+33.9000
+51.7000
+55.5000
+73.8000
+93.6000
+91.1000
+96.8000
+83.8000
+74.6000
+62.8000
+61.1000
+61.1000
+59.0000
+66.3000
+58.7000
+76.6000
+66.5000
+76.5000
+65.9000
+48.5000
+48.7000
+36.6000
+37.6000
+36.8000
+42.0000
+32.7000
+37.4000
+38.7000
+46.8000
+51.5000
+54.9000
+56.5000
+64.7000
+53.7000
+46.1000
+40.1000
+35.4000
+30.1000
+29.8000
+29.6000
+30.3000
+40.7000
+44.4000
+50.5000
+49.4000
+41.7000
+40.9000
+41.3000
+45.6000
+41.5000
+44.2000
+44.0000
+40.8000
+45.4000
+49.5000
+48.7000
+43.8000
+36.3000
+41.5000
+37.0000
+44.5000
+42.3000
+39.7000
+40.7000
+43.8000
+46.2000
+53.3000
+48.6000
+38.2000
+23.1000
+20.7000
+24.2000
+19.2000
+25.7000
+25.1000
+27.8000
+35.9000
+41.9000
+55.6000
+59.2000
+50.3000
+45.9000
+42.7000
+43.3000
+41.8000
+43.2000
+46.9000
+44.5000
+48.3000
+60.3000
+72.2000
+63.4000
+54.1000
+49.9000
+49.4000
+50.3000
+53.4000
+47.2000
+54.0000
+NA
+NA
+NA
+NA

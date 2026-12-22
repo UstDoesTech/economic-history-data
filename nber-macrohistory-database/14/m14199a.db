@@ -1,0 +1,176 @@
+"c           VAR 0361      14199 COM IND 3R 937-947               MD= 1E-37   "
+"c           REF 0361         LOC 3210 WIDTH  9             DK  51 COL 62-70  "
+"c                                                                            "
+"c                                                                            "
+"c              COMMERCIAL AND INDUSTRIAL LOANS, WEEKLY REPORTING MEMBER      "
+"c              BANKS, FEDERAL RESERVE SYSTEM                                 "
+"c              --------------------------------------------------------      "
+"c                                                                            "
+"c              NBER SERIES:  14199                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  05/1937-06/1947                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FEDERAL RESERVE BOARD, DATA FOR 1937-1941:  BANKING  "
+"c              AND MONETARY STATISTICS, 1943.  DATA FOR 1942-1947:  FEDERAL  "
+"c              RESERVE BULLETIN, SUCCESSIVE ISSUES; REVISED SUMMARY TABLES,  "
+"c              JULY 1949, MAY 1953, AND JULY 1961.                           "
+"c                                                                            "
+"c              NOTES:  SERIES 14199 IS PRESENTED HERE AS TWELVE              "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1937-1947  (2)--SEASONALLY     "
+"c              ADJUSTED DATA, 1937-1947  (3)--ORIGINAL DATA, 1946-1953       "
+"c              (4)--SEASONALLY ADJUSTED, 1946-1952  (5)--ORIGINAL DATA,      "
+"c              1952-1956  (6)--SEASONALLY ADJUSTED, 1952-1956                "
+"c              (7)--ORIGINAL DATA, 1955-1959  (8)--SEASONALLY ADJUSTED,      "
+"c              1955-1959  (9)--ORIGINAL DATA, 1959-1966  (10)--SEASONALLY    "
+"c              ADJUSTED, 1959-1966  (11)--ORIGINAL DATA, 1965-1969           "
+"c              (12)--SEASONALLY ADJUSTED, 1965-1969.                         "
+"c                   DATA ARE SUM OF LOANS AND OPEN MARKET PAPER DERIVED BY   "
+"c              NBER.                                                         "
+"c                   BEGINNING 1943, DATA INCLUDE AGRICULTURAL LOANS, MARKET  "
+"c              PAPER.                                                        "
+"c                   DATA ARE FOR THE LAST WEDNESDAY OF THE MONTH.            "
+"c                   THE FIGURE FOR FEBRUARY 1939 REFERS TO MARCH 1, AS       "
+"c              FEBRUARY 22 WAS A HOLIDAY; THE FIGURES FOR DECEMBER 1940 AND  "
+"c              DECEMBER 1946 REFER TO DECEMBER 31.                           "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1937.01
+1947.12
+NA
+NA
+NA
+NA
+4741.00
+4798.00
+4889.00
+5073.00
+5282.00
+5261.00
+5162.00
+5062.00
+4854.00
+4814.00
+4717.00
+4580.00
+4398.00
+4276.00
+4203.00
+4225.00
+4235.00
+4252.00
+4204.00
+4171.00
+4092.00
+4086.00
+4119.00
+4148.00
+4130.00
+4136.00
+4211.00
+4313.00
+4545.00
+4610.00
+4693.00
+4722.00
+4616.00
+4656.00
+4718.00
+4751.00
+4689.00
+4708.00
+4732.00
+4762.00
+4870.00
+5077.00
+5210.00
+5319.00
+5390.00
+5546.00
+5763.00
+5886.00
+6040.00
+6197.00
+6435.00
+6583.00
+6782.00
+6973.00
+7029.00
+7145.00
+7202.00
+7324.00
+7434.00
+7135.00
+6950.00
+6855.00
+6768.00
+6659.00
+6552.00
+6581.00
+6494.00
+6304.00
+6149.00
+6042.00
+5912.00
+5850.00
+5707.00
+5542.00
+5628.00
+5739.00
+6207.00
+6424.00
+6423.00
+6421.00
+6369.00
+6412.00
+6305.00
+6069.00
+5846.00
+6027.00
+6088.00
+5984.00
+6076.00
+6183.00
+6274.00
+6518.00
+6351.00
+6251.00
+6088.00
+5938.00
+5768.00
+5923.00
+5903.00
+5982.00
+6113.00
+6328.00
+6778.00
+7259.00
+7300.00
+7382.00
+7464.00
+7468.00
+7482.00
+7529.00
+8018.00
+8496.00
+9070.00
+9759.00
+10143.0
+10251.0
+10499.0
+10712.0
+11070.0
+10921.0
+10674.0
+10658.0
+NA
+NA
+NA
+NA
+NA
+NA

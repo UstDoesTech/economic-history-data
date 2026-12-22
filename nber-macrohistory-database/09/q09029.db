@@ -1,0 +1,124 @@
+"c           VAR 0130      09029 FAILURE 3R 857-938               MD= 1E-37   "
+"c           REF 0130         LOC 1131 WIDTH  9             DK  18 COL 62-70  "
+"c                                                                            "
+"c                                                                            "
+"c              NUMBER OF BUSINESS FAILURES, ALL COMMERCIAL                   "
+"c              -------------------------------------------                   "
+"c                                                                            "
+"c              NBER SERIES:  09029                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  NUMBER                                                "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1875-FOURTH, 1894                 "
+"c              MONTHLY COVERAGE:  01/1894-08/1938                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DUN'S REVIEW, JANUARY 5, 1895, P. 3; JANUARY 8,      "
+"c              1910, P. 3; JANUARY 8, 1927, P. 7; JANUARY 16, 1932, P. 20;   "
+"c              FOLLOWING JANUARY ISSUES; DATA FOR 1933-1938 IS ALSO          "
+"c              PUBLISHED IN SURVEY OF CURRENT BUSINESS, 1936 AND 1938        "
+"c              SUPPLEMENTS AND ISSUE OF OCTOBER 1939.                        "
+"c                                                                            "
+"c              NOTES:  SERIES 09029 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1857-1938  (2)--ORIGINAL DATA, "
+"c              1934-1939  (3)--ORIGINAL DATA, 1939-1965.                     "
+"c                   DATA INCLUDE THE GROUPS OF MANUFACTURING AND TRADING     "
+"c              PLUS AGENTS AND BROKERS BUT NOT INCLUDING BANKS.              "
+"c                   DISCREPENCIES IN FIGURES FOR CERTAIN YEARS OCCUR IN      "
+"c              SUCCESSIVE ISSUES OF THE SOURCE.  THEY HAVE BEEN SETTLED BY   "
+"c              SUMMING MONTHLY OR QUARTERLY DATA; ALSO BY USING THE          "
+"c              FORMULA: NUMBER OF CONCERNS IN BUSINESS MULTIPLIED BY THE     "
+"c              RATIO OF NUMBER OF FAILURES TO NUMBER OF CONCERNS.  FACTORS   "
+"c              ARE PUBLISHED IN THE SOURCE.                                  "
+"c                   FOR 1933 THE SERIES WAS REVISED TO EXCLUDE REAL ESTATE   "
+"c              AND INSURANCE BROKERS, HOLDING AND FINANCE COMPANIES,         "
+"c              SHIPPING AGENTS, TOURIST COMPANIES, TRANSPORTATION            "
+"c              TERMINALS, AND SUCH, FORMALLY INCLUDED IN THE SUBGROUP        "
+"c             "AGENTS AND COMMERCIAL SERVICE (SEE SOURCE, ISSUES OF MARCH    "
+"c              AND AUGUST 1936).                                             "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1875.1
+1894.4
+1982.00
+1582.00
+1771.00
+2405.00
+2806.00
+1794.00
+2450.00
+2042.00
+2869.00
+1880.00
+1816.00
+2307.00
+3355.00
+2470.00
+2853.00
+1800.00
+2524.00
+1534.00
+1262.00
+1338.00
+1432.00
+1065.00
+979.000
+1259.00
+1761.00
+1105.00
+1024.00
+1692.00
+2127.00
+1470.00
+1300.00
+1841.00
+2821.00
+1816.00
+1803.00
+2744.00
+3296.00
+2214.00
+2346.00
+3112.00
+3658.00
+2346.00
+2173.00
+2460.00
+3203.00
+1953.00
+1932.00
+2746.00
+3007.00
+1905.00
+1938.00
+2784.00
+2948.00
+2241.00
+2361.00
+3129.00
+3311.00
+2292.00
+2276.00
+3003.00
+3223.00
+2162.00
+2196.00
+3326.00
+3545.00
+2529.00
+2754.00
+3445.00
+3384.00
+2119.00
+1984.00
+2867.00
+3202.00
+3199.00
+4015.00
+4826.00
+4304.00
+2734.00
+2888.00
+3979.00

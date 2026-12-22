@@ -1,0 +1,93 @@
+"c           VAR 0409      04142 WP STSCP R 889-894               MD= 1E-37   "
+"c           REF 0409         LOC 1815 WIDTH  9             DK  29 COL 53-61  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              WHOLESALE PRICE OF STEEL SCRAP, MIXED STEEL, CHICAGO          "
+"c              ----------------------------------------------------          "
+"c                                                                            "
+"c              NBER SERIES:  04142                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  DOLLARS PER NET TON                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  10/1889-12/1894                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  IRON AGE, WEEKLY ISSUES                              "
+"c                                                                            "
+"c              NOTES:  SERIES 04142 IS PRESENTED HERE AS FOUR                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1873-1890 (2)--ORIGINAL DATA,  "
+"c              1890-1892; (3)--ORIGINAL DATA, 1889-1894; (4)--ORIGINAL DATA, "
+"c              1894-1958.                                                    "
+"c                   PRICES WERE QUOTED ONLY IRREGULARLY PRIOR TO OCTOBER,    "
+"c              1889. THE PRICES GIVEN HERE ARE AVERAGES OF WEEKLY            "
+"c              QUOTATIONS.  IN CASES WHERE THE PRICE RANGES ARE GIVEN, THE   "
+"c              AVERAGES OF LOWS ARE GIVEN.  WEEKS ENDING ON THE 1ST, 2ND,    "
+"c              OR 3RD OF A MONTH ARE INCLUDED WITH THE PRECEDING MONTH       "
+"c              (THIS MEANS IRON AGE ISSUES UP TO THE 5TH).                   "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1889.01
+1893.12
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+13.0000
+14.8800
+15.7100
+16.1200
+15.6900
+15.7500
+14.5000
+14.0000
+14.2500
+14.2500
+14.2500
+14.1200
+13.6200
+12.3000
+11.0000
+10.6000
+11.0000
+11.0000
+11.0000
+11.0000
+11.0000
+11.0000
+11.6700
+11.0000
+10.6000
+11.0000
+11.7500
+11.7500
+12.3100
+10.5000
+10.4000
+10.0000
+10.1200
+10.5000
+10.5000
+10.5000
+10.5000
+10.6200
+10.8800
+10.0000
+10.0000
+10.0000
+10.0000
+10.0000
+9.50000
+9.50000
+9.00000
+9.00000
+7.50000
+7.00000
+7.00000

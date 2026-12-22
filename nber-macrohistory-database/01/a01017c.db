@@ -1,0 +1,42 @@
+"c           VAR 0148      01017 SPUDS   1A 933-944               MD= 1E-37   "
+"c           REF 0148         LOC 1293 WIDTH  9             DK  21 COL 35-43  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              POTATO CROP                                                   "
+"c              -----------                                                   "
+"c                                                                            "
+"c              NBER SERIES:  01017                                           "
+"c              AREA COVERED:  FRANCE                                         "
+"c              UNITS:  MILLIONS OF BUSHELS                                   "
+"c              ANNUAL COVERAGE:  1933-1944                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  STATISTIQUE AGRICOLE ANNUELLE.                       "
+"c                                                                            "
+"c              NOTES:  SERIES 01017 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1815-1919  (2)--ORIGINAL       "
+"c              DATA, 1914-1938  (3)--ORIGINAL DATA, 1933-1944.               "
+"c                   DATA PUBLISHED IN QUINTALS.  CONVERTED TO BUSHELS BY     "
+"c              NBER BY MULTIPLYING QUINTALS BY 3.6744.                       "
+"c                   DATA EXCLUDE ALSACE.                                     "
+"c                   DATA FOR 1943-1944 EXCLUDE LA COSSE.                     "
+"c                                                                            "
+"c              NOT CHECKED AGAINST ORIGINALS.                                "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1933.
+1944.
+513.300
+567.300
+492.700
+516.600
+540.500
+586.800
+529.500
+378.100
+255.000
+254.600
+239.900
+277.800

@@ -1,0 +1,104 @@
+"c           VAR 0387      14132 MAN SIT 3R 934-939               MD= 1E-37   "
+"c           REF 0387         LOC 3444 WIDTH  9             DK  55 COL 44-52  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              DEMAND DEPOSTITS, INDIVIDUAL, CORPORATIONS, AND OTHERS,       "
+"c              WEEKLY REPORTING MEMBER BANKS, FEDERAL RESERVE SYSTEM, NEW    "
+"c              YORK CITY                                                     "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  14132                                           "
+"c              AREA COVERED:  U.S.-- NEW YORK CITY                           "
+"c              UNITS:  BILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  09/1934-12/1939                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FEDERAL RESERVE BOARD, BANKING AND MONETARY          "
+"c              STATISTICS, 1943.                                             "
+"c                                                                            "
+"c              NOTES:  SERIES 14132 IS PRESENTED HERE AS FOUR                "
+"c              VARIABLES--(1)--ORIGNAL DATA, 1919-1934  (2)--ORIGINAL DATA,  "
+"c              1934-1939  (3)--ORIGINAL DATA, 1939-1947  (4)--ORIGINAL       "
+"c              DATA, 1946-1949.                                              "
+"c                   THE BANKING ACT OF 1935 SUBSTANTIALLY CHANGED THE        "
+"c              METHOD USED TO COMPUTE NET DEMAND DEPOSITS, BUT COVERAGE      "
+"c              REMAINED SUBSTANTIALLY THE SAME.                              "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 2/9/94.                           "
+"c                                                                            "
+-12
+1934.01
+1939.12
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+4.86000
+4.97000
+5.06000
+5.00000
+5.10000
+5.16000
+5.29000
+5.33000
+5.54000
+5.73000
+5.83000
+5.85000
+5.93000
+5.94000
+6.15000
+6.22000
+6.10000
+6.30000
+6.23000
+6.37000
+6.48000
+6.64000
+6.60000
+6.55000
+6.67000
+6.67000
+6.76000
+6.89000
+6.78000
+6.82000
+6.88000
+6.69000
+6.73000
+6.73000
+6.40000
+6.30000
+6.40000
+6.32000
+6.23000
+6.23000
+6.11000
+6.14000
+6.26000
+6.36000
+6.30000
+6.61000
+6.56000
+6.57000
+6.78000
+6.97000
+7.05000
+7.22000
+7.08000
+7.21000
+7.32000
+7.60000
+7.80000
+7.93000
+8.00000
+8.22000
+8.52000
+8.63000
+8.73000
+8.80000

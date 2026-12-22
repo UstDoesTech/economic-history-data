@@ -1,0 +1,105 @@
+"c           VAR 0586      08019 INDX OF 3S 919-924               MD= 1E-37   "
+"c           REF 0586         LOC 2508 WIDTH  9             DK  40 COL 71-79  "
+"c                                                                            "
+"c                                                                            "
+"c              INDEX OF FACTORY EMPLOYMENT, AUTOMOBILE, SEASONALLY ADJUSTED  "
+"c              ------------------------------------------------------------  "
+"c                                                                            "
+"c              NBER SERIES:  08019                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  1923-1925=100                                         "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1919-12/1924                            "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY FEDERAL RESERVE  "
+"c              BOARD                                                         "
+"c              SOURCE:  DATA FOR 1919-1922 WAS FURNISHED BY THE FEDERAL      "
+"c              RESERVE BOARD; DATA FOR 1923-1924 IS FROM FEDERAL RESERVE     "
+"c              BULLETIN, OCTOBER 1938.                                       "
+"c                                                                            "
+"c              NOTES:  SERIES 08019 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--SEASONALLY ADJUSTED DATA, 1919-1924  (2)--    "
+"c              SEASONALLY ADJUSTED DATA, 1923-1942 (3)--ORIGINAL DATA,       "
+"c              1939-1956.                                                    "
+"c                   THIS VARIABLE REFERS ONLY TO THE AUTOMOBILE INDUSTRY;    "
+"c              THE FOLLOWING VARIABLES IN THE SERIES REFER TO THE BROADER    "
+"c              CATEGORY OF TRANSPORTATION.                                   "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1919.01
+1924.12
+77.0000
+77.0000
+76.0000
+76.0000
+76.0000
+80.0000
+84.0000
+87.0000
+93.0000
+97.0000
+100.000
+101.000
+106.000
+106.000
+102.000
+97.0000
+92.0000
+90.0000
+90.0000
+86.0000
+82.0000
+73.0000
+67.0000
+65.0000
+33.0000
+40.0000
+47.0000
+56.0000
+58.0000
+56.0000
+56.0000
+57.0000
+58.0000
+58.0000
+58.0000
+56.0000
+56.0000
+58.0000
+60.0000
+64.0000
+69.0000
+74.0000
+76.0000
+78.0000
+80.0000
+79.0000
+83.0000
+87.0000
+92.0000
+96.0000
+98.0000
+100.000
+100.000
+101.000
+100.000
+100.000
+101.000
+104.000
+107.000
+110.000
+112.000
+111.000
+110.000
+103.000
+92.0000
+84.0000
+83.0000
+83.0000
+84.0000
+86.0000
+86.0000
+91.0000

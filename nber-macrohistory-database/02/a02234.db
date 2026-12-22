@@ -1,0 +1,92 @@
+"c           VAR 0666      02234 SHP & BT   869-919               MD= 1E-37   "
+"c           REF 0666         LOC  916 WIDTH  9             DK  15 COL 44-52  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              SHIPS AND BOATS BUILT FOR DOMESTIC USE, VALUE IN CURRENT      "
+"c              DOLLARS, SHAW, ANNUAL DATA 1869-1919                          "
+"c              --------------------------------------------------------      "
+"c                                                                            "
+"c              NBER SERIES: 02234                                            "
+"c              AREA COVERED: U.S.                                            "
+"c              UNITS: MILLION CURRENT DOLLARS                                "
+"c              ANNUAL COVERAGE: 1869, 1879, 1889-1919                        "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: WILLIAM HOWARD SHAW,"VALUE OF COMMODITY OUTPUT        "
+"c              SINCE 1869" (NATIONAL BUREAU OF ECONOMIC RESEARCH, 1947) PP.  "
+"c              57, 69, 75-76                                                 "
+"c                                                                            "
+"c              NOTES: THE DATA REPRESENT VALUE OF WORK ON VESSELS OF FIVE    "
+"c              GROSS TONS AND OVER. FOR THE PERIOD 1889-1919, ESTIMATES OF   "
+"c              VALUE OF OUTPUT WERE USED AS ESTIMATES OF VALUE DESTINED FOR  "
+"c              DOMESTIC CONSUMPTION. (NO ADJUSTMENT WAS MADE FOR EXPORTS     "
+"c              AND IMPORTS.)                                                 "
+"c                  THE PRIMARY SOURCE FOR THE 1869-1919 ESTIMATES WAS THE    "
+"c              CENSUS OF MANUFACTURES, DECENNIALLY 1869-1899 AND             "
+"c              QUINQUENNIALLY 1899-1919. STATE STATISTICAL REPORTS FROM      "
+"c              PENNSYLVANIA, MASSACHUSETTS, AND NEW JERSEY WERE USED TO      "
+"c              ESTIMATE THE INTERCENSAL YEARS FROM 1889 TO 1919. FOR THE     "
+"c              PERIOD 1919-33 THE DATA ARE BASED ON KUZNETS' ESTIMATES.      "
+"c              ("COMMODITY FLOW AND CAPITAL FORMATION", I, NEW YORK, NBER,   "
+"c              1938) ADJUSTED TO IMPROVE COMPARABILITY WITH EARLIER YEARS.   "
+"c              (SHAW'S FIGURES INCLUDE ALL WORK DONE; KUZNETS' TOTAL         "
+"c              INCLUDED WORK DONE ON COMPLETED VESSELS ONLY.) AFTER 1933     "
+"c              THE ESTIMATES ARE ROUGH EXTRAPOLATIONS.                       "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-1
+1869.
+1919.
+11.5000
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+19.4000
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+24.7000
+24.6000
+26.9000
+24.9000
+23.9000
+17.8000
+22.7000
+20.8000
+20.7000
+24.4000
+36.1000
+46.9000
+64.7000
+60.8000
+61.3000
+53.6000
+55.6000
+54.8000
+66.3000
+34.4000
+38.2000
+40.8000
+42.7000
+44.4000
+47.6000
+43.5000
+66.8000
+103.700
+243.800
+805.300
+1389.50

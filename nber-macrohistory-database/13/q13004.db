@@ -1,0 +1,82 @@
+"c           VAR 0056      13004 NY CITY 2R 948-959               MD= 1E-37   "
+"c           REF 0056         LOC  465 WIDTH  9             DK   8 COL 26-34  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              BANK RATES ON BUSINESS LOANS, NEW YORK CITY                   "
+"c              -------------------------------------------                   "
+"c                                                                            "
+"c              NBER SERIES:  13004                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  PERCENT                                               "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  SECOND,1948 - FOURTH,1959                "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FEDERAL RESERVE BULLETIN, MARCH 1949, AND FOLLOWING  "
+"c              ISSUES (SEE RICHARD YOUNGDAHL, NEW STATISTICS OF INTEREST     "
+"c              RATES ON BUSINESS LOANS).                                     "
+"c                                                                            "
+"c              NOTES:  SERIES 13004 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1919-1939  (2)--ORIGINAL DATA, "
+"c              1948-1959.                                                    "
+"c                   RATES ARE BASED ON FIGURES FOR THE FIRST FIFTEEN DAYS    "
+"c              EACH OF MARCH, JUNE, SEPTEMBER, AND DECEMBER.                 "
+"c                   BEGINNING IN THE FOURTH QUARTER THE COVERAGE WAS         "
+"c              CHANGED IN ACCORDANCE WITH THE LOAN SCHEDULE OF THE CALL      "
+"c              REPORT OF CONDITION TO EXCLUDE LOANS TO NONBANK FINANCIAL     "
+"c              INSTITUTIONS.  EXCLUSIVE FIGURE FOR THIRD QUARTER COVERAGE    "
+"c              WAS GIVEN AS 5.14.                                            "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+-4
+1948.1
+1959.4
+NA
+2.12000
+2.32000
+2.34000
+2.42000
+2.35000
+2.32000
+2.38000
+2.29000
+2.34000
+2.32000
+2.51000
+2.74000
+2.78000
+2.79000
+3.01000
+3.23000
+3.27000
+3.29000
+3.33000
+3.31000
+3.52000
+3.52000
+3.51000
+3.50000
+3.34000
+3.29000
+3.30000
+3.29000
+3.30000
+3.54000
+3.76000
+3.75000
+3.97000
+4.20000
+4.22000
+4.23000
+4.23000
+4.69000
+4.71000
+4.29000
+3.88000
+4.00000
+4.29000
+4.29000
+4.71000
+5.15000
+5.19000

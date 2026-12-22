@@ -1,0 +1,162 @@
+"c           VAR 0123      02225 MIL&NVL    791-919               MD= 1E-37   "
+"c           REF 0123         LOC 1087 WIDTH  9             DK  18 COL 26-34  "
+"c                                                                            "
+"c                                                                            "
+"c              FEDERAL CONSTRUCTION EXPENDITURES, MILITARY AND NAVAL         "
+"c              CONSTRUCTION, FWA-TREASURY DEPARTMENT                         "
+"c              -----------------------------------------------------         "
+"c                                                                            "
+"c              NBER SERIES:  02225                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  THOUSAND CURRENT DOLLARS                              "
+"c              ANNUAL COVERAGE:  1791-1919, FISCAL YEAR                      "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE: "HISTORICAL STATISTICS OF THE UNITED STATES,          "
+"c              1789-1945," BUREAU OF THE CENSUS, SERIES H28, P. 169          "
+"c              (COMPILED BY DEPT. OF THE TREASURY)                           "
+"c                                                                            "
+"c              NOTES:  MILITARY AND NAVAL CONSTRUCTION EXPENDITURES EXCLUDE  "
+"c              NAVAL VESSELS.                                                "
+"c                  THIS SERIES IS ROUGHLY COMPARABLE TO BLS-COMMERCE 02227;  "
+"c              THE BLS-COMMERCE SERIES, HOWEVER, INCLUDES ONLY, NEW          "
+"c              CONSTRUCTION PUT IN PLACE, NOT REPAIRS, AND THE DATA ARE FOR  "
+"c              CALENDER YEARS.                                               "
+"c                  SEE, IN ADDITION TO THE SOURCE WORK CITED ABOVE, LIPSEY   "
+"c              & PRESTON PP. 275-276.                                        "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-1
+1791.
+1919.
+0.000000
+0.000000
+0.000000
+42.0000
+82.0000
+26.0000
+40.0000
+184.000
+171.000
+116.000
+85.0000
+18.0000
+1.00000
+25.0000
+0.000000
+0.000000
+226.000
+1075.00
+655.000
+428.000
+105.000
+370.000
+456.000
+252.000
+800.000
+331.000
+533.000
+781.000
+1083.00
+742.000
+375.000
+432.000
+517.000
+534.000
+839.000
+838.000
+718.000
+734.000
+855.000
+991.000
+598.000
+795.000
+986.000
+715.000
+381.000
+959.000
+1173.00
+594.000
+743.000
+195.000
+1321.00
+1016.00
+415.000
+787.000
+632.000
+1046.00
+1055.00
+415.000
+680.000
+717.000
+660.000
+410.000
+265.000
+823.000
+1413.00
+1371.00
+1787.00
+2955.00
+1447.00
+1278.00
+1176.00
+2790.00
+3955.00
+5035.00
+5121.00
+2236.00
+2179.00
+3450.00
+1084.00
+1304.00
+1913.00
+2756.00
+2742.00
+2363.00
+1435.00
+1151.00
+413.000
+253.000
+378.000
+385.000
+401.000
+443.000
+1809.00
+1991.00
+1634.00
+1747.00
+897.000
+1865.00
+2516.00
+2764.00
+1996.00
+3479.00
+6266.00
+6566.00
+4662.00
+5122.00
+5942.00
+11202.0
+13751.0
+13912.0
+13684.0
+14214.0
+18151.0
+19790.0
+23234.0
+18087.0
+15491.0
+20470.0
+22704.0
+22188.0
+24120.0
+18924.0
+11705.0
+17302.0
+19991.0
+13362.0
+29312.0
+0.118559E+07
+0.192457E+07

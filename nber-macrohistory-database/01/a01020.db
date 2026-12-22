@@ -1,0 +1,84 @@
+"c           VAR 0115      01020 BARLEY  1A 884-938               MD= 1E-37   "
+"c           REF 0115         LOC  996 WIDTH  9             DK  16 COL 53-61  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              BARLEY CROP                                                   "
+"c              -----------                                                   "
+"c                                                                            "
+"c              NBER SERIES:  01020                                           "
+"c              AREA COVERED:  GREAT BRITIAN                                  "
+"c              UNITS:  MILLIONS OF BUSHELS (IMPERIAL, THIRTY-NINE POUNDS)    "
+"c              ANNUAL COVERAGE:  1884-1938                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  MINISTRY OF AGRICULTURE AND FISHERIES, AGRICULTURAL  "
+"c              STATISTICS.                                                   "
+"c                                                                            "
+"c              NOTES:  DATA FOR 1884-1905 WERE PUBLISHED IN ORIGINAL SOURCE  "
+"c              AS IMPERIAL BUSHELS; DATA FOR 1906-1938 WERE PUBLISHED AS     "
+"c              QUARTERS AND CONVERTED TO IMPERIAL BUSHELS BY DIVIDING BY     "
+"c              EIGHT.                                                        "
+"c                   DATA EXCLUDE IRELAND.                                    "
+"c                                                                            "
+"c              NOT CHECKED AGAINST ORIGINALS.                                " 
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1884.
+1938.
+73.9000
+79.3000
+72.1000
+65.3000
+68.5000
+67.4000
+73.9000
+72.1000
+70.5000
+59.5000
+72.3000
+68.7000
+70.8000
+66.8000
+68.1000
+67.7000
+62.3000
+61.1000
+66.5000
+59.5000
+57.2000
+58.1000
+60.6000
+60.4000
+54.7000
+60.9000
+56.5000
+51.0000
+51.2000
+58.0000
+56.8000
+41.2000
+46.6000
+49.9000
+54.1000
+49.9000
+58.5000
+48.4000
+46.4000
+45.6000
+47.8000
+47.5000
+42.3000
+39.9000
+45.7000
+44.5000
+35.1000
+35.6000
+34.6000
+28.0000
+33.3000
+30.2000
+30.5000
+27.2000
+37.0000

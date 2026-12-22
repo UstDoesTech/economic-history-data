@@ -1,0 +1,77 @@
+"c           VAR 0293      04086 WP CLOTH R 943-946               MD= 1E-37   "
+"c           REF 0293         LOC  771 WIDTH  9             DK  13 COL 17-25  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              WHOLESALE PRICE OF PRINT CLOTH, MILLS, BUREAU OF LABOR        "
+"c              STATISTICS                                                    "
+"c              ------------------------------------------------------        "
+"c                                                                            "
+"c              NBER SERIES:  04086                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  CENTS PER YARD                                        "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  05/1943-02/1946                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BLS BULLETINS                                        "
+"c                                                                            "
+"c              NOTES:  SERIES 04086 HAS BEEN SUBDIVIDED INTO FOUR VARIABLES: "
+"c              (1)-- ORIGINAL DATA, 1890-1913; (2)--ORIGINAL DATA, 1914-1943;"
+"c              (3)-- ORIGINAL DATA, 1943-1946; (4)--ORIGINAL DATA, 1946-1958."
+"c                   DATA REFERS TO PRINT CLOTH, 27", 64X56, 7.85 YARDS PER   "
+"c              POUND.                                                        "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c                                                                            "
+-12
+1943.01
+1946.12
+NA
+NA
+NA
+NA
+6.10000
+6.10000
+6.10000
+6.10000
+6.10000
+6.10000
+6.10000
+6.10000
+6.10000
+6.10000
+6.10000
+6.10000
+6.10000
+6.10000
+6.80000
+6.80000
+6.80000
+6.80000
+6.80000
+6.80000
+6.80000
+6.80000
+6.80000
+6.80000
+6.70000
+6.70000
+6.70000
+6.70000
+6.80000
+7.10000
+7.10000
+7.10000
+7.10000
+7.10000
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

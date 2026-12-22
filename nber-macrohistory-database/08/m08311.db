@@ -1,0 +1,214 @@
+"c           VAR 0753      08311 UN MALE 3S 954-968               MD= 1E-37   "
+"c           REF 0753         LOC 1338 WIDTH  9             DK  22 COL 17-25  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              UNEMPLOYMENT RATE, MARRIED MALES, SPOUSE PRESENT, SEASONALLY  "
+"c              ADJUSTED                                                      "
+"c              ------------------------------------------------------------  "
+"c                                                                            "
+"c              NBER SERIES:  08311                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  PER CENT                                              "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  11/1954-01/1968                            "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY SOURCE           "
+"c              SOURCE:  BUREAU OF LABOR STATISTICS, MONTHLY REPORT ON THE    "
+"c              LABOR FORCE, JANUARY 1965 FOR 1954-1964 DATA AND SUBSEQUENT   "
+"c              ISSUES FOR FOLLOWING YEARS.  IN ADDITION, SEE THE BUSINESS    "
+"c              CONDITIONS DIGEST, FEBRUARY 1966 AND EMPLOYMENT AND EARNINGS  "
+"c              AND MONTHLY REPORT ON THE LABOR FORCE, FEBRUARY 1967.         "
+"c                                                                            "
+"c              NOTES:  BEGINNING IN 1960 DATA INCLUDE ALASKA AND HAWAII      "
+"c                   POPULATION DATA FROM THE 1960 CENSUS WERE INTRODUCED IN  "
+"c              APRIL 1962.  THIS RESULTED IN A SLIGHT REDUCTION IN LABOR     "
+"c              FORCE TOTALS, BUT NONE IN THE ESTIMATES OF UNEMPLOYMENT.      "
+"c              POPULATION DATA FROM THE 1950 CENSUS WERE USED PRIOR TO       "
+"c              APRIL 1962.                                                   "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1954.01
+1968.12
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+3.60000
+3.30000
+3.30000
+3.20000
+3.10000
+3.30000
+2.70000
+2.70000
+2.40000
+2.50000
+2.50000
+2.60000
+2.40000
+2.30000
+2.50000
+2.50000
+2.50000
+2.50000
+2.70000
+2.60000
+2.90000
+2.40000
+2.70000
+2.60000
+2.80000
+2.80000
+2.60000
+2.40000
+2.30000
+2.60000
+2.60000
+2.60000
+2.60000
+2.70000
+3.00000
+3.10000
+3.50000
+3.70000
+4.00000
+4.60000
+5.10000
+5.50000
+5.70000
+5.80000
+5.70000
+5.70000
+5.10000
+4.90000
+4.50000
+4.50000
+4.10000
+4.00000
+3.70000
+3.20000
+3.20000
+3.10000
+3.30000
+3.40000
+3.70000
+3.90000
+4.20000
+3.30000
+3.30000
+2.90000
+3.60000
+3.40000
+3.40000
+3.60000
+3.70000
+3.90000
+3.90000
+4.40000
+4.40000
+4.70000
+4.70000
+4.80000
+4.80000
+4.90000
+5.10000
+4.80000
+4.80000
+4.70000
+4.60000
+4.20000
+4.10000
+3.90000
+3.70000
+3.30000
+3.60000
+3.70000
+3.50000
+3.70000
+3.60000
+3.70000
+3.50000
+3.50000
+3.50000
+3.50000
+3.70000
+3.60000
+3.60000
+3.40000
+3.50000
+3.20000
+3.20000
+3.10000
+3.00000
+3.00000
+3.30000
+3.30000
+3.10000
+2.90000
+2.90000
+2.90000
+2.60000
+2.80000
+2.70000
+2.60000
+2.80000
+2.90000
+2.40000
+2.60000
+2.70000
+2.60000
+2.50000
+2.50000
+2.50000
+2.40000
+2.30000
+2.50000
+2.20000
+2.10000
+2.00000
+1.90000
+1.90000
+1.90000
+1.90000
+1.80000
+1.80000
+1.90000
+2.00000
+2.00000
+1.90000
+1.90000
+1.70000
+1.70000
+1.70000
+1.70000
+1.80000
+1.90000
+1.90000
+1.90000
+1.80000
+1.90000
+1.80000
+1.90000
+1.70000
+1.70000
+1.60000
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

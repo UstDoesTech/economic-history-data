@@ -1,0 +1,57 @@
+"c           VAR 0012      05064G TORIES 1R 929-958               MD= 1E-37   "
+"c           REF 0012         LOC   69 WIDTH  9             DK   1 COL 71-79  "
+"c                                                                            "
+"c                                                                            "
+"c              CHANGE IN BUSINESS INVENTORIES, TOTAL, IN CURRENT PRICES      "
+"c              --------------------------------------------------------      "
+"c                                                                            "
+"c              NBER SERIES:  05064G                                          "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLLARS                                  "
+"c              ANNUAL COVERAGE:  1929-1958                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  SURVEY OF CURRENT BUSINESS, JULY 1959, TABLE I-1,    "
+"c              P. 6                                                          "
+"c                                                                            "
+"c              NOTES:  SERIES 05064G IS PRESENTED HERE AS TWO                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1919-1939  (2)--ORIGINAL       "
+"c              DATA, 1929-1958.                                              "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1929.
+1958.
+1674.00
+-383.000
+-1284.00
+-2556.00
+-1629.00
+-1125.00
+912.000
+954.000
+2249.00
+-943.000
+372.000
+2172.00
+4501.00
+1811.00
+-753.000
+-1020.00
+-1057.00
+6379.00
+-462.000
+4708.00
+-3072.00
+6815.00
+10233.0
+3067.00
+447.000
+-1639.00
+5783.00
+4660.00
+1976.00
+-3838.00

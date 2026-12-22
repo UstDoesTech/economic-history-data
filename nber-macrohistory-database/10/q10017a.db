@@ -1,0 +1,82 @@
+"c           VAR 0090      10017 RAT DIN 3R 919-943               MD= 1E-37   "
+"c           REF 0090         LOC  771 WIDTH  9             DK  13 COL 17-25  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              NEW CORPORATE ISSUES, BONDS, NOTES, AND STOCKS, LAND AND      "
+"c              BUILDINGS, UNITED STATES, CANADIAN, AND FOREIGN               "
+"c              --------------------------------------------------------      "
+"c                                                                            "
+"c              NBER SERIES:  10017                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST,1932 - THIRD,1933                  "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  COMMERCIAL AND FINANCIAL CHRONICLE; ALSO CHECKED     "
+"c              WITH SURVEY OF CURRENT BUSINESS, MAY 1938 (THIS IS THE        "
+"c              PRIMARY SOURCE OF DATA FOR JANUARY-MARCH 1919) AND 1940       "
+"c              SUPPLEMENT                                                    "
+"c                                                                            "
+"c              NOTES:  DATA REFER TO NEW CAPITAL, THUS EXCLUDING REFUNDS.    "
+"c              MUNICIPAL AND GOVERNMENT ARE ALSO EXCLUDED.  COVERAGE         "
+"c              INCLUDES THEATERS, HOTELS, APARTMENTS, OFFICE BUILDINGS,      "
+"c              FARMING AND LAND COMPANIES, ETC.                              "
+"c                   DATA WERE CHECKED BY ADDING:  LONG-TERM BONDS AND        "
+"c              NOTES, SHORT-TERM BONDS AND NOTES, AND STOCKS (PREFERRED AND  "
+"c              COMMON.)                                                      "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 11/9/93.                          "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1932.1
+1943.4
+6.03000
+0.570000
+0.700000
+0.820000
+0.900000
+0.000000
+0.000000
+0.000000
+0.000000
+0.000000
+0.400000
+0.000000
+0.000000
+0.890000
+0.480000
+0.600000
+2.00000
+1.81000
+0.500000
+7.66000
+4.51000
+2.04000
+1.15000
+2.36000
+0.990000
+1.07000
+2.21000
+2.05000
+1.01000
+1.24000
+1.62000
+0.890000
+0.450000
+0.280000
+0.130000
+0.170000
+0.330000
+0.440000
+0.230000
+0.210000
+1.80000
+0.000000
+0.210000
+0.000000
+0.150000
+0.000000
+0.000000
+0.000000

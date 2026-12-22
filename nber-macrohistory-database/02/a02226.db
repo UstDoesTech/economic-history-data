@@ -1,0 +1,152 @@
+"c           VAR 0772      02226 RVR&HRBR   822-919               MD= 1E-37   "
+"c           REF 0772         LOC 1870 WIDTH  9             DK  30 COL 53-61  "
+"c                                                                            "
+"c                                                                            "
+"c              FEDERAL CONSTRUCTION EXPENDITURES FOR RIVERS AND HARBORS,     "
+"c              DEPARTMENT OF TREASURY- FEDERAL WORKS AGENCY                  "
+"c              ---------------------------------------------------------     "
+"c                                                                            "
+"c              NBER SERIES: 02226                                            "
+"c              AREA COVERED: U.S.                                            "
+"c              UNITS: THOUSAND CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE: 1822-1919                                    "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: U.S. BUREAU OF THE CENSUS,"HISTORICAL STATISTICS OF   "
+"c              THE UNITED STATES, COLONIAL TIMES TO 1957," SERIES Q245.      "
+"c              STATISTICS WERE COMPILED BY THE DEPARTMENT OF THE TREASURY    "
+"c              AT THE REQUEST OF THE FEDERAL WORKS AGENCY. THE FOLLOWING     "
+"c              WERE THE ORIGINAL SOURCES (SEE"HISTORICAL STATISTICS,"        "
+"c              P. 443): 1822- 1882:"STATEMENT OF APPROPRIATIONS AND          "
+"c              EXPENDITURES FOR PUBLIC BUILDINGS, RIVERS AND HARBORS,        "
+"c              FORTS, ARSENALS, ARMORIES, AND OTHER PUBLIC WORKS FROM MARCH  "
+"c              4, 1789 TO JUNE 30, 1882," U.S. SENATE EX. DOC. VOL. 7, NO.   "
+"c              196, 47TH CONGRESS, 1ST SESSION (TREASURY DEPARTMENT DOC.     "
+"c              NO.373), PP.521-522. 1883-1919: FEDERAL WORKS AGENCY RECORDS  "
+"c              (COMPILED FROM TREASURY DEPARTMENT ACCOUNTS).                 "
+"c                  THIS SERIES IS ALSO FOUND IN"HISTORICAL STATISTICS,       "
+"c              1789-1945," SERIES H29, AND IS ONE OF THE COMPONENTS OF       "
+"c             "U.S. FEDERAL CONSTRUCTION EXPENDITURES, PUBLIC WORKS,         "
+"c              TOTAL," (SERIES 02223).                                       "
+"c                                                                            "
+"c              NOTES: THE DATA COVER CONSTRUCTION AND REPAIR WORK, AND       "
+"c              INCLUDE EXPENDITURES FOR FLOOD CONTROL AS WELL AS FOR RIVERS  "
+"c              AND HARBORS.                                                  "
+"c                  DATA FOR 1920- 57, COMPILED BY THE CORPS OF ENGINEERS OF  "
+"c              THE U.S. ARMY, ARE AVAILABLE IN THE SOURCE. FOR DATA          "
+"c              COVERING NAVIGATION ONLY, 1936-62, SEE"HISTORICAL             "
+"c              STATISTICS, CONTINUATION TO 1962 AND REVISIONS," SERIES       "
+"c              Q245.                                                         "
+"c                  DATA ON RIVERS, HARBORS, AND FLOOD CONTROL CONSTRUCTION   "
+"c              ARE INCLUDED IN THE BLS-DEPT. OF COMMERCE SERIES ON           "
+"c             "CONSERVATION AND DEVELOPMENT." SEE "CONSTRUCTION VOLUME AND   "
+"c              COSTS 1915-1956," STATISTICAL SUPPLEMENT TO VOL. 3 OF         "
+"c             "CONSTRUCTION REVIEW, 1958;" AND "VALUE OF NEW CONSTRUCTION    "
+"c              PUT IN PLACE 1946-1963 REVISED, CONSTRUCTION REPORTS,         "
+"c              CONSTRUCTION ACTIVITY," C30-61 SUPPLEMENT, BUREAU OF THE      "
+"c              CENSUS, OCTOBER 1964.                                         "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c                                                                            "
+-1
+1822.
+1919.
+1.00000
+NA
+26.0000
+40.0000
+87.0000
+136.000
+188.000
+524.000
+574.000
+538.000
+652.000
+704.000
+598.000
+569.000
+869.000
+1362.00
+1054.00
+780.000
+145.000
+79.0000
+82.0000
+111.000
+313.000
+529.000
+219.000
+44.0000
+24.0000
+26.0000
+42.0000
+70.0000
+40.0000
+489.000
+937.000
+791.000
+161.000
+268.000
+427.000
+290.000
+228.000
+172.000
+37.0000
+65.0000
+102.000
+305.000
+295.000
+1217.00
+3457.00
+3545.00
+3528.00
+4421.00
+4962.00
+6312.00
+5704.00
+6434.00
+5736.00
+4655.00
+3791.00
+8267.00
+8080.00
+9072.00
+11624.0
+13839.0
+8237.00
+10558.0
+4197.00
+7786.00
+7007.00
+11234.0
+11740.0
+12253.0
+13024.0
+14804.0
+19888.0
+19944.0
+18119.0
+13686.0
+20792.0
+16094.0
+18736.0
+19544.0
+14948.0
+19590.0
+22546.0
+22814.0
+25955.0
+23310.0
+30361.0
+34579.0
+29273.0
+33968.0
+35861.0
+42275.0
+50762.0
+46834.0
+32450.0
+30487.0
+29594.0
+33078.0

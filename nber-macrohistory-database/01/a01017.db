@@ -1,0 +1,83 @@
+"c           VAR 0141      01015 POTATO  1A 884-939               MD= 1E-37   "
+"c           REF 0141         LOC 1230 WIDTH  9             DK  20 COL 35-43  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              POTATOES, PRODUCTION                                          "
+"c              --------------------                                          "
+"c                                                                            "
+"c              NBER SERIES:  01015                                           "
+"c              AREA COVERED:  GREAT BRITAIN -- ENGLAND, WALES, SCOTLAND      "
+"c              UNITS:  MILLIONS OF BUSHELS                                   "
+"c              ANNUAL COVERAGE:  1884-1939                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  MINISTRY OF AGRICULTURE AND FISHERIES, AGRICULTURAL  "
+"c              STATISTICS.                                                   "
+"c                                                                            "
+"c              NOTES:  DATA CONVERTED FROM ORIGINAL UNITS IN LONG TONS TO    "
+"c              MILLIONS OF BUSHELS (OF 60 LBS.) BY MULTIPLYING TONS BY       "
+"c              37.3333.                                                      "
+"c                                                                            "
+"c              NOT CHECKED AGAINST ORIGINALS.                                "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1884.
+1939.
+139.700
+119.400
+118.300
+133.100
+114.200
+134.000
+105.000
+114.000
+113.800
+129.800
+104.100
+134.100
+133.000
+97.4000
+122.600
+114.900
+102.100
+137.100
+119.200
+108.800
+134.000
+140.500
+128.000
+111.100
+146.300
+137.200
+129.800
+142.800
+118.700
+144.300
+150.500
+143.000
+113.300
+166.200
+200.100
+133.100
+163.800
+149.300
+194.200
+133.600
+132.200
+157.100
+136.700
+143.900
+169.700
+177.100
+134.500
+117.700
+166.100
+170.100
+166.700
+140.600
+142.000
+151.100
+164.400
+162.500

@@ -1,0 +1,406 @@
+"c           VAR 0056      03011A EX DON 3R 920-948               MD= 1E-37   "
+"c           REF 0056         LOC  465 WIDTH  9             DK   8 COL 26-34  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              RAILWAY PASSENGER TRAFFIC EXCLUDING LONDON UNDERGROUND        "
+"c              ------------------------------------------------------        "
+"c                                                                            "
+"c              NBER SERIES:  03011A                                          "
+"c              AREA COVERED:  GREAT BRITAIN                                  "
+"c              UNITS:  MILLIONS OF PASSENGER JOURNEYS                        "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  07/1920-04/1939; 01/1944-12/1948           "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DATA FOR 1920-1939:  MINISTRY OF TRANSPORT, RAILWAY  "
+"c              STATISTICS, NO. 8, 1920, AND FOLLOWING ISSUES; DATA FOR       "
+"c              1944-1948:  CENTRAL STATISTICS OFFICE, MONTHLY DIGEST OF      "
+"c              STATISTICS                                                    "
+"c                                                                            "
+"c              NOTES:  SERIES 03011A IS PRESENTED HERE AS TWO                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1921-1948  (2)--ORIGINAL DATA, "
+"c              1947-1952.                                                    "
+"c                   COVERAGE EXCLUDES SEASON TICKET HOLDERS; STANDARD GAUGE  "
+"c              RAILWAYS.                                                     "
+"c                   DATA FOR 1920-1923 WERE COMPUTED BY DEDUCTING"LONDON     "
+"c              ELECTRIC" WHICH INCLUDES METROPOLITAN DISTRICT LONDON         "
+"c              ELECTRIC, CENTRAL LONDON, AND CITY AND SOUTH LONDON RAILWAYS  "
+"c              AND"METROPOLITAN" WHICH INCLUDES HAMMERSMITH AND CITY JOINT   "
+"c              RAILWAY, FROM TOTAL GREAT BRITAIN PASSENGER TRAFFIC.          "
+"c                   DATA FOR 1924-1925 WERE COMPUTED BY DEDUCTING            "
+"c             "METROPOLITAN" FROM THE GROUP "EXCLUDING LONDON TUBES AND      "
+"c              METROPOLITAN DISTRICT."                                       "
+"c                   DATA FOR 1926-JULY 1933 WERE COMPUTED BY DEDUCTING       "
+"c             "METROPOLITIAN" AND "HAMMERSMITH AND CITY" FROM "EXCLUDING     "
+"c              LONDON TUBES AND METROPOLITAN DISTRICT RAILWAYS."             "
+"c                   A GENERAL STRIKE AFFECTED THE FIGURE FOR MAY 1926.       "
+"c                   BEGINNING IN JANARY 1928, LONDON ELECTRIC INCLUDES:      "
+"c              CENTRAL LONDON CITY AND SOUTH LONDON ELECTRIC METROPOLITAN    "
+"c              DISTRICT, WHITE CHAPEL AND BOW RAILWAYS, A PORTION OF         "
+"c              BOOKINGS FROM STATIONS ON THE METROPOLITAN DISTRICT JOINT     "
+"c              (CITY LINES AND EXTENSIONS) RAILWAYS.  AN OVERLAP FOR 1927    "
+"c              SHOWS THIS TO BE COMPARABLE WITH LONDON ELECTRIC GIVEN        "
+"c              PREVIOUSLY.                                                   "
+"c                   DATA BEGINNING JULY 1933 WERE COMPUTED BY DEDUCTING      "
+"c             "HAMMERSMITH AND CITY" FROM THE GROUP "EXCLUDING RAILWAY       "
+"c              UNDERTAKINGS OF LONDON PASSENGER TRANSPORT AND WHITE CHAPEL   "
+"c              AND BOW RAILWAYS."  LONDON TRANSPORT BOARD UNDERTAKINGS ARE   "
+"c              COMPARABLE TO"LONDON ELECTRIC" PLUS "METROPOLITAN", ETC.      "
+"c                   THE CORONATION OF GEORGE VII ON MAY 12, 1937 AFFECTED    "
+"c              THE MONTHLY FIGURE.                                           "
+"c                   DATA FOR 1944-1948 COVER MAIN LINES ONLY.                "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1920.01
+1948.12
+NA
+NA
+NA
+NA
+NA
+NA
+114.400
+112.900
+91.6000
+80.8000
+77.3000
+81.4000
+83.0000
+70.2000
+79.6000
+63.1000
+54.2000
+53.8000
+75.5000
+90.2000
+78.9000
+73.8000
+66.0000
+73.1000
+66.7000
+60.8000
+67.7000
+68.2000
+68.8000
+75.9000
+81.0000
+86.4000
+77.0000
+69.6000
+63.7000
+69.8000
+70.5000
+62.3000
+72.7000
+73.1000
+77.9000
+78.5000
+85.7000
+96.1000
+81.2000
+75.1000
+67.8000
+74.2000
+59.0000
+61.7000
+75.1000
+75.2000
+74.8000
+84.7000
+89.6000
+96.0000
+83.1000
+75.6000
+68.8000
+74.1000
+70.8000
+61.6000
+68.2000
+73.7000
+73.4000
+83.1000
+88.6000
+94.8000
+78.0000
+75.5000
+65.2000
+72.4000
+70.7000
+63.2000
+70.2000
+74.5000
+34.9000
+49.5000
+68.0000
+77.6000
+66.6000
+63.6000
+57.5000
+65.0000
+62.6000
+54.8000
+63.3000
+71.0000
+65.3000
+75.8000
+82.5000
+86.0000
+73.2000
+69.0000
+62.1000
+68.5000
+62.9000
+58.9000
+64.4000
+67.5000
+71.5000
+71.8000
+79.2000
+87.6000
+74.6000
+68.2000
+62.4000
+67.7000
+63.8000
+54.1000
+67.3000
+68.1000
+75.4000
+74.0000
+83.9000
+91.8000
+76.1000
+70.5000
+65.2000
+68.3000
+67.2000
+58.0000
+64.9000
+68.4000
+68.0000
+78.0000
+79.6000
+84.7000
+70.6000
+67.4000
+60.6000
+65.6000
+62.3000
+53.6000
+58.9000
+63.7000
+69.1000
+68.5000
+76.5000
+81.1000
+66.2000
+64.7000
+57.1000
+62.7000
+58.6000
+53.5000
+61.9000
+59.1000
+64.6000
+68.0000
+75.6000
+79.3000
+64.3000
+62.2000
+56.9000
+63.8000
+55.1000
+51.1000
+60.1000
+64.9000
+63.2000
+74.3000
+78.1000
+84.6000
+70.8000
+63.6000
+59.6000
+64.3000
+62.2000
+54.8000
+63.9000
+62.7000
+70.1000
+73.0000
+79.9000
+85.8000
+71.3000
+66.3000
+61.5000
+68.2000
+63.3000
+55.8000
+62.6000
+67.8000
+70.2000
+76.9000
+83.6000
+92.0000
+71.9000
+68.1000
+65.0000
+67.9000
+65.2000
+60.3000
+64.4000
+68.0000
+70.8000
+78.2000
+83.2000
+93.1000
+74.4000
+71.9000
+64.1000
+70.7000
+63.8000
+59.2000
+71.5000
+67.3000
+89.6000
+79.6000
+90.0000
+93.0000
+76.3000
+70.6000
+63.7000
+69.1000
+65.0000
+57.4000
+64.4000
+69.5000
+65.8000
+77.0000
+83.5000
+84.7000
+70.5000
+68.0000
+62.4000
+68.8000
+61.9000
+56.2000
+62.5000
+67.4000
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+114.600
+93.0000
+100.900
+109.100
+108.500
+96.5000
+110.200
+121.000
+121.000
+106.100
+95.7000
+99.6000
+110.000
+88.7000
+103.900
+112.400
+109.500
+109.600
+122.000
+124.000
+123.400
+108.800
+97.2000
+97.3000
+110.100
+86.7000
+94.0000
+108.500
+101.900
+110.900
+106.400
+111.100
+115.300
+97.1000
+88.8000
+90.6000
+98.9000
+72.3000
+84.7000
+94.3000
+91.8000
+90.9000
+99.4000
+102.700
+129.400
+79.2000
+75.6000
+85.2000
+88.4000
+70.1000
+87.2000
+87.9000
+83.1000
+79.4000
+87.7000
+90.4000
+101.200
+79.3000
+73.4000
+75.6000

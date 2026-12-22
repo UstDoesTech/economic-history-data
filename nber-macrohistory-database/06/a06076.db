@@ -1,0 +1,48 @@
+"c           VAR 0252      06076 LAY ODD 1R 919-943               MD= 1E-37   "
+"c           REF 0252         LOC 2229 WIDTH  9             DK  36 COL 26-34  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              CONSUMER OUTLAY, SEMI-DURABLE GOODS, IN CONSTANT 1929 PRICES  "
+"c              ------------------------------------------------------------  "
+"c                                                                            "
+"c              NBER SERIES:  06076                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1919-1943                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  SIMON KUZNETS, NATIONAL PRODUCT SINCE 1869 (NBER),   "
+"c              1946, TABLE I-5, P. 35.                                       "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1919.
+1943.
+7.50000
+6.52000
+7.84000
+8.86000
+9.76000
+9.03000
+9.95000
+10.0100
+11.2300
+11.2000
+11.8300
+10.6300
+10.4700
+9.51000
+8.65000
+8.70000
+9.50000
+10.2000
+9.90000
+10.0000
+11.2000
+11.3000
+12.5000
+11.8000
+12.4000

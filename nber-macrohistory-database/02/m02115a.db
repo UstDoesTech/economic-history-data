@@ -1,0 +1,130 @@
+"c           VAR 0102      02115 PUB CNST R 919-925               MD= 1E-37   "
+"c           REF 0102         LOC  898 WIDTH  9             DK  15 COL 26-34  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              TOTAL PUBLIC CONSTRUCTION, VALUE, F. W. DODGE CORP.  (NBER    "
+"c              DEFINITION)                                                   "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  02115                                           "
+"c              AREA COVERED:  U.S. 27 STATES                                 "
+"c              UNITS:  MILLION CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1919-12/1925                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  F. W. DODGE CORP. FILES                              "
+"c                                                                            "
+"c              NOTES: THIS SERIES HAS BEEN DECOMPOSED INTO 5 VARIABLES:  (1) "
+"c              ORIGINAL DATA, 27 STATES, NBER DEFINITION, 1919-25; (2)       "
+"c              ORIGINAL DATA, 36 STATES, NBER DEFINITION, 1923-28; (3)       "
+"c              ORIGINAL DATA, 37 STATES, NBER DEFINITION, 1925-56; (4)       "
+"c              ORIGINAL DATA, 37 STATES, DODGE DEFINITION, 1932-1956; (5)    "
+"c              ORIGINAL DATA, DODGE DEFINITION, 48 STATES, 1956-63.          "
+"c              EXTRAPOLATION TO 1919, RAISED TO 48 STATE LEVEL, 1919-63.     "
+"c                      THIS SERIES WAS COMPILED ACCORDING TO TWO DIFFERENT   "
+"c              CONCEPTS, HERE DESIGNATED AS"NBER DEFINITION" AND "DODGE      "
+"c              DEFINITION."                                                  "
+"c                  THE NBER DEFINITION OF PRIVATE OWNERSHIP WAS BASED ON     "
+"c              PROJECT TYPE.  THE DODGE DEFINITION, ON THE OTHER HAND, WAS   "
+"c              BASED ON OWNERSHIP. BEGINNING IN 1932, INFORMATION ON         "
+"c              OWNERSHIP BECAME AVAILABLE, AND SERIES ON PRIVATELY OWNED     "
+"c              AND PUBLICLY OWNED CONSTRUCTION WERE COMPILED.                "
+"c                  FOR INFORMATION ON COLLECTION PROCEDURES, COVERAGE, AND   "
+"c              DEFINITIONS, SEE INTRODUCTORY NOTES ON DODGE CORP. DATA, AND  "
+"c              LIPSEY & PRESTON, P. 232.                                     "
+"c                 "NBER DEFINITION" VARIABLES ARE THE SUM OF THESE NBER      "
+"c              SERIES:  PUBLIC BUILDINGS (02034); AND (2) PUBLIC WORKS       "
+"c              (02113).                                                      "
+"c                 "DODGE DEFINITION" VARIABLES INCLUDE BUILDING AND          "
+"c              NONBUILDING PROJECTS CONSTRUCTED UNDER PUBLIC OWNERSHIP.      "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             " 
+"c           ...............................................................  "
+-12
+1919.01
+1925.12
+11.0000
+14.6000
+36.5000
+61.6000
+62.8000
+72.1000
+86.4000
+72.4000
+57.1000
+57.3000
+31.4000
+37.6000
+34.1000
+44.8000
+70.3000
+75.6000
+78.8000
+69.5000
+68.0000
+63.2000
+54.2000
+50.3000
+31.6000
+31.3000
+36.4000
+27.8000
+55.2000
+82.1000
+92.4000
+88.1000
+84.2000
+76.1000
+77.5000
+63.5000
+45.8000
+48.2000
+36.0000
+40.6000
+76.0000
+90.4000
+100.900
+106.700
+139.300
+88.0000
+73.9000
+65.0000
+43.9000
+40.1000
+44.3000
+53.7000
+69.1000
+95.8000
+85.4000
+81.4000
+79.8000
+70.4000
+59.7000
+75.7000
+54.7000
+55.8000
+36.3000
+59.3000
+79.0000
+112.900
+104.800
+97.3000
+98.7000
+88.0000
+75.3000
+71.4000
+38.2000
+53.7000
+35.4000
+51.3000
+97.6000
+106.700
+89.8000
+126.700
+104.400
+108.300
+111.100
+72.6000
+69.1000
+62.5000

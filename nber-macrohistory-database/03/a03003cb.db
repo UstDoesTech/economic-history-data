@@ -1,0 +1,58 @@
+"c           VAR 0036      03003C RAILRO 1R 916-943               MD= 1E-37   "
+"c           REF 0036         LOC  285 WIDTH  9             DK   5 COL 35-43  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              RAILROAD REVENUE FREIGHT TON-MILES                            "
+"c              ----------------------------------                            "
+"c                                                                            "
+"c              NBER SERIES:  03003C                                          "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF TON MILES                                 "
+"c              ANNUAL COVERAGE:  1916-1943                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  INTERSTATE COMMERCE COMMISSION,"STATISTICS OF        "
+"c              RAILWAYS IN THE UNITED STATES FOR 1943," P. 150, PUBLISHED    "
+"c              1945                                                          "
+"c                                                                            "
+"c              NOTES:  SERIES IS PRESENTED HERE AS TWO                       "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1890-1916  (2)--ORIGINAL       "
+"c              DATA, 1916-1943.                                              "
+"c                   DATA ARE FOR CLASS I, II, AND III RAILWAYS.  THE YEAR    "
+"c              ENDS DECEMBER 31.                                             "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1916.
+1943.
+366.200
+398.300
+408.800
+367.200
+413.700
+309.500
+342.200
+416.300
+391.900
+417.400
+447.400
+432.000
+436.100
+450.200
+385.800
+311.100
+235.300
+250.700
+270.300
+283.600
+341.200
+362.800
+291.900
+335.400
+375.400
+477.600
+641.000
+730.100

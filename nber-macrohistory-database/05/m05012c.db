@@ -1,0 +1,145 @@
+"c           VAR 0215      05012 NEWSPEA 3R 947-955               MD= 1E-37   "
+"c           REF 0215         LOC 1896 WIDTH  9             DK  30 COL 71-79  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              PAPER STOCKS, EXCLUDING BUILDING PAPER AND PAPERBOARD,        "
+"c              INCLUDING NEWSPRINT, AT U.S. MILLS, END OF MONTH              "
+"c              ------------------------------------------------------        "
+"c                                                                            "
+"c              NBER SERIES:  05012                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  THOUSANDS OF SHORT TONS                               "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1947-01/1955                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. DEPARTMENT OF COMMERCE, SURVEY OF CURRENT       "
+"c              BUSINESS, DATA FOR PAPER STOCKS WERE OBTAINED DIRECT FROM     "
+"c              SCB FILES (FOR REVISED 1947-1953 DATA), AND MONTHLY ISSUES    "
+"c              (FOR 1954 DATA); NEWSPRINT DATA ARE FROM SCB STATISTICAL      "
+"c              SUPPLEMENTS OF 1951 AND 1953 AND MONTHLY ISSUES               "
+"c                                                                            "
+"c              NOTES:  SERIES 05012 IS PRESENTED HERE AS FIVE                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1917-1933 (2)--ORIGINAL DATA,  " 
+"c              1934-1947 (3)--ORIGINAL, 1947-1955 (4)--ORIGINAL, 1934-1947   " 
+"c              (5)--ORIGINAL, 1947-1956.                                     "
+"c                   THIS VARIABLE WAS DERIVED BY ADDING DATA FOR PAPER       "
+"c              STOCKS, EXCLUDING BUILDING PAPER, PAPERBOARD, AND STOCKS OF   "
+"c              NEWSPRINT (FROM SURVEY OF CURRENT BUSINESS FOR REVISED 1947-  "
+"c              1953 DATA), TO STOCKS OF NEWSPRINT (FROM 1951 AND 1953        "
+"c              STATISTICAL SUPPLEMENT TO SURVEY OF CURRENT BUSINESS).        "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1947.01
+1955.12
+213.200
+200.100
+210.900
+207.100
+213.700
+222.300
+218.000
+213.400
+221.900
+217.000
+223.800
+218.000
+228.000
+226.900
+230.100
+236.200
+241.200
+255.700
+250.200
+263.400
+275.300
+278.600
+287.200
+295.300
+301.600
+304.600
+313.100
+315.100
+323.500
+333.400
+319.500
+323.000
+317.600
+315.900
+318.100
+312.800
+314.900
+313.600
+312.700
+309.200
+316.100
+312.200
+306.900
+295.900
+290.800
+283.700
+278.700
+262.600
+277.200
+283.500
+282.000
+279.300
+282.300
+290.200
+296.200
+297.800
+318.400
+317.900
+329.800
+333.200
+378.600
+392.300
+407.000
+411.900
+407.000
+414.400
+408.000
+417.700
+424.100
+418.900
+416.900
+414.100
+403.300
+404.800
+415.000
+422.100
+421.100
+420.100
+400.100
+401.800
+402.300
+398.900
+410.200
+414.900
+403.800
+417.300
+421.200
+419.600
+425.400
+422.200
+418.200
+430.200
+435.200
+441.500
+446.300
+441.500
+441.900
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

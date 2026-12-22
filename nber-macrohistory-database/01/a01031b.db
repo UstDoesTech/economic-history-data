@@ -1,0 +1,37 @@
+"c           VAR 0072      01031 WHEATCR 1R 932-939               MD= 1E-37   "
+"c           REF 0072         LOC  609 WIDTH  9             DK  10 COL 44-52  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              WHEAT CROP ACREAGE                                            "
+"c              ------------------                                            "
+"c                                                                            "
+"c              NBER SERIES:  01031                                           "
+"c              AREA COVERED:  UNITED KINGDOM                                 "
+"c              UNITS:  MILLIONS OF ACRES                                     "
+"c              ANNUAL COVERAGE:  1932-1939                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FOOD RESEARCH INSTITUTE, WHEAT STUDIES, DECEMBER     "
+"c              1933; SEPTEMBER 1939.                                         "
+"c                                                                            "
+"c                                                                            "
+"c              NOTES:  SERIES 01031 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1852-1938  (2)--ORIGINAL       "
+"c              DATA, 1932-1939.                                              "
+"c                   DATA EXCLUDE IRELAND.                                    "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1932.
+1939.
+1.34000
+1.74000
+1.87000
+1.88000
+1.80000
+1.84000
+1.93000
+1.76000

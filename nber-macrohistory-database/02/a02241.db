@@ -1,0 +1,119 @@
+"c TOTAL NONFARM BUILDING ACTIVITY, GOTTLIEB"
+"c           VAR 0191      02241 BLD ACTV   850-939               MD= 1E-37 "
+"c           REF 0191         LOC 1699 WIDTH  9             DK  27 COL 71-79"
+"c                                                 EXP DEC=  1              "
+"c                                                                          "
+"c              TOTAL NONFARM BUILDING ACTIVITY, GOTTLIEB                   "
+"c              -----------------------------------------                   "
+"c                                                                          "
+"c              NBER SERIES:  02241                                         "
+"c              AREA COVERED:  U.S. (SEE NOTE)                              "
+"c              UNITS:  MILLION CURRENT DOLLARS                             "
+"c              ANNUAL COVERAGE:  1850-1939                                 "
+"c              QUARTERLY COVERAGE:  NONE                                   "
+"c              MONTHLY COVERAGE:  NONE                                     "
+"c              SEASONAL ADJUSTMENT:  NONE                                  "
+"c              SOURCE:  MANUEL GOTTLIEB,"NEW MEASURES OF VALUE OF NONFARM  "
+"c              BUILDING FOR THE UNITED STATES ANNUALLY 1850-1939,"THE      "
+"c              REVIEW OF ECONOMICS AND STATISTICS,"  NOV. 1965             "
+"c                                                                          "
+"c              NOTES:  THESE DATA REPRESENT ESTIMATES OF THE VALUE OF      "
+"c              NONFARM BUILDING ACTIVITY.                                  "
+"c                  FOR FURTHER INFORMATION SEE THE SOURCE WORK CITED ABOVE "
+"c              AND LIPSEY & PRESTON, PP. 270-71.                           "
+"c                                                                          "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                 "
+"c           ..............................................................."
+-1
+1850.
+1939.
+184.700
+212.800
+257.700
+290.000
+270.900
+233.100
+216.500
+241.600
+168.300
+167.100
+163.000
+140.000
+128.800
+122.700
+130.700
+161.600
+220.700
+272.600
+315.000
+309.800
+359.600
+407.200
+336.000
+334.800
+259.000
+292.500
+242.100
+213.000
+196.000
+266.600
+330.400
+410.500
+473.300
+494.100
+463.700
+493.600
+572.100
+615.900
+605.800
+729.100
+810.900
+765.500
+825.600
+702.100
+629.500
+782.400
+659.900
+691.800
+622.000
+829.900
+784.800
+1179.00
+1216.10
+1226.00
+1458.10
+1957.60
+2021.80
+1795.70
+1568.80
+2095.50
+2042.90
+2037.90
+2207.60
+1895.60
+1672.60
+1968.90
+2078.90
+1500.00
+978.100
+1684.10
+1536.10
+2148.40
+3151.70
+3586.10
+3972.10
+4617.10
+5062.30
+4435.20
+4124.70
+3690.40
+2828.20
+2233.20
+1170.90
+779.400
+917.500
+1264.50
+2109.70
+2193.30
+2175.20
+3049.40

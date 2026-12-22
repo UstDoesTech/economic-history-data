@@ -1,0 +1,72 @@
+"c           VAR 0408      02053 RES BLD    902-944               MD= 1E-37   "
+"c           REF 0408         LOC 1528 WIDTH  9             DK  25 COL 26-34  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              UNITED STATES: VALUE OF PLANS FOR RESIDENTIAL BUILDING,       "
+"c              MANHATTAN                                                     "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES: 02053                                            "
+"c              AREA COVERED: U.S., MANHATTAN                                 "
+"c              UNITS: MILLION CURRENT DOLLARS                                "
+"c              ANNUAL COVERAGE: 1902-1944                                      "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: 1902-35: NYC (MANHATTAN), ANNUAL REPORT OF THE DEPT.  "
+"c              OF BUILDING; 1936-44: RECORDS OF DEPT. OF HOUSING AND         "
+"c              BUILDINGS.                                                    "
+"c                                                                            "
+"c              NOTES: DATA ARE SHOWN FOR MANHATTAN ONLY. RESIDENTIAL         "
+"c              BUILDINGS ARE SUM OF DETACHED DWELLINGS, FLATS, AND           "
+"c              TENEMENTS. NOTES SAY"OTHER" IS A SMALL QUANTITY.              "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c                                                                            "
+-1
+1902.
+1944.
+21.4000
+29.2000
+46.3000
+77.9000
+59.6000
+29.7000
+27.3000
+73.2000
+38.9000
+31.5000
+32.0000
+25.1000
+20.6000
+25.8000
+40.9000
+3.10000
+2.00000
+15.5000
+15.1000
+36.4000
+59.2000
+78.2000
+101.800
+113.800
+82.2000
+79.2000
+126.700
+176.000
+54.6000
+16.5000
+2.00000
+5.30000
+2.20000
+8.90000
+16.2000
+17.3000
+15.1000
+23.3000
+21.7000
+12.6000
+5.30000
+0.000000
+69.7000

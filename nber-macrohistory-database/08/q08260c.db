@@ -1,0 +1,133 @@
+"c           VAR 0009      08260 GROSS PD S 946-968               MD= 1E-37   "
+"c           REF 0009         LOC   42 WIDTH  9             DK   1 COL 44-52  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              GROSS NATIONAL PRODUCT, SEASONALLY ADJUSTED                   "
+"c              -------------------------------------------                   "
+"c                                                                            "
+"c              NBER SERIES:  08260                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS AT ANNUAL RATE                    "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1946 -FIRST, 1969                 "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY OFFICE OF        "
+"c              BUSINESS ECONOMICS                                            "
+"c              SOURCE:  FOR 1946-1962: SURVEY OF CURRENT BUSINESS, AUGUST    "
+"c              1965; FOR 1963-1969: JULY 1966 ISSUE. ALTERNATE SOURCE FOR    "
+"c              1929-1965: THE NATIONAL INCOME AND PRODUCT ACCOUNTS OF THE    "
+"c              UNITED STATES; FOR 1947-1963: SUPPLEMENT TO SURVEY OF         "
+"c              CURRENT BUSINESS, AUGUST 1966.                                "
+"c                                                                            "
+"c              NOTES:  SERIES 08260 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--SEASONALLY ADJUSTED DATA, 1921-1941           "
+"c              (2)--ORIGINAL DATA, 1939-1946 (3)--SEASONALLY ADJUSTED DATA,  "
+"c              1946-1969.                                                    "
+"c                   FOR ANNUAL REVISIONS, SEE SURVEY OF CURRENT BUSINESS,    "
+"c              JULY,1968 AND SUBSEQUENT JULY ISSUES.  FOR QUARTERLY          "
+"c              FIGURES, SEE SURVEY OF CURRENT BUSINESS MONTHLY ISSUES.       "
+"c                   THE QUARTERLY DATA OF THIS SEGMENT ARE DERIVED FROM THE  "
+"c              1945 FIGURES OF THE THIRD SEGMENT MULTIPLIED BY THE RATIO OF  "
+"c              THE ANNUAL 1945 FIGURES OF THE TWO SEGMENTS.                  "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 2/20/94.                          "
+"c                                                                            "
+-4
+1946.1
+1969.4
+196.500
+204.000
+214.200
+219.200
+223.600
+227.600
+231.800
+242.100
+248.000
+255.600
+262.500
+263.900
+258.500
+255.200
+257.100
+255.000
+266.000
+275.400
+293.100
+304.500
+318.000
+325.800
+332.800
+336.900
+339.500
+339.100
+345.600
+357.700
+364.200
+367.500
+365.800
+360.800
+360.700
+360.400
+364.700
+373.400
+386.200
+394.400
+402.500
+408.800
+410.600
+416.200
+420.600
+429.500
+436.900
+439.900
+446.300
+441.500
+434.700
+438.300
+451.400
+464.400
+474.000
+486.900
+484.000
+490.500
+503.000
+504.700
+504.200
+503.300
+503.600
+514.900
+524.200
+537.700
+547.800
+557.200
+564.400
+572.000
+577.400
+584.200
+594.700
+605.800
+617.700
+628.000
+638.900
+645.100
+662.800
+675.700
+691.100
+710.000
+728.400
+740.400
+753.300
+768.200
+772.200
+780.200
+795.300
+811.000
+831.200
+852.900
+871.000
+887.400
+903.400
+NA
+NA
+NA

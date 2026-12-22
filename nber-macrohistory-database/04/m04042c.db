@@ -1,0 +1,156 @@
+"c           VAR 0264      04042 WP CTOMA R 942-951               MD= 1E-37   "
+"c           REF 0264         LOC  510 WIDTH  9             DK   8 COL 71-79  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              WHOLESALE PRICE OF CANNED TOMATOES, BUREAU OF LABOR           "
+"c              STATISTICS                                                    "
+"c              ---------------------------------------------------           "
+"c                                                                            "
+"c              NBER SERIES:  04042                                           "
+"c              AREA COVERED:  U.S. -- NEW YORK CITY                          "
+"c              UNITS:  DOLLARS PER DOZEN CANS                                "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1942-12/1951                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BLS BULLETINS; 1950-1951: BLS MIMEOGRAPHED MONTHLY   "
+"c              RELEASES                                                      "
+"c                                                                            "
+"c              NOTES:  SERIES 04042 HAS BEEN SUBDIVIDED INTO THREE           "
+"c              VARIABLES: (1)-- ORIGINAL DATA, 1908-1938; (2)-- ORIGINAL     "
+"c              DATA, 1937-1942; (3)-- ORIGINAL DATA, 1942-1951.              "
+"c                   DATA REFERS TO #3 AND #2 CANS. BEGINNING WITH JUNE 1942  "
+"c              PRICES ARE QUOTED FOR"QUANTITY NOT SPECIFIED" INSTEAD OF      "
+"c              BEING QUOTED FOR"CARLOT."                                     "
+"c                   DATA FOR SEPTEMBER AND OCTOBER, 1945 ARE INTERPOLATED.   "
+"c              DATA FOR DECEMBER 1945 - OCTOBER 1946 ARE EXTRAPOLATED; SEE   "
+"c             "WHOLESALE PRICE OF CANNED TOMATOES: #2 CAN, STANDARD,         "
+"c              EASTERN FACTORY". AFTER 1951  ONLY INDICES ARE PUBLISHED BY   "
+"c              THE SOURCE.                                                   "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c                                                                            "
+-12
+1942.01
+1951.12
+1.05000
+1.05000
+1.05000
+1.05000
+1.05000
+1.08000
+1.01000
+1.01000
+1.03000
+1.11000
+1.11000
+1.11000
+1.11000
+1.11000
+1.11000
+1.11000
+1.11000
+1.11000
+1.10000
+1.06000
+1.05000
+1.05000
+1.05000
+1.05000
+1.05000
+1.05000
+1.05000
+1.05000
+1.05000
+1.05000
+1.05000
+1.05000
+1.05000
+1.03000
+1.02000
+1.02000
+0.990000
+0.990000
+0.990000
+1.01000
+1.02000
+1.02000
+1.02000
+1.02000
+1.02000
+1.03000
+1.03000
+1.03000
+1.03000
+1.03000
+1.03000
+1.03000
+1.03000
+1.03000
+1.15000
+1.28000
+1.38000
+1.65000
+2.41000
+2.41000
+2.41000
+2.19000
+1.97000
+1.95000
+1.83000
+1.79000
+1.72000
+1.28000
+1.19000
+1.19000
+1.36000
+1.47000
+1.47000
+1.47000
+1.35000
+1.32000
+1.40000
+1.46000
+1.46000
+1.46000
+1.46000
+1.46000
+1.46000
+1.46000
+1.46000
+1.42000
+1.40000
+1.38000
+1.37000
+1.37000
+1.37000
+1.02000
+1.21000
+1.18000
+1.17000
+1.17000
+1.17000
+1.17000
+1.20000
+1.24000
+1.25000
+1.25000
+1.25000
+1.29000
+1.32000
+1.32000
+1.38000
+1.44000
+1.74000
+1.78000
+1.78000
+1.78000
+1.78000
+NA
+1.75000
+1.49000
+1.48000
+1.58000
+1.58000
+1.58000

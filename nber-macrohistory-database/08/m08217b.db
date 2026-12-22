@@ -1,0 +1,128 @@
+"c           VAR 0202      08217 PAY CHEM R 947-954               MD= 1E-37   "
+"c           REF 0202         LOC 1779 WIDTH  9             DK  29 COL 17-25  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              FACTORY PAYROLLS, CHEMICALS                                   "
+"c              ---------------------------                                   "
+"c                                                                            "
+"c              NBER SERIES:   08217                                          "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLION DOLLARS                                       "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1947-03/1954                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DERIVED BY MULTIPLYING EMPLOYMENT (SEE B.C., SERIES  "
+"c              8,216) WITH AVERAGE WEEKLY EARNINGS, SEE BUREAU OF LABOR      "
+"c              STATISTICS, EMPLOYMENT, HOURS, AND EARNINGS, MANUFACTURING    "
+"c              DIVISION, NONDURABLE GOODS SUBDIVISION, CHEMICALS AND ALLIED  "
+"c              PRODUCTS, RELEASES LS53-2660 (2-53) AND (4-53) THROUGH 1952;  "
+"c              MONTHLY LABOR REVIEW, THEREAFTER.                             "
+"c                                                                            "
+"c              NOTES: "CHEMICALS AND ALLIED PRODUCTS", IN SOURCE.            "
+"c                    SERIES 08217 IS PRESENTED HERE AS TWO                   "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1920-1942 (2)--ORIGINAL DATA,  "
+"c              1947-1954.                                                    "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1947.01
+1954.12
+25.6300
+26.2900
+26.5800
+26.4700
+26.5700
+25.9700
+26.2100
+26.6000
+27.4100
+27.8500
+28.2300
+28.7800
+28.9100
+28.6700
+28.5400
+28.2400
+28.2100
+28.6900
+28.8500
+29.6100
+30.5200
+30.5600
+30.6400
+30.6300
+29.9500
+29.6600
+29.3900
+28.3800
+27.5900
+27.2900
+26.9900
+26.9200
+28.4600
+28.8600
+28.7600
+28.8100
+28.7600
+28.9600
+29.1400
+29.6100
+29.6100
+30.0100
+30.1100
+31.1700
+32.4000
+33.5000
+33.9400
+34.6100
+34.6300
+35.1400
+35.7100
+35.8500
+35.6700
+35.8800
+36.0300
+35.7800
+36.3900
+36.2800
+36.5900
+36.6200
+36.2200
+36.1100
+36.3100
+35.8200
+35.3200
+35.2800
+35.0700
+35.3900
+36.3700
+36.9700
+37.5900
+37.8000
+37.4200
+37.9400
+38.8600
+39.0800
+38.8400
+38.6500
+39.0000
+38.7600
+39.9700
+38.8900
+38.9100
+38.6700
+38.2200
+38.1600
+37.9200
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

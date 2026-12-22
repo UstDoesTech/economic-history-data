@@ -1,0 +1,64 @@
+"c           VAR 0407      04142 WP SCRAP R 890-892               MD= 1E-37   "
+"c           REF 0407         LOC 1797 WIDTH  9             DK  29 COL 35-43  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              WHOLESALE PRICE OF SCRAP, NO. 1, RAILROAD. PHILADELPHIA.      "
+"c              --------------------------------------------------------      "
+"c                                                                            "
+"c              NBER SERIES:  04142                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  DOLLARS PER NET TON                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  09/1890-12/1892                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  WEEKLY ISSUES OF IRON AGE                            "
+"c                                                                            "
+"c              NOTES:  SERIES 04142 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1873-1890 (2)--ORIGINAL DATA,  "
+"c              1890-1892.                                                    "
+"c                   NO.1 RAILROAD SCRAP IS SHOWN INSTEAD OF NO.1 WROUGHT     "
+"c              FOR PHILADELPHIA BEGINNING SEPTEMBER 18, 1890.                "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1890.01
+1892.12
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+22.5000
+22.6200
+22.7000
+22.0000
+22.0000
+22.0000
+22.3800
+22.0000
+21.0000
+20.5000
+20.5000
+20.5000
+20.2500
+20.5000
+20.5000
+20.5000
+19.7500
+19.5000
+19.5000
+18.5000
+17.8800
+17.5000
+17.0000
+17.0000
+17.0000
+17.0000
+16.2500
+16.0000

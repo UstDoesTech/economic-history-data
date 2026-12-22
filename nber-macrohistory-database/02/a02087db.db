@@ -1,0 +1,36 @@
+"c           VAR 0643      02087DRR MLG     925-935               MD= 1E-37   "
+"c           REF 0643         LOC  709 WIDTH  9             DK  12 COL 26-34  "
+"c                                                                            "
+"c                                                                            "
+"c              GERMANY: INCREASES IN RAILROAD TRACKAGE INCLUDING SIDINGS,    "
+"c              NATIONAL BUREAU OF ECONOMIC RESEARCH                          "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES: 02087D                                           "
+"c              AREA COVERED: GERMANY                                         "
+"c              UNITS: KILOMETERS                                             "
+"c              ANNUAL COVERAGE: 1925-35                                      "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: SEE V087                                              "
+"c                                                                            "
+"c              NOTES: SEE V087                                               "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c                                                                            "
+-1
+1925.
+1935.
+858.000
+732.000
+646.000
+649.000
+159.000
+502.000
+-305.000
+-40.0000
+30.0000
+256.000
+1509.00

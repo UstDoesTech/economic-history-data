@@ -1,0 +1,65 @@
+"c           VAR 0389      08059 AV TEACH A 890-928               MD= 1E-37   "
+"c           REF 0389         LOC  735 WIDTH  9             DK  12 COL 62-70  "
+"c                                                                            "
+"c                                                                            "
+"c              AVERAGE ANNUAL EARNINGS OF TEACHERS                           "
+"c              -----------------------------------                           "
+"c                                                                            "
+"c              NBER SERIES:  08059                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  DOLLARS                                               "
+"c              ANNUAL COVERAGE:  1890-1928                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  P.H. DOUGLAS, REAL WAGES IN THE UNITED STATES,       "
+"c              1890-1926, P. 382; DOUGLAS AND JENNISON, THE MOVEMENT OF      "
+"c              MONEY AND REAL EARNINGS IN THE UNITED STATES, 1926-1928, P.   "
+"c              25, UNIVERSITY OF CHICAGO STUDIES IN BUSINESS                 "
+"c              ADMINISTRATION, NO. 3.                                        "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1890.
+1928.
+256.000
+264.000
+270.000
+276.000
+283.000
+289.000
+294.000
+298.000
+306.000
+318.000
+328.000
+337.000
+346.000
+358.000
+377.000
+392.000
+409.000
+431.000
+455.000
+476.000
+492.000
+509.000
+529.000
+547.000
+564.000
+578.000
+605.000
+648.000
+689.000
+810.000
+936.000
+1082.00
+1188.00
+1224.00
+1247.00
+1263.00
+1298.00
+1346.00
+1372.00

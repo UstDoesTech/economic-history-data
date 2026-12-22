@@ -1,0 +1,87 @@
+"c           VAR 0052      01198 PRO GOD 1R 860-913               MD= 1E-37   "
+"c           REF 0052         LOC  429 WIDTH  9             DK   7 COL 53-61  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              INDEX OF PRODUCTION, PRODUCERS' GOODS                         "
+"c              -------------------------------------                         "
+"c                                                                            "
+"c              NBER SERIES:  01198                                           "
+"c              AREA COVERED:  GERMANY                                        "
+"c              UNITS:  1913=100                                              "
+"c              ANNUAL COVERAGE:  1860-1913                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  VIERTELJAHRSHEFTE ZUR KONJUNKTURFORSCHUNG,           "
+"c              SONDERHEFT 31, PP. 58, 64; KONJUNTUR-STATISTICHES HANDBUCH,   "
+"c              1936, P. 47.                                                  "
+"c                                                                            "
+"c              NOTES:  SERIES 01198 IS PRESENTED HERE AS FIVE                "
+"c              VARIBLES--(1)--ORIGINAL DATA, 1860-1913  (2)--ORIGINAL DATA,  "
+"c              1919-1931  (3)--ORIGINAL DATA, 1925-1934  (4)--ORIGINAL       "
+"c              DATA, 1919-1931  (5)--ORIGINAL DATA, 1925-1934.               "
+"c                   DATA INCLUDE MINING, IRON AND STEEL, NON-FERROUS         "
+"c              METALS, SHIPBUILDING, MACHINERY, CHEMICALS, STONE, CLAY       "
+"c              (EXCEPT GLASS AND PORCLAIN), PAPER, RUBBER, JUTE, GAS, AND    "
+"c              AUTOMOBILES (HALF).                                           "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1860.
+1913.
+10.0000
+10.3000
+10.2000
+10.6000
+11.4000
+12.4000
+12.4000
+14.5000
+14.0000
+13.8000
+13.3000
+15.8000
+17.6000
+17.6000
+16.9000
+17.4000
+18.4000
+16.4000
+19.8000
+21.2000
+21.6000
+23.2000
+25.0000
+26.3000
+26.9000
+27.7000
+28.3000
+30.0000
+31.1000
+33.1000
+34.7000
+35.5000
+33.8000
+36.8000
+38.9000
+40.2000
+48.0000
+51.0000
+55.3000
+60.0000
+62.1000
+61.1000
+65.0000
+73.0000
+76.1000
+78.4000
+83.0000
+80.7000
+76.0000
+78.1000
+88.4000
+95.6000
+99.8000
+100.000

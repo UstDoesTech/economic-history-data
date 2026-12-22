@@ -1,0 +1,61 @@
+"c           VAR 0092      10042 EAR END 1R 914-943               MD= 1E-37   "
+"c           REF 0092         LOC  789 WIDTH  9             DK  13 COL 35-43  "
+"c                                                                            "
+"c                                                                            "
+"c              MARKETABLE SECURITIES HELD, YEAR END, LARGE MANUFACTURING     "
+"c              CORPORATIONS                                                  "
+"c              ---------------------------------------------------------     "
+"c                                                                            "
+"c              NBER SERIES:  10042                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1914-1943                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FRIEDRICH A. LUTZ,"CORPORATE CASH BALANCES,          "
+"c              1914-1943," MANUFACTURING AND TRADE, 1945, P. 114             "
+"c                                                                            "
+"c              NOTES:  SERIES 10042 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1914-1943 (2)--ORIGINAL DATA,  "
+"c              1920-1945                                                     "
+"c                   COVERAGE IS BASED UPON 31 CORPORATIONS FOR 1914-1922;    "
+"c              46 FOR 1922-1925; 45 FOR 1925-1943 (SEE LUTZ, P. 103).        "
+"c              RUBBER COMPANIES ARE EXCLUDED.                                "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1914.
+1943.
+34.0000
+153.000
+275.000
+600.000
+709.000
+470.000
+412.000
+413.000
+404.000
+401.000
+413.000
+433.000
+629.000
+614.000
+814.000
+654.000
+543.000
+616.000
+413.000
+530.000
+476.000
+388.000
+328.000
+280.000
+284.000
+403.000
+411.000
+935.000
+1216.00
+1798.00

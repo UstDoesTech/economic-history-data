@@ -1,0 +1,109 @@
+"c           VAR 0561      08015 FACT EM 3R 947-951               MD= 1E-37   "
+"c           REF 0561         LOC 2283 WIDTH  9             DK  37 COL 35-43  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              FACTORY EMPLOYMENT, IRON AND STEEL AND THEIR PRODUCTS         "
+"c              -----------------------------------------------------         "
+"c                                                                            "
+"c              NBER SERIES:  08015                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  THOUSANDS OF PRODUCTION WORKERS                       "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1947-12/1951                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUREAU OF LABOR STATISTICS, SUMMARY TABLES,          "
+"c             "EMPLOYMENT, HOURS, AND EARNINGS" (NBER LIBRARY, BINDER VOL.   "
+"c              5).                                                           "
+"c                                                                            "
+"c              NOTES:  SERIES 08015 IS PRESENTED HERE AS FOUR                "
+"c              VARIABLES--(1)--SEASONALLY ADJUSTED DATA, 1919-1942           "
+"c              (2)--ORIGINAL DATA, 1939-1949  (3)--ORIGINAL DATA, 1947-1951  "
+"c              (4)--ORIGINAL DATA, 1951-1956.                                "
+"c                   NBER DERIVED DATA FROM SOURCE BY ADDING PRODUCTION       "
+"c              WORKER EMPLOYMENT IN THE FOLLOWING INDUSTRIES: BLAST          "
+"c              FURNACES; STEEL WORKS AND ROLLING MILLS; IRON AND STEEL       "
+"c              FOUNDRIES; MISCELLANEOUS PRIMARY METAL INDUSTRIES;            "
+"c              FABRICATED METAL PRODUCTS (EXCEPT ORDINANCE MACHINERY ETC.)   "
+"c              MINUS LIGHTING FIXTURES. SEE FILES FOR DETAILS.               "
+"c                   CERTAIN NONFERROUS METALS AND PRODUCTS CANNOT BE         "
+"c              ELIMINATED FROM THE INDUSTRIAL GROUPS COVERED IN THIS         "
+"c              SERIES.  THROUGH 1950 THE DATA INCLUDE"SECONDARY SMELTING     "
+"c              AND REFINING OF NONFERROUS METALS", EXCLUDED FROM 1951 ON.    "
+"c              THIS INDUSTRY ACCOUNTS FOR APPROXIMATELY 12% OF EMPLOYMENT    "
+"c              IN"MISCELLANEOUS PRIMARY METAL INDUSTRIES" IN 1947 (THEN      "
+"c              CALLED"OTHER PRIMARY..."), AND IF ADDED TO THAT GROUP IN      "
+"c              1953 WOULD ACCOUNT FOR ABOUT 8%.  THE"LIGHTING FIXTURES"      "
+"c              GROUP IS INCLUDED THROUGH 1951, AND HAS BEEN EXCLUDED IN THE  "
+"c              SECOND SEGMENT OF THIS SERIES BEGINNING IN 1951.  NONE OF     "
+"c              THE OTHER SERIES REPESENTING NONFERROUS METALS CAN BE         "
+"c              ELIMINATED FROM THE GROUP"FABRICATED METAL PRODUCTS..."       "
+"c                   SIGNIFICANTLY LOWER FIGURES FOR OCTOBER AND NOVEMBER     "
+"c              1950 REFLECT WORK STOPPAGE.                                   "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1947.01
+1951.12
+1688.50
+1695.30
+1699.80
+1697.00
+1678.40
+1687.30
+1657.80
+1674.10
+1691.80
+1695.80
+1699.30
+1711.40
+1707.50
+1696.90
+1701.30
+1672.10
+1662.30
+1650.80
+1656.80
+1684.80
+1706.50
+1710.10
+1710.10
+1699.00
+1659.20
+1638.70
+1606.70
+1559.70
+1507.90
+1489.40
+1449.70
+1465.80
+1486.60
+1088.20
+1266.50
+1482.20
+1494.30
+1510.50
+1523.40
+1560.10
+1597.10
+1644.90
+1655.50
+1721.80
+1760.20
+1780.00
+1788.70
+1801.50
+1797.40
+1805.00
+1814.00
+1818.20
+1813.30
+1815.50
+1772.40
+1785.10
+1777.10
+1772.10
+1754.50
+1771.40

@@ -1,0 +1,100 @@
+"c           VAR 0574      02032 PUB&INST R 923-928               MD= 1E-37   "
+"c           REF 0574         LOC   88 WIDTH  9             DK   2 COL 35-43  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              TOTAL CONTRACTS FOR PUBLIC AND INSTITUTIONAL BUILDINGS,       "
+"c              VALUE, F. W. DODGE CORP.                                      "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES: 02032                                            "
+"c              AREA COVERED: U.S., 36 STATES                                 "
+"c              UNITS: MILLION CURRENT DOLLARS                                "
+"c              ANNUAL COVERAGE: NONE                                         "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: 01/1923-12/1928                             "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: F. W. DODGE CORP. FILES                               "
+"c                                                                            "
+"c              NOTES: SERIES 02032 IS PRESENTED HERE AS 4 VARIABLES: (1)     "
+"c              ORIGINAL DATA, 27 STATES, 1919-25; (2) ORIGINAL DATA, 36      "
+"c              STATES, 1923-28; (3) ORIGINAL DATA, 37 STATES, 1925-56; (4)   "
+"c              ORIGINAL DATA, 48 STATES, 1956-63.                            "
+"c                  SEE V032                                                  "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-12
+1923.01
+1928.12
+31.1000
+51.2000
+53.7000
+68.6000
+55.1000
+56.7000
+57.0000
+50.7000
+38.1000
+52.6000
+43.4000
+42.9000
+38.3000
+52.3000
+73.5000
+64.1000
+77.1000
+67.9000
+76.7000
+66.7000
+65.4000
+53.1000
+35.3000
+50.6000
+43.5000
+49.3000
+72.2000
+70.1000
+73.2000
+112.800
+99.4000
+88.8000
+82.5000
+57.4000
+48.2000
+66.5000
+38.8000
+43.9000
+66.4000
+79.6000
+76.7000
+78.4000
+83.0000
+84.2000
+76.1000
+60.7000
+71.6000
+70.3000
+41.4000
+57.9000
+83.1000
+84.4000
+89.9000
+104.200
+84.0000
+94.5000
+71.9000
+69.6000
+71.1000
+53.6000
+50.1000
+45.1000
+78.2000
+70.5000
+92.2000
+92.8000
+80.2000
+72.2000
+84.7000
+73.8000
+67.3000
+64.9000

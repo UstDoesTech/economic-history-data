@@ -1,0 +1,75 @@
+"c           VAR 0073      09008 INC COR 1A 909-940               MD= 1E-37   "
+"c           REF 0073         LOC  618 WIDTH  9             DK  10 COL 53-61  "
+"c                                                                            "
+"c                                                                            "
+"c              NET INCOME OF CORPORATIONS REPORTING NET INCOME               "
+"c              -----------------------------------------------               "
+"c                                                                            "
+"c              NBER SERIES:  09008                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1909-1940                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  STATISTICS OF INCOME 1932, P. 47 (1909-1932), AND    "
+"c              STATISTICS OF INCOME 1940, PART 2, P.282 FOR 1909-1935 DATA;  "
+"c              COMPUTATIONS BY NBER FROM DATA IN STATISTICS OF INCOME FOR    "
+"c              1940, PART 2 (1944), P.305 FOR 1936-1940 DATA.                "
+"c                                                                            "
+"c              NOTES:  1909 FIGURE IS ALWAYS GIVEN AS 3590, EXCEPT IN THE    "
+"c              1931 AND 1932 REPORTS WHICH PRINT 3500, EVIDENTLY A           "
+"c              MISPRINT.                                                     "
+"c                   THE PERIOD 1909-1915 INCLUDES, TO A LIMITED EXTENT,      "
+"c              ADDITIONS MADE BY AUDIT AND DELINQUENT RETURNS FILED.         "
+"c                   THE AMOUNTS REFER TO NET INCOME REPORTED FOR INCOME TAX  "
+"c              PURPOSED, 1909-1935, AND TO NET INCOME REPORTED FOR DECLARED  "
+"c              VALUE EXCESS-PROFITS TAX PURPOSES, 1936-1940, WITH THE        "
+"c              FOLLOWING EXCEPTIONS:  1909-1912: CLASSIFICATION CORRESPONDS  "
+"c              TO RETURNS WITH AND WITHOUT TAX LIABILITY; FOR THE FIRST TWO  "
+"c              MONTHS IN 1913: NET INCOME IS THAT FOR EXCISE TAX PURPOSES;   "
+"c              1920-1932: NET INCOME IS THAT FOR THE CURRENT YEAR (BEFORE    "
+"c              DEDUCTING NET LOSS FOR PRIOR YEAR); PRIOR TO 1927 RETURNS OF  "
+"c              INACTIVE CORPORATIONS WERE INCLUDED IN RETURNS WITH NO NET    "
+"c              INCOME.  (STATISTICS OF INCOME FOR 1940, PART 2 (1944),       "
+"c              P.305).                                                       "
+"c                   1938 DATA REFLECT A DEFICIT.                             "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 11/24/93.                         " 
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1909
+1940.
+3590.00
+3761.00
+3503.00
+4151.00
+4714.00
+3940.00
+5310.00
+8766.00
+10730.0
+8362.00
+9411.00
+7903.00
+4336.00
+6964.00
+8322.00
+7587.00
+9584.00
+9673.00
+8982.00
+10618.0
+11654.0
+6429.00
+3683.00
+2153.00
+2986.00
+4275.00
+5165.00
+6761.00
+6944.00
+4703.00
+6814.00
+9106.00

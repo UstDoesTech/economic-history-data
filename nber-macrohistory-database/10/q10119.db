@@ -1,0 +1,106 @@
+"c           VAR 0050      10119 RAT CUR 2R 948-964               MD= 1E-37   "
+"c           REF 0050         LOC  411 WIDTH  9             DK   7 COL 35-43  "
+"c                                                                            "
+"c                                                                            "
+"c              NEW CORPORATE SECURITIES ISSUED, DEBT, ALL INDUSTRIES         "
+"c              -----------------------------------------------------         "
+"c                                                                            "
+"c              NBER SERIES:  10119                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST,1948 - FIRST,1964                  "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  SECURITIES AND EXCHANGE COMMISSION, FOR 1948-1959    "
+"c              DATA:  UNPUBLISHED TABLE ON NET CHANGE IN CORPORATE           "
+"c              SECURITIES OUTSTANDING, APRIL 1959; THEREAFTER DATA           "
+"c              FURNISHED BY SEC STATISTICAL BULLETINS FOR 1960 AND LATER     "
+"c              ESTIMATES.                                                    "
+"c                                                                            "
+"c              NOTES:  THESE DATA ARE BASED ON CORPORATE OFFERING            "
+"c              STATISTICS (SEE SERIES 10112 -- NEW CORPORATE SECURITIES      "
+"c              OFFERED FOR CASH, ESTIMATED GROSS PROCEEDS, BONDS, ALL        "
+"c              INDUSTRIES) WITH CERTAIN ADJUSTMENTS.  NOT INCLUDED IN THE    "
+"c              BASIC FIGURES, BUT ADDED HERE ARE SALES TO THE GENERAL        "
+"c              PUBLIC OF SECURITIES HELD BY AFFILIATED COMPANIES OR BY       "
+"c              GOVERNMENT AGENCIES, SALES OF SECURITIES SOLD PRIVATELY TO    "
+"c              FOREIGNERS, AND SALES BY INVESTMENT COMPANIES.  DEDUCTED      "
+"c              FROM THE ORIGINAL FIGURUES ARE SALES OF SECURITIES OF         "
+"c              FOREIGN COMPANIES IN THE U.S., AS WELL AS THE AMOUNT OF       "
+"c              ISSUES OFFERED BUT NOT ACTUALLY SOLD.                         "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "              
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1948.1
+1964.4
+1483.00
+1464.00
+1150.00
+1841.00
+1071.00
+1997.00
+829.000
+970.000
+1056.00
+1587.00
+933.000
+1230.00
+1465.00
+1702.00
+1065.00
+1450.00
+1544.00
+2127.00
+1793.00
+1880.00
+1488.00
+2065.00
+1313.00
+1785.00
+1600.00
+1868.00
+2302.00
+2062.00
+1678.00
+1750.00
+1838.00
+2305.00
+1709.00
+2244.00
+2160.00
+1821.00
+2348.00
+2316.00
+2565.00
+2408.00
+2808.00
+2419.00
+2262.00
+2184.00
+1544.00
+1837.00
+1664.00
+2080.00
+1608.00
+1808.00
+2055.00
+2573.00
+1488.00
+3273.00
+2011.00
+2432.00
+1668.00
+2606.00
+1816.00
+2503.00
+2096.00
+3013.00
+2159.00
+3222.00
+2149.00
+NA
+NA
+NA

@@ -1,0 +1,112 @@
+"c           VAR 0162      06037 IRON MA 3R 933-939               MD= 1E-37   "
+"c           REF 0162         LOC 1419 WIDTH  9             DK  23 COL 35-43  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              SALES OF IRONING MACHINES                                     "
+"c              -------------------------                                     "
+"c                                                                            "
+"c              NBER SERIES:  06037                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  THOUSANDS OF MACHINES                                 "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1933-11/1939                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  SURVEY OF CURRENT BUSINESS, OCTOBER 1939, P. 17;     "
+"c              JANUARY 1940, P. 51                                           "
+"c                                                                            "
+"c              NOTES:  DATA COVER MANUFACTURERS' SALES OF ELECTRIC AND GAS   "
+"c              HEATED IRONERS TO WHOLESALERS, DISTRIBUTORS, AND DEALERS.     "
+"c              REPORTS TO THE AMERICAN WASHER AND IRONER MANUFACTURERS       "
+"c              ASSOCIATION COVER 98% OF THE INDUSTRY AND HAVE BEEN RAISED    "
+"c              TO COMPLETE COVERAGE.                                         "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+-12
+1933.01
+1939.12
+4.17000
+3.81000
+3.44000
+4.02000
+3.87000
+6.34000
+8.14000
+7.81000
+7.07000
+8.70000
+6.00000
+6.61000
+7.10000
+9.69000
+12.8400
+13.3500
+10.0200
+8.31000
+9.56000
+11.8800
+10.4900
+9.60000
+6.66000
+6.56000
+8.03000
+10.0200
+10.8100
+15.0000
+14.1000
+10.8100
+10.7400
+14.0200
+14.9800
+14.0000
+10.1800
+11.1600
+13.3200
+12.9300
+20.3000
+15.4500
+14.8400
+11.2200
+14.9400
+16.4400
+16.9800
+17.3900
+11.7000
+14.7800
+15.8900
+14.9100
+19.0900
+17.9900
+12.0600
+14.7600
+14.5700
+19.3200
+19.0900
+12.4500
+9.55000
+9.18000
+8.97000
+10.8200
+10.7300
+7.11000
+6.68000
+7.05000
+7.98000
+11.9800
+11.2700
+10.5200
+8.23000
+9.21000
+8.21000
+8.02000
+11.6100
+9.05000
+8.43000
+7.22000
+7.74000
+11.3900
+10.5600
+11.1600
+9.99000
+NA

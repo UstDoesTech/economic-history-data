@@ -1,0 +1,107 @@
+"c           VAR 0096      01005A TWELVE 1R 866-940               MD= 1E-37   "
+"c           REF 0096         LOC  825 WIDTH  9             DK  13 COL 71-79  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              INDEX OF CROP PRODUCTON, TWELVE IMPORTANT CROPS               "
+"c              -----------------------------------------------               "
+"c                                                                            "
+"c              NBER SERIES:  01005A                                          "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  1910-1914=100                                         "
+"c              ANNUAL COVERAGE:  1866-1940                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. DEPARTMENT OF AGRICULTURE, THE AGRICULTURAL     "
+"c              SITUATION, JANUARY 1935, P. 5, AND OCTOBER 1937, P. 8;        "
+"c              STATISTICAL ABSTRACT, SUCCESSIVE ISSUES.                      "
+"c                                                                            "
+"c              NOTES:  INDEX IS BASED ON REVISED FIGURES FOR CORN, WHEAT,    "
+"c              OATS, BARLEY, RYE, BUCKWHEAT, FLAXSEED, POTATOES, SWEET       "
+"c              POTATOES, COTTON, TOBACCO, AND TAME HAY.                      "
+"c                   THE COMBINED INDEX WAS COMPUTED BY WEIGHTING THE         "
+"c              PRODUCTION OF EACH COMMODITY BY THE AVERAGE FARM PRICE PER    "
+"c              UNIT DURING THE YEARS 1910-1914.  EACH YEAR REPRESENTS  A     "
+"c              PERCENT OF THIS BASE PERIOD.                                  "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1866.
+1940.
+25.5000
+28.0000
+30.5000
+31.5000
+35.0000
+35.0000
+39.0000
+36.0000
+37.0000
+45.5000
+44.5000
+49.0000
+51.5000
+54.5000
+56.0000
+47.0000
+62.0000
+58.5000
+65.0000
+64.5000
+63.5000
+60.0000
+71.0000
+74.5000
+64.0000
+81.5000
+70.5000
+69.5000
+67.0000
+78.5000
+82.0000
+82.0000
+88.5000
+88.0000
+86.5000
+76.0000
+96.0000
+90.0000
+97.0000
+101.000
+104.000
+92.5000
+96.0000
+96.0000
+98.5000
+92.5000
+109.500
+95.0000
+105.000
+111.000
+97.0000
+106.000
+105.000
+106.000
+115.500
+100.500
+106.000
+105.500
+106.000
+108.500
+107.500
+110.000
+113.500
+107.000
+99.5000
+109.500
+108.000
+89.0000
+66.5000
+98.0000
+78.5000
+115.000
+107.500
+103.000
+109.000

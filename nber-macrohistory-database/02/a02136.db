@@ -1,0 +1,67 @@
+"c           VAR 0879      02136 DWLG HSE   875-915               MD= 1E-37   "
+"c           REF 0879         LOC 2833 WIDTH  9             DK  45 COL 71-79  "
+"c                                                                            "
+"c                                                                            "
+"c              TOTAL NUMBER OF DWELLING HOUSES, ANNUAL DATA ONLY             "
+"c              -------------------------------------------------             "
+"c                                                                            "
+"c              NBER SERIES: 02136                                            "
+"c              AREA COVERED: ENGLAND AND WALES                               "
+"c              UNITS: THOUSAND DWELLINGS                                     "
+"c              ANNUAL COVERAGE: 1875 - 1915                                  "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SOURCE: SEE SERIES 02074                                      "
+"c                                                                            "
+"c              NOTES: DATA GIVEN AS OF APRIL 5, 1975.                        "
+"c                  COMPUTED BY NBER: ADDING NUMBER OF HOUSES WITH 20 POUNDS  "
+"c              STERLING ANNUAL VALUE AND OVER PLUS THOSE HOUSES UNDER 20     "
+"c              POUNDS STERLING ANNUAL VALUE                                  "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c                                                                            "
+-1
+1875.
+1915.
+3924.00
+3997.00
+4063.00
+4162.00
+4246.00
+4334.00
+4405.00
+4468.00
+4566.00
+4641.00
+4704.00
+4751.00
+4814.00
+4877.00
+4948.00
+5024.00
+5071.00
+5150.00
+5205.00
+5239.00
+5303.00
+5388.00
+5485.00
+5574.00
+5680.00
+5808.00
+5930.00
+6047.00
+6155.00
+6274.00
+6389.00
+6519.00
+6621.00
+6710.00
+6806.00
+6902.00
+6932.00
+7022.00
+7079.00
+7139.00
+7206.00

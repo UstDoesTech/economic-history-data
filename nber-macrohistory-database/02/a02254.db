@@ -1,0 +1,164 @@
+"c           VAR 0135      02254 BLD PMTS   830-933               MD= 1E-37   "
+"c           REF 0135         LOC 1195 WIDTH  9             DK  19 COL 71-79  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              INDEX OF VALUE OF BUILDING PERMITS, RIGGLEMAN ADJUSTED BY     "
+"c              ISARD                                                         "
+"c              ---------------------------------------------------------     "
+"c                                                                            "
+"c              NBER SERIES:  02254                                           "
+"c              AREA COVERED:  U.S., 3 TO 65 CITIES                           "
+"c              UNITS:  1920-29 = 100 (SEE BELOW)                             "
+"c              ANNUAL COVERAGE:  1830-1933                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  MILES L. COLEAN AND ROBINSON NEWCOMB,"STABILIZING    "
+"c              CONSTRUCTION:  THE RECORD AND POTENTIAL."  NEW YORK, 1952,    "
+"c              APPENDIX N, TABLE 2.  JOHN R. RIGGLEMAN," "VARIATIONS IN      "
+"c              BUILDING ACTIVITY IN UNITED STATES CITIES," UNPUBLISHED       "
+"c              PH.D. DISSERTATION, THE JOHNS HOPKINS UNIVERSITY, 1934.       "
+"c                                                                            "
+"c              NOTES:  THE BASIC DATA FOR THIS SERIES AND FOR SERIES 02009   "
+"c              AND 02010 ARE RIGGLEMAN'S COMPILATIONS AND ESTIMATES OF THE   "
+"c              VALUE OF BUILDING PERMITS FOR AN INCREASING NUMBER OF U. S.   "
+"c              CITIES.  IN THE EARLY YEARS THEY ARE LARGELY ESTIMATES,       "
+"c              BASED MAINLY ON OTHER INFORMATION, SUCH AS REAL ESTATE        "
+"c              VALUATIONS.  VALUE FIGURES ARE FOR RESIDENTIAL AND            "
+"c              NONRESIDENTIAL BUILDING COMBINED,  INCLUDING ADDITIONS AND    "
+"c              ALTERATIONS. MANHATTAN, BOSTON AND WASHINGTON, D.C., FROM     "
+"c              1830 THROUGH 1848.  THE COVERAGE THEN INCREASES GRADUALLY TO  "
+"c              A TOTAL OF TEN CITIES BY 1868, AND TO SIXTY-FIVE CITIES FOR   "
+"c              1900 AND SUBSEQUENT YEARS.  (FOR SPECIFIC CITIES COVERED      "
+"c              EACH YEAR, SEE COLEAN AND NEWCOMB, COMB, STABILIZING          "
+"c              CONSTRUCTION, APPENDIX N, TABLE 4, FN. C, P. 240.)  THE       "
+"c              SERIES ARE DOMINATED  BY MANHATTAN BEFORE 1870, AND TO SOME   "
+"c              EXTENT FOR A FEW YEARS AFTER THAT.                            "
+"c                  SERIES 02009 REPRESENTS THE AGGREGATE VALUE OF BUILDING   "
+"c              PERMITS IN THE CITIES COVERED, DIVIDED BY A COMBINED          "
+"c              POPULATION ESTIMATE FOR THESE CITIES.  THE POPULATION         "
+"c              ESTIMATES ARE BASED ON CENSUS FIGURES, WITH STRAIGHT-LINE     "
+"c              INTERPOLATION BETWEEN CENSUS YEARS.                           "
+"c                  RIGGLEMAN'S BASIC DATA WERE ADJUSTED BY WALTER ISARD IN   "
+"c             "THE ECONOMIC DYNAMICS OF TRANSPORT TECHNOLOGY" (AN            "
+"c              UNPUBLISHED PH.D. DISSERTATION, YALE UNIVERSITY, 1947).  THE  "
+"c              RESULT WAS AN INDEX SIMILAR IN CONSTRUCTION TO LONG'S         "
+"c              INDEXES (SEE SERIES 02004 AND 02246).  THE POPULATION         "
+"c              ADJUSTMENT OF RIGGLEMAN'S SERIES                              "
+"c              IS ELIMINATED.  THE PERMIT VALUES IN AN INDIVIDUAL  CITY ARE  "
+"c              CONVERTED TO RELATIVES OF THE AVERAGE ANNUAL VALUE OF         "
+"c              PERMITS IN THE SAME CITY DURING THE PERIOD 1920-29.  THE      "
+"c              COMBINED INDEX FOR EACH YEAR IS THEN CALCULATED AS THE        "
+"c              WEIGHTED AVERAGE OF THE RELATIVES FOR THE CITIES COVERED IN   "
+"c              THAT YEAR, WITH WEIGHTS PROPORTIONAL  TO PERMIT VALUES IN     "
+"c              THESE CITIES IN THE BASE PERIOD.                              "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c                                                                            "
+-1
+1830.
+1933.
+0.710000
+1.02000
+1.63000
+1.97000
+2.10000
+2.61000
+4.45000
+2.27000
+1.82000
+1.70000
+1.28000
+1.35000
+1.01000
+0.800000
+0.990000
+1.41000
+2.08000
+2.96000
+2.71000
+3.01000
+4.04000
+4.35000
+5.28000
+5.96000
+6.07000
+5.94000
+6.46000
+6.70000
+3.95000
+4.61000
+5.29000
+3.68000
+3.34000
+5.34000
+3.91000
+6.10000
+8.92000
+10.5500
+13.2500
+14.8800
+13.7900
+15.4100
+12.3000
+11.9700
+6.42000
+6.22000
+5.12000
+4.55000
+3.90000
+4.53000
+5.64000
+7.33000
+8.99000
+10.1300
+9.97000
+11.6000
+13.2400
+14.4000
+13.8300
+17.0600
+18.1100
+15.7500
+17.0200
+12.8700
+11.5600
+15.2600
+12.6400
+13.5700
+11.9300
+14.8900
+11.6900
+17.7200
+17.9900
+18.2900
+22.0900
+29.6600
+31.9200
+29.6300
+26.4300
+35.6800
+33.9700
+32.7900
+35.3700
+32.1200
+28.8100
+30.2600
+37.5600
+24.1000
+14.7400
+44.8400
+48.9300
+60.8100
+92.4900
+113.200
+115.500
+135.950
+128.490
+113.360
+109.160
+97.5500
+54.4900
+41.5500
+15.7700
+12.6300

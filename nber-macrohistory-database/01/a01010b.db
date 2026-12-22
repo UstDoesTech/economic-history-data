@@ -1,0 +1,83 @@
+"c           VAR 0107      01010 WHEAT   1A 885-938               MD= 1E-37   "
+"c           REF 0107         LOC  924 WIDTH  9             DK  15 COL 44-52  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              WHEAT CROP                                                    "
+"c              ----------                                                    "
+"c                                                                            "
+"c              NBER SERIES:  01010                                           "
+"c              AREA COVERED:  UNITED KINGDOM                                 "
+"c              UNITS:  MILLIONS OF BUSHELS (SIXTY POUNDS)                    "
+"c              ANNUAL COVERAGE:  1885-1938                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FOOD RESERATRCH INSTITUTE, WHEAT STUDIES, VOL. IX,   "
+"c              NO. 7 (APRIL 1933), P. 268; VOL. X, NO. 7 (MAY 1934), P.      "
+"c              278.                                                          "
+"c                                                                            "
+"c              NOTES:  SERIES 01010 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1852-1891  (2)--ORIGINAL       "
+"c              DATA, 1885-1938.                                              "
+"c                   DATA EXCLUDE THE ISLE OF MAN AND THE CHANNEL ISLANDS.    "
+"c                                                                            "
+"c              NOT CHECKED AGAINST ORIGINALS.                                " 
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1885.
+1938.
+82.0000
+65.2000
+78.4000
+76.7000
+78.1000
+78.2000
+76.9000
+62.5000
+52.4000
+62.5000
+39.4000
+60.0000
+57.9000
+77.1000
+69.2000
+55.9000
+55.5000
+60.0000
+50.2000
+39.0000
+62.1000
+63.5000
+58.0000
+55.5000
+64.2000
+57.8000
+68.0000
+57.4000
+58.8000
+65.1000
+76.4000
+61.0000
+65.6000
+96.3000
+71.4000
+58.0000
+77.1000
+66.5000
+60.5000
+53.9000
+53.8000
+52.2000
+57.2000
+50.9000
+50.9000
+43.3000
+38.6000
+44.4000
+64.4000
+73.6000
+72.1000
+63.1000
+63.4000
+80.7000

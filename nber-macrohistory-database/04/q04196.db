@@ -1,0 +1,44 @@
+"c           VAR 0039      04196 PI EXPOR R 929-955               MD= 1E-37   "
+"c           REF 0039         LOC  312 WIDTH  9             DK   5 COL 62-70  "
+"c                                                                            "
+"c                                                                            "
+"c              PRICE INDEX OF EXPORTS OF DOMESTIC MERCHANDISE                "
+"c              ----------------------------------------------                "
+"c                                                                            "
+"c              NBER SERIES:  04196                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  1936-1938=100                                         "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1929-SECOND, 1933                 "
+"c              MONTHLY COVERAGE:  07/1933-12/1955                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  SURVEY OF CURRENT BUSINESS, JULY 1951, PP. 27-28,    "
+"c              FOR 1929 THROUGH 1949 DATA; QUARTERLY SUMMARY OF FOREIGN      "
+"c              COMMERCE THEREAFTER.                                          "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1929.1
+1933.4
+130.000
+130.000
+130.000
+129.000
+126.000
+121.000
+113.000
+104.000
+100.000
+94.0000
+85.0000
+78.0000
+78.0000
+77.0000
+77.0000
+75.0000
+71.0000
+75.0000
+NA
+NA

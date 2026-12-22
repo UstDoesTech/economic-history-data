@@ -1,0 +1,56 @@
+"c           VAR 0093      09011 DEF AGR 1A 916-940               MD= 1E-37   "
+"c           REF 0093         LOC  798 WIDTH  9             DK  13 COL 44-52  "
+"c                                                                            "
+"c                                                                            "
+"c              DEFICIT, AGRICULTURAL CORPORATIONS                            "
+"c              ----------------------------------                            "
+"c                                                                            "
+"c              NBER SERIES:  09011                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  THOUSANDS OF DOLLARS                                  "
+"c              ANNUAL COVERAGE:  1916-1940                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:   NONE                                      "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUREAU OF INTERNAL REVENUE, STATISTICS OF INCOME,    "
+"c              1916 AND SUBSEQUENT ISSUES.                                   "
+"c                                                                            "
+"c              NOTES:  1936-1940 DATA WERE COMPUTED FROM DATA IN STATISTICS  "
+"c              OF INCOME.  THE FIGURE FOR 1938 GIVEN HERE IS ADJUSTED TO     "
+"c              CONFORM TO THE 1937 INDUSTRIAL CLASSIFICATION.  THE FIGURES   "
+"c              FOR 1939 AND 1940 HAVE BEEN ADJUSTED TO CONFORM TO THE 1938   "
+"c              STANDARD INDUSTRIAL CLASSIFICATION.  THE FIGURE FOR 1938, IF  "
+"c              ADJUSTED TO THE 1938 STANDARD, WOULD BE 35717.                "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c              QUOTES REMOVED AFTER -1 ANNUAL INDICATOR BELOW BY             "
+"c              JROTH@NBER.ORG 5/11/2001                                      "
+"c                                                                            "
+-1
+1916.
+1940.
+23507.0
+20388.0
+22307.0
+29337.0
+66140.0
+88563.0
+56091.0
+49930.0
+62498.0
+59215.0
+55665.0
+61893.0
+50092.0
+53543.0
+86370.0
+98778.0
+94962.0
+60212.0
+85272.0
+40253.0
+34290.0
+34855.0
+40117.0
+29414.0
+33524.0

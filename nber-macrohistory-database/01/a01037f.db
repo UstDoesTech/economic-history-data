@@ -1,0 +1,105 @@
+"c           VAR 0064      01037F CROPS  1R 866-941               MD= 1E-37   "
+"c           REF 0064         LOC  537 WIDTH  9             DK   9 COL 35-43  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              ACREAGE OF TEN CROPS                                          "
+"c              --------------------                                          "
+"c                                                                            "
+"c              NBER SERIES:  01037F                                          "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF ACRES HARVESTED                           "
+"c              ANNUAL COVERAGE:  1866-1941                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  COMPUTED BY NBER FROM U.S. DEPARTMENT OF             "
+"c              AGRICULTURE,"AGRICULTURAL STATISTICS, 1941, 1942, 1945;       "
+"c              EXCEPT 1866-1910 DATA FOR WHEAT ACREAGE, WHICH ARE FROM THE   "
+"c              FOOD RESEARCH INSTITUTE,"WHEAT STUDIES", JUNE 1926.           "
+"c                                                                            "
+"c              NOTES:  DATA WERE COMPUTED BY ADDING BARLEY, BUCKWHEAT, TAME  "
+"c              HAY, RYE, AND TOBACCO TO THE FIVE CROPS OF SERIES 01037E --   "
+"c              WHEAT, OATS, COTTON, POTATOES, AND CORN.                      "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1866.
+1941.
+92.7000
+96.8000
+101.300
+104.000
+109.600
+114.400
+120.000
+123.600
+130.200
+139.800
+147.400
+154.800
+160.200
+166.200
+169.800
+173.400
+180.200
+186.300
+193.700
+198.000
+206.200
+210.400
+218.500
+223.200
+219.700
+229.600
+226.900
+229.600
+232.400
+242.000
+244.500
+248.800
+251.100
+259.300
+259.600
+263.500
+264.400
+266.600
+265.800
+268.900
+271.500
+270.300
+273.700
+278.300
+284.200
+287.800
+285.500
+291.100
+292.800
+298.100
+298.500
+305.400
+318.000
+320.100
+315.800
+316.900
+312.300
+309.600
+310.000
+315.000
+315.500
+312.900
+318.200
+320.600
+322.300
+320.000
+324.300
+294.600
+262.000
+292.400
+278.200
+300.200
+296.800
+277.000
+280.200
+283.400

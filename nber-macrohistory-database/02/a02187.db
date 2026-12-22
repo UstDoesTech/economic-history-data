@@ -1,0 +1,93 @@
+"c           VAR 0487      02187 CMR BLD  R 920-963               MD= 1E-37   "
+"c           REF 0487         LOC 2239 WIDTH  9             DK  36 COL 44-52  "
+"c                                                                            "
+"c                                                                            "
+"c              PRIVATE NEW CONSTRUCTION ACTIVITY, COMMERCIAL BUILDINGS,      "
+"c              VALUE IN CURRENT DOLLARS, BLS-DEPARTMENT OF COMMERCE,         "
+"c              ORIGINAL DATA                                                 "
+"c              --------------------------------------------------------      "
+"c                                                                            "
+"c              NBER SERIES: 02187                                            "
+"c              AREA COVERED: U.S.                                            "
+"c              UNITS: MILLION CURRENT DOLLARS                                "
+"c              ANNUAL COVERAGE: 1920-63                                      "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: 01/1939-12/1963                             "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: SEE INTRODUCTORY NOTES ON BLS-DEPT. OF COMMERCE DATA  "
+"c                                                                            "
+"c              NOTES: THIS CATEGORY IS COMPOSED OF TWO SUBGROUPS,AS FOLLOWS: "
+"c              1. OFFICE BUILDINGS AND WAREHOUSES, WHICH INCLUDES OFFICE     "
+"c              BUILDINGS, EXCEPT THOSE BUILT BY PUBLIC UTILITY COMPANIES     "
+"c              FOR THEIR OWN USE; LOFT BUILDINGS; BANKS AND BUILDING AND     "
+"c              LOAN ASSOCIATION BUILDINGS; WAREHOUSES AND STORAGE BUILDINGS  "
+"c              (OTHER THAN COLD STORAGE BUILDINGS, GRAIN ELEVATORS, STORAGE  "
+"c              SILOS, AND WAREHOUSES BUILT BY INDUSTRIAL OR PUBLIC UTILITY   "
+"c              C3MPANIES FOR THEIR OWN USE). BECAUSE OF A CHANGE IN THE F.   "
+"c              W. DODGE CORPORATION'S CLASSIFICATION, BEGINNING WITH DATA    "
+"c              FOR 1956, WAREHOUSES FOR COMMERCIAL ESTABLISHMENTS NOT        "
+"c              ENGAGED IN SELLING STORAGE SPACE (E.G., DEPARTMENT STORE      "
+"c              WAREHOUSES) ARE INCLUDED, WHILE PRIOR TO THAT DATE THEY WERE  "
+"c              EXCLUDED FROM THIS CATEGORY AND INCLUDED IN"MISCELLANEOUS     "
+"c              NONRESIDENTIAL BUILDINGS." ESTIMATES FOR THESE CATEGORIES     "
+"c              ARE THEREFORE NOT STRICTLY COMPARABLE BETWEEN THE TWO         "
+"c              PERIODS.                                                      "
+"c                  2. STORES, RESTAURANTS, AND GARAGES, WHICH INCLUDES ALL   "
+"c              BUILDINGS AND STRUCTURES INTENDED FOR USE PRIMARILY IN THE    "
+"c              WHOLESALE, RETAIL, AND SERVICE TRADES. FOR EXAMPLE, COMPLETE  "
+"c              SHOPPING CENTERS, DEPARTMENT STORES, DRUG STORES,             "
+"c              RESTAURANTS, PUBLIC GARAGES, AND AUTO SERVICE STATIONS ARE    "
+"c              IN THIS CATEGORY.                                             "
+"c                  FOR FURTHER INFORMATION, SEE INTRODUCTORY NOTES ON        "
+"c              BLS-DEPT. OF COMMERCE DATA AND LIPSEY AND PRESTON,            "
+"c              PP. 262-263.                                                  "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c                                                                            "
+-1
+1920.
+1963.
+625.000
+570.000
+613.000
+716.000
+740.000
+940.000
+1107.00
+1145.00
+1121.00
+1135.00
+893.000
+454.000
+223.000
+130.000
+173.000
+211.000
+290.000
+387.000
+285.000
+292.000
+348.000
+409.000
+155.000
+33.0000
+56.0000
+203.000
+1153.00
+957.000
+1397.00
+1182.00
+1415.00
+1498.00
+1137.00
+1791.00
+2212.00
+3218.00
+3631.00
+3564.00
+3589.00
+3930.00
+4180.00
+4674.00
+4955.00
+5200.00

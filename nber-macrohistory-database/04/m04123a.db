@@ -1,0 +1,139 @@
+"c           VAR 0348      04123 WP PAGAS R 913-921               MD= 1E-37   "
+"c           REF 0348         LOC 1266 WIDTH  9             DK  20 COL 71-79  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              WHOLESALE PRICE OF PENNSYLVANIA MOTOR GASOLINE, NEW YORK      "
+"c              --------------------------------------------------------      "
+"c                                                                            "
+"c              NBER SERIES:  04123                                           "
+"c              AREA COVERED:  U.S. --NEW YORK                                "
+"c              UNITS:  CENTS PER GALLON                                      "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1913-12/1921                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BLS BULLETINS                                        "
+"c                                                                            "
+"c              NOTES:  SERIES 04123 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)-- ORIGINAL DATA, 1913-1921 (2)--ORIGINAL       "
+"c              DATA, 1918-1940.                                              "
+"c                   FOR 1913-1918, THIS SERIES CONSISTS OF WHOLESALE PRICES  "
+"c              OF PENNSYLVANIA MOTOR GASOLINE, TANK WAGON AT NEW YORK,       "
+"c              FIRST SATURDAY OF EVERY MONTH.  FOR 1918 ON, PENNSYLVANIA     "
+"c              MOTOR GASOLINE, REFINERY PRICE IS USED (HEAVIEST WEIGHTED OF  "
+"c              BLS GASOLINE PRICE SERIES).                                   "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1913.01
+1921.12
+16.0000
+17.0000
+17.0000
+17.0000
+17.0000
+17.0000
+17.0000
+17.0000
+17.0000
+17.0000
+17.0000
+16.0000
+17.0000
+17.0000
+17.0000
+17.0000
+17.0000
+15.0000
+15.0000
+14.0000
+14.0000
+14.0000
+14.0000
+14.0000
+14.0000
+13.0000
+13.0000
+13.0000
+13.0000
+13.0000
+13.0000
+14.0000
+16.0000
+17.0000
+19.0000
+20.0000
+21.0000
+22.0000
+24.0000
+24.0000
+24.0000
+24.0000
+24.0000
+24.0000
+23.0000
+22.0000
+22.0000
+22.0000
+22.0000
+23.0000
+24.0000
+24.0000
+24.0000
+24.0000
+24.0000
+24.0000
+24.0000
+24.0000
+24.0000
+24.0000
+24.0000
+24.0000
+24.0000
+24.0000
+24.0000
+24.0000
+24.1000
+24.5000
+24.5000
+24.5000
+24.5000
+24.5000
+24.5000
+24.5000
+24.5000
+24.5000
+24.5000
+24.5000
+24.5000
+24.5000
+24.5000
+24.5000
+24.5000
+24.5000
+25.7000
+26.5000
+28.0000
+28.5000
+29.4000
+30.0000
+30.0000
+30.0000
+31.0000
+31.0000
+31.0000
+31.0000
+31.0000
+29.0000
+26.8000
+26.0000
+26.0000
+25.0000
+23.5000
+24.0000
+24.0000
+24.6000
+26.3000
+27.0000

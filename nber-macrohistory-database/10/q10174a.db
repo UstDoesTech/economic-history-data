@@ -1,0 +1,62 @@
+"c           VAR 0210      10174 RAT SON 2S 939-946               MD= 1E-37   "
+"c           REF 0210         LOC 1851 WIDTH  9             DK  30 COL 26-34  "
+"c                                                 EXP DEC=  3                "
+"c                                                                            "
+"c              RATIO OF PERSONAL SAVING TO DISPOSABLE PERSONAL INCOME,       "
+"c              SEASONALLY ADJUSTED                                           "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES:  10174                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  RATIO                                                 "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST,1939 - FOURTH,1946                 "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY SOURCE           "
+"c              SOURCE:  U.S. DEPARTMENT OF COMMERCE, NATIONAL INCOME, 1954   "
+"c              EDITION, A SUPPLEMENT TO THE SURVEY OF CURRENT BUSINESS, P.   "
+"c              226                                                           "
+"c                                                                            "
+"c              NOTES:  SERIES 10174 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--SEASONALLY ADJUSTED DATA, 1939-1946           "
+"c              (2)--SEASONALLY ADJUSTED, 1946-1967.                          "
+"c                   RATIOS WERE DERIVED BY NBER FROM THE SOURCES.            "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1939.1
+1946.4
+0.490000E-01
+0.290000E-01
+0.300000E-01
+0.530000E-01
+0.500000E-01
+0.320000E-01
+0.520000E-01
+0.830000E-01
+0.900000E-01
+0.990000E-01
+0.122000
+0.155000
+0.170000
+0.219000
+0.261000
+0.282000
+0.256000
+0.261000
+0.233000
+0.239000
+0.270000
+0.258000
+0.241000
+0.238000
+0.229000
+0.219000
+0.180000
+0.132000
+0.103000
+0.920000E-01
+0.610000E-01
+0.610000E-01

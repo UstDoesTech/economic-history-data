@@ -1,0 +1,104 @@
+"c           VAR 0242      10030 CON SIN 1R 866-938               MD= 1E-37   "
+"c           REF 0242         LOC 2139 WIDTH  9             DK  34 COL 62-70  "
+"c                                                                            "
+"c                                                                            "
+"c              NUMBER OF CONCERNS IN BUSINESS                                "
+"c              ------------------------------                                "
+"c                                                                            "
+"c              NBER SERIES:  10030                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  THOUSANDS                                             "
+"c              ANNUAL COVERAGE:  1866-1938                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DUN'S REVIEW, JANUARY 8, 1910, P. 10; JANUARY 11,    "
+"c              1930, P. 7; JANUARY 1933; FEBRUARY 1939, PP. 32-33; DUNS'     "
+"c              STATISTICAL REVIEW, FEBRUARY 1939, P. 12                      "
+"c                                                                            "
+"c              NOTES:   A CHANGE IN THE BANKRUPTCY ACT AND A SLIGHT CHANGE   "
+"c              IN COMPILATION OCCURED IN 1933, BUT THE CONSEQUENCES WERE SO  "
+"c              MINIMAL THAT THE DATA ARE CONSIDERED CONTINUOUS (SEE BOTH     "
+"c              DUN'S AND DUN'S STATISTICAL FOR 1939.)                        "
+"c                   THE FIGURE FOR 1870 (427) IS SOMETIMES MISPRINTED IN     "
+"c              THE SOURCE AS 475.                                            "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1866.
+1938.
+160.000
+210.000
+279.000
+353.000
+427.000
+475.000
+529.000
+560.000
+600.000
+642.000
+682.000
+652.000
+675.000
+702.000
+747.000
+782.000
+822.000
+864.000
+905.000
+920.000
+970.000
+994.000
+1047.00
+1051.00
+1111.00
+1143.00
+1173.00
+1193.00
+1114.00
+1209.00
+1152.00
+1059.00
+1106.00
+1148.00
+1174.00
+1219.00
+1253.00
+1281.00
+1320.00
+1357.00
+1393.00
+1418.00
+1448.00
+1486.00
+1515.00
+1525.00
+1564.00
+1617.00
+1655.00
+1675.00
+1708.00
+1733.00
+1708.00
+1711.00
+1821.00
+1927.00
+1983.00
+1996.00
+2047.00
+2113.00
+2158.00
+2172.00
+2199.00
+2213.00
+2183.00
+2120.00
+2076.00
+1979.00
+1979.00
+1984.00
+2010.00
+2068.00
+2101.00

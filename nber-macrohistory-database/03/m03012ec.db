@@ -1,0 +1,148 @@
+"c           VAR 0247      03012E PAIRS  3R 930-938               MD= 1E-37   "
+"c           REF 0247         LOC 2184 WIDTH  9             DK  35 COL 44-52  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              PARIS METRO TRAFFIC, TICKETS ISSUED                           "
+"c              -----------------------------------                           "
+"c                                                                            "
+"c                                                                            "
+"c              NBER SERIES:  03012E                                          "
+"c              AREA COVERED:  FRANCE                                         "
+"c              UNITS:  MILLIONS OF TICKETS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  03/1930-12/1938                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  RAPPORT DU CONSEIL D'ADMINISTRATION, COMPAGNIE DU    "
+"c              CHEMIN DE FER METROPOLITAIN DE PARIS, 1931 AND FOLLOWING      "
+"c              YEARS.                                                        "
+"c                                                                            "
+"c              NOTES:  SERIES 03012E IS PRESENTED HERE AS THREE              "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1900-1911  (2)--ORIGINAL DATA, "
+"c              1910-1931  (3)--ORIGINAL DATA, 1930-1938.                     "
+"c                   DATA WERE COMPUTED BY NBER BY SUMMING FIGURES FOR THE    "
+"c              PARIS METROPOLITAN, LE CHEMIN DE FER ELECTRIQUE SAUTERRAIN    "
+"c              NORD-SUD DE PARIS, AND THE SERVICE CENTRAL.  THE SERVICE      "
+"c              CENTRAL BEGAN OPERATION IN MARCH OF 1930.  THE IMPACT OF      "
+"c              THIS ADDITION IS SO SMALL, HOWEVER, THAT THE VARIABLES FOR    "
+"c              1910-1931 AND 1930-1938 MAY BE TREATED AS ONE CONTINUOUS      "
+"c              VARIABLE.                                                     "
+"c                   DATA WERE CHECKED BY NBER WITH FIGURES PROVIDED          "
+"c              DIRECTLY FROM THE PARIS METROPOLITAIN AND THE"ANNUAIRE        "
+"c              STATISTIQUE DE LA VILLE DE PARIS", 1910 AND FOLLOWING         "
+"c              VOLUMES.                                                      "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1930.01
+1938.12
+NA
+NA
+62.8200
+58.4400
+60.3200
+53.3600
+50.1200
+41.3800
+49.0800
+61.5200
+60.7900
+66.0200
+63.7300
+58.2200
+62.9500
+58.7400
+62.8200
+59.8700
+56.4600
+51.2000
+59.5500
+67.7400
+63.4000
+65.2800
+62.8700
+59.8400
+61.7200
+59.9000
+58.9800
+54.2700
+48.3700
+39.5600
+46.7000
+59.7300
+59.4000
+63.9900
+61.0000
+55.9200
+60.9000
+55.3900
+58.0400
+52.1600
+46.5200
+38.0000
+45.7100
+57.6500
+58.1300
+64.7100
+63.5200
+57.5000
+61.9100
+57.4800
+58.0400
+53.4700
+47.7500
+40.1300
+46.3300
+58.8100
+59.2200
+61.6800
+60.7000
+54.1600
+59.0700
+56.4100
+57.6400
+52.1200
+47.0000
+38.5500
+46.7800
+57.8600
+57.0900
+62.5200
+60.1300
+55.3500
+57.6800
+54.6600
+54.6600
+49.7100
+47.1300
+38.0200
+45.1100
+57.3700
+57.2000
+61.0700
+58.9600
+54.5100
+59.3700
+56.9200
+55.7000
+53.3200
+53.1400
+44.5700
+55.1900
+62.2100
+56.9800
+56.2500
+57.4300
+49.8500
+53.4600
+50.0200
+52.5900
+47.7500
+45.1800
+34.2500
+41.9800
+52.3100
+50.8900
+57.1100

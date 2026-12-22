@@ -1,0 +1,180 @@
+"c           VAR 0453      01186 COTTON  3S 927-939               MD= 1E-37   "
+"c           REF 0453         LOC  249 WIDTH  9             DK   4 COL 62-70  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              INDEX OF COTTON TEXTILE PRODUCTION, SEASONALLY ADJUSTED       "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES:  01186                                           "
+"c              AREA COVERED:  FRANCE                                         "
+"c              UNITS:  AVERAGE OF 1928=100                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  09/1927-07/1939                            "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY STATISTIQUE      "
+"c              GENERALE BUREAU DE LA FRANCE                                  "
+"c              SOURCE:  BULLETIN DE STATISTIQUE, APRIL-JUNE, 1939, PP.       "
+"c              480-481.                                                      "
+"c                                                                            "
+"c              NOTES:   SERIES 01186 IS PRESENTED HERE AS TWO                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1921-1938  (2)--SEASONALLY     "
+"c              ADJUSTED DATA, 1927-1939.                                     "
+"c                   SOURCE DATA FOR 1928-1935 WERE OLD INDEX CONVERTED TO    "
+"c              THE 1928 BASE BY SIMPLE DIVISION AND CORRECTED FOR SEASON     "
+"c              VARIATION BY STATISTIQUE GENERALE. SOURCE DATA FOR 1936-1939  "
+"c              WERE CALCULATED DIRECTLY ON THE 1928 BASE FROM DATA           "
+"c              FURNISHED BY THE COTTON  SYNDICATE, AND CORRECTED FOR         "
+"c              SEASONAL VARIATION BY STATISTIQUE GENERALE.                   "
+"c                   DATA FOR AUGUST 1936, 1937, AND 1938 REFLECT COMPULSORY  "
+"c              VACATION IN CERTAIN INDUSTRIES.                               "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1928.01
+1939.12
+96.3000
+99.7000
+98.6000
+102.200
+99.7000
+100.200
+105.000
+102.300
+98.6000
+100.000
+102.500
+97.5000
+101.800
+102.900
+100.700
+103.200
+100.400
+103.200
+103.300
+101.500
+96.7000
+102.200
+100.300
+100.500
+99.9000
+102.700
+97.1000
+100.700
+96.2000
+96.8000
+90.8000
+93.7000
+97.1000
+100.000
+99.4000
+97.4000
+94.0000
+92.1000
+86.7000
+87.5000
+79.4000
+72.2000
+72.8000
+79.9000
+75.0000
+70.3000
+70.8000
+67.8000
+64.7000
+68.1000
+69.0000
+69.6000
+76.2000
+72.1000
+71.8000
+76.4000
+78.5000
+80.3000
+85.4000
+89.0000
+85.6000
+91.7000
+93.0000
+92.3000
+94.4000
+97.8000
+96.1000
+99.0000
+98.0000
+97.2000
+96.5000
+94.5000
+94.5000
+96.2000
+95.0000
+92.6000
+87.3000
+81.5000
+80.4000
+73.4000
+67.8000
+67.1000
+66.4000
+64.7000
+69.1000
+70.3000
+65.1000
+66.2000
+73.6000
+77.9000
+83.0000
+82.3000
+85.3000
+90.6000
+87.3000
+89.0000
+91.7000
+90.0000
+94.5000
+92.1000
+93.0000
+84.8000
+93.3000
+62.1000
+84.8000
+98.1000
+100.100
+94.9000
+87.9000
+87.7000
+90.8000
+87.5000
+83.2000
+89.5000
+89.4000
+54.6000
+90.1000
+100.600
+97.1000
+97.4000
+89.5000
+89.8000
+89.2000
+84.0000
+86.9000
+90.3000
+85.8000
+54.9000
+84.9000
+84.6000
+91.9000
+93.8000
+97.2000
+100.000
+102.500
+96.9000
+102.300
+108.000
+102.000
+NA
+NA
+NA
+NA
+NA

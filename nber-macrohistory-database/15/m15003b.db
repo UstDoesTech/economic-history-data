@@ -1,0 +1,105 @@
+"c           VAR 0026      15003 FED REC 3R 954-959               MD= 1E-37   "
+"c           REF 0026         LOC  195 WIDTH  9             DK   3 COL 71-79  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              FEDERAL BUDGET RECEIPTS, MISCELLANEOUS INTERNAL REVENUE       "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES:  15003                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1954-04/1959                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. TREASURY DEPARTMENT, MONTHLY STATEMENT OF       "
+"c              RECEIPTS AND EXPENDITURES OF THE UNITED STATES GOVERNMENT.    "
+"c                                                                            "
+"c              NOTES:  SERIES 15003 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1879-1953  (2)--ORIGINAL DATA, "
+"c              1954-1959.                                                    "
+"c                   DATA INCLUDE EXCISE TAXES, ESTATE TAXES, AND OTHER       "
+"c              INTERNAL INCOME.                                              "
+"c                   IN FEBRUARY 1954, ACCOUNTING PROCEDURES FOR RECEIPTS     "
+"c              AND EXPENDITURES WERE CHANGED AND THUS THESE DATA ARE NOT     "
+"c              COMPARABLE TO THE VARIABLE WITH DATA FOR 1879-1953.  THE      "
+"c              FIGURE FOR JANUARY 1954 ON THE OLD BASIS IS 748.87.           "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1954.01
+1959.12
+771.350
+859.720
+954.130
+860.030
+877.050
+852.380
+790.120
+828.140
+838.680
+849.840
+838.870
+800.600
+716.190
+773.880
+995.470
+794.920
+938.530
+972.140
+876.750
+944.600
+947.220
+890.020
+1007.64
+878.910
+853.030
+944.240
+962.990
+894.200
+1013.86
+966.460
+970.360
+1029.79
+868.790
+1149.39
+1014.39
+894.250
+978.320
+962.860
+1063.01
+1007.74
+1145.57
+964.460
+1082.37
+1095.14
+1021.54
+1185.34
+932.840
+925.570
+1005.11
+971.770
+1003.10
+979.090
+1038.32
+991.190
+1040.69
+1002.34
+1004.44
+1056.91
+892.070
+955.520
+960.670
+1013.13
+1060.01
+1031.78
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

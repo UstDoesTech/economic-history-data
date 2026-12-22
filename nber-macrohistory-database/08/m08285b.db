@@ -1,0 +1,94 @@
+"c           VAR 0140      08285 PRO COST R 957-961               MD= 1E-37   "
+"c           REF 0140         LOC 1221 WIDTH  9             DK  20 COL 26-34  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              PRODUCTION WORKER WAGE COST PER UNIT OF OUTPUT, NONDURABLE    "
+"c              MANUFACTURES                                                  "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  08285                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  1957=100                                              "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1957-12/1961                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUREAU OF LABOR STATISTICS, PRODUCTION WORKER        "
+"c              PAYROLL, NONDURABLE MANUFACTURES (UNPUBLISHED TABULATION)     "
+"c              CONVERTED TO RELATIVES ON THE BASE 1957, DIVIDED BY THE       "
+"c              FEDERAL RESERVE BOARD INDEX OF PRODUCTION OF NONDURABLE       "
+"c              MANUFACTURES (UNPUBLISHED TABULATION OF UNADJUSTED SERIES,    "
+"c              REVISED IN DECEMBER, 1959).  THE DATA HAVE BEEN COMPUTED      "
+"c              USING REVISED MANHOURS AND EARNINGS DATA AS SHOWN IN THE      "
+"c              BUREAU OF LABOR STATISTICS BULLETIN 1312 ISSUED IN 1961.      "
+"c                                                                            "
+"c              NOTES:  SERIES 08285 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1947-1958 (2)--ORIGINAL DATA,  "
+"c              1957-1961.                                                    "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1957.01
+1961.12
+100.700
+98.5000
+97.1000
+98.5000
+97.6000
+98.3000
+106.000
+100.500
+100.700
+98.6000
+100.700
+105.800
+102.100
+99.0000
+97.9000
+96.9000
+96.9000
+96.4000
+102.000
+98.1000
+98.1000
+95.9000
+97.4000
+103.600
+98.0000
+94.9000
+96.1000
+93.3000
+94.4000
+95.9000
+102.000
+97.1000
+97.8000
+94.6000
+97.4000
+102.100
+96.0000
+95.0000
+94.4000
+92.4000
+93.9000
+95.3000
+101.500
+96.6000
+97.4000
+93.8000
+95.8000
+99.2000
+95.8000
+93.5000
+93.6000
+91.4000
+92.4000
+93.6000
+99.4000
+93.6000
+95.3000
+92.1000
+94.5000
+98.3000

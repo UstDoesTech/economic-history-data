@@ -1,0 +1,106 @@
+"c           VAR 0034      09089 ASSETS  3R 947-966               MD= 1E-37   "
+"c           REF 0034         LOC  267 WIDTH  9             DK   5 COL 17-25  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              RATIO : CURRENT ASSETS TO CURRENT LIABILITIES, ALL            "
+"c              MANUFACTURING CORPORATIONS, FTC-SEC                           "
+"c              --------------------------------------------------            "
+"c                                                                            "
+"c              NBER SERIES:  09089                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  PERCENTAGE                                            "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1947 - SECOND, 1966               "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  COMPUTED BY ELIZABETH JENKS OF NBER WITH DATA        "
+"c              FURNISHED BY THE QUARTERLY FINANCIAL REPORT FOR               "
+"c              MANUFACTURING CORPORATIONS OF THE FEDERAL TRADE COMMISSION    "
+"c              AND SECURITIES EXCHANGE COMMISSION.                           "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1947.1
+1966.4
+275.800
+275.100
+270.500
+258.500
+268.100
+270.400
+266.400
+260.900
+275.400
+289.300
+296.200
+298.100
+301.300
+294.900
+275.600
+245.600
+239.500
+235.200
+229.800
+219.300
+224.200
+233.600
+228.800
+225.100
+230.300
+231.900
+227.800
+228.700
+238.800
+252.500
+249.600
+242.700
+249.600
+255.400
+247.900
+236.500
+245.300
+250.000
+243.000
+235.500
+238.400
+243.000
+240.900
+243.000
+254.200
+262.000
+262.500
+262.900
+260.300
+254.300
+255.800
+250.900
+249.900
+250.200
+250.300
+251.100
+254.100
+254.800
+253.100
+248.200
+248.400
+246.900
+245.200
+247.200
+248.000
+246.800
+248.000
+245.800
+249.000
+245.400
+243.500
+239.000
+238.400
+235.300
+234.000
+226.700
+225.500
+225.000
+NA
+NA

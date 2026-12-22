@@ -1,0 +1,45 @@
+"c           VAR 0113      02194 PUB CNST   946-963               MD= 1E-37   "
+"c           REF 0113         LOC  997 WIDTH  9             DK  16 COL 62-70  "
+"c                                                                            "
+"c                                                                            "
+"c              PUBLIC CONSTRUCTION, BLS-DEPT. OF COMMERCE (CONSTANT DOLLARS) "
+"c              ------------------------------------------------------------  "
+"c                                                                            "
+"c              NBER SERIES:  02194                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLION 1957-59 DOLLARS                               "
+"c              ANNUAL COVERAGE:  1946-63                                     "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUREAU OF THE CENSUS (SEE V110)                      "
+"c                                                                            "
+"c              NOTES: SERIES 02194 IS PRESENTED AS 4 VARIABLES: (1) ORIGINAL "
+"c              DATA, 1915-46 (2) SEASONALLY ADJUSTED DATA, 1939-46; (3)      "
+"c              ORIGINAL DATA, ANNUAL ONLY, 1946-63.                          "
+"c                  SEE V194                                                  "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             " 
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1946.
+1963.
+3881.00
+4891.00
+6296.00
+8826.00
+9267.00
+11209.0
+12548.0
+12929.0
+13443.0
+13323.0
+13383.0
+14125.0
+15402.0
+16004.0
+15653.0
+16659.0
+16802.0
+17151.0

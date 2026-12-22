@@ -1,0 +1,80 @@
+"c           VAR 0758      XXXXX AUTOMOB 1A 895-944               MD= 1E-37   "
+"c           REF 0758         LOC 2994 WIDTH  9             DK  48 COL 35-43  "
+"c                                                                            "
+"c                                                                            "
+"c              AUTOMOBILE REGISTRATIONS, PASSENGER CARS, TOTAL               "
+"c              -----------------------------------------------               "
+"c                                                                            "
+"c              NBER SERIES:  01108                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  CARS                                                  "
+"c              ANNUAL COVERAGE:  1895-1944                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DATA FOR 1895-1939:  U.S. BUREAU OF PUBLIC ROADS,    "
+"c              NATIONAL AUTOMOBILE CHAMBER OF COMMERCE, FACTS AND FIGURES    "
+"c              OF THE AUTOMOBILE INDUSTRY, 1933, P. 10; 1943, P. 48.  DATA   "
+"c              FOR 1940-1944:  PUBLIC ROADS ADMINISTRATION, COMPARISON OF    "
+"c              MOTOR VEHICLE REGISTRATION.                                   "
+"c                                                                            "
+"c              NOTES:  DATA ARE FOR THE NUMBER OF VEHICLES REGISTERED AS OF  "
+"c              DECEMBER 31ST.                                                "
+"c                   DATA FOR 1944 ARE ESTIMATED.                             "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c                                                                            "
+-1
+1895.
+1944.
+4.00000
+16.0000
+90.0000
+800.000
+3200.00
+8000.00
+14800.0
+23000.0
+32920.0
+54590.0
+77400.0
+105900.
+140300.
+194400.
+305950.
+458500.
+619500.
+902600.
+0.119426E+07
+0.162574E+07
+0.230967E+07
+0.329800E+07
+0.465734E+07
+0.562162E+07
+0.677107E+07
+0.822586E+07
+0.934619E+07
+0.108626E+08
+0.134796E+08
+0.154606E+08
+0.174964E+08
+0.192372E+08
+0.202192E+08
+0.213791E+08
+0.231216E+08
+0.230593E+08
+0.223663E+08
+0.208858E+08
+0.206436E+08
+0.215324E+08
+0.225628E+08
+0.241782E+08
+0.254499E+08
+0.252616E+08
+0.262014E+08
+0.274350E+08
+0.296129E+08
+0.279742E+08
+0.260194E+08
+0.253769E+08

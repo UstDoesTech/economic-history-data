@@ -1,0 +1,63 @@
+"c           VAR 0163      10026 PRI VAT 2R 939-946               MD= 1E-37   "
+"c           REF 0163         LOC 1428 WIDTH  9             DK  23 COL 44-52  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              GROSS PRIVATE DOMESTIC INVESTMENT, TOTAL                      "
+"c              ----------------------------------------                      "
+"c                                                                            "
+"c              NBER SERIES:  10026                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS AT ANNUAL RATES                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1939 - FOURTH, 1946               "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. DEPARTMENT OF COMMERCE, DATA FOR 1939-1945:     "
+"c              NATIONAL INCOME, 1954 EDITION, A SUPPLEMENT TO THE SURVEY OF  "
+"c              CURRENT BUSINESS; DATA FOR 1946:  SCB, ISSUE OF JULY 1958     "
+"c                                                                            "
+"c              NOTES:  SERIES 10026 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1939-1946 (2)--ORIGINAL DATA,  "
+"c              1946-1967.                                                    "
+"c                                                                            "
+"c              NOTES:  UNADJUSTED FIGURES WERE MULTIPLIED BY FOUR TO DERIVE  "
+"c              TOTALS AT ANNUAL RATES.                                       "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1939.1
+1946.4
+10.0000
+6.00000
+11.2000
+10.4000
+13.2000
+10.0000
+15.2000
+14.4000
+17.2000
+17.6000
+19.2000
+18.0000
+16.4000
+12.0000
+7.60000
+3.20000
+3.60000
+3.20000
+9.60000
+6.00000
+9.60000
+6.00000
+10.0000
+3.20000
+9.60000
+8.00000
+13.2000
+10.8000
+24.4000
+24.8000
+34.4000
+28.8000

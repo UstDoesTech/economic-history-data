@@ -1,0 +1,55 @@
+"c           VAR 0117      01020A BARLEY 1A 893-917               MD= 1E-37   "
+"c           REF 0117         LOC 1014 WIDTH  9             DK  16 COL 71-79  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              BARLEY CROP, SPRING BARLEY ONLY                               "
+"c              -------------------------------                               "
+"c                                                                            "
+"c              NBER SERIES:  01020A                                          "
+"c              AREA COVERED:  GERMANY                                        "
+"c              UNITS:  MILLIONS OF BUSHELS                                   "
+"c              ANNUAL COVERAGE:  1893-1915, 1917                             "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  WIRTSCHAFT UND STATISTIK, 1923 AND FOLLOWING ISSUES  "
+"c              (OR STATISTIK FUR DAS DEUSTCHE REICHES, VOLUMES FOR CROP      "
+"c              STATISTICS).                                                  "
+"c                                                                            "
+"c              NOTES:  SERIES 01020A IS PRESENTED HERE AS THREE              "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1878-1898  (2)--ORIGINAL       "
+"c              DATA, 1893-1917  (3)--ORIGINAL DATA, 1911-1936. K@     DATA   "
+"c              FOR 1916 WERE OMITTED BECAUSE THEY WERE NOT COMPARABLE WITH   "
+"c              THE REST OF THE DATA.                                         "
+"c                                                                            "
+"c              NOT CHECKED AGAINST ORIGINALS.                                "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1893.
+1917.
+108.400
+130.900
+128.300
+125.200
+117.800
+129.900
+137.100
+137.900
+152.500
+142.400
+152.700
+135.400
+134.200
+142.900
+160.600
+140.500
+160.600
+133.300
+145.100
+159.900
+168.700
+144.100
+114.100
+NA
+85.7000

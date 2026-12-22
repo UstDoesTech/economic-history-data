@@ -1,0 +1,53 @@
+"c           VAR 0108      01011 WHEAT   1A 878-898               MD= 1E-37   "
+"c           REF 0108         LOC  933 WIDTH  9             DK  15 COL 53-61  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              WHEAT CROP                                                    "
+"c              ----------                                                    "
+"c                                                                            "
+"c              NBER SERIES:  01011                                           "
+"c              AREA COVERED:  GERMANY                                        "
+"c              UNITS:  MILLIONS OF BUSHELS (SIXTY POUNDS)                    "
+"c              ANNUAL COVERAGE:  1878-1898                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DATA FOR 1878-1885:  STATISTICHES HANDBUCH, I,       "
+"c              1907, P. 148.  DATA FOR 1886-1898:  STATISTICHES JAHRBUCH,    "
+"c              1890 AND SUCCESSIVE ISSUES.                                   "
+"c                                                                            "
+"c              NOTES:  SERIES 01011 IS PRESENTED HERE AS FOUR                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1878-1898  (2)--ORIGINAL       "
+"c              DATA, 1893-1917  (3)--ORIGINAL DATA, 1911-1937                "
+"c              (4)--ORIGINAL DATA, 1933-1944.                                "
+"c                   BUSHELS ARE CALCULATED BY NBER FROM ORIGINAL UNITS OF    "
+"c              METRIC TONS.                                                  "
+"c                   DATA FOR 1878-1898 ARE FOR ESTIMATES MADE IN MOST        "
+"c              STATES BY THE COMMUNAL AUTHORITIES.                           "
+"c                                                                            "
+"c              NOT CHECKED AGAINST ORIGINALS.                                "
+"c                                                                            "
+-1
+1878.
+1898.
+96.1000
+84.0000
+86.5000
+75.9000
+94.1000
+86.7000
+91.4000
+95.8000
+98.0000
+104.000
+93.0000
+87.2000
+104.000
+85.8000
+116.200
+110.000
+110.700
+103.200
+110.500
+107.000
+121.000

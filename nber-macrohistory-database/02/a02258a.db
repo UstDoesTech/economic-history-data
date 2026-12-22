@@ -1,0 +1,102 @@
+"c           VAR 0723      02258 PTRL&GAS   889-945               MD= 1E-37   "
+"c           REF 0723         LOC 1429 WIDTH  9             DK  23 COL 53-61  "
+"c                                                                            "
+"c                                                                            "
+"c              EXPENDITURES FOR PETROLEUM AND NATURAL GAS WELL DRILLING,     "
+"c              CONSTANT DOLLARS, SIMON KUZNETS                               "
+"c              ---------------------------------------------------------     "
+"c                                                                            "
+"c              NBER SERIES: 02258                                            "
+"c              AREA COVERED: U.S.                                            "
+"c              UNITS: MILLION 1929 DOLLARS                                   "
+"c              ANNUAL COVERAGE: 1889-1945                                    "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: 1889-1945: UNPUBLISHED ANNUAL ESTIMATES WHICH         "
+"c              UNDERLY FIVE-YEAR MOVING AVERAGES PUBLISHED, WITH             "
+"c              EXPLANATORY NOTES, IN SIMON KUZNETS,"CAPITAL IN THE           "
+"c              AMERICAN ECONOMY."                                            "
+"c                                                                            "
+"c              NOTES: SERIES 02258 IS PRESENTED HERE AS 2 VARIABLES: (1)     "
+"c              ANNUAL DATA, KUZNETS' ESTIMATES, 1889-1945; (2) ANNUAL DATA,  "
+"c              DEPT. OF COMMERCE ESTIMATES, 1946-63.                         "
+"c                  THE KUZNETS DATA, IN 1929 DOLLARS, FOR 1889-1918 WERE     "
+"c              EXTRAPOLATED FROM THE 1919 FIGURE BY THE NUMBER OF WELLS      "
+"c              DRILLED EACH YEAR (SEE PP. 526-527 OF KUZNETS,"CAPITAL IN     "
+"c              THE AMERICAN ECONOMY" FOR DERIVATION). FOR 1919-28, DATA      "
+"c              WERE EXTRAPOLATED FROM THE 1929 FIGURE BY THE SERIES          "
+"c              DESCRIBED IN KUZNETS,"NATIONAL INCOME AND ITS COMPOSITION,    "
+"c              1919-1938",P. 645. THIS SERIES IS BASED ON INDIVIDUAL STATE   "
+"c              DATA FOR NUMBER OF WELLS DRILLED AND 1935 COSTS. FOR          "
+"c              1929-45, KUZNETS USED THE COMMERCE SERIES IN CURRENT PRICES   "
+"c              (02230) DIVIDED BY THE PRICE INDEX FOR PETROLEUM PIPE LINES,  "
+"c              CALCULATED FROM"CONSTRUCTION AND BUILDING MATERIALS,          "
+"c              STATISTICAL SUPPLEMENT", MAY 1954, PP. 33 AND 82, AND         "
+"c              ADJUSTED TO A 1929 BASE.                                      "
+"c                  THE DEPT. OF COMMERCE SERIES, IN 1954 DOLLARS,            "
+"c              1946-1963, IS THE 1954 VALUE FIGURE (SERIES C84),             "
+"c              EXTRAPOLATED BY TOTAL FOOTAGE DRILLED ANNUALLY.               "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-1
+1889.
+1945.
+94.0000
+115.000
+64.0000
+38.0000
+39.0000
+79.0000
+155.000
+176.000
+141.000
+115.000
+219.000
+260.000
+229.000
+251.000
+292.000
+311.000
+252.000
+285.000
+299.000
+258.000
+281.000
+228.000
+210.000
+261.000
+389.000
+351.000
+215.000
+374.000
+355.000
+390.000
+443.000
+527.000
+337.000
+392.000
+395.000
+366.000
+441.000
+495.000
+407.000
+353.000
+400.000
+313.000
+219.000
+238.000
+237.000
+218.000
+324.000
+316.000
+485.000
+391.000
+360.000
+383.000
+383.000
+257.000
+285.000
+429.000
+473.000

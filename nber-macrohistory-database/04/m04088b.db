@@ -1,0 +1,184 @@
+"c           VAR 0364      04088 WP LEATH R 947-958               MD= 1E-37   "
+"c           REF 0364         LOC 1410 WIDTH  9             DK  23 COL 26-34  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              WHOLESALE PRICE OF LEATHER, BELLIES, STEER, F.O.B. TANNERY    "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  04088                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  CENTS PER POUND                                       "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1947-12/1950, 07/1951-02/1958           "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BLS, PRICES AND PRICE RELATIVES FOR INDIVIDUAL       "
+"c              COMMODITIES IN THE REVISED INDEX, 1947-1950 SUMMARY, AND      "
+"c              JANUARY-NOVEMBER, 1951 SUMMARY; BLS BULLETIN NO. 1214, FOR    "
+"c              1954-1956; MONTHLY ISSUES OF"WHOLESALE PRICES AND PRICE       "
+"c              INDEXES," FOR 1952-1953 AND 1957-1958                         "
+"c                                                                            "
+"c              NOTES:  SERIES 04088 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)-- ORIGINAL DATA, 1890-1947 (2)--ORIGINAL       "
+"c              DATA, 1947-1958.                                              "
+"c                   NEW SERIES BEGINS IN FEBRUARY, 1952.  SEE MONTHLY        "
+"c              PRICES AND PRICE RELATIVES FOR INDIVIDUAL COMMODITIES IN THE  "
+"c              REVISED INDEX, MARCH- FEBRUARY, 1952.  IN THE                 "
+"c              JANUARY-FEBRUARY, 1954 ISSUE, THE CODE NUMBER FOR THE FIRST   "
+"c              TIME IS 04-21-21.02, INDICATING TWO CHANGES SINCE THE         "
+"c              INTRODUCTION OF THE SERIES.  BLS BULLETIN NO. 1214,           "
+"c             "WHOLESALE PRICES AND PRICE INDEXES:  1954-1956" P.172,        "
+"c              SHOWS THE SPECIFICATION 04-21-21: "SOLE LEATHER, CATTLE       "
+"c              HIDE, STEER BELLIES, VEGETABLE TANNED, TANNERY RUN" TO BEGIN  "
+"c              IN JANUARY, 1947.  NO CHANGES ARE INDICATED.                  "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1947.01
+1958.12
+40.0000
+40.8000
+40.5000
+39.3000
+39.0000
+37.5000
+39.0000
+40.8000
+41.8000
+46.5000
+46.5000
+45.5000
+43.5000
+41.0000
+37.5000
+38.5000
+39.3000
+41.0000
+40.8000
+40.0000
+37.0000
+37.0000
+40.0000
+40.0000
+39.5000
+36.0000
+35.3000
+34.0000
+34.0000
+33.0000
+33.8000
+35.5000
+40.0000
+43.0000
+45.5000
+45.0000
+44.5000
+43.0000
+42.0000
+40.0000
+40.5000
+41.5000
+46.0000
+47.0000
+48.5000
+49.8000
+54.0000
+58.5000
+NA
+NA
+NA
+NA
+NA
+62.5000
+59.0000
+48.0000
+48.0000
+36.0000
+30.0000
+30.0000
+30.0000
+25.5000
+24.5000
+23.0000
+23.5000
+25.0000
+25.0000
+25.0000
+25.0000
+25.0000
+25.0000
+26.0000
+25.5000
+26.0000
+27.0000
+27.0000
+28.5000
+30.0000
+29.5000
+29.0000
+29.0000
+28.0000
+28.5000
+28.5000
+28.5000
+28.5000
+28.5000
+28.5000
+29.0000
+29.0000
+27.7000
+27.7000
+26.7000
+26.0000
+26.0000
+25.7000
+25.0000
+24.7000
+24.0000
+24.7000
+25.0000
+24.0000
+24.3000
+23.3000
+23.0000
+23.0000
+23.0000
+23.3000
+23.3000
+23.3000
+24.0000
+24.7000
+25.7000
+25.7000
+25.3000
+25.0000
+24.3000
+24.3000
+24.3000
+24.7000
+23.7000
+23.0000
+23.0000
+23.0000
+23.7000
+24.0000
+24.3000
+24.3000
+24.0000
+24.0000
+24.0000
+24.0000
+24.0000
+24.0000
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

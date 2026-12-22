@@ -1,0 +1,62 @@
+"c           VAR 0607      02280 NON-RES  R 915-946               MD= 1E-37   "
+"c           REF 0607         LOC  385 WIDTH  9             DK   7 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              PUBLIC NEW CONSTRUCTION EXPENDITURES, NONRESIDENTIAL, VALUE   "
+"c              IN CONSTANT PRICES, BLS-DEPT. OF COMMERCE                     "
+"c              -----------------------------------------------------------   "
+"c                                                                            "
+"c              NBER SERIES: 02280                                            "
+"c              AREA COVERED: U.S.                                            "
+"c              UNITS: MILLION 1947-49 DOLLARS                                "
+"c              ANNUAL COVERAGE: 1915-46                                      "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: 01/1939-12/1946                             "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: SEE INTRODUCTORY NOTES ON BLS-DEPT. OF COMMERCE DATA  "
+"c                                                                            "
+"c              NOTES: SERIES 02280 IS PRESENTED AS 3 VARIABLES: (1)          "
+"c              ORIGINAL DATA, 1915-46; (2) ANNUAL DATA ONLY, 1946-63.        "
+"c                  1946 BREAK IN COMPARABILITY RESULTS FROM 1964 CENSUS      "
+"c              REVISIONS.                                                    "
+"c                  FOR FURTHER INFORMATION SEE INTRODUCTORY NOTES ON         "
+"c              BLS-COMMERCE DATA.                                            "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c                                                                            "
+-1
+1915.
+1946.
+1009.00
+838.000
+632.000
+527.000
+505.000
+471.000
+842.000
+1129.00
+1008.00
+1047.00
+1240.00
+1305.00
+1290.00
+1381.00
+1427.00
+1549.00
+1615.00
+1258.00
+708.000
+999.000
+924.000
+1889.00
+1268.00
+1534.00
+2217.00
+1322.00
+3131.00
+6122.00
+3205.00
+2273.00
+1528.00
+495.000

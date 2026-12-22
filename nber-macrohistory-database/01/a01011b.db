@@ -1,0 +1,58 @@
+"c           VAR 0109      01011 WHEAT   1A 893-917               MD= 1E-37   "
+"c           REF 0109         LOC  942 WIDTH  9             DK  15 COL 62-70  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              WHEAT CROP                                                    "
+"c              ----------                                                    "
+"c                                                                            "
+"c              NBER SERIES:  01011                                           "
+"c              AREA COVERED:  GERMANY                                        "
+"c              UNITS:  MILLIONS OF BUSHELS (SIXTY POUNDS)                    "
+"c              ANNUAL COVERAGE:  1893-1917                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DATA FOR 1893-1910:  STATISTICHES JAHRBUCH,          "
+"c              SUCCESSIVE ISSUES.  DATA FOR 1911-1917:  VIERTELJAHRSHEFTE    "
+"c              ZUR STATISTIK, 126, I, P. 51.                                 "
+"c                                                                            "
+"c              NOTES:  SERIES 01011 IS PRESENTED HERE AS FOUR                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1878-1898  (2)--ORIGINAL       "
+"c              DATA, 1893-1917  (3)--ORIGINAL DATA, 1911-1937                "
+"c              (4)--ORIGINAL DATA, 1933-1944.                                "
+"c                   BUSHELS ARE CALCULATED FROM ORIGINAL UNITS OF METRIC     "
+"c              TONS.                                                         "
+"c                   DATA ARE FOR ESTIMATES FROM YIELDS REPORTED BY FEDERAL   "
+"c              CROP REPORTER.                                                "
+"c                                                                            "
+"c              NOT CHECKED AGAINST ORIGINALS.                                " 
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1893.
+1917.
+125.100
+122.600
+116.500
+125.700
+119.900
+132.600
+141.400
+141.100
+91.8000
+143.300
+130.600
+139.800
+135.900
+144.800
+127.800
+138.400
+138.000
+141.900
+149.400
+160.200
+171.100
+145.900
+141.700
+113.400
+83.9000

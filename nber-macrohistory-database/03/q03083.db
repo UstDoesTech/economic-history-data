@@ -1,0 +1,49 @@
+"c           VAR 0126      03083 FUEL BY 2R 935-939               MD= 1E-37   "
+"c           REF 0126         LOC 1095 WIDTH  9             DK  18 COL 26-34  "
+"c                                                 EXP DEC=  3                "
+"c                                                                            "
+"c              NET TON-MILES PER POUND OF FUEL CONSUMED BY STEAM             "
+"c              LOCOMOTIVES IN FREIGHT SERVICE                                "
+"c              -------------------------------------------------             "
+"c                                                                            "
+"c              NBER SERIES:  03083                                           "
+"c              AREA COVERED:  GREAT BRITAIN                                  "
+"c              UNITS:  NET TON-MILE PER POUND OF FUEL CONSUMED               "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST,1935 - FIRST,1939                  "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  COMPUTED BY NBER BY DIVIDING SERIES 03005A (NET      "
+"c              TON-MILES) BY SERIES 03082 (AGGREGATE COAL CONSUMPTION BY     "
+"c              FREIGHT STEAM LOCOMOTIVE).                                    "
+"c                                                                            "
+"c              NOTES:  SERIES 03083 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1921-1935  (2)--ORIGINAL DATA, "
+"c              1935-1939                                                     "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1935.1
+1939.4
+1.07600
+1.09500
+1.15300
+1.11900
+1.08100
+1.13300
+1.18000
+1.11600
+1.09300
+1.17800
+1.20800
+1.15600
+1.11900
+1.12800
+1.15400
+1.12900
+1.12000
+NA
+NA
+NA

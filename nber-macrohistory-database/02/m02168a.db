@@ -1,0 +1,130 @@
+"c           VAR 0056      02168 PVT CNST R 915-946               MD= 1E-37   "
+"c           REF 0056         LOC  484 WIDTH  9             DK   8 COL 53-61  "
+"c                                                                            "
+"c                                                                            "
+"c              PRIVATE CONSTRUCTION BLS-DEPT. OF COMMERCE (CURRENT DOLLARS)  "
+"c              ------------------------------------------------------------  "
+"c                                                                            "
+"c              NBER SERIES:  02168                                           "
+"c              AREA COVERED:  U.S. (SEE NOTE)                                "
+"c              UNITS:  MILLION CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1939-12/1946                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  SEE INTRODUCTORY NOTES ON BLS-DEPARTMENT OF COMMERCE "
+"c              DATA.                                                         "
+"c                                                                            "
+"c              NOTES:  SERIES 02168 HAS BEEN DECOMPOSED INTO 2 VARIABLES:    "
+"c              (1) ORIGINAL DATA, 1915-46; (2) ORIGINAL DATA, 1946-63.       "
+"c                  FOR INFORMATION ON SOURCES AND COMPONENT SERIES, SEE      "
+"c              INTRODUCTORY NOTES AND LIPSEY & PRESTON, P. 259.              "
+"c                  THIS SERIES INCLUDES ALL PRIVATE CONSTRUCTION. THE        "
+"c              DISTINCTION BETWEEN PRIVATE AND PUBLIC CONSTRUCTION IS BASED  "
+"c              ON OWNERSHIP, RATHER THAN SOURCE OF FUNDS OR FINANCING.       "
+"c              THIS SERIES THEREFORE REPRESENTS ALL PRIVATELY OWNED          "
+"c              CONSTRUCTION, INCLUDING PROJECTS OF NONPROFIT ORGANIZATIONS   "
+"c              SUBSIDIZED BY FEDERAL, STATE OR LOCAL GOVERNMENTS, E.G.,      "
+"c              HOSPITALS BUILT UNDER THE NATIONAL HOSPITAL PROGRAM.          "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-12
+1939.01
+1946.12
+314.000
+282.000
+300.000
+345.000
+368.000
+395.000
+411.000
+411.000
+410.000
+401.000
+393.000
+359.000
+331.000
+296.000
+314.000
+359.000
+416.000
+466.000
+483.000
+492.000
+496.000
+487.000
+471.000
+443.000
+418.000
+391.000
+414.000
+470.000
+540.000
+592.000
+626.000
+619.000
+594.000
+567.000
+524.000
+451.000
+386.000
+337.000
+337.000
+354.000
+341.000
+299.000
+262.000
+248.000
+241.000
+228.000
+205.000
+177.000
+147.000
+133.000
+130.000
+144.000
+161.000
+176.000
+178.000
+191.000
+190.000
+183.000
+174.000
+172.000
+156.000
+154.000
+161.000
+171.000
+187.000
+201.000
+205.000
+209.000
+199.000
+187.000
+181.000
+175.000
+159.000
+157.000
+175.000
+194.000
+230.000
+260.000
+298.000
+320.000
+349.000
+383.000
+423.000
+463.000
+494.000
+537.000
+620.000
+730.000
+845.000
+945.000
+1026.00
+1077.00
+1089.00
+1064.00
+1019.00
+950.000

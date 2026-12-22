@@ -1,0 +1,90 @@
+"c           VAR 0104      16096 DIF IND 3S 919-923               MD= 1E-37   "
+"c           REF 0104         LOC  897 WIDTH  9             DK  15 COL 17-25  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              DIFFUSION INDEX, MANUFACTURING EMPLOYMENT, 11-22 INDUSTRIES,  "
+"c              ONE MONTH SPAN, SEASONALLY ADJUSTED                           "
+"c              ------------------------------------------------------------  "
+"c                                                                            "
+"c              NBER SERIES:  16096                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  PER CENT EXPANDING                                    "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  02/1919-12/1923                            "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY NBER             "
+"c              SOURCE:  G.H. MOORE, BUSINESS CYCLE INDICATORS, VOL. 2,       "
+"c              NBER, P.164 (BUREAU OF LABOR STATISTICS DATA)                 "
+"c                                                                            "
+"c              NOTES:  SERIES 16096 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--SEASONALLY ADJUSTED, 1919-1923                "
+"c              (2)--SEASONALLY ADJUSTED, 1923-1939 (3)--SEASONALLY           "
+"c              ADJUSTED, 1947-1958.                                          "
+"c                   THIS VARIABLE COVERS ELEVEN INDUSTRIES.                  "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c                                                                            "
+-12
+1919.01
+1923.12
+NA
+4.50000
+36.4000
+59.1000
+50.0000
+72.7000
+81.8000
+72.7000
+63.6000
+72.7000
+72.7000
+81.8000
+63.6000
+4.50000
+63.6000
+45.5000
+36.4000
+45.5000
+40.9000
+9.10000
+9.10000
+0.000000
+18.2000
+9.10000
+18.2000
+63.6000
+54.5000
+63.6000
+72.7000
+54.5000
+50.0000
+63.6000
+72.7000
+54.5000
+59.1000
+45.5000
+50.0000
+77.3000
+72.7000
+36.4000
+90.9000
+77.3000
+77.3000
+81.8000
+63.6000
+86.4000
+90.9000
+81.8000
+90.9000
+77.3000
+90.9000
+90.9000
+59.1000
+63.6000
+45.5000
+31.8000
+36.4000
+36.4000
+40.9000
+22.7000

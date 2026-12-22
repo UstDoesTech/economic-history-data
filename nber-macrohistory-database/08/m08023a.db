@@ -1,0 +1,160 @@
+"c           VAR 0431      08023 EMP SOCI R 904-913               MD= 1E-37   "
+"c           REF 0431         LOC 1113 WIDTH  9             DK  18 COL 62-70  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              EMPLOYED MEMBERS OF SICKNESS SOCIETIES, MALE AND FEMALE       "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES:  08023                                           "
+"c              AREA COVERED:  GERMANY                                        "
+"c              UNITS:  DECEMBER 31ST, 1904=100                               "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1904-11/1913                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  COMPUTED FROM DATA IN REICHSARBEITSBLATT             "
+"c                                                                            "
+"c              NOTES:  SERIES 08023 IS PRESENTED HERE AS SIX                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1904-1913 (2)--ORIGINAL DATA,  "
+"c              1914-1920, (3)--ORIGINAL DATA, 1924-1929 (4)--ORIGINAL DATA,  "
+"c              1924-1929 (5)--ORIGINAL DATA, 1928-1934 (6)--ORIGINAL DATA,   "
+"c              1928-1934.                                                    "
+"c                   THE SIX VARIABLES IN THIS SERIES ARE BROKEN DOWN AS      "
+"c              FOLLOWS:  1904-1913 DATA ARE ON A DECEMBER 31, 1904 BASE OF   "
+"c              100.  1914-1920 DATA ARE ON A BASE OF MAY 31, 1914=100.  THE  "
+"c              DATA FOR 1924-1929 WERE CONVERTED BY NBER TO A BASE OF        "
+"c              1928=100 FROM AN ORIGINAL INDEX BASED ON DECEMBER 31,         "
+"c              1924=100.  THE 1924-1929 DATA ARE ALSO PRESENTED AS BASED ON  "
+"c              THE ORIGINAL DECEMBER DATE.  THE 1928-1934 DATA ARE           "
+"c              PRESENTED AS ORIGINALLY GIVEN, IN MILLIONS OF MEMBERS.        "
+"c              HOWEVER, THE NBER HAS ALSO CONVERTED THAT ORIGINAL DATA TO    "
+"c              AN INDEX BASED ON 1928=100.                                   "
+"c                   DATA ARE BASED ON END OF MONTH FIGURES AND ARE FOR       "
+"c              INDUSTRIAL WORKERS.                                           "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1904.01
+1913.12
+94.6000
+97.3000
+99.7000
+102.200
+102.900
+103.300
+103.000
+104.000
+104.300
+104.900
+104.400
+100.000
+98.6000
+100.300
+102.700
+104.400
+106.900
+106.600
+106.300
+107.300
+107.600
+108.200
+108.700
+105.300
+105.000
+106.300
+108.400
+111.200
+112.900
+111.600
+111.300
+112.300
+112.600
+114.100
+113.700
+107.100
+106.400
+108.100
+110.500
+115.000
+115.000
+114.400
+115.200
+115.200
+115.700
+115.500
+114.400
+109.000
+106.500
+108.300
+109.700
+112.100
+114.100
+112.600
+112.600
+112.100
+112.700
+113.500
+111.400
+106.900
+105.900
+105.500
+108.700
+113.500
+115.500
+115.000
+115.400
+115.000
+116.300
+117.100
+115.900
+112.200
+111.800
+113.500
+116.700
+117.200
+117.900
+118.400
+119.600
+119.800
+121.400
+122.700
+121.500
+117.100
+116.100
+117.300
+121.300
+124.000
+126.400
+125.800
+124.300
+125.300
+126.800
+127.900
+127.500
+123.100
+121.700
+124.100
+127.100
+130.200
+131.200
+130.400
+130.100
+130.400
+132.000
+132.100
+131.600
+126.900
+125.500
+126.500
+128.900
+131.600
+131.800
+130.500
+129.500
+129.800
+131.100
+131.200
+130.800
+NA

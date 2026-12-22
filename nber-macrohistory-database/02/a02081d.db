@@ -1,0 +1,43 @@
+"c           VAR 0406      02081DHSHLDS     919-935               MD= 1E-37   "
+"c           REF 0406         LOC 1510 WIDTH  9             DK  24 COL 71-79  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              GERMANY:  NUMBER OF HOUSEHOLD UNITS BUILT, INSTITUT FUR       "
+"c              KONJUNKTURFORSCHUNG                                           "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES:  02081D                                          "
+"c              AREA COVERED:  GERMANY                                        "
+"c              UNITS:  THOUSAND UNITS                                        "
+"c              ANNUAL COVERAGE:  1919-1935                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  INSTITUT FOR KONJUNKTURFORSCHUNG, SENDERHEFT #42,    "
+"c              LEISTUNGEN UND AUFGABEN IM DEUTSCHEN WOHNUNG UND              "
+"c              LEIDLUNGSBAU                                                  "
+"c                                                                            "
+"c              NOTES:  1935 DATUM INCLUDES SAAR.                             "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c           ...............................................................  "
+-1
+1919.
+1935.
+35.6000
+75.9000
+108.600
+124.300
+100.400
+94.8000
+164.400
+199.100
+284.400
+306.800
+315.700
+307.900
+231.300
+131.200
+132.900
+190.300
+213.200

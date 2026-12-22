@@ -1,0 +1,126 @@
+"c           VAR 0025      02167 TTL CNST A 939-946               MD= 1E-37   "
+"c           REF 0025         LOC  205 WIDTH  9             DK   4 COL 26-34  "
+"c                                                                            "
+"c                                                                            "
+"c              TOTAL NEW CONSTRUCTION, VALUE IN CONSTANT DOLLARS,            "
+"c              SEASONALLY ADJUSTED, BLS-DEPARTMENT OF COMMERCE               "
+"c              --------------------------------------------------            "
+"c                                                                            "
+"c              NBER SERIES:  02167                                           "
+"c              AREA COVERED: U.S. (SEE NOTE)                                 "
+"c              UNITS:  MILLION 1947-49 DOLLARS, ANNUAL RATE                  "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1939-12/1946                            "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY NBER             "
+"c              SOURCE:  PUBLICATIONS OF BUSINESS & DEFENSE SERVICES          "
+"c              ADMINISTRATION & BUREAU OF LABOR STATISTICS (SEE V024)        "
+"c                                                                            "
+"c              NOTES:  SERIES 02167, THE CONSTANT DOLLAR EQUIVALENT OF NBER  "
+"c              02156, HAS BEEN DECOMPOSED INTO 4 VARIABLES:  (1) ORIGINAL    "
+"c              DATA, 1915-46; (2) SEASONALLY ADJUSTED DATA, 1939-46; (3)     "
+"c              SEASONALLY ADJUSTED DATA, 1946-63; AND (4) ORIGINAL DATA,     "
+"c              ANNUAL ONLY, 1946-63.                                         "
+"c                  SEE V167                                                  "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-12
+1939.01
+1946.12
+17124.0
+16800.0
+16320.0
+16548.0
+16008.0
+15984.0
+15972.0
+15672.0
+15600.0
+15336.0
+15876.0
+15876.0
+15900.0
+15456.0
+15432.0
+15864.0
+16200.0
+16416.0
+16548.0
+16644.0
+16908.0
+17172.0
+19044.0
+19740.0
+20952.0
+21600.0
+22044.0
+21660.0
+21204.0
+21264.0
+21504.0
+21924.0
+22032.0
+22740.0
+22668.0
+21540.0
+20916.0
+20832.0
+23460.0
+23160.0
+22836.0
+23424.0
+27264.0
+25344.0
+24576.0
+23100.0
+21540.0
+18492.0
+17016.0
+15936.0
+15444.0
+14460.0
+14064.0
+13212.0
+12696.0
+11916.0
+10656.0
+10008.0
+9240.00
+9108.00
+9444.00
+9312.00
+8880.00
+8448.00
+8316.00
+8064.00
+7968.00
+7896.00
+7548.00
+7392.00
+7440.00
+7428.00
+7788.00
+8040.00
+8208.00
+8208.00
+8568.00
+8496.00
+8616.00
+8604.00
+8424.00
+9072.00
+9768.00
+10500.0
+11964.0
+13464.0
+14592.0
+15672.0
+16188.0
+16608.0
+17388.0
+17868.0
+18096.0
+18336.0
+18456.0
+17808.0

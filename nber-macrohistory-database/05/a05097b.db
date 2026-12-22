@@ -1,0 +1,53 @@
+"c           VAR 0150      05097 ASS ETS 1R 917-942               MD= 1E-37   "
+"c           REF 0150         LOC 1311 WIDTH  9             DK  21 COL 53-61  "
+"c                                                                            "
+"c                                                                            "
+"c              CHANGES IN INVENTORY ASSETS, LARGE MANUFACTURING              "
+"c              CORPORATIONS                                                  "
+"c              ------------------------------------------------              "
+"c                                                                            "
+"c              NBER SERIES:  05097                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1921-1943                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FRIEDRICH A. LUTZ,"CORPORATE CASH BALANCES           "
+"c              1914-1943," MANUFACTURING AND TRADE, 1945, TABLE D-2,         "
+"c              COLUMNS 20 AND 31                                             "
+"c                                                                            "
+"c              NOTES:  SERIES 05097 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1915-1922 (2)--ORIGINAL DATA,  "
+"c              1921-1943.                                                    "
+"c                   DATA EXCLUDE RUBBER COMPANIES.                           "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1921.
+1943.
+-407.000
+-17.0000
+162.000
+-42.0000
+101.000
+91.0000
+-40.0000
+14.0000
+149.000
+-191.000
+-379.000
+-229.000
+130.000
+219.000
+108.000
+203.000
+453.000
+-303.000
+76.0000
+152.000
+438.000
+404.000
+135.000

@@ -1,0 +1,253 @@
+"c           VAR 0795      02245 CNST MTR R 947-963               MD= 1E-37   "
+"c           REF 0795         LOC 2077 WIDTH  9             DK  33 COL 71-79  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              INDEX OF OUTPUT OF CONSTRUCTION MATERIALS, TOTAL, ORIGINAL    "
+"c              DATA                                                          "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  02245                                           "
+"c              AREA COVERED:  UNITED STATES                                  "
+"c              UNITS:  1947-1949=100                                         "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE: 1/1949 - 12/1963                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  1947-1954:"CONSTRUCTION REVIEW", JANUARY 1959.       "
+"c              REVISED FIGURES FOR JANUARY 1952 WERE OBTAINED DIRECTLY FROM  "
+"c              THE OFFICE OF BUSINESS ECONOMICS. 1955-1958: OFFICE OF        "
+"c              BUSINESS ECONOMICS, U.S.DEPARTMENT OF COMMERCE (UNPUBLISHED   "
+"c              REVISIONS). 1959-1962:"BUSINESS STATISTICS," SUPPLEMENT TO    "
+"c             "SURVEY OF CURRENT BUSINESS", 1963 EDITION. 1963: "SURVEY OF   "
+"c              CURRENT BUSINESS", MONTHLY ISSUES, 1964 (LIPSEY AND PRESTON,  "
+"c              P. 283).                                                      "
+"c                                                                            "
+"c              NOTES: THE BUILDING MATERIALS AND CONSTRUCTION INDUSTRIES     "
+"c              DIVISION OF THE BUSINESS AND DEFENSE SERVICES ADMINISTRATION  "
+"c              IS RESPONSIBLE FOR COMPILING THESE DATA. THE COMPOSITE INDEX  "
+"c              MEASURES CHANGES IN THE PHYSICAL VOLUME OF OUTPUT OF TEN      "
+"c              GROUPS OF CONSTRUCTION MATERIALS, WHICH TOGETHER REPRESENTED  "
+"c              ABOUT 50 PER CENT OF THE ESTIMATED VALUE OF SHIPMENTS OF ALL  "
+"c              CONSTRUCTION MATERIALS IN 1947. MATERIALS INCLUDED ARE IRON   "
+"c              AND STEEL PRODUCTS; LUMBER AND WOOD PRODUCTS; PORTLAND        "
+"c              CEMENT, MILLWORK, PAINT, VARNISH, AND LACQUER, ASPHALT        "
+"c              PRODUCTS; HEATING AND PLUMBING EQUIPMENT; CLAY CONSTRUCTION   "
+"c              PRODUCTS; GYPSUM PRODUCTS; AND PLUMBING FIXTURES.             "
+"c                  AN INDEX FOR EACH OF THE TEN GROUPS IS CONSTRUCTED FROM   "
+"c              DATA ON PRODUCTION, SALES, OR SHIPMENTS OF ONE OR MORE        "
+"c              SPECIFIC MATERIALS.DATA ARE COMPILED QUARTERLY FOR GYPSUM     "
+"c              PRODUCTS AND PLUMBING FIXTURES, AND MONTHLY FOR THE OTHER     "
+"c              EIGHT GROUPS. INDEXES ARE DERIVED ON A 1947-49 BASE, USING    "
+"c              PHYSICAL OUTPUT DATA MULTIPLIED BY 1947 PRICES.  SEASONAL     "
+"c              ADJUSTMENT IS BY THE SOURCE. (SEE LIPSEY AND PRESTON, P.      "
+"c              283)                                                          "
+"c                                                                            "
+"c              ORIGINAL MISSING; NOT PROOFREAD.                              "
+"c           ...............................................................  "
+-12
+1947.01
+1963.12
+91.9000
+89.6000
+97.5000
+101.800
+104.300
+99.8000
+98.0000
+103.700
+105.100
+112.600
+95.6000
+94.7000
+96.7000
+88.9000
+104.400
+103.300
+106.400
+107.700
+104.100
+112.700
+110.000
+110.400
+99.6000
+93.3000
+86.3000
+82.4000
+100.000
+99.7000
+101.300
+103.700
+91.9000
+113.400
+110.500
+93.6000
+96.3000
+94.3000
+91.5000
+88.9000
+108.200
+111.400
+126.000
+129.900
+119.100
+144.700
+131.000
+132.100
+118.800
+109.600
+116.700
+105.300
+123.000
+121.100
+128.800
+124.200
+107.000
+124.000
+113.700
+122.900
+107.300
+92.4000
+105.400
+102.500
+109.500
+114.400
+114.700
+100.700
+97.9000
+121.400
+126.200
+132.700
+108.700
+105.700
+108.200
+107.000
+121.600
+125.000
+123.200
+124.700
+120.000
+120.000
+123.600
+129.900
+111.200
+105.900
+101.800
+104.900
+123.200
+125.400
+124.000
+128.600
+112.900
+123.900
+132.300
+132.000
+120.700
+113.900
+112.500
+111.800
+136.400
+133.500
+138.100
+148.900
+125.500
+147.700
+145.100
+140.400
+130.300
+121.100
+127.500
+129.100
+142.200
+137.500
+148.900
+144.900
+110.900
+146.900
+135.600
+149.000
+129.000
+114.300
+119.000
+117.500
+124.800
+132.800
+138.700
+137.400
+125.400
+140.900
+132.700
+140.900
+115.200
+102.700
+112.000
+101.500
+113.400
+122.000
+134.400
+139.100
+129.500
+139.800
+140.200
+147.100
+121.300
+115.200
+118.900
+116.600
+140.200
+152.600
+154.500
+164.600
+138.900
+134.300
+132.900
+134.600
+119.500
+126.800
+120.700
+121.500
+133.200
+136.000
+142.700
+144.900
+130.700
+146.900
+137.800
+130.900
+115.900
+102.200
+102.600
+99.3000
+124.300
+130.600
+145.800
+148.400
+129.100
+152.100
+140.300
+143.700
+125.800
+108.800
+113.400
+112.900
+133.400
+136.000
+149.800
+145.000
+132.100
+155.200
+139.500
+150.300
+129.300
+109.400
+116.800
+113.800
+133.400
+150.100
+162.600
+151.500
+151.100
+161.700
+152.400
+163.800
+135.800
+122.200

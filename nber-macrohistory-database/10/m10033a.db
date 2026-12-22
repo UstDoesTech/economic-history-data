@@ -1,0 +1,113 @@
+"c           VAR 0034      10033 CO BOND 3R 921-927               MD= 1E-37   "
+"c           REF 0034         LOC  267 WIDTH  9             DK   5 COL 17-25  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              NEW CORPORATE ISSUES, BONDS AND STOCKS                        "
+"c              --------------------------------------                        "
+"c                                                                            "
+"c              NBER SERIES:  10033                                           "
+"c              AREA COVERED:  FRANCE                                         "
+"c              UNITS:  MILLIONS OF FRANCS                                    "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1921-12/1927                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUREAU DE LA STATISTIQUE GENERALE DE LA FRANCE,      "
+"c              BULLETIN DE LA STATISTIQUE GENERALE AND REVUE D'ECONOMIE      "
+"c              POLITIQUE.                                                    "
+"c                                                                            "
+"c              NOTES:  SERIES 10033 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1921-1927 (2)--ORIGINAL DATA,  "
+"c              1925-1939.                                                    "
+"c                   DATA INCLUDE"ACTIONS D'APPONT" (FOUNDERS SHARES).        "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1921.01
+1927.12
+2286.50
+444.300
+290.300
+1468.70
+532.900
+958.800
+184.500
+167.800
+262.500
+3509.40
+398.900
+753.700
+831.300
+5064.50
+485.600
+356.100
+790.600
+4037.40
+18.3000
+104.300
+655.500
+467.600
+826.100
+757.700
+3232.60
+822.300
+242.700
+446.600
+594.300
+2300.90
+233.600
+107.400
+394.700
+194.800
+1232.50
+1139.50
+3333.30
+266.200
+752.500
+370.600
+542.700
+860.000
+289.300
+143.600
+535.200
+498.300
+401.000
+511.800
+260.600
+295.100
+384.500
+326.600
+395.900
+595.000
+201.800
+126.600
+295.500
+529.600
+260.800
+221.000
+271.100
+393.300
+359.900
+252.100
+1207.60
+504.900
+276.300
+290.100
+181.300
+354.900
+640.100
+367.900
+426.700
+232.100
+661.800
+452.200
+1393.40
+612.700
+512.100
+333.800
+407.300
+994.600
+638.800
+1022.60

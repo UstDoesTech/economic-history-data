@@ -1,0 +1,116 @@
+"c           VAR 0297      02251 RES BLD    856-936               MD= 1E-37   "
+"c           REF 0297         LOC  529 WIDTH  9             DK   9 COL 35-43  "
+"c                                                                            "
+"c                                                                            "
+"c              INDEX OF NUMBER OF TOTAL RESIDENTIAL BUILDINGS, 1 TO 29       "
+"c              CITIES, LONG                                                  "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES:  02251                                           "
+"c              AREA COVERED:  U.S., 1 TO 29 CITIES (SEE NOTE)                "
+"c              UNITS:  1920-30 = 100                                         "
+"c              ANNUAL COVERAGE:  1856-1936                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  CLARENCE D. LONG, JR.,"BUILDING CYCLES AND THE       "
+"c              THEORY OF INVESTMENT," (PRINCETON UNIVERSITY PRESS, 1940)     "
+"c                                                                            "
+"c              NOTES:  COVERAGE FOR THIS SERIES WAS LIMITED TO PHILADELPHIA  "
+"c              THROUGH 1862.  IN 1863 MANHATTAN AND THE BRONX WERE ADDED.    "
+"c              THE NUMBER OF CITIES INCLUDED WAS INCREASED GRADUALLY UNTIL   "
+"c              THE FULL COMPLEMENT OF TWENTY- NINE CITIES WAS REACHED IN     "
+"c              1912.  THE BASE IS THE ANNUAL AVERAGE IN 1920-1930 OF THE     "
+"c              TOTAL NUMBER OF BUILDINGS, IN THE RESPECTIVE CATEGORIES,      "
+"c              IN THE CITIES INCLUDED IN THE INDEX FOR THE PARTICULAR YEAR   "
+"c              BEING MEASURED.                                               "
+"c                  FOR FURTHER INFORMATION SEE INTRODUCTORY NOTES ON LONG'S  "
+"c              INDEXES, THE SOURCE WORK CITED ABOVE, AND LIPSEY AND PRESTON, "
+"c              P. 240-41.                                                    "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-1
+1856.
+1936.
+23.0000
+19.0000
+19.0000
+25.0000
+30.0000
+22.0000
+32.0000
+31.0000
+16.0000
+22.0000
+31.0000
+44.0000
+56.0000
+66.0000
+64.0000
+78.0000
+58.0000
+58.0000
+41.0000
+41.0000
+34.0000
+37.0000
+26.0000
+23.0000
+19.0000
+27.0000
+30.0000
+37.0000
+42.0000
+53.0000
+60.0000
+64.0000
+61.0000
+74.0000
+70.0000
+56.0000
+65.0000
+50.0000
+46.0000
+56.0000
+49.0000
+55.0000
+36.0000
+38.0000
+28.0000
+36.0000
+33.0000
+36.0000
+48.0000
+66.0000
+72.0000
+65.0000
+60.0000
+79.0000
+72.0000
+71.0000
+66.0000
+60.0000
+61.0000
+69.0000
+69.0000
+34.0000
+14.0000
+65.0000
+37.0000
+75.0000
+123.000
+143.000
+149.000
+164.000
+133.000
+101.000
+87.0000
+54.0000
+32.0000
+31.0000
+10.0000
+7.00000
+7.00000
+18.0000
+32.0000

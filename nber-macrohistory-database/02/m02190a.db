@@ -1,0 +1,147 @@
+"c           VAR 0090      02190 NON-RES  R 920-946               MD= 1E-37   "
+"c           REF 0090         LOC  790 WIDTH  9             DK  13 COL 44-52  "
+"c                                                                            "
+"c                                                                            "
+"c              PRIVATE NONFARM NONRESIDENTIAL BUILDINGS OTHER THAN           "
+"c              COMMERCIAL AND INDUSTRIAL, BLS-DEPARTMENT OF COMMERCE         "
+"c              (CONSTANT DOLLARS)                                            "
+"c              -----------------------------------------------------         "
+"c                                                                            "
+"c              NBER SERIES:  02190                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLION 1947-49 DOLLARS                               "
+"c              ANNUAL COVERAGE:  1920-46                                     "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1939-12/1946                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUSINESS AND DEFENSE SERVICES ADMINISTRATION AND     "
+"c              BUREAU OF LABOR STATISTICS (SEE NOTE)                         "
+"c                                                                            "
+"c              NOTES: SERIES 02190 IS PRESENTED HERE AS 4 VARIABLES:  (1)    "
+"c              ORIGINAL DATA, 1920-46; (2) ORIGINAL DATA,                    "
+"c              1939-46; (3) SEASONALLY ADJUSTED DATA, 1946-63; AND (4)       "
+"c              ORIGINAL DATA, ANNUAL ONLY, 1946-63.                          "
+"c                      THESE SERIES REPRESENT THE SUM OF FIVE BUILDING       "
+"c              CATEGORIES:  RELIGIOUS, EDUCATIONAL, HOSPITAL AND             "
+"c              INSTITUTIONAL, SOCIAL AND RECREATIONAL, AND MISCELLANEOUS     "
+"c              NONRESIDENTIAL.  SEPARATE DATA FOR EACH GROUP ARE AVAILABLE   "
+"c              IN THE SOURCES FOR 1920 AND FOLLOWING YEARS.  FOR THE YEARS   "
+"c              1915-19, DATA ON THIS CATEGORY ARE NOT SEPARABLE FROM         "
+"c             "COMMERCIAL BUILDINGS," AS DEFINED IN SERIES NBER 02187 &      "
+"c              02188 IN GENERAL, THIS CATEGORY COVERS ALL PRIVATE NONFARM    "
+"c              NONRESIDENTIAL BUILDINGS NOT INCLUDED IN"INDUSTRIAL" OR       "
+"c             "COMMERCIAL," EXCEPT BUILDINGS CONSTRUCTED BY RAILROADS,       "
+"c              LOCAL TRANSIT COMPANIES, AND PUBLIC UTILITY COMPANIES FOR     "
+"c              THEIR OWN USE.  FOR A DETAILED LISTING OF TYPES OF BUILDINGS  "
+"c              INCLUDED, SEE"CONSTRUCTION REPORTS, CONSTRUCTION ACTIVITY,"   "
+"c              C30-61 SUPPLEMENT, U.S. BUREAU OF THE CENSUS, OCTOBER 1964,   "
+"c              P. 73.  BECAUSE OF A CHANGE IN THE CLASSIFICATION OF ONE      "
+"c              TYPE OF WAREHOUSE FROM"MISCELLANEOUS NONRESIDENTIAL" TO       "
+"c             "COMMERCIAL," THE DATA BEGINNING IN 1956 FOR THESE TWO         "
+"c              CATEGORIES, AND FOR"OTHER PRIVATE NONRESIDENTIAL BUILDINGS"   "
+"c              ARE NOT STRICTLY COMPARABLE TO THOSE FOR THE PERIOD BEFORE    "
+"c              THAT DATE.  SEE LIPSEY & PRESTON, P. 262 FOR DETAILS.         "
+"c                  FOR FURTHER INFORMATION SEE THE INTRODUCTORY NOTES ON     "
+"c              BLS-DEPT. OF COMMERCE DATA                                    "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-12
+1939.01
+1946.12
+45.0000
+42.0000
+42.0000
+45.0000
+45.0000
+52.0000
+54.0000
+52.0000
+51.0000
+46.0000
+46.0000
+42.0000
+37.0000
+30.0000
+30.0000
+32.0000
+40.0000
+49.0000
+51.0000
+56.0000
+59.0000
+56.0000
+52.0000
+47.0000
+42.0000
+40.0000
+44.0000
+42.0000
+50.0000
+53.0000
+56.0000
+55.0000
+55.0000
+55.0000
+51.0000
+44.0000
+39.0000
+33.0000
+28.0000
+28.0000
+23.0000
+23.0000
+17.0000
+17.0000
+17.0000
+15.0000
+11.0000
+11.0000
+11.0000
+9.00000
+4.00000
+6.00000
+4.00000
+8.00000
+2.00000
+8.00000
+7.00000
+9.00000
+6.00000
+9.00000
+9.00000
+9.00000
+11.0000
+9.00000
+11.0000
+16.0000
+15.0000
+16.0000
+16.0000
+14.0000
+14.0000
+16.0000
+14.0000
+16.0000
+18.0000
+18.0000
+19.0000
+21.0000
+23.0000
+24.0000
+29.0000
+34.0000
+41.0000
+45.0000
+50.0000
+54.0000
+57.0000
+60.0000
+63.0000
+70.0000
+70.0000
+71.0000
+69.0000
+68.0000
+63.0000
+60.0000

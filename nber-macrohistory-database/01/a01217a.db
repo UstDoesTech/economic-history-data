@@ -1,0 +1,70 @@
+"c           VAR 0231      01217 COAL    1A 870-911               MD= 1E-37   "
+"c           REF 0231         LOC 2040 WIDTH  9             DK  33 COL 26-34  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              COAL PRODUCTION                                               "
+"c              ---------------                                               "
+"c                                                                            "
+"c              NBER SERIES:  01217                                           "
+"c              AREA COVERED:  GERMANY                                        "
+"c              UNITS:  MILLIONS OF METRIC TONS                               "
+"c              ANNUAL COVERAGE:  1870-1911                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  STATISTISCHES JAHRBUCH FUR DAS DEUTSCHE REICH,       "
+"c              1880, P. 30 AND LATER ANNUAL ISSUES.                          "
+"c                                                                            "
+"c              NOTES:  SERIES 01217 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1870-1911  (2)--ORIGINAL       "
+"c              DATA, 1908-1916.                                              "
+"c                   DATA FOR 1871 ON INCLUDE ALSACE-LORRAINE.                "
+"c                                                                            "
+"c              NOT CHECKED AGAINST ORIGINALS.                                "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1870.
+1911.
+26.4000
+29.4000
+33.3000
+36.4000
+35.9000
+37.4000
+38.5000
+37.5000
+39.6000
+42.0000
+47.0000
+48.7000
+52.1000
+55.9000
+57.2000
+58.3000
+58.1000
+60.3000
+65.4000
+67.3000
+70.2000
+73.7000
+71.4000
+73.9000
+76.7000
+79.2000
+85.7000
+91.1000
+96.3000
+101.600
+109.300
+108.500
+107.500
+116.600
+120.800
+121.300
+137.100
+143.200
+147.700
+148.800
+152.800
+160.700

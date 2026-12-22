@@ -1,0 +1,101 @@
+"c           VAR 0048      05084 OAT DAY 3R 884-889               MD= 1E-37   "
+"c           REF 0048         LOC  393 WIDTH  9             DK   7 COL 17-25  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              VISIBLE SUPPLY OF OATS, SATURDAY NEAREST MONTH'S END          "
+"c              ----------------------------------------------------          "
+"c                                                                            "
+"c              NBER SERIES:  05084                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF BUSHELS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  02/1884-12/1889                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  CHICAGO BOARD OF TRADE, ANNUAL REPORTS               "
+"c                                                                            "
+"c              NOTES:  SERIES 05084 IS PRESENTED HERE AS FOUR                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1873-1885 (2)--ORIGINAL DATA,  "
+"c              1884-1889 (3)--ORIGINAL, 1888-1927 (4)--ORIGINAL, 1926-1954.  "
+"c                   DATA FOR CANADA ARE INCLUDED.                            "
+"c                   QUANTITY IN TRANSIT BY RAIL WAS ELIMINATED AFTER JUNE    "
+"c              1885.                                                         "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1884.01
+1889.12
+NA
+4.96000
+4.56000
+3.62000
+2.98000
+3.45000
+1.77000
+1.91000
+3.11000
+3.66000
+2.96000
+2.02000
+2.11000
+2.17000
+2.66000
+2.11000
+2.06000
+2.79000
+2.06000
+3.86000
+4.06000
+3.63000
+2.35000
+2.61000
+2.00000
+2.25000
+2.47000
+1.62000
+1.91000
+2.30000
+1.76000
+4.95000
+4.96000
+5.41000
+5.26000
+5.02000
+4.73000
+4.74000
+3.90000
+3.93000
+3.45000
+2.77000
+2.08000
+4.73000
+5.23000
+6.05000
+6.45000
+6.04000
+5.45000
+4.80000
+4.12000
+3.73000
+5.40000
+4.84000
+2.21000
+3.56000
+6.92000
+8.56000
+7.57000
+8.62000
+8.08000
+7.92000
+7.19000
+7.14000
+6.34000
+5.25000
+3.60000
+6.13000
+5.74000
+7.00000
+5.12000
+5.12000

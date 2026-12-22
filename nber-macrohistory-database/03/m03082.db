@@ -1,0 +1,165 @@
+"c           VAR 0097      03082 CO TEAM 3R 921-935               MD= 1E-37   "
+"c           REF 0097         LOC  834 WIDTH  9             DK  14 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              AGGREGATE COAL CONSUMPTION BY FREIGHT STEAM LOCOMOTIVES       "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES:  03082                                           "
+"c              AREA COVERED:  GREAT BRITAIN                                  "
+"c              UNITS:  MILLIONS OF POUNDS OF COAL                            "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST,1931 - FOURTH,1935                 "
+"c              MONTHLY COVERAGE:  08/1921-12/1931                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  COMPUTED BY NBER FROM MINISTRY OF TRANSPORT DATA IN  "
+"c             "RAILWAY STATISTICS".                                          "
+"c                                                                            "
+"c              NOTES: DATA FOR 1921-1935 WERE DERIVED BY NBER BY ADDING      "
+"c              FREIGHT STEAM LOCOMOTIVE MILES TO DEPARTMENTAL MILES,         "
+"c              SUBTRACTING SHUNTING BY FREIGHT SHUNTING STEAM ENGINE-MILES,  "
+"c              AND MULTIPLYING THE RESULT BY POUNDS OF COAL CONSUMPTION BY   "
+"c              FREIGHT STEAM LOCOMOTIVES (INCLUDING DEPARTMENTAL).           "
+"c                   DURING PROCESSING IT WAS DISCOVERED THAT MONTHLY AND     "
+"c              QUARTERLY FIGURES FOR 1931 AS PROVIDED BY NBER DO NOT AGREE,  "
+"c              BUT DATA HAVE NOT BEEN CHANGED.  THE ANNUAL FIGURE PROVIDED   "
+"c              HERE WAS COMPUTED FROM MONTHLY DATA.                          "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1921.01
+1931.12
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+1037.00
+998.000
+1005.00
+1078.00
+1094.00
+1115.00
+1102.00
+1236.00
+1031.00
+1098.00
+923.000
+1031.00
+1092.00
+1118.00
+1197.00
+1242.00
+1191.00
+1292.00
+1208.00
+1326.00
+1207.00
+1259.00
+1216.00
+1119.00
+1153.00
+1163.00
+1322.00
+1343.00
+1297.00
+1176.00
+1411.00
+1454.00
+1308.00
+1319.00
+1082.00
+1206.00
+1152.00
+1235.00
+1309.00
+1247.00
+1281.00
+1367.00
+1263.00
+1353.00
+1207.00
+1186.00
+1073.00
+1203.00
+1079.00
+1160.00
+1259.00
+1238.00
+1367.00
+1338.00
+1260.00
+1417.00
+1227.00
+406.000
+683.000
+705.000
+728.000
+801.000
+983.000
+1172.00
+1378.00
+1440.00
+1345.00
+1438.00
+1234.00
+1248.00
+1150.00
+1166.00
+1170.00
+1204.00
+1249.00
+1274.00
+1298.00
+1298.00
+1253.00
+1317.00
+1107.00
+1155.00
+1097.00
+1073.00
+1090.00
+1097.00
+1232.00
+1226.00
+1197.00
+1329.00
+1256.00
+1321.00
+1239.00
+1199.00
+1100.00
+1155.00
+1154.00
+1133.00
+1285.00
+1291.00
+1263.00
+1339.00
+1227.00
+1298.00
+1152.00
+1197.00
+992.000
+1088.00
+1045.00
+1093.00
+1178.00
+1139.00
+1199.00
+1233.00
+1122.00
+1200.00
+1085.00
+1039.00
+1021.00
+1032.00
+983.000
+1044.00
+1061.00
+1063.00
+1123.00

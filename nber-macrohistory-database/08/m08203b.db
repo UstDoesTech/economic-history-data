@@ -1,0 +1,191 @@
+"c           VAR 0331      08203 SILK RAY R 947-959               MD= 1E-37   "
+"c           REF 0331         LOC  213 WIDTH  9             DK   4 COL 44-52  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              AVERAGE HOURLY EARNINGS, COTTON, SILK, AND SYNTHETIC FIBER    "
+"c              MANUFACTURING, BUREAU OF LABOR STATISTICS                     "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  08203                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  CENTS PER HOUR                                        "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1947-03/1959                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FOR 1947-1952, BUREAU OF LABOR STATISTICS,           "
+"c              EMPLOYMENT, HOURS, AND EARNINGS, MANUFACTURING DIVISION,      "
+"c              TEXTILE-MILL PRODUCTS GROUP,"COTTON, SILK, SYNTHETIC FIBER"   "
+"c              (SIC INDUSTRY 2231), RELEASES LS 53-1607 (FEBRUARY, 1953)     "
+"c              AND (MAY, 1955) NOT NUMBERED; FOR 1952-1959, JUNE, 1956 AND   "
+"c              JULY, 1958 RELEASES AND MONTHLY LABOR REVIEW,"EMPLOYMENT      "
+"c              AND EARNINGS".                                                "
+"c                                                                            "
+"c              NOTES:  SERIES 08203 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1920-1948 (2)--ORIGINAL DATA,  "
+"c              1947-1959.                                                    "
+"c                   FROM 1951 ON, THE FIGURES HAVE BEEN ROUNDED AND NO       "
+"c              FRACTIONS OF CENTS ARE AVAILABLE IN THE SOURCE.               "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1947.01
+1959.12
+93.7000
+95.2000
+100.000
+100.200
+99.4000
+98.9000
+99.3000
+100.100
+101.000
+101.700
+107.300
+108.300
+110.200
+111.200
+111.100
+110.700
+110.800
+110.500
+110.100
+113.800
+116.000
+115.700
+115.700
+115.700
+115.200
+115.400
+114.800
+114.200
+114.100
+114.300
+114.300
+114.800
+115.500
+116.400
+116.700
+116.800
+117.300
+117.100
+117.200
+116.300
+115.800
+116.300
+116.800
+117.600
+118.300
+126.600
+127.100
+127.900
+128.000
+129.000
+129.000
+129.000
+129.000
+129.000
+127.000
+127.000
+128.000
+128.000
+129.000
+130.000
+129.000
+129.000
+129.000
+128.000
+129.000
+129.000
+129.000
+129.000
+130.000
+130.000
+130.000
+130.000
+130.000
+130.000
+130.000
+130.000
+130.000
+129.000
+129.000
+129.000
+130.000
+129.000
+129.000
+129.000
+128.000
+129.000
+129.000
+128.000
+129.000
+128.000
+128.000
+129.000
+129.000
+129.000
+130.000
+130.000
+129.000
+130.000
+129.000
+130.000
+130.000
+129.000
+129.000
+130.000
+135.000
+135.000
+136.000
+135.000
+135.000
+135.000
+136.000
+135.000
+135.000
+135.000
+134.000
+135.000
+135.000
+142.000
+143.000
+143.000
+143.000
+142.000
+143.000
+143.000
+142.000
+143.000
+143.000
+143.000
+144.000
+144.000
+144.000
+143.000
+143.000
+143.000
+142.000
+141.000
+142.000
+143.000
+142.000
+143.000
+144.000
+144.000
+145.000
+145.000
+144.000
+145.000
+151.000
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

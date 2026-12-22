@@ -1,0 +1,47 @@
+"c           VAR 0254      01007 IN MANU 1A 920-939               MD= 1E-37   "
+"c           REF 0254         LOC 2247 WIDTH  9             DK  36 COL 44-52  "
+"c                                                                            "
+"c                                                                            "
+"c              INDEX OF MANUFACTURING PRODUCTION                             "
+"c              ---------------------------------                             "
+"c                                                                            "
+"c              NBER SERIES:  01007                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  1923-1925=100                                         "
+"c              ANNUAL COVERAGE:  1920-1939                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FEDERAL RESERVE BOARD, FEDERAL RESERVE BULLETIN,     "
+"c              AUGUST 1940, P. 807.                                          "
+"c                                                                            "
+"c              NOTES:  SERIES 01007 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1863-1930  (2)--ORIGINAL       "
+"c              DATA, 1920-1939.                                              "
+"c                                                                            "
+"c              NOT CHECKED AGAINST ORIGINALS.                                "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1920.
+1939.
+87.0000
+67.0000
+86.0000
+101.000
+94.0000
+105.000
+108.000
+106.000
+112.000
+119.000
+95.0000
+80.0000
+63.0000
+75.0000
+78.0000
+90.0000
+105.000
+109.000
+84.0000
+105.000

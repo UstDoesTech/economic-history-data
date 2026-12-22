@@ -1,0 +1,57 @@
+"c           VAR 0129      01024 SUGAR   1A 907-934               MD= 1E-37   "
+"c           REF 0129         LOC 1122 WIDTH  9             DK  18 COL 53-61  "
+"c                                                                            "
+"c                                                                            "
+"c              SUGAR BEETS, PROCESSED INTO BEET SUGAR                        "
+"c              --------------------------------------                        "
+"c                                                                            "
+"c              NBER SERIES:  01024                                           "
+"c              AREA COVERED:  GERMANY                                        "
+"c              UNITS:  THOUSANDS OF SHORT TONS                               "
+"c              ANNUAL COVERAGE:  1907-1934                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DATA FOR 1907-1918:  STATISTIK DES DEUTSHES REICHS,  "
+"c              BAND 350, PP. 140-141.  DATA FOR 1919-1928:  U.S. BEET SUGAR  "
+"c              ASSOCIATION, CONCERNING SUGAR, P. L2.  DATA FOR 1929-1934:    "
+"c              STATISTICHES JAHRBUCH FUR DAS DENTSCHE REICH.                 "
+"c                                                                            "
+"c              NOTES:  SERIES 01024 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1836-1918  (2)--ORIGINAL       "
+"c              DATA, 1907-1934.                                              "
+"c                                                                            "
+"c              NOT CHECKED AGAINST ORIGINALS.                                "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1907.
+1934.
+12538.0
+10969.0
+12109.0
+14441.0
+8009.00
+15225.0
+15258.0
+14943.0
+9235.00
+9054.00
+8867.00
+8655.00
+5287.00
+7224.00
+8297.00
+10258.0
+7975.00
+10765.0
+11207.0
+11747.0
+11746.0
+12658.0
+13159.0
+17498.0
+10384.0
+7474.00
+9131.00
+11176.0

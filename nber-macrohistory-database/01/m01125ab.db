@@ -1,0 +1,129 @@
+"c           VAR 0247      01125A PETROL 3R 948-955               MD= 1E-37   "
+"c           REF 0247         LOC 2184 WIDTH  9             DK  35 COL 44-52  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              CRUDE PETROLEUM CONSUMPTION                                   "
+"c              ---------------------------                                   "
+"c                                                                            "
+"c              NBER SERIES:  01125A                                          "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF BARRELS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1948-11/1955                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. BUREAU OF MINES;  MINERAL INDUSTRY SURVEYS,     "
+"c              MONTHLY AND ANNUAL PETROLEUM STATEMENT.                       "
+"c                                                                            "
+"c              NOTES:  SERIES 01125A IS PRESENTED HERE AS TWO                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1917-1948  (2)--ORIGINAL DATA, "
+"c              1948-1955.                                                    "
+"c                   DATA ARE FOR AMOUNT OF CRUDE OIL RUN TO STILLS AT        "
+"c              REFINERIES, INCLUDING FOREIGN AS WELL AS DOMESTIC PETROLEUM.  "
+"c              BEGINNING IN 1949 A NEW METHOD OF REPORTING CRUDE OIL IN      "
+"c              CALIFORNIA WAS INSTITUTED, SHIFTING A CONSIDERABLE            "
+"c              PROPORTION CRUDE OIL FORMERLY REPORTED AS RESIDUAL FUEL OIL   "
+"c              TO OIL REPORTED TO RUNS TO STILLS.                            "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1948.01
+1955.12
+167.300
+157.400
+168.100
+167.400
+177.000
+170.400
+176.300
+176.000
+161.800
+174.900
+171.900
+179.900
+175.300
+153.400
+165.900
+154.200
+161.100
+154.500
+160.100
+162.200
+162.400
+166.600
+158.800
+169.700
+170.000
+148.800
+165.400
+155.800
+171.600
+169.700
+182.300
+188.100
+181.800
+188.400
+182.500
+190.400
+200.000
+183.700
+200.500
+185.500
+199.500
+197.200
+200.300
+202.700
+196.800
+199.800
+198.300
+206.000
+205.800
+193.500
+205.800
+193.000
+152.100
+204.800
+214.700
+220.700
+210.500
+213.400
+211.500
+215.500
+218.300
+195.100
+217.100
+203.400
+217.100
+212.400
+220.200
+222.000
+210.700
+213.000
+209.600
+215.900
+215.400
+197.900
+214.600
+204.300
+218.200
+208.400
+214.400
+212.700
+208.200
+211.900
+209.200
+224.400
+228.700
+211.400
+228.600
+214.100
+225.700
+224.500
+235.000
+235.000
+224.500
+231.400
+230.800
+NA

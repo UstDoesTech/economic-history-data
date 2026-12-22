@@ -1,0 +1,148 @@
+"c           VAR 0239      05039 LOW WAR 3R 919-954               MD= 1E-37   "
+"c           REF 0239         LOC 2112 WIDTH  9             DK  34 COL 35-43  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              INEDIBLE TALLOW STOCKS AT FACTORIES AND WAREHOUSES, END OF    "
+"c              PERIOD                                                        "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  05039                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF POUNDS                                    "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST,1919 - FOURTH,1945                 "
+"c              MONTHLY COVERAGE:  01/1946-12/1954                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S BUREAU OF THE CENSUS, FACTS FOR INDUSTRY,        "
+"c              SERIES M-17,"ANIMAL AND VEGETABLE FATS AND OILS," MONTHLY     "
+"c              DATA ARE FROM ISSUES 1943-1947 (PUBLISHED NOVEMBER 8,1948)    "
+"c              THROUGH 1954 (PUBLISHED AUGUST 1955)                          "
+"c                                                                            "
+"c              NOTES:   BEGINNING WITH JULY 1949, ABOUT 1000 PRODUCERS AND   "
+"c              CONSUMERS OF SMALL QUANTITIES OF FATS AND OILS FILED NO MORE  "
+"c              MONTHLY REPORTS.  BY 1954 THE NUMBER OF SUCH FIRMS FILING     "
+"c              ONLY ANNUAL REPORTS HAD GROWN TO ABOUT 1500.  MONTHLY         "
+"c              FIGURES FOR THOSE PLANTS ARE ESTIMATED ON THE BASIS OF THE    "
+"c              PERFORMANCES IN THE PRECEDING YEARS, AND SIGNIFICANT          "
+"c              DISCREPANCIES BETWEEN ESTIMATED AND REPORTED ANNUAL TOTALS    "
+"c              ARE ADJUSTED IN THE ANNUAL ISSUES OF"ANIMAL AND VEGETABLE     "
+"c              FATS AND OILS."                                               "
+"c                   THIS SERIES WAS DISCONTINUED AFTER 1954 AS BEGINNING IN  "
+"c              1955 FIGURES FOR INEDIBLE TALLOW WERE COMBINED WITH FIGURES   "
+"c              FOR GREASE, OTHER THAN WOOL (SEE SOURCE, M 17-1-15, JANUARY   "
+"c              1955.)                                                        "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1946.01
+1954.12
+146.100
+161.800
+169.400
+165.700
+149.500
+119.900
+124.900
+129.700
+112.600
+98.9000
+115.900
+114.600
+116.400
+119.200
+116.800
+128.100
+159.600
+177.800
+194.100
+185.100
+167.600
+144.400
+144.800
+150.000
+151.600
+164.400
+183.100
+201.700
+203.200
+201.400
+223.800
+204.600
+201.900
+192.000
+196.300
+217.900
+247.200
+267.300
+252.100
+236.900
+218.200
+202.500
+220.200
+215.200
+209.900
+193.100
+197.200
+211.600
+224.400
+228.700
+231.100
+236.300
+241.500
+232.100
+228.100
+214.000
+176.900
+156.700
+173.000
+183.500
+206.100
+186.400
+159.900
+154.100
+169.600
+185.200
+212.900
+221.700
+218.900
+219.700
+222.400
+231.100
+234.800
+225.400
+211.500
+194.700
+193.000
+202.800
+211.400
+207.600
+217.200
+209.500
+224.600
+245.700
+279.600
+274.100
+273.500
+274.700
+276.700
+280.600
+292.300
+276.800
+250.800
+214.600
+212.400
+209.200
+213.800
+204.900
+209.400
+205.900
+209.200
+194.900
+206.000
+199.500
+186.100
+174.600
+167.700
+179.000

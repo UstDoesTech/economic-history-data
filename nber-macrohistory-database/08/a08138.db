@@ -1,0 +1,61 @@
+"c           VAR 0268      08138 LABOR AV A 850-891               MD= 1E-37   "
+"c           REF 0268         LOC 2373 WIDTH  9             DK  38 COL 44-52  "
+"c                                                 EXP DEC=  4                "
+"c                                                                            "
+"c              LABORERS' AVERAGE HOURLY RATE OF WAGES, UNWEIGHTED            "
+"c              --------------------------------------------------            "
+"c                                                                            "
+"c              NBER SERIES:  08138                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  DOLLARS                                               "
+"c              ANNUAL COVERAGE:  1860-1891                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  NBER COMPILED THE DATA FROM FIGURES PUBLISHED IN     "
+"c              U.S. SENATE REPORT NO. 1394, ALDRICH REPORT,"WHOLESALE        "
+"c              PRICES, WAGES, AND TRANSPORTATION", FINANCE COMMITTEE,        "
+"c              SECOND SESSION OF THE 52ND CONGRESS, 1893.                    "
+"c                                                                            "
+"c              NOTES:  DATA REPRESENT CUMULATIVE UNWEIGHTED AVERAGES OF THE  "
+"c              HOURLY RATES OF LABORERS' WAGES INCLUDING THOSE EMPLOYED IN   "
+"c              CITY PUBLIC WORKS. SERIES COVERS TWENTY-THREE                 "
+"c              ESTABLISHMENTS.                                               "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+-1
+1860.
+1891.
+0.976000E-01
+0.974000E-01
+0.973000E-01
+0.111000
+0.130000
+0.148300
+0.152000
+0.152800
+0.153700
+0.156100
+0.155900
+0.157400
+0.158800
+0.159000
+0.158400
+0.154200
+0.149300
+0.141600
+0.137000
+0.134500
+0.135300
+0.139900
+0.143400
+0.146900
+0.146200
+0.144500
+0.144300
+0.148600
+0.150300
+0.149800
+0.150600
+0.152800

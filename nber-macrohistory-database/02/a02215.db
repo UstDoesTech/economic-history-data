@@ -1,0 +1,82 @@
+"c           VAR 0121      02215 NET MIL    914-955               MD= 1E-37   "
+"c           REF 0121         LOC 1069 WIDTH  9             DK  17 COL 71-79  "
+"c                                                                            "
+"c                                                                            "
+"c              NET MILITARY CONSTRUCTION, KUZNETS (CURRENT DOLLARS)          "
+"c              ----------------------------------------------------          "
+"c                                                                            "
+"c              NBER SERIES:  02215                                           "
+"c              AREA COVERED:  U.S. (SEE NOTE)                                "
+"c              UNITS:  MILLION CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE:  1914-55                                     "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  SIMON KUZNETS,"CAPITAL IN THE AMERICAN ECONOMY:      "
+"c              ITS FORMATION AND FINANCING," (PRINCETON UNIVERSITY PRESS     "
+"c              FOR NBER, 1961) TABLE R-32                                    "
+"c                                                                            "
+"c              NOTES:  NET MILITARY CONSTRUCTION IS DERIVED BY SUBTRACTING   "
+"c              DEPRECIATION FROM GROSS MILITARY CONSTRUCTION. KUZNETS'       "
+"c              GROSS MILITARY CONSTRUCTION SERIES IS TAKEN FROM BLS-DEPT.    "
+"c              OF COMMERCE FIGURES (02227).  HOWEVER, THE KUZNETS SERIES     "
+"c              ADDS AN EXTENTION BACK TO 1914 AND DOES NOT INCLUDE THE       "
+"c              LATEST REVISIONS IN THE GOVERNMENT SERIES.  KUZNETS DERIVED   "
+"c              HIS 1914 FIGURE BY AVERAGING THE 1914 AND 1915 GOVERNMENT     "
+"c              FISCAL-YEAR FIGURES FOR MILITARY AND NAVAL CONSTRUCTION       "
+"c              (PUBLISHED IN"HISTORICAL STATISTICS OF THE U.S. 1789-1945,"   "
+"c              SERIES H29) TO OBTAIN A CALENDAR-YEAR FIGURE.  THE BLS-DEPT.  "
+"c              OF COMMERCE FIGURES KUZNETS USED WERE THOSE PUBLISHED IN      "
+"c             "CONSTRUCTON VOLUME AND COSTS 1915-56," TABLE 3, P. 7.         "
+"c              DEPRECIATION WAS CALCULATED ASSUMING A TWENTY-YEAR LIFE.      "
+"c                  FOR FURTHER DETAILS, SEE INTRODUCTORY NOTES ON KUZNETS    "
+"c              SERIES, THE SOURCE WORK CITED ABOVE, AND LIPSEY & PRESTON,    "
+"c              PP. 254-255.                                                  "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-1
+1914.
+1955.
+18.0000
+16.0000
+18.0000
+589.000
+1477.00
+928.000
+-82.0000
+-150.000
+-164.000
+-196.000
+-201.000
+-191.000
+-195.000
+-192.000
+-180.000
+-175.000
+-155.000
+-127.000
+-112.000
+-121.000
+-127.000
+-136.000
+-149.000
+-138.000
+-56.0000
+66.0000
+339.000
+1524.00
+4731.00
+2049.00
+271.000
+81.0000
+-556.000
+-719.000
+-869.000
+-879.000
+-858.000
+-262.000
+150.000
+-17.0000
+-346.000
+-170.000

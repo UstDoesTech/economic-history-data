@@ -1,0 +1,70 @@
+"c           VAR 0325      02181 PVT HSG  R 915-946               MD= 1E-37   "
+"c           REF 0325         LOC  781 WIDTH  9             DK  13 COL 35-43  "
+"c                                                                            "
+"c                                                                            "
+"c              PRIVATE NONFARM NEW HOUSING UNITS, CURRENT DOLLARS,           "
+"c              BLS-DEPARTMENT OF COMMERCE                                    "
+"c              ---------------------------------------------------           "
+"c                                                                            "
+"c              NBER SERIES:  02181                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLION CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE:  1915-46                                     "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1939 - 12/1946                          "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUSINESS AND DEFENSE SERVICES ADMINISTRATION,        "
+"c              BUREAU OF LABOR STATISTICS, AND BUREAU OF THE CENSUS (SEE     "
+"c              INTRODUCTORY NOTES ON BLS-DEPT. OF COMMERCE DATA)             "
+"c                                                                            "
+"c              NOTES:  SERIES 02181 IS PRESENTED HERE AS 2 VARIABLES:  (1)   "
+"c              ORIGINAL DATA, 1915-46; (2) ORIGINAL DATA, 1946-63.           "
+"c                  CENSUS REVISIONS CAUSE THE 1946 BREAK IN COMPARABILITY.   "
+"c                 THIS SERIES COVERS NEW NONFARM HOUSES AND                  "
+"c              APARTMENTS, AT ALL LEVELS OF VALUE AND QUALITY, WHICH ARE     "
+"c              HOUSEKEEPING DWELLINGS. IT INCLUDES THOSE BUILT FOR           "
+"c              PERMANENT OR SEASONAL OCCUPANCY.  EXCLUDED ARE MOBILE HOMES,  "
+"c              NEW UNITS CREATED BY REMODELING OR CONVERSION OF EXISTING     "
+"c              STRUCTURES, AND DWELLING UNITS IN BUILDINGS WHICH ARE         "
+"c              PRIMARILY NONRESIDENTIAL.                                     "
+"c                  FOR DEFINITIONS AND DERIVATON OF ESTIMATES, SEE           "
+"c              INTRODUCTORY NOTES ON BLS-DEPT. OF COMMERCE DATA AND          "
+"c              LIPSEY AND PRESTON, P. 260.                                   "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c                                                                            "
+-1
+1915.
+1946.
+1040.00
+1170.00
+1000.00
+760.000
+1645.00
+1710.00
+1795.00
+2955.00
+3960.00
+4575.00
+4910.00
+4920.00
+4540.00
+4195.00
+3040.00
+1570.00
+1320.00
+485.000
+290.000
+380.000
+710.000
+1210.00
+1475.00
+1620.00
+2270.00
+2560.00
+3040.00
+1440.00
+710.000
+570.000
+720.000
+3300.00

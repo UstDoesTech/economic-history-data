@@ -1,0 +1,73 @@
+"c           VAR 0659      02087CRR MNT     880-917               MD= 1E-37   "
+"c           REF 0659         LOC  853 WIDTH  9             DK  14 COL 44-52  "
+"c                                                                            "
+"c                                                                            "
+"c              GERMANY: RAILROADS, MAINTENANCE OF WAY AND STRUCTURES,        "
+"c              DEUTSCHE REICHSBAHN GESELLSCHAFT                              "
+"c              ------------------------------------------------------        "
+"c                                                                            "
+"c              NBER SERIES: 02087C                                           "
+"c              AREA COVERED: GERMANY                                         "
+"c              UNITS: MILLION CURRENT MARKS                                  "
+"c              ANNUAL COVERAGE: 1880-1917                                    "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: REICHS-EISENBAHNAMT,"STATISTIK DES IM BETRIEBE        "
+"c              BEFINDLICHEN EISENBAHNEN DEUTSCHLANDS," ANNUAL ISSUES         "
+"c                                                                            "
+"c              NOTES: SERIES 02087C IS PRESENTED HERE AS 3 VARIABLES: (1)    "
+"c              ANNUAL DATA, 1880-1917; (2) ANNUAL DATA, PAPER MARKS,         "
+"c              1917-23; (3) ANNUAL DATA, GOLD MARKS, 1923-35.                "
+"c                  CONTENT: NEW FORM OF ACCOUNTS BEGINNING IN 1898. 1917 IN  "
+"c              FIRST SEGMENT INCLUDES ALSACE-LORRAINE; IN SECOND SEGMENT,    "
+"c              DOES NOT. PAPER MARKS THROUGH 1923 IN SECOND SEGMENT; GOLD    "
+"c              MARKS BEGINNING 1923 IN THIRD SEGMENT. 1818-1923: MIXTURE OF  "
+"c              CALENDAR YEAR AND YEAR ENDING FOLLOWING MARCH 31; CALENDAR    "
+"c              YEAR USED BY PRACTICALLY ALL RAILROADS REPORTING IN 1925-28,  "
+"c              AND BY ALL RAILROADS IN 1929-35.                              "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1880.
+1917.
+95.0000
+103.000
+106.000
+116.000
+110.000
+108.000
+104.000
+104.000
+114.000
+123.000
+146.000
+165.000
+160.000
+157.000
+150.000
+144.000
+145.000
+157.000
+186.000
+198.000
+223.000
+221.000
+227.000
+232.000
+233.000
+259.000
+289.000
+308.000
+330.000
+312.000
+316.000
+322.000
+349.000
+367.000
+367.000
+353.000
+363.000
+393.000

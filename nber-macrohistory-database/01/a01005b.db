@@ -1,0 +1,114 @@
+"c           VAR 0095      01005 CROP RO 1R 866-950               MD= 1E-37   "
+"c           REF 0095         LOC  816 WIDTH  9             DK  13 COL 62-70  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              INDEX OF TOTAL CROP PRODUCTION                                "
+"c              ------------------------------                                "
+"c                                                                            "
+"c              NBER SERIES:  01005                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  1926-1930=100                                         "
+"c              ANNUAL COVERAGE:  1866-1950                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  G.F. WARREN AND F.A. PEARSON, THE PHYSICAL VOLUME    "
+"c              OF PRODUCTION IN THE UNITED STATES, TABLE 1, P. 5.  DATA FOR  "
+"c              1931:  DIRECT FROM F.A. PEARSON.  DATA FOR 1932:  CORNELL     "
+"c              UNIVERSITY AGRICULTURAL EXPERIMENT STATION MEMOIR 144, 1932.  "
+"c                                                                            "
+"c              NOTES:  SERIES 01005 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1862-1930  (2)--ORIGINAL       "
+"c              DATA, 1866-1950.                                              "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c                                                                            "
+-1
+1866.
+1950.
+20.5500
+21.4800
+22.8400
+23.6300
+25.6500
+23.4600
+26.4000
+25.4600
+24.8700
+32.4000
+31.3600
+34.1600
+36.8500
+43.2400
+41.7900
+34.7700
+43.6600
+43.2600
+47.2900
+47.1900
+45.5200
+43.8300
+50.8000
+52.4500
+46.1400
+58.9400
+50.3700
+51.4200
+50.5400
+60.4200
+64.4700
+64.1500
+69.3700
+69.0500
+69.0400
+61.6500
+76.6600
+71.7400
+78.4300
+78.5700
+83.4100
+75.0100
+79.6000
+81.4500
+81.8500
+78.6300
+92.6800
+81.8100
+91.7700
+96.7900
+85.6500
+92.1700
+92.4100
+93.3800
+101.840
+86.0900
+96.1100
+96.8300
+95.4300
+98.6900
+99.8900
+100.900
+104.850
+100.140
+94.2100
+104.860
+101.670
+88.4300
+71.4000
+94.8000
+79.0700
+111.030
+103.960
+102.270
+107.050
+109.340
+122.880
+115.610
+121.890
+118.800
+125.270
+119.100
+136.920
+131.850
+125.670

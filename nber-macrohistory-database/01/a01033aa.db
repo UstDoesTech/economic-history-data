@@ -1,0 +1,58 @@
+"c           VAR 0080      01033A RYE CR 1R 911-937               MD= 1E-37   "
+"c           REF 0080         LOC  681 WIDTH  9             DK  11 COL 53-61  "
+"c                                                                            "
+"c                                                                            "
+"c              RYE CROP ACREAGE                                              "
+"c              ----------------                                              "
+"c                                                                            "
+"c              NBER SERIES:  01033A                                          "
+"c              AREA COVERED:  GERMANY                                        "
+"c              UNITS:  THOUSANDS OF HECTARES                                 "
+"c              ANNUAL COVERAGE:  1911-1937                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DATA FOR 1911-1919:  VIERTELJAHRSHEFTE ZUR           "
+"c              STATISTIK, 1926, VOL. I, P. 51.  DATA FOR 1920-1937:          "
+"c              STATISTICHES JAHRBUCH, SUCESSIVE ISSUES. FOR 1935-1937, ALSO  "
+"c              SEE THE ANNUAL, STATISTIK DES DEUTSCHE REICHS; AND            "
+"c              WIRTSCHAFT UND STATISTIK.                                     "
+"c                                                                            "
+"c              NOTES:  SERIES 01033A IS PRESENTED HERE AS THREE              "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1878-1917  (2)--ORIGINAL       "
+"c              DATA, 1911-1937  (3)--ORIGINAL DATA, 1933-1944.               "
+"c                   COVERAGE EXCLUDES ALL CEDED TERRITORIES.                 "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c                                                                            "
+-1
+1911.
+1937.
+5060.00
+5171.00
+5259.00
+5315.00
+5229.00
+4858.00
+4499.00
+4697.00
+4352.00
+4285.00
+4265.00
+4142.00
+4366.00
+4260.00
+4709.00
+4732.00
+4698.00
+4634.00
+4727.00
+4711.00
+4366.00
+4450.00
+4524.00
+4491.00
+4540.00
+4499.00
+4143.00

@@ -1,0 +1,123 @@
+"c           VAR 0041      08282 DISP INC S 946-968               MD= 1E-37   "
+"c           REF 0041         LOC  330 WIDTH  9             DK   6 COL 17-25  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              DISPOSABLE PERSONAL INCOME, SEASONALLY ADJUSTED               "
+"c              -----------------------------------------------               "
+"c                                                                            "
+"c              NBER SERIES:  08282                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS AT ANNUAL RATES                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1946-FOURTH, 1968                 "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY SOURCE           "
+"c              SOURCE:  1946-1968 DATA ARE FROM NATIONAL INCOME AND          "
+"c              PRODUCTS ACCOUNT OF THE UNITED STATES, 1929-1965; DATA        "
+"c              THROUGH 1963 ARE ALSO FOUND IN A SUPPLEMENT TO THE SURVEY OF  "
+"c              CURRENT BUSINESS OF AUGUST, 1966; SUBSEQUENT DATA ARE FROM    "
+"c              MONTHLY ISSUES OF THE SURVEY OF CURENT BUSINESS.              "
+"c                                                                            "
+"c              NOTES:  SERIES 08282 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--SEASONALLY ADJUSTED DATA, 1921-1939           "
+"c              (2)--ORIGINAL DATA, 1939-1945 (3)--SEASONALLY ADJUSTED DATA,  "
+"c              1946-1968.                                                    "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1946.1
+1968.4
+153.300
+157.400
+162.900
+166.500
+167.100
+165.100
+172.400
+174.900
+180.300
+187.800
+194.400
+194.200
+189.000
+188.300
+187.900
+189.400
+202.200
+201.500
+209.000
+214.700
+220.800
+226.000
+227.900
+231.200
+231.700
+234.400
+240.900
+245.800
+249.200
+253.400
+253.800
+254.000
+255.300
+254.700
+257.300
+262.400
+266.200
+272.600
+278.900
+283.200
+286.400
+290.700
+294.600
+300.800
+303.800
+307.400
+311.600
+311.700
+312.200
+314.500
+321.800
+326.700
+331.200
+337.900
+337.900
+342.100
+346.600
+350.400
+352.100
+351.700
+354.800
+360.600
+366.900
+374.700
+378.900
+384.000
+386.900
+390.800
+396.700
+400.700
+406.900
+414.100
+423.900
+435.800
+443.100
+449.600
+455.900
+464.700
+480.800
+491.600
+500.000
+505.500
+515.400
+525.400
+534.200
+541.500
+550.000
+559.600
+574.400
+586.300
+592.700
+602.400

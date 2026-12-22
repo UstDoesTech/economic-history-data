@@ -1,0 +1,52 @@
+"c           VAR 0153      05071 CUR FOO 1R 918-941               MD= 1E-37   "
+"c           REF 0153         LOC 1338 WIDTH  9             DK  22 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              INVENTORY HOLDINGS ON DECEMBER 31 IN CURRENT VALUATION,       "
+"c              FOODS, BEVERAGES, AND TOBACCO COMPANIES                       "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES:  05071                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1918-1941                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  COMPILED BY MOSES ABRAMOVITZ; SEE HIS INVENTORIES    "
+"c              AND BUSINESS CYCLES, WITH SPECIAL REFERENCE TO                "
+"c              MANUFACTURERS' INVENTORIES.                                   "
+"c                                                                            "
+"c              NOTES: DATA WERE REVISED IN 1934, BUT ARE PRESENTED HERE AS   "
+"c              ONE SEGMENT.  THE UNREVISED FIGURE FOR 1934 IS 1845.          "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1918.
+1941.
+1492.00
+2354.00
+1791.00
+1132.00
+1276.00
+1399.00
+1666.00
+1827.00
+1974.00
+2095.00
+2152.00
+2205.00
+1926.00
+1556.00
+1338.00
+1588.00
+1777.00
+1794.00
+2160.00
+2280.00
+2198.00
+2307.00
+2393.00
+3028.00

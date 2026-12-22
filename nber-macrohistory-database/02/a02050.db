@@ -1,0 +1,88 @@
+"c           VAR 0259      02050 TTL BLD    875-933               MD= 1E-37   "
+"c           REF 0259         LOC  187 WIDTH  9             DK   3 COL 71-79  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              VALUE OF TOTAL BUILDING PERMITS, ST. LOUIS                    "
+"c              ------------------------------------------                    "
+"c                                                                            "
+"c              NBER SERIES:  02050                                           "
+"c              AREA COVERED:  U.S., ST. LOUIS                                "
+"c              UNITS:  MILLION CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE:  1875-1933                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  1875-1919:  MERCHANTS EXCHANGE OF ST. LOUIS,         "
+"c             "ANNUAL STATEMENT OF THE TRADE AND COMMERCE OF SAINT LOUIS,"   "
+"c              1893, 1914, AND 1920; 1920-33:  BLS BULLETINS ON BUILDINGS    "
+"c              PERMITS IN THE PRINCIPAL CITIES OF THE U.S. AND MONTHLY       "
+"c              LABOR REVIEW.                                                 "
+"c                                                                            "
+"c              NOTES:  DATA GIVE TOTAL VALUE OF PERMITS ISSUED DURING THE    "
+"c              YEAR.                                                         "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c              ----                                                          "
+"c                                                                            "
+-1
+1875.
+1933.
+5.66000
+3.50000
+3.23000
+2.58000
+3.82000
+3.79000
+4.45000
+5.01000
+7.12000
+7.32000
+7.38000
+7.03000
+8.16000
+8.03000
+9.77000
+13.6500
+13.2600
+16.9800
+12.8600
+11.8400
+14.3800
+10.0300
+9.47000
+7.83000
+8.25000
+5.92000
+13.2100
+12.8500
+14.5400
+14.0800
+23.4300
+29.9400
+21.8900
+21.1900
+23.7300
+19.6000
+18.6100
+20.6800
+15.3400
+12.8900
+11.4400
+15.4400
+12.5400
+6.35000
+20.5400
+17.6900
+14.5000
+25.2100
+41.3500
+39.7700
+55.0600
+42.7400
+41.4200
+42.8300
+27.0700
+17.3200
+16.6200
+4.41000
+13.0700

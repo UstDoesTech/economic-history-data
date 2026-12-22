@@ -1,0 +1,211 @@
+"c           VAR 0338      08206 FURN MAN R 947-960               MD= 1E-37   "
+"c           REF 0338         LOC  276 WIDTH  9             DK   5 COL 44-52  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              AVERAGE HOURLY EARNINGS, FURNITURE MANUFACTURING, BUREAU OF   "
+"c              LABOR STATISTICS                                              "
+"c              -----------------------------------------------------------   "
+"c                                                                            "
+"c              NBER SERIES:  08206                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  CENTS PER HOUR                                        "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1947-12/1960                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FOR 1947-1951, BUREAU OF LABOR STATISTICS,           "
+"c             "EMPLOYMENT, HOURS, AND EARNINGS, MANUFACTURING DIVISION,      "
+"c              DURABLE GOODS SUBDIVISION, FURNITURE AND FIXTURES, RELEASES   "
+"c              LS 53-2079 (FEBRUARY, 1953) AND LS 54-3712 (APRIL, 1954);     "
+"c              FOR 1952-1960, JUNE, 1956 AND 1958 RELEASES (PP. 120-121A OF  "
+"c              SUMMARY TABLE IN BINDER), MONTHLY LABOR REVIEW,"EMPLOYMENT    "
+"c              AND EARNINGS", AND MIMEOGRAPHED RELEASE FOR ADVANCED          "
+"c              ESTIMATES.                                                    "
+"c                                                                            "
+"c              NOTES:  SERIES 08206 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1920-1948 (2)--ORIGINAL DATA,  "
+"c              1947-1960.                                                    "
+"c                   THE BLS SERIES,"FURNITURE AND FIXTURES", IS NOT          "
+"c              COMPARABLE IN INDUSTRY COVERAGE TO THE NICB SERIES, SINCE IT  "
+"c              INCLUDES RELATED INDUSTRIES SUCH AS THE MANUFACTURE OF        "
+"c              OFFICE AND STORE FIXTURES, WINDOW AND DOOR SCREENS AND        "
+"c              SHADES, AND METAL FURNITURE, AND ALSO A FEW PLANTS ENGAGED    "
+"c              IN CABINET WORK (NICB, RESEARCH REPORT NO. 69,"WAGES,         "
+"c              HOURS, AND EMPLOYMENT IN AMERICAN MANUFACTURING INDUSTRIES,   "
+"c              1924, P. 102).                                                "
+"c                   FROM 1951 ON, THE FIGURES HAVE BEEN ROUNDED AND NO       "
+"c              FRACTIONS OF CENTS ARE AVAILABLE IN THE SOURCE.               "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+-12
+1947.01
+1960.12
+104.700
+105.600
+106.400
+106.900
+108.000
+109.100
+108.400
+109.600
+112.500
+113.900
+114.600
+115.300
+115.800
+116.100
+116.500
+117.000
+117.500
+118.400
+119.000
+119.800
+122.100
+122.400
+122.900
+123.200
+122.700
+123.100
+123.400
+123.000
+123.600
+124.000
+124.000
+123.000
+123.700
+123.300
+123.100
+124.400
+124.400
+125.400
+125.100
+125.100
+125.000
+125.600
+126.900
+128.200
+130.100
+132.100
+133.500
+134.200
+135.000
+137.000
+138.000
+138.000
+139.000
+138.000
+139.000
+140.000
+141.000
+141.000
+142.000
+143.000
+143.000
+144.000
+146.000
+146.000
+145.000
+146.000
+144.000
+145.000
+148.000
+149.000
+150.000
+151.000
+151.000
+151.000
+153.000
+153.000
+153.000
+153.000
+153.000
+154.000
+155.000
+156.000
+156.000
+157.000
+156.000
+155.000
+156.000
+156.000
+156.000
+157.000
+157.000
+157.000
+158.000
+158.000
+158.000
+159.000
+158.000
+159.000
+159.000
+160.000
+160.000
+161.000
+160.000
+163.000
+165.000
+165.000
+165.000
+165.000
+165.000
+166.000
+168.000
+168.000
+168.000
+169.000
+168.000
+170.000
+172.000
+173.000
+172.000
+174.000
+172.000
+173.000
+174.000
+173.000
+174.000
+175.000
+174.000
+176.000
+177.000
+177.000
+176.000
+177.000
+176.000
+177.000
+177.000
+177.000
+177.000
+178.000
+177.000
+178.000
+180.000
+179.000
+179.000
+180.000
+180.000
+179.000
+181.000
+181.000
+181.000
+183.000
+183.000
+183.000
+183.000
+183.000
+183.000
+185.000
+185.000
+185.000
+186.000
+185.000
+185.000
+186.000
+186.000
+186.000
+187.000
+187.000
+187.000
+188.000

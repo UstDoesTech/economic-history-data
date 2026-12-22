@@ -1,0 +1,55 @@
+"c           VAR 0125      09023 VICE CO 1R 917-940               MD= 1E-37   "
+"c           REF 0125         LOC 1086 WIDTH  9             DK  18 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              DEFICITS, SERVICE COMPANIES (PROFESSIONAL, HOTELS AND         "
+"c              AMUSEMENT, ETC.)                                              "
+"c              -----------------------------------------------------         "
+"c                                                                            "
+"c              NBER SERIES:  09023                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  THOUSANDS OF DOLLARS                                  "
+"c              ANNUAL COVERAGE:  1917-1940                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUREAU OF INTERNAL REVENUE:  STATISTICS OF INCOME,   "
+"c              1916 AND SUCCESSIVE YEARS.                                    "
+"c                                                                            "
+"c              NOTES:  1936-1940 DATA WERE COMPUTED BY NBER FROM DATA IN     "
+"c              STATISTICS OF INCOME (SEE NOTES).  THE 1938 DATA WERE         "
+"c              ADJUSTED BY NBER TO CONFORM TO 1937 INDUSTRIAL                "
+"c              CLASSIFICATION (SEE NOTES).                                   "
+"c                   DATA FOR 1939-1940 ARE BASED ON 1938 STANDARD            "
+"c              INDUSTRIAL CLASSIFICATION.                                    "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c                                                                            "
+-1
+1917.
+1940.
+30214.0
+20362.0
+20470.0
+29199.0
+45939.0
+59615.0
+59141.0
+66650.0
+72226.0
+103772.
+117065.
+126709.
+154215.
+179230.
+241288.
+480481.
+378023.
+283406.
+268518.
+253998.
+219208.
+119424.
+104309.
+96629.0

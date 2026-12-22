@@ -1,0 +1,40 @@
+"c           VAR 0380      02219 RES CNST   946-958               MD= 1E-37   "
+"c           REF 0380         LOC 1276 WIDTH  9             DK  21 COL 26-34  "
+"c                                                                            "
+"c                                                                            "
+"c              PRIVATE NEW CONSTRUCTION EXPENDITURE, NONFARM RESIDENTIAL,    "
+"c              MULTIFAMILY DWELLING, GOLDSMITH, 1946-1958                    "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  02219                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLION CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE:  1946-58                                     "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  RAYMOND W. GOLDSMITH,"THE NATIONAL WEALTH OF THE     "
+"c              UNITED STATES IN THE POSTWAR PERIOD," TABLE B-1, P. 225.      "
+"c                                                                            "
+"c              NOTES:  FOR FURTHER INFORMATION ON THIS SERIES CONSULT THE    "
+"c              SOURCE WORKS CITED ABOVE.                                     "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1946.
+1958.
+150.000
+326.000
+600.000
+831.000
+859.000
+479.000
+430.000
+506.000
+491.000
+503.000
+555.000
+517.000
+550.000

@@ -1,0 +1,164 @@
+"c           VAR 0662      01246 LEAD    3R 947-957               MD= 1E-37   "
+"c           REF 0662         LOC 2130 WIDTH  9             DK  34 COL 53-61  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              REFINED LEAD SHIPMENTS                                        "
+"c              ----------------------                                        "
+"c                                                                            "
+"c              NBER SERIES:  01246                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  THOUSANDS OF SHORT TONS                               "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1947-03/1957                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  SURVEY OF CURRENT BUSINESS, SUCCESSIVE SUPPLEMENTS   "
+"c              THROUGH THE SEPTEMBER 1955 ISSUE; AMERICAN BUREAU OF METAL    "
+"c              STATISTICS, YEARBOOK, 1941 AND FOLLOWING ISSUES.              "
+"c                                                                            "
+"c              NOTES:  SERIES 01246 IS PRESENTE HERE AS TWO                  "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1928-1949  (2)--ORIGINAL DATA, "
+"c              1946-1957                                                     "
+"c                   BEGINNING IN 1947 SHIPMENTS FROM SECONDARY REFINERS ARE  "
+"c              EXCLUDED.                                                     "
+"c                   NO MONTHLY FIGURES ARE GIVEN FOR 1946 FOR WHICH,         "
+"c              HOWEVER, A REVISED ANNUAL TOTAL IS SHOWN.                     "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1947.01
+1957.12
+42.5000
+46.7000
+48.2000
+46.9000
+46.7000
+51.2000
+49.1000
+43.9000
+40.5000
+51.9000
+50.8000
+48.4000
+48.6000
+44.3000
+48.5000
+42.0000
+44.6000
+43.9000
+37.4000
+31.4000
+32.4000
+36.4000
+38.2000
+42.9000
+48.6000
+39.5000
+26.7000
+16.2000
+19.1000
+29.1000
+32.6000
+33.6000
+28.3000
+22.7000
+36.8000
+22.7000
+25.7000
+21.9000
+22.4000
+33.8000
+45.7000
+35.8000
+41.2000
+47.0000
+55.9000
+62.1000
+58.7000
+49.6000
+51.3000
+49.1000
+50.9000
+42.0000
+41.0000
+40.0000
+44.4000
+40.3000
+31.7000
+31.2000
+37.1000
+37.3000
+40.4000
+41.2000
+39.2000
+37.9000
+28.5000
+39.5000
+49.7000
+41.3000
+45.8000
+41.0000
+48.3000
+39.4000
+35.5000
+36.8000
+42.2000
+39.5000
+48.9000
+44.1000
+35.7000
+40.8000
+41.6000
+45.0000
+43.2000
+35.0000
+37.1000
+36.6000
+47.8000
+47.2000
+40.2000
+47.0000
+37.2000
+43.4000
+30.9000
+36.3000
+34.9000
+37.0000
+40.5000
+46.6000
+42.4000
+44.9000
+46.1000
+45.0000
+26.5000
+41.5000
+46.2000
+52.1000
+51.4000
+48.2000
+49.7000
+39.4000
+39.3000
+45.0000
+40.7000
+41.5000
+36.5000
+48.4000
+47.5000
+45.3000
+47.3000
+44.2000
+40.5000
+37.5000
+38.2000
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

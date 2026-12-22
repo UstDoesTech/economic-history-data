@@ -1,0 +1,97 @@
+"c           VAR 0012      09082 QUICK   2R 946-961               MD= 1E-37   "
+"c           REF 0012         LOC   69 WIDTH  9             DK   1 COL 71-79  "
+"c                                                                            "
+"c                                                                            "
+"c              QUICK RATIO, NONFINANCIAL CORPORATIONS, BY QUARTERS           "
+"c              ---------------------------------------------------           "
+"c                                                                            "
+"c              NBER SERIES:  09082                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  PERCENTAGE                                            "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1946 - FOURTH, 1961               "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  CALCULATED FROM"WORKING CAPITAL OF U.S.              "
+"c              CORPORATIONS,"  SECURITIES AND EXCHANGE COMMISSION.           "
+"c                                                                            "
+"c              NOTES:  SERIES 09082 IS PRESENTED  HERE AS 2                  "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1946-1961  (2)--ORIGINAL       "
+"c              DATA, 1961-1969.                                              "
+"c                   INCLUDES ALL CORPORATIONS, EXCLUDING BANKS, SAVINGS AND  "
+"c              LOAD ASSOCIATIONS, AND INSURANCE AND INVESTMENT COMPANIES.    "
+"c              THE BREAK IN CONTINUITY IS DUE TO THE REVISED METHOD OF       "
+"c              ESTIMATES.  FOR FURTHER DETAILS, SEE E. FIEDLER,"MEASURES     "
+"c              OF CREDIT RISK AND EXPERIENCE," (NBER, 1971), P. 313 AND      "
+"c              SERIES 09081.                                                 "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 11/24/93.                         "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1946.1
+1961.4
+96.9000
+95.7000
+88.7000
+78.0000
+71.7000
+71.1000
+67.7000
+64.3000
+63.4000
+63.8000
+61.2000
+61.2000
+63.2000
+68.8000
+70.6000
+72.1000
+72.8000
+73.2000
+69.2000
+62.6000
+58.3000
+58.2000
+56.2000
+55.4000
+52.8000
+55.2000
+53.1000
+52.6000
+51.0000
+51.8000
+51.6000
+53.5000
+51.5000
+51.7000
+52.3000
+52.8000
+50.9000
+50.4000
+48.3000
+48.0000
+44.3000
+42.2000
+40.5000
+41.3000
+39.6000
+38.8000
+38.5000
+40.2000
+39.2000
+39.2000
+39.0000
+41.1000
+39.4000
+39.0000
+38.6000
+38.6000
+36.2000
+35.4000
+34.6000
+35.7000
+35.1000
+35.9000
+34.9000
+35.7000

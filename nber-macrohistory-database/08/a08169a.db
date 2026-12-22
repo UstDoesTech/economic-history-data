@@ -1,0 +1,43 @@
+"c           VAR 0034      08169 AGGR PAY A 909-919               MD= 1E-37   "
+"c           REF 0034         LOC  267 WIDTH  9             DK   5 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              AGGREGATE PAYMENTS INCLUDING ENTREPRENEURIAL SAVINGS          "
+"c              ----------------------------------------------------          "
+"c                                                                            "
+"c              NBER SERIES:  08169                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1909-1919                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  SIMON KUZNETS, UNPUBLISHED DATA.                     "
+"c                                                                            "
+"c              NOTES:  SERIES 08169 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1909-1919  (2)--ORIGINAL       "
+"c              DATA, 1919-1938  (3)--ORIGINAL DATA, 1929-1943.               "
+"c                   ALL THREE SERIES DIFFER FROM NATIONAL INCOME IN THAT     "
+"c              THEY EXCLUDE CORPORATE AND GOVERNMENT SAVINGS. ALSO THEY      "
+"c              EXCLUDE IMPUTED RENT ON OWNED HOMES, DATA WHICH ARE           "
+"c              AVAILABLE FOR THE KING AND KUZNETS' SERIES.                   "
+"c                   THIS VARIABLE REFERS TO REALIZED INCOME, ADJUSTED BY     "
+"c              KUZNETS, PLUS A ROUGH ESTIMATE OF ENTREPRENEURIAL SAVINGS.    "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 2/20/94.                          "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1909.
+1919.
+28414.0
+30007.0
+30020.0
+32181.0
+33702.0
+33091.0
+35343.0
+42020.0
+50986.0
+56760.0
+63914.0

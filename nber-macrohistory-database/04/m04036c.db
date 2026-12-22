@@ -1,0 +1,114 @@
+"c           VAR 0093      04036 WP BANAN R 935-942               MD= 1E-37   "
+"c           REF 0093         LOC  798 WIDTH  9             DK  13 COL 44-52  "
+"c                                                 EXP DEC=  3                "
+"c                                                                            "
+"c              WHOLESALE PRICE OF BANANAS                                    "
+"c              --------------------------                                    "
+"c                                                                            "
+"c              NBER SERIES:  04036                                           "
+"c              AREA COVERED:  U.S. --NEW YORK CITY                           "
+"c              UNITS:  DOLLARS PER HUNDRED POUNDS                            "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1935-11/1935, 03/1936-02/1938,          "
+"c              04/1938-01/1941, 03/1941-12/1942                              "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BLS WHOLESALE PRICE BULLETINS, AND DIRECT FROM BLS   "
+"c                                                                            "
+"c              NOTES:  SERIES 04036 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)-- ORIGINAL DATA, 1913-1933 (2)--ORIGINAL DATA, "
+"c              1932-1940 (3)--ORIGINAL DATA, 1935-1942.                      "
+"c                   PRICES ARE FOR HONDURAS 9S.                              "
+"c                   THERE WERE NO QUOTATIONS FOR DECEMBER, 1935-FEBRUARY,    "
+"c              1936, MARCH, 1938, OR FEBRUARY, 1941.                         "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1936.01
+1942.12
+NA
+NA
+2.76300
+2.35000
+2.90000
+2.83400
+3.04500
+2.95300
+2.73400
+2.85000
+2.57500
+2.31800
+2.90500
+2.73800
+2.25000
+2.60300
+2.77300
+2.81000
+2.63500
+2.56800
+3.01500
+2.72300
+2.61800
+2.64800
+2.52500
+2.64500
+NA
+2.29000
+2.78800
+2.33000
+2.49000
+2.71400
+2.57000
+2.73800
+2.77600
+2.74500
+2.89800
+2.42000
+2.60300
+2.71000
+2.79000
+2.77300
+2.86800
+2.46600
+2.65800
+3.06000
+2.85300
+3.35000
+2.41600
+2.99000
+2.87300
+2.55200
+2.78500
+2.81500
+2.54200
+2.91800
+3.00800
+3.08200
+3.25500
+2.74400
+2.69000
+NA
+3.19700
+3.93400
+3.95000
+3.09000
+2.90000
+3.24500
+3.40000
+4.21800
+2.64300
+2.40400
+2.56800
+5.36800
+5.99400
+8.88800
+7.83500
+7.66000
+6.73800
+8.76000
+8.76000
+8.76000
+8.76000
+8.76000

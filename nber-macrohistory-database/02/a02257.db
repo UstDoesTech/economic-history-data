@@ -1,0 +1,42 @@
+"c           VAR 0330      02257 PVT HSG    946-963               MD= 1E-37   "
+"c           REF 0330         LOC  826 WIDTH  9             DK  14 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              PRIVATE NONFARM NEW HOUSING UNITS, CONSTANT DOLLARS,          "
+"c              BLS-DEPARTMENT OF COMMERCE                                    "
+"c              ----------------------------------------------------          "
+"c                                                                            "
+"c              NBER SERIES:  02257                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLION 1957-59 DOLLARS                               "
+"c              ANNUAL COVERAGE:  1945-63                                     "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUREAU OF THE CENSUS (SEE INTRODUCTORY NOTES ON      "
+"c              BLS-DEPT. OF COMMERCE DATA)                                   "
+"c                  SEE V257                                                  "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-1
+1946.
+1963.
+8266.00
+11066.0
+13411.0
+13241.0
+19257.0
+15258.0
+14457.0
+14833.0
+16631.0
+19722.0
+16715.0
+14979.0
+15552.0
+18751.0
+15747.0
+15474.0
+17508.0
+18465.0

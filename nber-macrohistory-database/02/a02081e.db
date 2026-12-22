@@ -1,0 +1,77 @@
+"c           VAR 0262      02081ENON-RES    885-935               MD= 1E-37   "
+"c           REF 0262         LOC  214 WIDTH  9             DK   4 COL 35-43  "
+"c                                                                            "
+"c                                                                            "
+"c              GERMANY:  NUMBER OF NONRESIDENTIAL BUILDINGS CONSTRUCTED,     "
+"c              HAMBURG, STATISTICHES LANDESAMT                               "
+"c              ---------------------------------------------------------     "
+"c                                                                            "
+"c              NBER SERIES:  02081E                                          "
+"c              AREA COVERED:  GERMANY, HUMBURG                               "
+"c              UNITS:  NUMBER OF BUILDINGS                                   "
+"c              ANNUAL COVERAGE:  1885-1935                                   "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  STATISTICHES JAHRBUCH, 1890, P.87; 1920, PP. 131-2;  "
+"c              1925, P. 114; 1935/36, P. 70.                                 "
+"c                                                                            "
+"c              NOTES:  BEGINNING 1913, CERTAIN SUBURBS ARE INCLUDED.         "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1885.
+1935.
+402.000
+384.000
+537.000
+565.000
+694.000
+669.000
+501.000
+521.000
+461.000
+497.000
+351.000
+452.000
+311.000
+391.000
+386.000
+424.000
+414.000
+410.000
+486.000
+495.000
+513.000
+576.000
+678.000
+644.000
+461.000
+678.000
+536.000
+556.000
+608.000
+516.000
+263.000
+213.000
+184.000
+120.000
+241.000
+464.000
+525.000
+597.000
+518.000
+555.000
+680.000
+591.000
+597.000
+506.000
+341.000
+305.000
+194.000
+120.000
+106.000
+82.0000
+111.000

@@ -1,0 +1,93 @@
+"c           VAR 0407      02053 RES BLD    868-920               MD= 1E-37   "
+"c           REF 0407         LOC 1519 WIDTH  9             DK  25 COL 17-25  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              UNITED STATES: VALUE OF PLANS FOR RESIDENTIAL BUILDING,       "
+"c              MANHATTAN                                                     "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES: 02053                                            "
+"c              AREA COVERED: U.S., MANHATTAN                                 "
+"c              UNITS: MILLION CURRENT DOLLARS                                "
+"c              ANNUAL COVERAGE: 1868-1920                                    "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: 1868-80: NY CITY RECORD, 1881-92: NYC, ANNUAL REPORT  "
+"c              OF FIRE DEPT.; 1893-1901: NY CITY RECORD AND ANNUAL REPORT    "
+"c              OF BUILDING DEPT; 1902-35: NYC (BRONX), ANNUAL REPORT OF      "
+"c              PRESIDENT; 1936-44: RECORDS OF DEPT. OF HOUSING AND           "
+"c              BUILDINGS.                                                    "
+"c                                                                            "
+"c              NOTES: THE DATA FOR 1868-1920 COVER MANHATTAN AND PORTIONS    "
+"c              OF THE BRONX (THE ENTIRE BRONX BEGINNING 1898. FIGURES FOR    "
+"c              1898-1901 ARE ESTIMATED RESIDENTIAL BUILDINGS FOR 4 BOROUGHS  "
+"c              EXCLUDING BROOKLYN MULTIPLIED BY RATIO OF TOTAL NEW           "
+"c              BUILDINGS FOR MANHATTAN AND BRONX TO TOTAL NEW BUILDINGS FOR  "
+"c              THE 4 BOROUGHS). PUBLISHED FIGURES FOR 1880 AND 1892 ARE FOR  "
+"c              FIVE MONTHS RAISED ON BASIS OF TOTAL NEW BUILDINGS, 12        "
+"c              MONTHS TO TOTAL NEW BUILDINGS, 5 MONTHS. FROM 1902-ON, DATA   "
+"c              ARE SHOWN FOR MANHATTAN ONLY. RESIDENTIAL BUILDINGS ARE SUM   "
+"c              OF DETACHED DWELLINGS, FLATS, AND TENEMENTS (FRAME TENEMENTS  "
+"c              AND OTHER STRUCTURES FOR 1898-1901; NOTES SAY"OTHER" IS A     "
+"c              SMALL QUANTITY.                                               "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1868.
+1920.
+24.7000
+26.3000
+24.7000
+31.2000
+19.8000
+13.7000
+12.5000
+13.7000
+11.6000
+10.8000
+12.2000
+18.8000
+24.1000
+29.1000
+34.9000
+32.0000
+31.8000
+37.6000
+47.6000
+54.7000
+33.6000
+48.4000
+44.7000
+33.4000
+33.8000
+25.9000
+29.0000
+51.3000
+34.1000
+44.8000
+54.5000
+89.4000
+38.3000
+62.7000
+25.7000
+33.3000
+65.7000
+111.600
+83.2000
+45.4000
+44.7000
+109.100
+77.1000
+49.0000
+58.9000
+41.2000
+33.8000
+49.6000
+53.5000
+7.70000
+3.90000
+28.4000
+22.8000

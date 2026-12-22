@@ -1,0 +1,121 @@
+"c           VAR 0010      05128 BOOK ON 3S 947-967               MD= 1E-37   "
+"c           REF 0010         LOC   51 WIDTH  9             DK   1 COL 53-61  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              CHANGE IN BOOK VALUE OF STOCKS ON HAND AND ON ORDER, ALL      "
+"c              INDUSTRIES, SEASONALLY ADJUSTED                               "
+"c              --------------------------------------------------------      "
+"c                                                                            "
+"c              NBER SERIES:  05128                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLLARS AT ANNUAL RATES                  "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  SECOND,1947 - SECOND,1967                "
+"c              MONTHLY COVERAGE:  02/1947-06/1967                            "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY SOURCE           "
+"c              SOURCE:  U.S. BUREAU OF THE CENSUS, DATA FOR 1947-1952:       "
+"c              COMPUTED BY NBER FROM SERIES 05114 (CHANGE IN MANUFACTURING   "
+"c              AND TRADE INVENTORIES, BOOK VALUE) AND CHANGE IN              "
+"c              MANUFACTURERS' UNFILLED ORDERS, TOTAL, FROM"MANUFACTURERS'    "
+"c              SHIPMENTS, INVENTORIES, AND ORDERS," CENSUS SERIES M3-1,      "
+"c              SUPPLEMENT NO. 2; DATA FOR 1953-JULY 1963:  SAME CENSUS       "
+"c              SERIES AND TITLE, 1947-1963 REVISED; DATA FOR AUGUST          "
+"c              1963-1967:  SAME SERIES, MONTHLY ISSUES                       "
+"c                                                                            "
+"c              NOTES:  THE CHANGE IN MANUFACTURERS' UNFILLED ORDERS WAS      "
+"c              ADDED TO THE CHANGE IN THE BOOK VALUE OF TOTAL INVENTORIES,   "
+"c              AND THE SUM WAS CONVERTED TO ANNUAL RATES.  1947 FIGURES FOR  "
+"c              THE CHANGE IN INVENTORIES ARE BASED ON AN EARLIER SET OF      "
+"c              ESTIMATES THAT WAS ADJUSTED TO THE LEVEL OF THE DATA          "
+"c              BEGINNING IN 1948 IN THE SOURCE.                              "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 2/27/94.                          "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1947.1
+1967.4
+NA
+2.98000
+-2.61000
+5.68000
+0.980000
+5.35000
+5.44000
+-6.65000
+-10.0100
+-21.7400
+-4.38000
+-2.69000
+7.95000
+15.0000
+49.4800
+38.5200
+77.5800
+41.7500
+12.7800
+12.8100
+10.3500
+19.2700
+12.5100
+0.770000
+14.5200
+2.12000
+-28.5500
+-31.8100
+-30.4100
+-24.2400
+-11.0700
+2.29000
+16.9500
+9.79000
+18.7000
+26.8700
+16.2400
+15.7500
+20.8300
+7.82000
+-2.29000
+-9.18000
+-14.8700
+-23.4300
+-22.7900
+-10.5700
+-1.43000
+9.05000
+17.8400
+11.6500
+3.57000
+9.26000
+-5.37000
+-6.68000
+-0.590000
+-9.38000
+-7.45000
+3.61000
+6.49000
+10.4400
+8.25000
+0.100000
+-1.19000
+5.86000
+13.2500
+7.04000
+4.21000
+7.35000
+7.41000
+13.4000
+13.7500
+16.3300
+16.6400
+16.3000
+17.1100
+25.4300
+28.7700
+33.7400
+29.6600
+21.8300
+-4.33000
+6.90000
+NA
+NA

@@ -1,0 +1,92 @@
+"c           VAR 0357      02201 PVT HSNG R 900-959               MD= 1E-37   "
+"c           REF 0357         LOC 1069 WIDTH  9             DK  17 COL 71-79  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              NUMBER OF NEW PRIVATE NONFARM HOUSING UNITS STARTED,          "
+"c              ONE-FAMILY, BLANK-BLS-BUREAU OF THE CENSUS                    "
+"c              ----------------------------------------------------          "
+"c                                                                            "
+"c              NBER SERIES:  02201                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  THOUSAND UNITS                                        "
+"c              ANNUAL COVERAGE:  1900-59                                     "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1940 - 12/1963                          "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  1900-1919:  BLANK,"VOLUME OF RESIDENTIAL CON-        "
+"c              STRUCTION."  1920-1939:"NONFARM HOUSING STARTS 1889-1958,"    "
+"c              BLS BULLETIN 1260, 1959.  1940- 1959: "HOUSING STATISTICS,    "
+"c              HISTORICAL SUPPLEMENT, JUNE 1960," HOUSING AND HOME           "
+"c              FINANCE AGENCY.                                               "
+"c                                                                            "
+"c              NOTES:  SERIES 02201 IS PRESENTED HERE AS 2 VARIABLES:  (1)   "
+"c              ORIGINAL DATA, BLANK-BLS, 1900-59; (2) ORIGINAL DATA,         "
+"c              CENSUS, 1959-63.                                              "
+"c                  FOR INFORMATON ON CONTENT AND ESTIMATION PROCEDURES, SEE  "
+"c              INTRODUCTORY NOTES ON BLANK-BLS-CENSUS HOUSING START DATA.    "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-1
+1900.
+1959.
+123.000
+177.000
+171.000
+174.000
+207.000
+336.000
+316.000
+291.000
+286.000
+328.000
+251.000
+249.000
+259.000
+263.000
+263.000
+262.000
+267.000
+166.000
+91.0000
+239.000
+202.000
+316.000
+437.000
+513.000
+534.000
+572.000
+491.000
+454.000
+436.000
+316.000
+227.000
+187.000
+118.000
+76.0000
+109.000
+182.200
+238.500
+265.800
+316.400
+373.000
+447.600
+533.200
+252.300
+136.300
+114.600
+184.600
+590.000
+740.200
+763.200
+792.400
+1150.70
+892.200
+939.100
+932.800
+1077.30
+1190.00
+980.700
+840.200
+932.500
+1078.50

@@ -1,0 +1,47 @@
+"c           VAR 0206      06073 CON OUT 1R 919-943               MD= 1E-37   "
+"c           REF 0206         LOC 1815 WIDTH  9             DK  29 COL 53-61  "
+"c                                                                            "
+"c                                                                            "
+"c              CONSUMER OUTLAY, TOTAL, IN CURRENT PRICES                     "
+"c              -----------------------------------------                     "
+"c                                                                            "
+"c              NBER SERIES:  06073                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1919-1943                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  SIMON KUZNETS, NATIONAL PRODUCT SINCE 1869 (NBER),   "
+"c              1946, TABLE I-5, P. 35 AND PP. 3-13 FOR CONTENTS OF DATA.     "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+-1
+1919.
+1943.
+53988.0
+63011.0
+56263.0
+56205.0
+62887.0
+66181.0
+66588.0
+72110.0
+71806.0
+73938.0
+76723.0
+73514.0
+60254.0
+47282.0
+45886.0
+52777.0
+53963.0
+59206.0
+65874.0
+64876.0
+67900.0
+72200.0
+81500.0
+89900.0
+99400.0

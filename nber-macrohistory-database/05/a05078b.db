@@ -1,0 +1,37 @@
+"c           VAR 0278      05078 STONE   1R 934-941               MD= 1E-37   "
+"c           REF 0278         LOC 2463 WIDTH  9             DK  39 COL 71-79  "
+"c                                                                            "
+"c                                                                            "
+"c              INVENTORY HOLDINGS ON DECEMBER 31 IN CURRENT VALUATION,       "
+"c              STONE, CLAY, AND GLASS AND RELATED PRODUCTS COMPANIES         "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES:  05078                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1934-1941                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  COMPILED BY MOSES ABRAMOVITZ;  SEE HIS INVENTORIES   "
+"c              AND BUSINESS CYCLES, WITH SPECIAL REFERENCE TO                "
+"c              MANUFACTURERS' INVENTORIES.                                   "
+"c                                                                            "
+"c              NOTES:  SERIES 05078 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1918-1934 (2)--ORIGINAL DATA,  "
+"c              1934-1941.                                                    "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1934.
+1941.
+247.000
+264.000
+292.000
+336.000
+302.000
+315.000
+342.000
+406.000

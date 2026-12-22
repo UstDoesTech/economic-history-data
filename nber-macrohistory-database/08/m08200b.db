@@ -1,0 +1,157 @@
+"c           VAR 0663      08200 FUR MAN 3R 947-956               MD= 1E-37   "
+"c           REF 0663         LOC  528 WIDTH  9             DK   9 COL 26-34  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              AVERAGE ACTUAL HOURS OF WORK PER WEEK, FURNITURE              "
+"c              MANUFACTURING, BLS                                            "
+"c              ------------------------------------------------              "
+"c                                                                            "
+"c              NBER SERIES:  08200                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  HOURS                                                 "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1947-12/1956                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUREAU OF LABOR STATISTICS, EMPLOYMENT, HOURS, AND   "
+"c              EARNINGS, MANUFACTURING DIVISION, DURABLE GOODS SUBDIVISION,  "
+"c              FURNITURE AND FIXTURES, RELEASES LS53-2079, FEBRUARY, 1953,   "
+"c              MAY, 1955, JUNE, 1956; MONTHLY LABOR REVIEW THEREAFTER.       "
+"c                                                                            "
+"c              NOTES:  SERIES 08200 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1920-1942  (2)--ORIGINAL DATA, "
+"c              1947-1956.                                                    "
+"c                   THIS SEGMENT IS NOT COMPARABLE TO THE PRECEEDING         "
+"c              NATIONAL INDUSTRIAL CONFERENCE BOARD SEGMENT BECAUSE IT       "
+"c              INCLUDES OTHER INDUSTRIES RELATED TO FURNITURE MANUFACTURE,   "
+"c              SUCH AS THE MANUFACTURING OF OFFICE AND STORE FIXTURES,       "
+"c              WINDOW AND DOOR SCREENS AND SHADES, METAL FURNITURE, AND      "
+"c              ALSO A FEW PLANTS ENGAGED IN CABINET WORK (SEE NICB RESEARCH  "
+"c              REPORT NO. 69, 1924, P. 102).                                 "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1947.01
+1956.12
+41.9000
+41.8000
+41.5000
+41.2000
+41.3000
+41.5000
+40.7000
+41.0000
+41.4000
+42.3000
+42.0000
+42.8000
+42.1000
+41.8000
+41.7000
+40.8000
+40.7000
+40.6000
+40.1000
+40.6000
+40.7000
+41.6000
+40.7000
+41.2000
+39.4000
+39.8000
+39.6000
+38.7000
+38.5000
+39.0000
+38.6000
+40.4000
+41.0000
+41.7000
+41.2000
+42.2000
+41.1000
+41.7000
+41.7000
+41.3000
+41.2000
+41.8000
+41.0000
+42.8000
+42.6000
+42.6000
+42.6000
+42.3000
+41.5000
+42.1000
+42.2000
+41.0000
+40.3000
+40.3000
+39.6000
+40.6000
+41.2000
+41.4000
+41.2000
+42.1000
+41.4000
+41.4000
+41.2000
+40.5000
+40.8000
+41.0000
+40.4000
+41.4000
+42.1000
+42.5000
+42.1000
+42.9000
+41.4000
+41.5000
+41.7000
+41.3000
+41.0000
+41.0000
+39.9000
+40.9000
+40.5000
+41.1000
+40.7000
+40.7000
+39.6000
+40.1000
+40.1000
+39.1000
+38.8000
+39.6000
+39.5000
+40.6000
+40.8000
+41.2000
+40.9000
+41.4000
+40.5000
+41.3000
+41.3000
+40.3000
+40.7000
+41.6000
+40.6000
+42.0000
+42.3000
+42.4000
+42.0000
+42.3000
+40.8000
+41.1000
+41.0000
+40.2000
+39.9000
+40.3000
+40.2000
+41.1000
+41.3000
+41.6000
+40.5000
+41.7000

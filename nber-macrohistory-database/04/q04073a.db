@@ -1,0 +1,118 @@
+"c           VAR 0056      04073 RI PARIS R 915-939               MD= 1E-37   "
+"c           REF 0056         LOC  465 WIDTH  9             DK   8 COL 26-34  "
+"c                                                                            "
+"c                                                                            "
+"c              RETAIL PRICE INDEX, PARIS (13 ARTICLES)                       "
+"c              ---------------------------------------                       "
+"c                                                                            "
+"c              NBER SERIES:  04073                                           "
+"c              AREA COVERED:  FRANCE --PARIS                                 "
+"c              UNITS:  JULY, 1914=100                                        "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  THIRD, 1914-FOURTH, 1933                 "
+"c              MONTHLY COVERAGE:  01/1919-08/1939                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BULLETIN DE STATISTIQUE DE LA FRANCE, APRIL, 1918,   "
+"c              P.261 AND FOLLOWING.  THE JULY-SEPTEMBER 1931 ISSUE, P.576,   "
+"c              GIVES THE DATA FOR 1920-1931.  SEE ALSO P.548 OF 1931/32      "
+"c              ISSUE.                                                        "
+"c                                                                            "
+"c              NOTES:  SERIES 04073 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)-- ORIGINAL DATA, 1914-1939 (2)--ORIGINAL       "
+"c              DATA, 1929-1939.                                              "
+"c                   DATA WERE ALSO CHECKED THROUGH 1931 FROM FRANCE,         "
+"c              STATISTIQUE GENERAL, L'INDICE DU MOUVEMENT  ECONOMIQUE EN     "
+"c              FRANCE, 1901 A 1931, PP. 121-123.                             "
+"c                   L AND C, EC. SER. BULL. FEBRUARY 7, 1938, 9.42: "INDEX   "
+"c              FOR PARIS CALCULATED FOR 13 COMMODITIES BY THE STATISTIQUE    "
+"c              GENERAL DURING THE MONTH, GIVING EACH COMMODITY A WEIGHT      "
+"c              COORESPONDING TO THE CONSUMPTION OF A FAMILY OF FOUR          "
+"c              PERSONS."  (THE COMMODITIES CONSIST OF 11 FOODS, KEROSENE,    "
+"c              AND ALCOHOL.)                                                 "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1914.1
+1933.4
+NA
+NA
+100.000
+100.000
+122.000
+116.000
+122.000
+120.000
+137.000
+135.000
+132.000
+138.000
+139.000
+147.000
+183.000
+184.000
+191.000
+218.000
+206.000
+237.000
+240.000
+262.000
+252.000
+282.000
+308.000
+368.000
+384.000
+423.000
+383.000
+319.000
+317.000
+326.000
+306.000
+309.000
+292.000
+297.000
+315.000
+326.000
+329.000
+356.000
+384.000
+376.000
+366.000
+394.000
+411.000
+416.000
+425.000
+446.000
+490.000
+523.000
+583.000
+617.000
+586.000
+583.000
+542.000
+514.000
+525.000
+545.000
+543.000
+582.000
+602.000
+621.000
+604.000
+614.000
+599.000
+589.000
+621.000
+644.000
+648.000
+635.000
+599.000
+561.000
+563.000
+558.000
+515.000
+505.000
+501.000
+480.000
+474.000
+507.000

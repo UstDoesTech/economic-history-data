@@ -1,0 +1,206 @@
+"c           VAR 0837      02124 BRCK PRD R 923-936               MD= 1E-37   "
+"c           REF 0837         LOC 2455 WIDTH  9             DK  39 COL 71-79  "
+"c                                                                            "
+"c                                                                            "
+"c              BRICK PRODUCTION, ORIGINAL DATA                               "
+"c              -------------------------------                               "
+"c                                                                            "
+"c              NBER SERIES: 02124                                            "
+"c              AREA COVERED: UNITED STATES                                   "
+"c              UNITS: THOUSAND BRICKS (AVERAGE PER PLANT)                    "
+"c              ANNUAL COVERAGE: NONE                                         "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: 1/1923 - 2/1936                             "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: SEE V124                                              "
+"c                                                                            "
+"c              NOTES: SERIES 02124 HAS BEEN SUBDIVIDED INTO THREE VARIABLES: "
+"c              (1) V836 -- ORIGINAL DATA, 1919-1925; (2) V837 -- ORIGINAL    "
+"c              DATA, 1923-1936; (3) V838 -- ORIGINAL DATA, 1943-1946.        "
+"c                  FIGURES FOR 1923-36 ARE AVERAGE PER PLANT TO ALLOW FOR    "
+"c              VARIATIONS IN NUMBER OF FIRMS REPORTING; AVERAGE PER PLANT    "
+"c              OF 54 FROM 1928 ON PRIOR TO 1928 FIGURES WERE AVAILABLE FROM  "
+"c              ONLY 20-30 OF THESE. THE AVERAGE OF WHICH WERE BUILT UP TO    "
+"c              INCLUDE 54 PLANTS BY USING A 1929 AVERAGE AS A BASE.          "
+"c                  1930-36 COMPILED BY AMERICAN FACE BRICK ASSOCIATION AND   "
+"c              DISPLACES DATA ON BRICK PRODUCTION FORMERLY SHOWN. CHANGE     "
+"c              NECESSARY DUE TO FACT THAT SINCE 1929 MUCH BRICK WAS STORED   "
+"c              IN KILNS AND NOT PROMPTLY DRAWN. THUS DRAWN FIGURES DID NOT   "
+"c              ACCURATELY REPRESENT PRODUCTION. PRIOR TO 1929 THE BRICK      "
+"c              DRAWN CLOSELY APPROXIMATED MACHINE PRODUCTION AND THE 2       "
+"c              SERIES MAY BE REGARDED AS FAIRLY COMPARABLE OVER ENTIRE       "
+"c              PERIOD.                                                       "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c           ...............................................................  "
+-12
+1923.01
+1936.12
+900.000
+780.000
+784.000
+1202.00
+1296.00
+1009.00
+1051.00
+1359.00
+800.000
+985.000
+992.000
+853.000
+804.000
+990.000
+1379.00
+1380.00
+1310.00
+1265.00
+1278.00
+1434.00
+1270.00
+1402.00
+1195.00
+918.000
+794.000
+956.000
+1219.00
+1511.00
+1157.00
+1124.00
+1540.00
+1673.00
+1240.00
+1489.00
+1218.00
+925.000
+995.000
+1069.00
+1200.00
+1309.00
+1220.00
+1213.00
+1361.00
+1685.00
+1320.00
+1281.00
+1254.00
+1070.00
+1037.00
+1288.00
+1499.00
+1369.00
+1169.00
+1188.00
+1194.00
+1372.00
+1150.00
+1115.00
+1099.00
+885.000
+767.000
+714.000
+1025.00
+1077.00
+1306.00
+1279.00
+1139.00
+1247.00
+1099.00
+1240.00
+1236.00
+1053.00
+977.000
+813.000
+1003.00
+1224.00
+1273.00
+1265.00
+1200.00
+1164.00
+1037.00
+1120.00
+950.000
+696.000
+449.000
+498.000
+578.000
+735.000
+814.000
+823.000
+793.000
+799.000
+743.000
+767.000
+513.000
+481.000
+298.000
+314.000
+482.000
+541.000
+603.000
+564.000
+521.000
+378.000
+414.000
+435.000
+335.000
+247.000
+176.000
+164.000
+194.000
+148.000
+208.000
+165.000
+173.000
+149.000
+180.000
+200.000
+151.000
+98.0000
+35.0000
+24.0000
+27.0000
+93.0000
+139.000
+157.000
+245.000
+256.000
+185.000
+174.000
+174.000
+109.000
+53.0000
+33.0000
+57.0000
+104.000
+137.000
+158.000
+179.000
+131.000
+158.000
+203.000
+218.000
+120.000
+64.0000
+71.0000
+95.0000
+177.000
+293.000
+310.000
+350.000
+320.000
+351.000
+348.000
+322.000
+309.000
+179.000
+172.000
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

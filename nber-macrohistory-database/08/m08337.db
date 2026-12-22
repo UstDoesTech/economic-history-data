@@ -1,0 +1,309 @@
+"c           VAR 0414      08337 FAM WRKR R 945-965               MD= 1E-37   "
+"c           REF 0414         LOC  960 WIDTH  9             DK  16 COL 35-43  "
+"c                                                                            "
+"c                                                                            "
+"c              UNPAID FAMILY WORKERS, NONAGRICULTURAL INDUSTRIES, BUREAU OF  "
+"c              THE CENSUS, BUREAU OF LABOR STATISTICS.                       "
+"c              ------------------------------------------------------------  "
+"c                                                                            "
+"c              NBER SERIES:  08337                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  THOUSANDS OF PERSONS                                  "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  07/1945-04/1965                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE: "THE LABOR FORCE BULLETIN," NO.7, APRIL 1947 FOR      "
+"c              1945-46;"ANNUAL REPORT ON THE LABOR FORCE" FOR 1947-58        "
+"c              (UNITED STATES BUREAU OF THE CENSUS, CURRENT POPULATION       "
+"c              REPORTS: LABOR FORCE, SERIES P.50, NOS.13, 19, 31, 40, 45,    "
+"c              59, 67, 72, 85, 89) AND"SPECIAL LABOR FORCE REPORT" FOR       "
+"c              1959-63 (UNITED STATES DEPARTMENT OF LABOR, BES, NOS.4, 14,   "
+"c              23, 31, 43), AND BES AND MONTHLY REPORT ON THE LABOR FORCE    "
+"c              FOR 1964-APRIL, 1965.                                         "
+"c                                                                            "
+"c              NOTES:  DATA REFER TO PERSONS 14 YEARS OF AGE AND OVER.       "
+"c                   ACCORDING TO SURVEY WEEK, BEGINNING WITH DATA FOR JULY   "
+"c              1955, THE ESTIMATES RELATE TO THE CALENDAR WEEK (SUNDAY       "
+"c              THROUGH SATURDAY) WHICH CONTAINS THE 12TH OF THE MONTH. FOR   "
+"c              PRIOR MONTHS, DATA RELATE TO CALENDAR WEEK CONTAINING THE     "
+"c              8TH OF THE MONTH.                                             "
+"c                   IN 1954, A CHANGE WAS MADE FROM THE 68-AREA SAMPLE THAT  "
+"c              SERVED AS BASIS FOR THE ESTIMATES TO A 230-AREA SAMPLE. THE   "
+"c              DATA SHOWN FOR 1953 HERE REPRESENT ESTIMATES THAT WERE        "
+"c              REVISED ON THE BASIS OF NEW ESTIMATION PROCEDURES APPLIED TO  "
+"c              THE 230-AREA SAMPLE FROM 1954 ON (SEE THE ANNUAL REPORT ON    "
+"c              THE LABOR FORCE, 1954, P.50, NO.59, P.10). THE NUMBER OF      "
+"c              UNPAID FAMILY WORKERS PRIOR TO REVISION WAS 5,037 IN 1953.    "
+"c                   ANOTHER SAMPLE CHANGE TO 330 AREAS WAS MADE IN MAY       "
+"c              1956; THE NUMBER OF HOUSEHOLDS SURVEYED INCREASED FROM AN     "
+"c              AVERAGE OF 21,000 TO AN AVERAGE OF 35,000. THE ESTIMATES ARE  "
+"c              CONSIDERED CONTINUOUS AND NO OVERLAPPING FIGURES ARE SHOWN    "
+"c              FOR THE DETAILED LABOR FORCE COMPONENTS (SEE THE ANNUAL       "
+"c              REPORT ON THE LABOR FORCE, P.50, NO.72, P.12). THE INCREASE   "
+"c              IN TOTAL EMPLOYMENT IN NONAGRICULTURAL INDUSTRIES IN MAY      "
+"c              1956 WAS 0.16% (FROM 57,999 TO 58,092).                       "
+"c                   FOR 1957-1965, THE DATA ARE BASED ON NEW DEFINITIONS OF  "
+"c              LABOR FORCE, EMPLOYMENT, AND UNEMPLOYMENT. WHILE THE MAJOR    "
+"c              AGGREGATES WERE REVISED FROM 1947 ON, NO CHANGES WERE MADE    "
+"c              FOR SMALL COMPONENTS AND THE FIGURES ARE CONSIDERED AS        "
+"c              CONTINUOUS (P.50, NO.85).                                     "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1945.01
+1965.12
+NA
+NA
+NA
+NA
+NA
+NA
+530.000
+530.000
+480.000
+490.000
+420.000
+420.000
+400.000
+380.000
+380.000
+440.000
+440.000
+520.000
+550.000
+540.000
+500.000
+480.000
+510.000
+450.000
+510.000
+440.000
+450.000
+400.000
+470.000
+477.000
+475.000
+440.000
+361.000
+363.000
+352.000
+380.000
+388.000
+341.000
+360.000
+349.000
+350.000
+401.000
+447.000
+484.000
+452.000
+422.000
+393.000
+434.000
+393.000
+364.000
+391.000
+417.000
+387.000
+449.000
+410.000
+426.000
+396.000
+355.000
+382.000
+378.000
+359.000
+367.000
+382.000
+391.000
+368.000
+406.000
+452.000
+519.000
+405.000
+397.000
+393.000
+407.000
+386.000
+360.000
+374.000
+395.000
+433.000
+389.000
+440.000
+464.000
+418.000
+376.000
+364.000
+406.000
+376.000
+446.000
+366.000
+446.000
+426.000
+442.000
+480.000
+498.000
+440.000
+390.000
+448.000
+419.000
+401.000
+369.000
+385.000
+500.000
+404.000
+460.000
+478.000
+511.000
+417.000
+416.000
+373.000
+361.000
+407.000
+382.000
+357.000
+485.000
+404.000
+502.000
+478.000
+461.000
+434.000
+449.000
+465.000
+516.000
+514.000
+472.000
+504.000
+560.000
+529.000
+479.000
+560.000
+553.000
+523.000
+532.000
+548.000
+518.000
+520.000
+543.000
+603.000
+562.000
+582.000
+647.000
+676.000
+629.000
+564.000
+551.000
+541.000
+557.000
+521.000
+569.000
+592.000
+600.000
+634.000
+671.000
+725.000
+693.000
+674.000
+667.000
+593.000
+576.000
+568.000
+540.000
+557.000
+571.000
+567.000
+594.000
+663.000
+663.000
+653.000
+606.000
+634.000
+640.000
+584.000
+603.000
+604.000
+540.000
+568.000
+626.000
+646.000
+645.000
+592.000
+582.000
+572.000
+599.000
+529.000
+537.000
+562.000
+608.000
+577.000
+703.000
+695.000
+652.000
+630.000
+601.000
+654.000
+636.000
+661.000
+627.000
+745.000
+633.000
+702.000
+706.000
+709.000
+722.000
+608.000
+660.000
+589.000
+577.000
+577.000
+562.000
+647.000
+649.000
+697.000
+666.000
+711.000
+629.000
+605.000
+558.000
+588.000
+589.000
+574.000
+538.000
+582.000
+627.000
+580.000
+605.000
+683.000
+619.000
+544.000
+594.000
+568.000
+533.000
+554.000
+574.000
+627.000
+603.000
+581.000
+661.000
+642.000
+595.000
+553.000
+554.000
+588.000
+596.000
+591.000
+614.000
+652.000
+643.000
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

@@ -1,0 +1,118 @@
+"c           VAR 0698      02113 PUB WRKS R 919-925               MD= 1E-37   "
+"c           REF 0698         LOC 1204 WIDTH  9             DK  20 COL 17-25  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              CONTRACTS FOR PUBLIC WORKS, VALUE, F. W. DODGE CORP.          "
+"c              ----------------------------------------------------          "
+"c                                                                            "
+"c              NBER SERIES: 02113                                            "
+"c              AREA COVERED: U.S., 27 STATES                                 "
+"c              UNITS: MILLION CURRENT DOLLARS                                "
+"c              ANNUAL COVERAGE: NONE                                         "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: 01/1919-12/1925                             "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: F. W. DODGE CORP. FILES                               "
+"c                                                                            "
+"c              NOTES: SERIES 02113 IS PRESENTED HERE AS 3 VARIABLES: (1)     "
+"c              ORIGINAL DATA, 27 STATES, 1919-25; (2) ORIGINAL DATA, 36      "
+"c              STATES, 1923-28; (3) ORIGINAL DATA, 37 STATES, 1925-56.       "
+"c                  STREETS AND HIGHWAYS, BRIDGES EXCEPT THOSE BUILT BY       "
+"c              RAILROADS OR OTHER PRIVATE CORPORATIONS, DAMS AND             "
+"c              RESERVOIRS, WATERFRONT DEVELOPMENTS, SEWERAGE SYSTEMS AND     "
+"c              TREATMENT PLANTS, WATER SUPPLY SYSTEMS, CANALS, DRAINAGE      "
+"c              DITCHES, INCINERATORS, PARKING LOTS, MEMORIALS, AND ALL       "
+"c              OTHER MISCELLANEOUS PUBLIC WORKS EXCEPT PARKS AND             "
+"c              PLAYGROUNDS.                                                  "
+"c                  FOR FURTHER INFORMATION SEE INTRODUCTORY NOTES ON F. W.   "
+"c              DODGE CORP. DATA, AND LIPSEY AND PRESTON, P.236.              "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-12
+1919.01
+1925.12
+4.60000
+11.1000
+28.5000
+52.8000
+47.1000
+50.0000
+59.1000
+46.5000
+37.5000
+35.1000
+18.6000
+21.2000
+18.3000
+30.0000
+47.5000
+50.2000
+52.2000
+37.9000
+36.3000
+37.0000
+33.6000
+27.8000
+19.8000
+18.6000
+22.2000
+16.4000
+31.1000
+47.0000
+63.4000
+50.1000
+45.6000
+41.5000
+34.0000
+34.0000
+23.6000
+24.5000
+17.3000
+18.8000
+43.0000
+45.6000
+56.7000
+53.9000
+73.5000
+43.5000
+46.8000
+37.7000
+19.0000
+20.1000
+25.9000
+25.5000
+39.0000
+53.6000
+55.3000
+50.0000
+45.9000
+42.5000
+37.0000
+44.3000
+26.9000
+24.4000
+14.4000
+23.3000
+35.8000
+74.5000
+55.3000
+58.2000
+50.5000
+45.0000
+38.1000
+39.2000
+15.9000
+19.2000
+15.7000
+25.5000
+45.7000
+65.9000
+52.1000
+55.6000
+48.8000
+61.4000
+57.7000
+39.5000
+42.0000
+18.8000

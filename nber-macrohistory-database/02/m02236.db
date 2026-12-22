@@ -1,0 +1,260 @@
+"c           VAR 0797      02236 CNST MTR R 947-963               MD= 1E-37   "
+"c           REF 0797         LOC 2095 WIDTH  9             DK  34 COL 26-34  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              INDEX OF PRODUCTION OF CONSTRUCTION MATERIALS, ORIGINAL DATA  "
+"c              ------------------------------------------------------------  "
+"c                                                                            "
+"c                                                                            "
+"c              NBER SERIES: 02236                                            "
+"c              AREA COVERED: UNITED STATES                                   "
+"c              UNITS: 1957-1959=100                                          "
+"c              ANNUAL COVERAGE: NONE                                         "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: 1/1947 - 12/1963                            "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: 1947-1960:"INDUSTRIAL PRODUCTION, 1957-1959 BASE",    "
+"c              BOARD OF GOVERNORS OF THE FEDERAL RESERVE SYSTEM, 1962.       "
+"c              1961-1963:"INDUSTRIAL PRODUCTION INDEXES, 1961-1963", BOARD   "
+"c              OF GOVERNORS OF THE FEDERAL RESERVE SYSTEM, SEPTEMBER 1964    "
+"c              (LIPSEY AND PRESTON, PP. 283-4).                              "
+"c                                                                            "
+"c              NOTES: CONSTRUCTION MATERIALS IS ONE OF THE MARKET GROUPINGS  "
+"c              INTRODUCED IN THE 1959 REVISIONS OF THE FEDERAL RESERVE       "
+"c              INDUSTRIAL PRODUCTION INDEXES. INDEXES FOR MOST OF THE        "
+"c              EIGHTEEN SERIES WHICH ARE CLASSIFIED AS CONSTRUCTION          "
+"c              MATERIALS HAVE BEEN PUBLISHED MONTHLY SINCE 1919, BUT THE     "
+"c              COMPOSITE INDEX BEGINS IN 1947.                               "
+"c                  THE INDEX IS A WEIGHTED AVERAGE OF RELATIVES. BEGINNING   "
+"c              IN 1953, THE WEIGHTS ARE BASED ON VALUE ADDED, 1957-59,       "
+"c              WHICH IS ESTIMATED BY EXTRAPOLATING FROM 1957 VALUE ADDED BY  "
+"c              THE RATIO OF PRODUCTION IN 1957-59 TO PRODUCTION IN 1957.     "
+"c              FOR 1947-52, THE WEIGHTS WERE BASED ON 1947 VALUE ADDED       "
+"c              DATA; HOWEVER, THE WEIGHTED INDEX WAS LINKED IN JANUARY 1953  "
+"c              TO A WEIGHTED INDEX (IN THE 1959 RESIVION) AND SUBSEQUENTLY   "
+"c              CONVERTED TO THE PRESENT REFERENCE PERIOD OF 1957-59. THE     "
+"c              COMPONENT MONTHLY SERIES ARE ADJUSTED TO BENCHMARK DATA FROM  "
+"c              THE CENSUS OF MANUFACTURES AND TO INDEPENDENTLY DERIVED       "
+"c              ANNUAL INDEXES.                                               "
+"c                  THE INDEXES REPRESENT AVERAGE PRODUCTION PER WORKING DAY  "
+"c              WITH PUBLIC ANNUAL HOLIDAYS COUNTED AS WORKING DAYS BUT       "
+"c              ALLOWED FOR IN THE SEASONAL ADJUSTMENT.                       "
+"c                  SEASONAL ADJUSTMENT IS BY THE SOURCE.                     "
+"c                  FOR A DETAILED DESCRIPTION OF THE INDEX, SEE"INDUSTRIAL   "
+"c              PRODUCTION, 1959 REVISION"(1959);"INDUSTRIAL PRODUCTION,      "
+"c              1957-1959 BASE" (1962); AND"INDUSTRIAL PRODUCTION             "
+"c              MEASUREMENT IN THE UNITED STATES: CONCEPTS, USES, AND         "
+"c              COMPILATION PRACTICES" (FEBRUARY 1964) - ALL PUBLICATIONS OF  "
+"c              BOARD OF GOVERNORS OF THE FEDERAL RESERVE SYSTEM.             "
+"c                  SEE LIPSEY AND PRESTON, P. 284 FOR ADDITIONAL             "
+"c              INFORMATION.                                                  "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c                                                                            "
+-12
+1947.01
+1963.12
+63.3000
+66.3000
+68.2000
+69.3000
+70.6000
+71.3000
+67.3000
+72.8000
+72.9000
+73.8000
+73.1000
+71.2000
+71.0000
+71.5000
+73.4000
+73.7000
+75.0000
+75.1000
+74.6000
+78.9000
+77.4000
+79.8000
+75.3000
+72.5000
+67.5000
+66.8000
+67.7000
+68.1000
+67.8000
+68.3000
+64.9000
+69.6000
+71.5000
+70.0000
+69.9000
+70.3000
+66.6000
+70.1000
+73.6000
+79.9000
+81.5000
+85.6000
+83.6000
+90.2000
+90.7000
+91.9000
+89.1000
+86.3000
+84.4000
+85.1000
+87.6000
+90.2000
+89.9000
+90.7000
+83.8000
+88.0000
+88.5000
+88.0000
+84.0000
+81.0000
+79.8000
+82.8000
+84.1000
+84.5000
+83.3000
+84.2000
+79.0000
+89.0000
+90.7000
+91.8000
+90.4000
+87.2000
+86.9000
+89.5000
+91.7000
+93.4000
+93.2000
+94.3000
+90.7000
+94.0000
+92.9000
+93.2000
+88.8000
+83.7000
+80.8000
+83.8000
+84.9000
+86.3000
+88.9000
+89.9000
+83.8000
+87.5000
+91.2000
+93.4000
+90.3000
+87.8000
+87.2000
+89.3000
+93.0000
+96.4000
+98.4000
+102.300
+96.1000
+101.400
+103.400
+104.100
+100.000
+96.0000
+94.7000
+95.7000
+96.5000
+99.8000
+100.600
+103.600
+94.2000
+102.600
+104.800
+105.200
+100.500
+96.5000
+93.5000
+96.4000
+97.9000
+99.5000
+101.700
+106.500
+98.1000
+105.700
+104.300
+102.800
+96.7000
+90.2000
+87.0000
+84.1000
+84.5000
+86.8000
+91.5000
+98.9000
+94.5000
+103.000
+104.700
+103.100
+100.900
+95.2000
+93.6000
+96.4000
+102.700
+108.900
+113.800
+116.900
+109.700
+109.700
+109.200
+106.200
+101.900
+102.900
+102.000
+102.600
+101.500
+107.300
+110.100
+113.700
+108.700
+111.800
+110.900
+109.900
+101.900
+95.1000
+92.2000
+92.0000
+95.5000
+102.400
+107.000
+114.600
+109.500
+114.700
+113.500
+113.200
+107.300
+100.500
+94.8000
+100.200
+103.400
+109.700
+114.700
+118.800
+113.700
+119.500
+119.900
+116.800
+111.100
+102.500
+100.100
+102.300
+106.700
+113.700
+120.100
+125.200
+121.000
+126.200
+126.000
+125.100
+118.800
+110.600

@@ -1,0 +1,138 @@
+"c           VAR 0084      02184 NON-RES  R 915-946               MD= 1E-37   "
+"c           REF 0084         LOC  736 WIDTH  9             DK  12 COL 53-61  "
+"c                                                                            "
+"c                                                                            "
+"c              PRIVATE NONFARM NONRESIDENTIAL BUILDING, BLS-DEPARTMENT OF    "
+"c              COMMERCE (CONSTANT DOLLARS)                                   "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  02184                                           "
+"c              AREA COVERED:  U.S. (SEE NOTE)                                "
+"c              UNITS:  MILLION 1947-49 DOLLARS                               "
+"c              ANNUAL COVERAGE:  1915-46                                     "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1939-12/1946                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUSINESS & DEFENSE SERVICES ADMINISTRATION & BUREAU  "
+"c              OF LABOR STATISTICS (SEE NOTE)                                "
+"c                                                                            "
+"c              NOTES: SERIES 02184 IS PRESENTED HERE AS 4 VARIABLES:  (1)    "
+"c              ORIGINAL DATA, 1915-46; (2) ORIGINAL DATA,                    "
+"c              1939-46; (3) SEASONALLY ADJUSTED DATA, 1946-63; (4) ORIGINAL  "
+"c              DATA, ANNUAL ONLY, 1946-63.                                   "
+"c                      THIS SERIES INCLUDES PRIVATE INDUSTRIAL BUILDINGS     "
+"c              (NBER 02186); COMMERCIAL BUILDINGS (NBER 02188); AND OTHER    "
+"c              PRIVATE NONRESIDENTIAL BUILDINGS (NBER 02190), (CONSTANT      "
+"c              DOLLAR SERIES).                                               "
+"c                  BUILDINGS ARE CLASSIFIED ACCORDING TO THEIR SPECIFIC      "
+"c              FUNCTION, RATHER THAN THE FUNCTION OF ANY BROADER FACILITY    "
+"c              OF WHICH THEY ARE A PART. HOWEVER, IN THE CASE OF MOST        "
+"c              COMPLEX INDUSTRIAL PROJECTS, IT IS NOT POSSIBLE TO SEPARATE   "
+"c              DATA FOR THE VARIOUS COMPONENTS.  THE ENTIRE PROJECT IN       "
+"c              THESE CASES IS CLASSIFIED BY ITS MAJOR FUNCTION.              "
+"c                  FOR FURTHER INFORMATION ON DEFINITIONS, SOURCES, AND      "
+"c              ESTIMATION PROCEDURES,  SEE INTRODUCTORY NOTES ON             "
+"c              BLS-DEPT. OF COMMERCE SERIES, AND LIPSEY & PRESTON, PP.       "
+"c              261-262.                                                      "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-12
+1939.01
+1946.12
+118.000
+112.000
+119.000
+124.000
+138.000
+161.000
+170.000
+165.000
+171.000
+167.000
+173.000
+162.000
+145.000
+134.000
+139.000
+147.000
+168.000
+194.000
+201.000
+207.000
+215.000
+220.000
+221.000
+230.000
+233.000
+241.000
+250.000
+252.000
+263.000
+269.000
+260.000
+240.000
+241.000
+241.000
+235.000
+216.000
+189.000
+159.000
+131.000
+109.000
+89.0000
+80.0000
+70.0000
+69.0000
+70.0000
+63.0000
+55.0000
+49.0000
+42.0000
+35.0000
+25.0000
+26.0000
+24.0000
+30.0000
+25.0000
+35.0000
+35.0000
+40.0000
+37.0000
+39.0000
+37.0000
+38.0000
+40.0000
+40.0000
+46.0000
+54.0000
+55.0000
+56.0000
+55.0000
+54.0000
+59.0000
+65.0000
+70.0000
+77.0000
+89.0000
+96.0000
+107.000
+121.000
+131.000
+141.000
+156.000
+180.000
+218.000
+253.000
+292.000
+322.000
+341.000
+369.000
+397.000
+418.000
+423.000
+414.000
+403.000
+396.000
+380.000
+357.000

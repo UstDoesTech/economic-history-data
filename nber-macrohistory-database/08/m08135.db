@@ -1,0 +1,235 @@
+"c           VAR 0428      08135 EMP PROD R 924-939               MD= 1E-37   "
+"c           REF 0428         LOC 1086 WIDTH  9             DK  18 COL 35-43  "
+"c                                                                            "
+"c                                                                            "
+"c              EMPLOYMENT IN PRODUCERS' DURABLE GOODS TRADES                 "
+"c              ---------------------------------------------                 "
+"c                                                                            "
+"c              NBER SERIES:  08135                                           "
+"c              AREA COVERED:  UNITED KINGDOM --GREAT BRITAIN                 "
+"c              UNITS:  THOUSANDS                                             "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1924-07/1939                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  E.H. PHELPS BROWN AND G.L.S. SHACKLE,"BRITISH        "
+"c              ECONOMIC FLUCTUATIONS, 1924-1938," OXFORD ECONOMIC PAPERS     "
+"c              NO.2, MAY 1939, PP.100 AND FOLLOWING.                         "
+"c                                                                            "
+"c              NOTES:  FIGURES ARE FOR THE ESTIMATED TOTAL INSURED PERSONS   "
+"c              EMPLOYED IN THE FOLLOWING: (I) METAL EXTRACTION AND           "
+"c              MANUFACTURE.   COKE OVENS AND BY-PRODUCT WORKS; PIG IRON      "
+"c              (BLAST FURNACES); STEEL MELTING AND IRON PUDDLING, IRON AND   "
+"c              STEEL ROLLING, ETC.; IRON ORE AND IRONSTONE MINING, ETC.;     "
+"c              LEAD, TIN, AND COPPER MINING; OTHER MINING AND QUARRYING;     "
+"c              BRASS, COPPER, ZINC, TIN, LEAD, ETC.; IRON AND STEEL TUBES;   "
+"c              WIRE, WIRE NETTING, WIRE ROPES. (II) ENGINEERING.   GENERAL   "
+"c              ENGINEERING; ENGINEERS' IRON AND STEEL FOUNDING; ELECTRICAL   "
+"c              ENGINEERING; MARINE ENGINEERING, ETC.; RAILWAY CARRIAGES AND  "
+"c              WAGONS, ETC.; BRASS AND ALLIED METAL WARES; METAL INDUSTRIES  "
+"c              NOT SEPARATELY SPECIFIED; SHIPBUILDING AND SHIP REPAIRING;    "
+"c              ELECTRICAL WIRING AND CONTRACTING; ELECTRICAL CABLE,          "
+"c              APPARATUS, LAMPS, ETC.                                        "
+"c                   FOR MORE INFORMATION, SEE ALSO SOURCE, P.132.            "
+"c                  "FIGURES BEGINNING WITH SEPTEMBER, 1937 ARE BASED ON A    "
+"c              NEW METHOD OF COUNTING UNEMPLOYED, WHICH RAISES THEM          "
+"c              SLIGHTLY, RELATIVE TO PREVIOUS FIGURES"  (SOURCE, P.105).     "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1924.01
+1939.12
+1401.00
+1436.00
+1446.00
+1433.00
+1445.00
+1443.00
+1439.00
+1418.00
+1411.00
+1410.00
+1416.00
+1413.00
+1417.00
+1421.00
+1420.00
+1416.00
+1430.00
+1422.00
+1418.00
+1411.00
+1412.00
+1415.00
+1415.00
+1418.00
+1411.00
+1416.00
+1419.00
+1429.00
+1250.00
+1238.00
+1245.00
+1239.00
+1242.00
+1236.00
+1236.00
+1312.00
+1375.00
+1409.00
+1431.00
+1440.00
+1456.00
+1456.00
+1457.00
+1452.00
+1452.00
+1450.00
+1445.00
+1447.00
+1454.00
+1455.00
+1451.00
+1447.00
+1447.00
+1437.00
+1427.00
+1429.00
+1436.00
+1436.00
+1435.00
+1454.00
+1450.00
+1461.00
+1485.00
+1492.00
+1493.00
+1500.00
+1499.00
+1493.00
+1493.00
+1502.00
+1488.00
+1493.00
+1474.00
+1466.00
+1447.00
+1430.00
+1428.00
+1411.00
+1390.00
+1356.00
+1330.00
+1296.00
+1270.00
+1229.00
+1218.00
+1196.00
+1173.00
+1169.00
+1163.00
+1154.00
+1147.00
+1132.00
+1116.00
+1135.00
+1139.00
+1146.00
+1121.00
+1120.00
+1130.00
+1122.00
+1100.00
+1105.00
+1095.00
+1093.00
+1091.00
+1095.00
+1090.00
+1099.00
+1106.00
+1075.00
+1088.00
+1096.00
+1129.00
+1154.00
+1162.00
+1175.00
+1198.00
+1213.00
+1234.00
+1252.00
+1242.00
+1254.00
+1273.00
+1296.00
+1312.00
+1327.00
+1332.00
+1334.00
+1342.00
+1349.00
+1354.00
+1360.00
+1346.00
+1349.00
+1359.00
+1369.00
+1400.00
+1389.00
+1398.00
+1412.00
+1420.00
+1436.00
+1454.00
+1468.00
+1463.00
+1478.00
+1500.00
+1519.00
+1540.00
+1558.00
+1566.00
+1584.00
+1605.00
+1627.00
+1644.00
+1656.00
+1669.00
+1686.00
+1698.00
+1722.00
+1735.00
+1759.00
+1767.00
+1776.00
+1783.00
+1786.00
+1783.00
+1775.00
+1760.00
+1758.00
+1755.00
+1753.00
+1751.00
+1736.00
+1742.00
+1741.00
+1738.00
+1759.00
+1759.00
+1765.00
+1757.00
+1781.00
+1798.00
+1814.00
+1849.00
+1865.00
+1885.00
+NA
+NA
+NA
+NA
+NA

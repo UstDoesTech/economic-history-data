@@ -1,0 +1,59 @@
+"c           VAR 0074      01032 EAT AGE 1R 911-937               MD= 1E-37   "
+"c           REF 0074         LOC  627 WIDTH  9             DK  10 COL 62-70  "
+"c                                                                            "
+"c                                                                            "
+"c              WHEAT CROP ACREAGE                                            "
+"c              ------------------                                            "
+"c                                                                            "
+"c              NBER SERIES:  01032                                           "
+"c              AREA COVERED:  GERMANY                                        "
+"c              UNITS:  THOUSANDS OF HECTARES                                 "
+"c              ANNUAL COVERAGE:  1911-1937                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DATA FOR 1911-1919:  VIERTELJAHRSHEFTE STATISTIK,    "
+"c              1926, VOL. I, P. 51.  DATA FOR 1920-1937:  STATISTICHES       "
+"c              JAHRBUCH                                                      "
+"c                                                                            "
+"c              NOTES:  SERIES 01032 IS PRESENTED AS THREE                    "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1878-1917  (2)--ORIGINAL       "
+"c              DATA, 1911-1937  (3)--ORIGINAL DATA, 1933-1944.               "
+"c                   BOUNDARIES EXCLUDE ALL CEDED TERRITORY.  DATA FOR        "
+"c              1936-1937 WERE COMPUTED BY DEDUCTING THE AVERAGE FOR THE      "
+"c              SAARLAND (SEE STATISTICHES JAHRBUCH, 1937, P. 92, AND 1938,   "
+"c              P. 98).                                                       "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIOSN NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1911.
+1937.
+1665.00
+1630.00
+1676.00
+1720.00
+1730.00
+1483.00
+1355.00
+1353.00
+1287.00
+1375.00
+1441.00
+1374.00
+1478.00
+1466.00
+1552.00
+1601.00
+1749.00
+1728.00
+1600.00
+1781.00
+2167.00
+2280.00
+2318.00
+2198.00
+2106.00
+2077.00
+1967.00

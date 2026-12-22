@@ -1,0 +1,55 @@
+"c           VAR 0842      02072 BRCK PRD   785-815               MD= 1E-37   "
+"c           REF 0842         LOC 2500 WIDTH  9             DK  40 COL 53-61  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              BRICK PRODUCTION, ANNUAL DATA ONLY                            "
+"c              ----------------------------------                            "
+"c                                                                            "
+"c              NBER SERIES: 02072                                            "
+"c              AREA COVERED: GREAT BRITAIN - ENGLAND AND WALES               "
+"c              UNITS: MILLIONS OF BRICKS                                     "
+"c              ANNUAL COVERAGE: 1785 - 1815                                  "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: SEE V072                                              "
+"c                                                                            "
+"c              NOTES: SEE V072                                               "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECITONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1785.
+1815.
+358.800
+495.700
+635.800
+668.200
+590.300
+711.200
+749.900
+808.000
+908.900
+787.700
+559.300
+633.000
+517.700
+516.800
+421.300
+543.100
+674.700
+698.600
+842.100
+795.700
+845.500
+933.200
+831.300
+841.600
+779.300
+874.400
+950.600
+939.600
+912.000
+758.100
+778.400

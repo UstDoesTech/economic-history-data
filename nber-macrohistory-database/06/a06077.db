@@ -1,0 +1,48 @@
+"c           VAR 0248      06077 CON GOO 1R 919-943               MD= 1E-37   "
+"c           REF 0248         LOC 2193 WIDTH  9             DK  35 COL 53-61  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              CONSUMER OUTLAY, DURABLE GOODS, IN CONSTANT 1929 PRICES       "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES:  06077                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1919-1943                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  SIMON KUZNETS, NATIONAL PRODUCT SINCE 1869 (NBER),   "
+"c              NO. 46 1946, TABLE I-5, P. 35.                                "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1919.
+1943.
+4.98000
+4.92000
+3.99000
+5.08000
+6.64000
+6.92000
+7.78000
+8.64000
+8.20000
+8.40000
+8.76000
+6.93000
+5.73000
+4.28000
+4.20000
+4.70000
+5.90000
+7.10000
+7.30000
+5.90000
+7.00000
+8.00000
+9.30000
+6.30000
+5.90000

@@ -1,0 +1,100 @@
+"c           VAR 0502      02023 NDST BLD R 923-928               MD= 1E-37   "
+"c           REF 0502         LOC 2374 WIDTH  9             DK  38 COL 53-61  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              CONTRACTS FOR INDUSTRIAL BUILDINGS, EXCLUDING PETROLEUM       "
+"c              REFINERIES AND PIPE LINES, VALUE, F. W. DODGE CORP.           "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES: 02023                                            "
+"c              AREA COVERED: U.S., 36 STATES                                 "
+"c              UNITS: MILLION CURRENT DOLLARS                                "
+"c              ANNUAL COVERAGE: NONE                                         "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: 01/1923-12/1928                             "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: F. W. DODGE CORP. FILES                               "
+"c                                                                            "
+"c              NOTES: SERIES 02023 IS PRESENTED HERE AS 3 VARIABLES: (1)     "
+"c              ORIGINAL DATA, 27 STATES, 1919-25; (2) ORIGINAL DATA, 36      "
+"c              STATES, 1923-28; (3) ORIGINAL DATA, 37 STATES, 1925-56.       "
+"c                  SEE V023                                                  "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1923.01
+1928.12
+16.3000
+26.0000
+34.7000
+29.3000
+48.5000
+26.4000
+18.3000
+14.3000
+18.1000
+20.1000
+23.6000
+21.5000
+13.9000
+16.4000
+20.0000
+17.5000
+19.2000
+19.8000
+13.8000
+15.5000
+20.8000
+21.1000
+21.6000
+28.3000
+17.5000
+18.0000
+18.9000
+32.9000
+24.1000
+18.9000
+21.8000
+21.7000
+37.2000
+29.7000
+39.3000
+26.5000
+34.2000
+26.0000
+43.0000
+22.4000
+33.5000
+48.1000
+50.8000
+29.3000
+34.1000
+35.8000
+41.9000
+27.1000
+18.9000
+29.1000
+36.5000
+35.4000
+26.8000
+30.0000
+25.0000
+37.4000
+23.7000
+35.5000
+37.6000
+25.8000
+25.9000
+28.6000
+34.9000
+54.9000
+28.6000
+50.6000
+28.9000
+34.9000
+69.6000
+50.3000
+34.1000
+28.0000

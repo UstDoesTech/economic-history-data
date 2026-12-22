@@ -1,0 +1,85 @@
+"c           VAR 0058      10024 ASH PIT 3R 907-935               MD= 1E-37   "
+"c           REF 0058         LOC  483 WIDTH  9             DK   8 COL 44-52  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              CASH CAPITAL RAISED THROUGH ISSUES OF STOCKS BY CORPORATIONS  "
+"c              ------------------------------------------------------------  "
+"c                                                                            "
+"c              NBER SERIES:  10024                                           "
+"c              AREA COVERED:  GERMANY                                        "
+"c              UNITS:  MILLIONS OF MARKS                                     "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST,1907 - FOURTH,1919                 "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  COMPUTED BY NBER FROM DATA IN VIERTELJAHRESHEFTE     "
+"c              ZUR STATISTIK DES REUTSCHEN REICHS.  SEE NOTE, BELOW.         "
+"c                                                                            "
+"c              NOTES:  DATA FOR 1907-1919 AND 1924-1927 WERE COMPUTED BY     "
+"c              THE FORMULA:  NOMINAL CASH CAPITAL/TOTAL NOMINAL CAPITAL      "
+"c              MULTIPLIED BY TOTAL CAPITAL AT THE RATE OF ISSUE FOR NEW      "
+"c              CAPITAL OF BOTH NEW AND EXISTING CORPORATIONS. DATA FOR       "
+"c              1927-1935 WERE DERIVED BY THE SIMPLER ADDITION OF CASH        "
+"c              CAPITAL OF BOTH NEW AND EXISTING CORPORATIONS.                "
+"c                   FOR MAY 1931:  THE ELECTRIC COMPANY OF BERLIN, A NEW     "
+"c              STOCK COMPANY, ACCOUNTED FOR 195 MILLION MARKS OF THE         "
+"c              MONTH'S TOTAL (RAW,259.8).                                    "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1907.1
+1919.4
+211.000
+151.900
+64.4000
+66.4000
+88.5000
+144.800
+117.800
+149.100
+147.900
+165.000
+96.1000
+217.900
+126.800
+217.900
+173.600
+153.500
+204.600
+276.500
+100.300
+172.300
+364.200
+273.300
+116.800
+208.600
+69.9000
+180.200
+167.800
+101.000
+181.800
+374.900
+95.2000
+59.4000
+86.4000
+21.6000
+73.2000
+70.7000
+32.3000
+62.4000
+91.7000
+120.400
+116.400
+189.200
+102.500
+327.400
+261.500
+353.400
+257.700
+104.500
+45.0000
+102.300
+483.000
+999.000

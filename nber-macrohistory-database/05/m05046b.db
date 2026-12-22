@@ -1,0 +1,96 @@
+"c           VAR 0271      05046 PRO ALL 3R 939-943               MD= 1E-37   "
+"c           REF 0271         LOC 2400 WIDTH  9             DK  38 COL 71-79  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              CATTLE HIDE LEATHER IN PROCESS, STOCKS IN ALL HANDS, END OF   "
+"c              MONTH                                                         "
+"c              -----------------------------------------------------------   "
+"c                                                                            "
+"c              NBER SERIES:  05046                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF EQUIVALENT HIDES                          "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1939-12/1943                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  NBER COMPUTED THIS VARIABLE FROM THE NEW YORK STOCK  "
+"c              EXCHANGE,"MONTHLY STATISTICAL SUPPLEMENT TO THE WEEKLY        "
+"c              MARKET REPORT"                                                "
+"c                                                                            "
+"c              NOTES:  SERIES 05046 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1920-1938 (2)--ORIGINAL DATA,  " 
+"c              1939-1943.                                                    "
+"c                   NBER DERIVED THIS VARIABLE BY SUBTRACTING FIGURES FOR    "
+"c             "FINISHED STOCKS" FROM "TOTAL IN PROCESS AND FINISHED          "
+"c              STOCKS."                                                      "
+"c                   DATA INCLUDE KIP SIDES CORRECTED TO EQUIVALENT HIDES.    "
+"c                   ALTHOUGH DATA ARE PRESENTED AS TWO ORIGINAL AND TWO      "
+"c              SEASONALLY ADJUSTED VARIABLES, DATA ARE COMPARABLE            "
+"c              THROUGHOUT THE ENTIRE TIME SPAN OF THE SERIES.                "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1939.01
+1943.12
+4.43000
+4.36000
+4.32000
+4.27000
+4.32000
+4.32000
+4.37000
+4.39000
+4.32000
+4.32000
+4.27000
+4.24000
+4.27000
+4.17000
+4.06000
+4.00000
+4.10000
+4.21000
+4.30000
+4.40000
+4.53000
+4.60000
+4.64000
+4.59000
+4.63000
+4.58000
+4.56000
+4.48000
+4.51000
+4.58000
+4.65000
+4.72000
+4.73000
+4.71000
+4.70000
+4.67000
+4.89000
+4.92000
+4.95000
+4.95000
+4.98000
+5.02000
+4.91000
+4.88000
+4.91000
+4.90000
+4.91000
+4.77000
+4.66000
+4.50000
+4.41000
+4.30000
+4.21000
+4.10000
+3.97000
+3.76000
+3.65000
+3.66000
+3.73000
+3.81000

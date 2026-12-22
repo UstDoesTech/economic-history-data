@@ -1,0 +1,151 @@
+"c           VAR 0298      02170 PVT RES  R 939-967               MD= 1E-37   "
+"c           REF 0298         LOC  538 WIDTH  9             DK   9 COL 44-52  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              GROSS PRIVATE DOMESTIC INVESTMENT IN NEW CONSTRUCTION,        "
+"c              RESIDENTIAL NONFARM, DEPT. OF COMMERCE, ORIGINAL DATA         "
+"c              ------------------------------------------------------        "
+"c                                                                            "
+"c              NBER SERIES:  02170                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLION CURRENT DOLLARS AT ANNUAL RATE                "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  03/1939 - 12/1967                        "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  PUBLICATIONS OF U.S. DEPT. OF COMMERCE, OFFICE OF    "
+"c              BUSINESS ECONOMICS:"SURVEY OF CURRENT BUSINESS" AND           "
+"c              NATIONAL INCOME SUPPLEMENTS                                   "
+"c                                                                            "
+"c              NOTES:  THIS SERIES IS A COMPONENT OF GROSS PRIVATE DOMESTIC  "
+"c              INVESTMENT, INCLUDED IN THE NATIONAL INCOME AND PRODUCT       "
+"c              ACCOUNTS PREPARED BY THE NATIONAL INCOME DIVISION, OFFICE OF  "
+"c              BUSINESS ECONOMICS, U.S. DEPT. OF COMMERCE.                   "
+"c                  CHANGES IN ESTIMATION PROCEDURES AND DEFINITIONS          "
+"c              RESULTED IN A BREAK IN COMPARABILITY IN 1946.  THE DATA       "
+"c              PRESENTED HERE, HOWEVER, HAVE BEEN ADJUSTED BY THE NBER TO    "
+"c              FORM A CONTINUOUS SERIES, BY APPLYING A 1.25909 RAISING       "
+"c              FACTOR TO THE EARLIER SEGMENT.                                "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1939.1
+1967.4
+2.40000
+2.80000
+2.80000
+2.80000
+2.00000
+2.80000
+3.60000
+3.20000
+2.40000
+3.60000
+4.40000
+3.60000
+2.00000
+2.40000
+1.20000
+1.20000
+0.800000
+0.800000
+1.20000
+0.800000
+0.800000
+0.800000
+0.800000
+0.800000
+0.400000
+0.800000
+1.20000
+1.60000
+4.00000
+6.40000
+8.40000
+8.00000
+7.20000
+8.80000
+12.0000
+13.6000
+10.4000
+14.4000
+16.0000
+13.6000
+9.60000
+12.0000
+14.4000
+15.2000
+13.2000
+18.4000
+22.8000
+20.0000
+15.2000
+16.4000
+17.6000
+16.4000
+13.2000
+16.8000
+18.4000
+17.6000
+14.4000
+18.0000
+19.2000
+17.6000
+14.0000
+18.8000
+22.0000
+21.2000
+18.4000
+24.0000
+25.6000
+22.8000
+17.2000
+21.6000
+23.6000
+21.2000
+16.0000
+19.6000
+22.0000
+20.4000
+15.6000
+19.2000
+22.8000
+23.2000
+19.6000
+25.6000
+28.8000
+25.6000
+19.2000
+24.0000
+24.4000
+21.6000
+16.4000
+22.8000
+25.2000
+23.6000
+18.4000
+26.0000
+28.8000
+25.6000
+20.0000
+27.6000
+30.0000
+28.4000
+22.0000
+26.8000
+30.4000
+27.2000
+22.4000
+26.8000
+30.0000
+27.6000
+22.4000
+25.6000
+26.8000
+22.0000
+17.2000
+22.4000
+28.0000
+28.0000

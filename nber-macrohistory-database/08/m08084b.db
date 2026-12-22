@@ -1,0 +1,269 @@
+"c           VAR 0737      08084 UNEMPLY 3R 940-957               MD= 1E-37   "
+"c           REF 0737         LOC 1194 WIDTH  9             DK  19 COL 62-70  "
+"c                                                 EXP DEC=  3                "
+"c                                                                            "
+"c              UNEMPLOYMENT                                                  "
+"c              ------------                                                  "
+"c                                                                            "
+"c              NBER SERIES:  08084                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF PERSONS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  03/1940-12/1957                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUREAU OF THE CENSUS, MONTHLY REPORT ON THE LABOR    "
+"c              FORCE, DATA FOR 1940-1946:  REPORT FOR 1940-1946, SERIES      "
+"c              P-50, NO. 2; DATA FOR JANUARY-JUNE 1947: SERIES P-57, NO.     "
+"c              79, FEBRUARY 4, 1949; DATA FOR JULY-DECEMBER 1947: NO. 84,    "
+"c              JULY 8, 1949; FOR 1948-1952: NO. 86, SEPTEMBER 13, 1949, AND  "
+"c              FOLLOWING ISSUES THROUGH NO. 139; FOR 1953-1957: NO. 151,     "
+"c              FEBRUARY 1955, AND FOLLOWING ISSUES.                          "
+"c                                                                            "
+"c              NOTES:  SERIES 08084 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1929-1944  (2)--ORIGINAL DATA, "
+"c              1940-1957 (3)--ORIGINAL DATA, 1947-1966.                      "
+"c                   UNEMPLOYMENT MEANS THE DIFFERENCE BETWEEN THE NUMBER OF  "
+"c              PERSONS IN THE LABOR FORCE AND THE NUMBER OF PERSONS          "
+"c              WORKING. NEGATIVE UNEMPLOYMENT ARISES                         "
+"c                   BEGINNING JUNE 1947, FIGURES ARE UNROUNDED.              "
+"c                   COAL AND STEEL STRIKES ENDING IN NOVEMBER 1949           "
+"c              ACCOUNTED FOR HIGH UNEMPLOYMENT IN OCTOBER 1949. ALSO, A      "
+"c              LARGE NUMBER OF COAAL MINERS AND STEEL WORKERS, REPORTED AS   "
+"c              LOOKING FOR WORK IN OCTOBER, WERE LATER CLASSIFIED AS"WITH    "
+"c              A JOB BUT NOT AT WORK," WHICH LED TO THE DECLINE IN           "
+"c              UNEMPLOYMENT IN NOVEMBER (SEE MONTHLY LABOR REVIEW, BLS,      "
+"c              DECEMBER 1949).  THE USUAL DECLINE IN UNEMPLOYMENT FROM       "
+"c              SEPTEMBER TO OCTOBER DID NOT OCCUR IN 1949.  THEREFORE THE    "
+"c              USE OF THE LOW SEASONAL INDEX DISTORTED THE SEASONALLY        "
+"c              ADJUSTED FIGURES FOR OCTOBER.                                 "
+"c                   THE SAMPLE WAS CHANGED IN JANUARY 1954 TO 230-AREA       "
+"c              SAMPLE.  FIGURES FOR 1953 WERE REVISED ACCORDINGLY FROM       "
+"c              SEPTEMBER-DECEMBER SO THE SERIES IS CONTINUOUS (FOR THE       "
+"c              UNREVISED FIGURES SEE CURRENT POPULATION REPORT, P-50,        "
+"c              NO. 59, 1954 ANUAL, P. 53).                                   "
+"c                   THE SAMPLE CHANGED AGAIN IN MAY 1956 TO A 330-AREA       "
+"c              SAMPLE.  FIGURES ON THE OLD SAMPLE BASIS ARE-- ORIGINAL,      "
+"c              2.58; ADJUSTED, 2.77.                                         "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+-12
+1940.01
+1957.12
+NA
+NA
+8.36000
+8.23000
+7.99000
+8.31000
+9.15000
+8.74000
+6.85000
+7.24000
+7.26000
+6.91000
+7.41000
+6.93000
+6.50000
+6.38000
+5.66000
+6.19000
+6.00000
+5.62000
+4.68000
+3.84000
+3.80000
+3.62000
+4.32000
+4.04000
+3.58000
+3.05000
+2.59000
+2.89000
+2.83000
+2.19000
+1.68000
+1.61000
+1.63000
+1.52000
+1.48000
+1.42000
+1.12000
+1.01000
+0.950000
+1.30000
+1.39000
+1.05000
+0.870000
+0.780000
+0.710000
+0.690000
+0.810000
+0.690000
+0.690000
+0.630000
+0.730000
+0.880000
+0.890000
+0.680000
+0.600000
+0.440000
+0.500000
+0.500000
+0.630000
+0.640000
+0.590000
+0.530000
+0.530000
+0.890000
+0.950000
+0.830000
+1.65000
+1.56000
+1.74000
+1.97000
+2.30000
+2.65000
+2.70000
+2.33000
+2.31000
+2.57000
+2.27000
+2.06000
+2.07000
+1.96000
+1.93000
+2.12000
+2.40000
+2.49000
+2.33000
+2.42000
+1.96000
+2.55500
+2.58400
+2.09600
+1.91200
+1.68700
+1.62100
+1.64300
+2.06500
+2.63900
+2.44000
+2.19300
+1.76100
+2.18400
+2.22700
+1.94100
+1.89900
+1.64200
+1.83100
+1.94100
+2.66400
+3.22100
+3.16700
+3.01600
+3.28900
+3.77800
+4.09500
+3.68900
+3.35100
+3.57600
+3.40900
+3.48900
+4.48000
+4.68400
+4.12300
+3.51500
+3.05700
+3.38400
+3.21300
+2.50000
+2.34100
+1.94000
+2.24000
+2.22900
+2.50300
+2.40700
+2.14700
+1.74400
+1.60900
+1.98000
+1.85600
+1.57800
+1.60600
+1.61600
+1.82800
+1.67400
+2.05400
+2.08600
+1.80400
+1.61200
+1.60200
+1.81800
+1.94200
+1.60400
+1.43800
+1.28400
+1.41800
+1.41200
+1.89200
+1.78800
+1.67400
+1.58200
+1.30600
+1.56200
+1.54800
+1.24000
+1.32100
+1.30100
+1.69900
+2.31300
+3.08700
+3.67000
+3.72400
+3.46500
+3.30500
+3.34700
+3.34700
+3.24500
+3.10000
+2.74100
+2.89300
+2.83800
+3.34700
+3.38300
+3.17600
+2.96200
+2.48900
+2.67900
+2.47100
+2.23700
+2.14900
+2.13100
+2.39800
+2.42700
+2.88500
+2.91400
+2.83400
+2.56400
+2.60800
+2.92700
+2.83300
+2.19500
+1.99800
+1.90900
+2.46300
+2.47900
+2.94000
+2.88100
+2.70000
+2.48100
+2.48900
+3.03000
+2.68700
+2.38000
+2.31700
+2.27700
+2.98900
+3.14000

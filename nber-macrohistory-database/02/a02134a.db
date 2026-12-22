@@ -1,0 +1,120 @@
+"c           VAR 0774      02134A TLPHN     881-956               MD= 1E-37   "
+"c           REF 0774         LOC 1888 WIDTH  9             DK  30 COL 71-79  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              INCREASES IN TELEPHONE WIRE MILEAGE, A.T. & T. - BUREAU OF    "
+"c              THE CENSUS, ORIGINAL DATA 1881-1956                           "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES: 02134A                                           "
+"c              AREA COVERED: U.S.                                            "
+"c              UNITS: MILLION MILES                                          "
+"c              ANNUAL COVERAGE: 1881-1956                                    "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: 1881-1936: AMERICAN TELEPHONE AND TELEGRAPH COMPANY.  "
+"c              1937-1963:"STATISTICAL ABSTRACT OF THE UNITED STATES,"        "
+"c              BUREAU OF THE CENSUS, ISSUES OF 1943, 1957, AND 1962 TO       "
+"c              1965.                                                         "
+"c                                                                            "
+"c              NOTES: INCREASES WERE DERIVED FROM ANNUAL DATA ON WIRE        "
+"c              MILEAGE IN THE ABOVE SOURCES. THE FIGURE FOR THE PREVIOUS     "
+"c              YEAR WAS SUBTRACTED FROM THE FIGURE FOR THE YEAR BEING        "
+"c              COMPUTED.                                                     "
+"c                  FOR 1881-1956, THE ANNUAL FIGURES REFER TO WIRE MILEAGE   "
+"c              IN ALL SYSTEMS. THEY WERE ESTIMATED BY THE AMERICAN           "
+"c              TELEPHONE AND TELEGRAPH COMPANY, EXCEPT FOR FOUR BENCHMARK    "
+"c              YEARS (1922, 1927, 1932, AND 1937) IN WHICH BUREAU OF THE     "
+"c              CENSUS DATA WERE USED. FOR THE SEGMENT 1956-1963, THE ANNUAL  "
+"c              FIGURES WERE DERIVED BY ADDING WIRE MILEAGE REPORTED BY BELL  "
+"c              TELEPHONE COMPANIES AND BY INDEPENDENT COMPANIES. DATA FOR    "
+"c              THE INDEPENDENT COMPANIES ARE BASED ON OPERATING REPORTS      "
+"c              SUBMITTED BY EACH COMPANY TO THE U.S. INDEPENDENT TELEPHONE   "
+"c              ASSOCIATION. HOWEVER NOT ALL SUCH COMPANIES REPORT. THE DATA  "
+"c              FROM BELL TELEPHONE COMPANIES EXCLUDE DROP AND BLOCK WIRE.    "
+"c                  BECAUSE OF TECHNOLOGICAL IMPROVEMENTS, INCREASES IN WIRE  "
+"c              MILEAGE DO NOT COMPLETELY INDICATE THE INCREASE IN TELEPHONE  "
+"c              CAPACITY.                                                     "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-1
+1881.
+1956.
+0.200000E-01
+0.300000E-01
+0.300000E-01
+0.200000E-01
+0.200000E-01
+0.200000E-01
+0.300000E-01
+0.400000E-01
+0.400000E-01
+0.500000E-01
+0.500000E-01
+0.600000E-01
+0.700000E-01
+0.900000E-01
+0.120000
+0.160000
+0.220000
+0.340000
+0.600000
+0.770000
+0.780000
+1.32000
+0.950000
+1.08000
+1.54000
+2.09000
+2.44000
+1.50000
+0.920000
+1.52000
+1.39000
+1.92000
+1.99000
+1.48000
+1.07000
+1.31000
+2.73000
+1.05000
+0.530000
+1.59000
+2.00000
+3.27000
+4.13000
+5.10000
+5.70000
+5.76000
+5.88000
+5.29000
+7.33000
+6.65000
+2.99000
+1.58000
+-0.680000
+-0.200000
+0.400000
+0.900000
+2.73000
+2.02000
+2.30000
+4.10000
+6.30000
+2.75000
+-0.300000
+1.00000
+1.70000
+5.90000
+8.90000
+12.1000
+9.70000
+9.40000
+8.40000
+10.9000
+12.2000
+13.8000
+16.6000
+20.5000

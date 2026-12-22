@@ -1,0 +1,46 @@
+"c           VAR 0609      02280 NON-RES    946-963               MD= 1E-37   "
+"c           REF 0609         LOC  403 WIDTH  9             DK   7 COL 35-43  "
+"c                                                                            "
+"c                                                                            "
+"c              PUBLIC NEW CONSTRUCTION EXPENDITURES, NONRESIDENTIAL, VALUE   "
+"c              IN CONSTANT PRICES, SEASONALLY ADJUSTED, BLS-DEPT. OF         "
+"c              COMMERCE                                                      "
+"c              -----------------------------------------------------------   "
+"c                                                                            "
+"c              NBER SERIES: 02280                                            "
+"c              AREA COVERED: U.S.                                            "
+"c              UNITS: MILLION 1957-59 DOLLARS                                "
+"c              ANNUAL COVERAGE: 1946-63                                      "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: SEE V607                                              "
+"c                                                                            "
+"c              NOTES: SERIES 02280 IS PRESENTED AS 3 VARIABLES: (1)          "
+"c              ORIGINAL DATA, 1915-46; (2) ANNUAL DATA ONLY, 1946-63.        "
+"c              SEE V607                                                      "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c                                                                            "
+-1
+1946.
+1963.
+717.000
+923.000
+1787.00
+2861.00
+3252.00
+4421.00
+5034.00
+5107.00
+5366.00
+4751.00
+4381.00
+4631.00
+4656.00
+4387.00
+4551.00
+4790.00
+4668.00
+4856.00

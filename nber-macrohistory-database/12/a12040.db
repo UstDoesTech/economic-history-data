@@ -1,0 +1,52 @@
+"c           VAR 0038      12040 CASHPAY 1A 915-943               MD= 1E-37   "
+"c           REF 0038         LOC  303 WIDTH  9             DK   5 COL 53-61  "
+"c                                                                            "
+"c                                                                            "
+"c              CASH PAYMENTS FOR NON-OPERATING EXPENDITURES                  "
+"c              --------------------------------------------                  "
+"c                                                                            "
+"c              NBER SERIES:  12040                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1915-1943                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FRIEDRICH A. LUTZ, CORPORATE CASH BALANCES           "
+"c              1914-1943, MANUFACTURING AND TRADE (1945), P. 115.            "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "         
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1915.
+1943.
+588.000
+752.000
+1130.00
+1021.00
+1519.00
+1253.00
+1227.00
+959.000
+1102.00
+991.000
+1209.00
+1565.00
+1817.00
+1584.00
+2492.00
+1864.00
+1567.00
+998.000
+835.000
+884.000
+1072.00
+1544.00
+1922.00
+1319.00
+1315.00
+1499.00
+2157.00
+2071.00
+2253.00

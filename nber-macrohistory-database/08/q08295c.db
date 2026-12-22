@@ -1,0 +1,121 @@
+"c           VAR 0018      08925 FIN PUCH S 946-967               MD= 1E-37   "
+"c           REF 0018         LOC  123 WIDTH  9             DK   2 COL 62-70  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              TOTAL FINAL SALES OR PURCHASES, SEASONALLY ADJUSTED           "
+"c              ---------------------------------------------------           "
+"c                                                                            "
+"c              NBER SERIES:  08295                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS AT ANNUAL RATE                    "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1946 - SECOND, 1967               "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY SURVEY OF        "
+"c              CURRENT BUSINESS                                              "
+"c              SOURCE:  SURVEY OF CURRENT BUSINESS, AUGUST 1965, TABLE 15,   "
+"c              AND FOLLOWING ISSUES.                                         "
+"c                                                                            "
+"c              NOTES:  SERIES 08295 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--SEASONALLY ADJUSTED DATA, 1921-1939           "
+"c              (2)--ORIGINAL DATA, 1939-1946 (3)--SEASONALLY ADJUSTED DATA,  "
+"c              1946-1967.                                                    "
+"c                   DATA REFER TO GROSS NATIONAL PRODUCT EXCLUDING TOTAL     "
+"c              INVENTORY CHANGE.                                             "
+"c                   THIS SEGMENT'S 1945 DATA WERE COMPUTED FROM 1945         "
+"c              FIGURES OF SECOND SEGMENT BY MULTIPLYING BY RATIO OF ANNUAL   "
+"c              1945 TOTALS OF BOTH SEGMENTS.                                 "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+-4
+1946.1
+1967.4
+190.600
+195.200
+208.100
+214.500
+223.100
+228.600
+234.600
+240.700
+244.800
+250.400
+256.400
+259.600
+258.500
+260.500
+258.800
+260.200
+263.600
+270.600
+288.200
+289.400
+307.500
+310.600
+322.500
+331.800
+334.300
+341.500
+341.400
+352.300
+361.700
+364.400
+365.100
+365.300
+363.200
+363.100
+366.900
+372.200
+381.600
+388.300
+396.400
+401.700
+404.500
+411.900
+416.500
+425.100
+434.800
+437.500
+443.100
+443.800
+440.100
+443.400
+451.300
+460.300
+470.100
+477.800
+483.600
+484.100
+493.000
+500.700
+501.000
+505.700
+507.000
+512.800
+520.400
+532.300
+541.100
+551.100
+559.200
+565.600
+572.700
+579.400
+588.800
+597.700
+612.900
+621.900
+634.100
+637.400
+652.000
+666.500
+680.600
+698.500
+716.000
+722.600
+737.400
+743.600
+759.200
+773.200
+NA
+NA

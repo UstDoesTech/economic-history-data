@@ -1,0 +1,36 @@
+"c           VAR 0657      02085ARR MNT     928-935               MD= 1E-37   "
+"c           REF 0657         LOC  835 WIDTH  9             DK  14 COL 26-34  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              GREAT BRITAIN-UNITED KINGDOM: RAILWAYS, MAINTENANCE OF WAYS   "
+"c              AND STRUCTURES, BOARD OF TRADE                                "
+"c              -----------------------------------------------------------   "
+"c                                                                            "
+"c              NBER SERIES: 02085A                                           "
+"c              AREA COVERED: GREAT BRITAIN-UNITED KINGDOM                    "
+"c              UNITS: MILLION CURRENT POUNDS                                 "
+"c              ANNUAL COVERAGE: 1928-1935                                    "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: SEE V085                                              "
+"c                                                                            "
+"c              NOTES: SERIES 02085A IS PRESENTED HERE AS 3 VARIABLES: (1)    "
+"c              ORIGINAL DATA, 1860-1912; (2) ORIGINAL DATA, 1919-33; (3)     "
+"c              ORIGINAL DATA, 1928-35.                                       "
+"c                  SEE V085                                                  "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c                                                                            "
+-1
+1928.
+1935.
+21.9000
+21.8000
+20.6000
+18.8000
+17.7000
+17.5000
+18.1000
+18.7000

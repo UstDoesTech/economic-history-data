@@ -1,0 +1,104 @@
+"c           VAR 0132      09029 FAILURE 3R 934-939               MD= 1E-37   "
+"c           REF 0132         LOC 1149 WIDTH  9             DK  19 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              NUMBER OF BUSINESS FAILURES, ALL COMMERCIAL, DUN'S            "
+"c              --------------------------------------------------            "
+"c                                                                            "
+"c              NBER SERIES:  09029                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  NUMBER                                                "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  06/1934-12/1939                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DUN'S REVIEW AND DUN'S STATISTICAL REVIEW; ALSO      "
+"c              SURVEY OF CURRENT BUSINESS, DECEMBER 1938, SUPPLEMENT OF      "
+"c              1940, PP. 1, 11, 15.                                          "
+"c                                                                            "
+"c              NOTES:  SERIES 09029 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1857-1938  (2)--ORIGINAL DATA, "
+"c              1934-1939  (3)--ORIGINAL DATA, 1939-1965.                     "
+"c                   CERTAIN CASES OF CORPORATE REORGANIZATION AS PROVIDED    "
+"c              IN SECTION 77-B OF THE NATIONAL BANKRUPTCY ACT ARE ACCOUNTED  "
+"c              FOR (SEE DUN'S, FEBRUARY 1939 AND SURVEY OF CURRENT           "
+"c              BUSINESS, 1942 SUPPLEMENT).                                   "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1934.01
+1939.12
+NA
+NA
+NA
+NA
+NA
+1022.00
+928.000
+935.000
+809.000
+1094.00
+941.000
+997.000
+1219.00
+1016.00
+1001.00
+1165.00
+1094.00
+997.000
+970.000
+947.000
+826.000
+1110.00
+933.000
+966.000
+1126.00
+919.000
+986.000
+865.000
+874.000
+818.000
+669.000
+677.000
+609.000
+642.000
+713.000
+709.000
+841.000
+755.000
+861.000
+818.000
+875.000
+703.000
+651.000
+736.000
+584.000
+815.000
+842.000
+1009.00
+1377.00
+1149.00
+1167.00
+1172.00
+1123.00
+1073.00
+1038.00
+1015.00
+866.000
+997.000
+984.000
+875.000
+1263.00
+963.000
+1057.00
+1064.00
+1028.00
+847.000
+885.000
+859.000
+758.000
+916.000
+886.000
+882.000

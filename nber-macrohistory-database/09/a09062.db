@@ -1,0 +1,53 @@
+"c           VAR 0024      09062 RECEIVE 1A 917-942               MD= 1E-37   "
+"c           REF 0024         LOC  177 WIDTH  9             DK   3 COL 53-61  "
+"c                                                                            "
+"c                                                                            "
+"c              CHANGES IN ACCOUNTS RECEIVEABLE, MEDIUM SIZED AND SMALL       "
+"c              MANUFACTURING CORPORATIONS, NBER                              "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES:  09062                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  THOUSANDS OF DOLLARS                                  "
+"c              ANNUAL COVERAGE:  1917-1942                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FRIEDRICH A. LUTZ, CORPORATE CASH BALANCES           "
+"c              1914-1943, MANUFACTURING AND TRADE (1945), P. 121.            "
+"c                                                                            "
+"c              NOTES: "POSITIVE ITEMS REPRESENT AN ABSORPTION OF CASH;       "
+"c              NEGATIVE ITEMS, A RELEASE."                                   "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 11/24/93.                         " 
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1917.
+1942.
+-128.000
+-45.0000
+1461.00
+616.000
+-1411.00
+1213.00
+-334.000
+552.000
+722.000
+79.0000
+-768.000
+294.000
+932.000
+-1089.00
+-1008.00
+-882.000
+564.000
+-144.000
+344.000
+668.000
+168.000
+-400.000
+470.000
+489.000
+1194.00
+-5.00000

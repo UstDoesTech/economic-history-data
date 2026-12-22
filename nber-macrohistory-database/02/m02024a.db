@@ -1,0 +1,121 @@
+"c           VAR 0507      02024 NDST BLD R 919-925               MD= 1E-37   "
+"c           REF 0507         LOC 2419 WIDTH  9             DK  39 COL 35-43  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              CONTRACTS FOR INDUSTRIAL BUILDINGS, FLOOR SPACE, F. W. DODGE  "
+"c              CORP.                                                         "
+"c              ------------------------------------------------------------  "
+"c                                                                            "
+"c              NBER SERIES: 02024                                            "
+"c              AREA COVERED: U.S., 27 STATES                                 "
+"c              UNITS: MILLION SQUARE FEET                                    "
+"c              ANNUAL COVERAGE: NONE                                         "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: 01/1919-12/1925                             "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: F. W. DODGE CORP. FILES                               "
+"c                                                                            "
+"c              NOTES: SERIES 02024 IS PRESENTED HERE AS 4 VARIABLES: (1)     "
+"c              ORIGINAL DATA, 27 STATES, 1919-25; (2) ORIGINAL DATA, 36      "
+"c              STATES, 1923-28; (3) ORIGINAL DATA, 37 STATES 1925-56; (4)    "
+"c              ORIGINAL DATA, 48 STATES, 1956-63.                            "
+"c                  CONTENT: MANUFACTURING, ASSEMBLY AND WAREHOUSE BUILDINGS  "
+"c              IN PROCESSING OR MECHANICAL INDUSTRIES; REFRIGERATION, ICE    "
+"c              AND COLD STORAGE PLANTS OF WAREHOUSES; INDUSTRIAL GRAIN       "
+"c              ELEVATORS AND STORAGE SILOS; DRY CLEANING PLANTS, LAUNDRIES,  "
+"c              AND LIGHT MANUFACTURING BUILDINGS. PIPE LINES AND OIL AND     "
+"c              GAS WELLS ARE INCLUDED EXCEPT FOR 1956-63, 48-STATE SEGMENT.  "
+"c              INDUSTRIAL POWER PLANTS ARE EXCLUDED THROUGHOUT. PIPE LINES   "
+"c              AND OIL AND GAS WELLS ARE NOT COVERED BY THIS SERIES.         "
+"c                  FOR FURTHER INFORMATION SEE INTRODUCTORY NOTES ON LIPSEY  "
+"c              & PRESTON DATA.                                               "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-12
+1919.01
+1925.12
+4.77000
+2.84000
+5.37000
+7.01000
+11.2300
+12.4000
+14.8600
+18.1900
+14.1500
+20.3100
+20.9900
+19.4300
+18.7800
+13.7100
+22.7000
+13.4300
+10.9700
+10.4100
+6.67000
+6.72000
+8.21000
+5.00000
+5.23000
+3.56000
+2.27000
+1.78000
+2.33000
+3.46000
+3.42000
+3.40000
+2.57000
+2.19000
+2.62000
+3.94000
+4.16000
+2.54000
+2.79000
+2.24000
+3.97000
+4.75000
+5.82000
+4.16000
+6.71000
+10.1100
+3.96000
+7.04000
+6.16000
+4.12000
+3.80000
+4.62000
+7.36000
+5.82000
+8.42000
+4.01000
+3.69000
+3.14000
+3.95000
+3.68000
+4.60000
+4.57000
+2.65000
+3.71000
+4.12000
+4.18000
+3.54000
+2.77000
+2.32000
+2.58000
+3.17000
+3.33000
+2.93000
+4.07000
+3.69000
+2.41000
+3.99000
+5.47000
+4.69000
+3.14000
+4.17000
+4.21000
+7.61000
+6.06000
+6.49000
+4.42000

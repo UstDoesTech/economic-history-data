@@ -1,0 +1,219 @@
+"c           VAR 0393      14079 TIME IT 3R 934-947               MD= 1E-37   "
+"c           REF 0393         LOC 3498 WIDTH  9             DK  56 COL 35-43  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              TIME DEPOSITS, REPORTING MEMBER BANKS, FEDERAL RESERVE        "
+"c              SYSTEM                                                        "
+"c              ------------------------------------------------------        "
+"c                                                                            "
+"c              NBER SERIES:  14079                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  09/1934-06/1947                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FEDERAL RESERVE BOARD, DATA FOR 1933-1941:  BANKING  "
+"c              AND MONETARY STATISTICS, 1943, PP. 147 AND FOLLOWING.  DATA   "
+"c              FOR 1942-1947:  MONTHLY ISSUES OF FEDERAL RESERVE BULLETIN.   "
+"c                                                                            "
+"c              NOTES:  SERIES 14079 IS PRESENTED HERE AS FOUR                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1919-1934  (2)--ORIGINAL       "
+"c              DATA, 1934-1947  (3)--ORIGINAL DATA, 1946-1953                "
+"c              (4)--ORIGINAL DATA, 1952-1956.                                "
+"c                   DATA ARE COMPUTED BY NBER FROM WEEKLY FIGURES AVERAGED   "
+"c              FOR THE MONTH.                                                "
+"c                   DATA ARE FOR 101 CITIES.                                 "
+"c                   DATA BEGINNING SEPTEMBER 1934 EXCLUDE A RELATIVELY       "
+"c              SMALL AMOUNT OF TIME DEPOSITS, BECAUSE THEY WERE PRESENTED    "
+"c              SEPARATELY BY SOURCE.                                         "
+"c                   DATA FOR 1934-1937 ARE FOR TIME DEPOSITS SHOWN AS        "
+"c             "TOTAL EXCEPT INTERBANK" BY SOURCE.  DATA FOR 1938-JANUARY     "
+"c              1939 ARE COMPUTED FROM THE SUM OF"INDIVIDUALS,                "
+"c              CORPORATIONS, ETC., STATES AND POLITICAL SUBDIVISIONS", AND   "
+"c             "POSTAL SAVINGS".  BEGINNING FEBRUARY 1939 "INDIVIDUALS,       "
+"c              CORPORATIONS, ETC." WERE SHOWN SEPARATELY FROM"STATES AND     "
+"c              POLITICAL SUBDIVISIONS".  BEGINNING FEBRUARY OR MARCH 1939    "
+"c              POSTAL SAVINGS INCLUDES"U.S. TREASURIES TIME DEPOSITS" OPEN   "
+"c              ACCOUNTS (SUCH ACCOUNTS BEING ESTABLISHED IN NOVEMBER 1938).  "
+"c              POSTAL SAVINGS ARE NOT SHOWN SEPARATELY PRIOR TO 1838.  BUT   "
+"c              FOLLOWING THE PASSAGE OF THE BANKING ACT OF JUNE 16, 1933,    "
+"c              WHICH PROHIBITED PAYMENT OF INTEREST ON DEMAND DEPOSIT,       "
+"c              POSTAL SAVINGS FUNDS WERE DEPOSITED AS TIME DEPOSITS, AND IT  "
+"c              IS ASSUMED THAT THEY WERE INCLUDED IN"TIME DEPOSITS TOTAL     "
+"c              EXCEPT INTERBANK" BEGINNING JULY OR AUGUST 1933.              "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1934.01
+1947.12
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+4.88000
+4.87000
+4.83000
+4.76000
+4.83000
+4.88000
+4.88000
+4.92000
+4.97000
+4.87000
+4.85000
+4.86000
+4.85000
+4.92000
+4.88000
+4.87000
+4.89000
+4.89000
+4.92000
+4.97000
+5.05000
+5.04000
+5.01000
+5.02000
+5.04000
+5.07000
+5.03000
+5.04000
+5.05000
+5.09000
+5.14000
+5.14000
+5.19000
+5.23000
+5.25000
+5.24000
+5.28000
+5.28000
+5.29000
+5.20000
+5.21000
+5.24000
+5.24000
+5.22000
+5.21000
+5.23000
+5.21000
+5.21000
+5.21000
+5.16000
+5.14000
+5.14000
+5.17000
+5.18000
+5.22000
+5.23000
+5.25000
+5.24000
+5.24000
+5.26000
+5.24000
+5.25000
+5.26000
+5.27000
+5.28000
+5.28000
+5.34000
+5.35000
+5.33000
+5.33000
+5.34000
+5.36000
+5.38000
+5.38000
+5.40000
+5.42000
+5.46000
+5.48000
+5.48000
+5.47000
+5.46000
+5.43000
+5.44000
+5.45000
+5.45000
+5.46000
+5.46000
+5.39000
+5.29000
+5.22000
+5.17000
+5.14000
+5.13000
+5.11000
+5.11000
+5.14000
+5.17000
+5.21000
+5.24000
+5.24000
+5.35000
+5.42000
+5.47000
+5.52000
+5.57000
+5.66000
+5.77000
+5.90000
+5.95000
+5.97000
+6.07000
+6.16000
+6.31000
+6.37000
+6.45000
+6.55000
+6.70000
+6.81000
+6.87000
+7.05000
+7.23000
+7.51000
+7.63000
+7.63000
+7.85000
+7.98000
+8.15000
+8.26000
+8.42000
+8.53000
+8.66000
+8.90000
+9.12000
+9.24000
+9.34000
+9.34000
+9.52000
+9.65000
+9.74000
+9.81000
+9.95000
+10.0900
+10.1700
+10.2700
+10.3000
+10.3600
+10.3900
+10.4200
+10.5200
+10.5800
+10.6700
+10.7100
+10.7500
+10.7700
+NA
+NA
+NA
+NA
+NA
+NA

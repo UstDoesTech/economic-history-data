@@ -1,0 +1,89 @@
+"c           VAR 0129      02243 PUB CNST   915-963               MD= 1E-37   "
+"c           REF 0129         LOC 1141 WIDTH  9             DK  19 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              PUBLIC CONSTRUCTION, STATE AND LOCALLY OWNED BLS-DEPT. OF     "
+"c              COMMERCE                                                      "
+"c              ---------------------------------------------------------     "
+"c                                                                            "
+"c              NBER SERIES:  02243                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLION CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE:  1915-63                                     "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  1915-46: "CONSTRUCTION VOLUME AND COSTS,             "
+"c              1915-1956," STATISTICAL SUPPLEMENT TO VOLUME 3 OF             "
+"c             "CONSTRUCTION REVIEW," (BLS-COMMERCE); 1947-63, "VALUE OF      "
+"c              NEW PUBLIC CONSTRUCTION PUT IN PLACE, BY SOUCES OF FUNDS,     "
+"c              OWNERSHIP AND TYPE OF CONSTRUCTION, 1947-1963 REVISED,"       "
+"c              NOVEMBER 1964.  (BUREAU OF THE CENSUS)                        "
+"c                                                                            "
+"c              NOTES:  WITH SERIES 02242, THIS SERIES REPRESENTS A           "
+"c              BREAKDOWN BY OWNERSHIP OF THE OFFICIAL SERIES ON TOTAL        "
+"c              PUBLIC CONSTRUCTION (02193).                                  "
+"c                  STATE AND LOCALLY OWNED CONSTRUCTION INCLUDES PROJECTS    "
+"c              FINANCED ENTIRELY BY STATE AND LOCAL GOVERNMENTS, AS WELL AS  "
+"c              THOSE FINANCED IN PART BY FEDERAL GRANTS-IN-AID.  THIS        "
+"c              SERIES INCLUDES WORK DONE EITHER BY FORCE-ACCOUNT OR BY       "
+"c              CONTRACT. BEGINNING WITH DATA FOR 1959, ALASKA AND HAWAII     "
+"c              ARE INCLUDED.                                                 "
+"c                  FOR FURTHER INFORMATION, CONSULT LIPSEY & PRESTON, P.     "
+"c              268, AND THE INTRODUCTORY NOTES ON BLS-DEPT. OF COMMERCE      "
+"c              DATA.                                                         "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-1
+1915.
+1963.
+648.000
+642.000
+625.000
+604.000
+814.000
+1120.00
+1442.00
+1584.00
+1514.00
+1790.00
+2038.00
+2052.00
+2311.00
+2363.00
+2331.00
+2649.00
+2388.00
+1529.00
+1132.00
+1585.00
+1419.00
+2719.00
+2320.00
+2703.00
+3050.00
+2446.00
+2000.00
+1347.00
+713.000
+568.000
+661.000
+1492.00
+2479.00
+3527.00
+4781.00
+5242.00
+6274.00
+6594.00
+7103.00
+8284.00
+8946.00
+10006.0
+11085.0
+12070.0
+12346.0
+12241.0
+13269.0
+13962.0
+14629.0

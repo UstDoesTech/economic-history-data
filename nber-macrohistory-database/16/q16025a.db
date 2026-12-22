@@ -1,0 +1,41 @@
+"c           VAR 0057      16025 PROFIT  2S 920-921               MD= 1E-37   "
+"c           REF 0057         LOC  474 WIDTH  9             DK   8 COL 35-43  "
+"c                                                                            "
+"c                                                                            "
+"c              DIFFUSION INDEX, PROFITS AFTER TAXES, 17-700 CORPORATIONS,    "
+"c              ONE QUARTER SPAN, SEASONALLY ADJUSTED                         "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  16025                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  PER CENT EXPANDING                                    "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  SECOND,1920 - SECOND,1921                "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY NBER             "
+"c              SOURCE:  G.H. MOORE, BUSINESS CYCLE INDICATORS, VOL. 2,       "
+"c              NBER, P. 159-161                                              "
+"c                                                                            "
+"c              NOTES:  SERIES 16025 IS PRESENTED HERE AS EIGHT               "
+"c              VARIABLES--(1)--SEASONALLY ADJUSTED DATA, 1920-1921           "
+"c              (2)--SEASONALLY ADJUSTED DATA, 1921-1923 (3)--ORIGINAL DATA,  "
+"c              1923-1949  (4)--SEASONALLY ADJUSTED DATA, 1923-1949           "
+"c              (5)--ORIGINAL DATA, 1947-1953  (6)--SEASONALLY ADJUSTED       "
+"c              DATA, 1947-1953 (7)--ORIGINAL DATA, 1950-1958                 "
+"c              (8)--SEASONALLY ADJUSTED DATA, 1950-1964.                     "
+"c                   DATA FOR THIS VARIABLE COVER 17 CORPORATIONS.            "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1920.1
+1921.4
+NA
+41.0000
+47.0000
+24.0000
+53.0000
+35.0000
+NA
+NA

@@ -1,0 +1,89 @@
+"c           VAR 0255      05056 LUB CAN 3R 917-921               MD= 1E-37   "
+"c           REF 0255         LOC 2256 WIDTH  9             DK  36 COL 53-61  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              LUBRICANT STOCKS AT REFINERIES, END OF MONTH                  "
+"c              --------------------------------------------                  "
+"c                                                                            "
+"c              NBER SERIES:  05056                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF BARRELS OF 42 U.S. GALLONS                "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  07/1917-12/1921                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE: U.S. BUREAU OF MINES, BULLETINS:  NO. 280, P. 25;     "
+"c              NO. 297, P. 56; NO. 318, P. 60; NO. 339, PP. 58-59; NO. 367   "
+"c                                                                            "
+"c              NOTES:  SERIES 05056 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1917-1921 (2)--ORIGINAL DATA,  "  
+"c              1921-1947 (3)--ORIGINAL, 1947-1955.                           "
+"c                   1923-1938 DATA CHECKED AGAINST THE SURVEY OF CURRENT     "
+"c              BUSINESS.                                                     "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1917.01
+1921.12
+NA
+NA
+NA
+NA
+NA
+NA
+2.80000
+2.75000
+2.61000
+2.98000
+3.12000
+3.26000
+3.42000
+3.62000
+3.49000
+3.44000
+3.83000
+3.77000
+3.25000
+3.27000
+3.31000
+3.22000
+3.16000
+3.31000
+3.53000
+3.63000
+3.94000
+4.05000
+4.14000
+4.18000
+4.14000
+4.06000
+3.78000
+3.63000
+3.55000
+3.27000
+3.37000
+3.16000
+3.11000
+3.34000
+3.24000
+3.17000
+3.14000
+3.11000
+3.11000
+3.24000
+3.38000
+3.82000
+4.38000
+4.80000
+5.32000
+5.94000
+6.23000
+6.21000
+6.16000
+5.78000
+5.48000
+5.16000
+5.43000
+5.74000

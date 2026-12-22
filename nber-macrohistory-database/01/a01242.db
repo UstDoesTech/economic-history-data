@@ -1,0 +1,99 @@
+"c           VAR 0390      01242 TOMATO  1A 883-951               MD= 1E-37   "
+"c           REF 0390         LOC 3471 WIDTH  9             DK  55 COL 71-79  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              CANNED TOMATO PACK                                            "
+"c              ------------------                                            "
+"c                                                                            "
+"c              NBER SERIES:  01242                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF CASES OF 24 NUMBER 2 CANS                 "
+"c              ANNUAL COVERAGE:  1883-1951                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  1883-1884 DATA FROM AMERICAN GROCER; UNITED STATES   "
+"c              DEPARTMENT OF AGRICULTURE STATISTICAL BULLETIN, REPORT NO.    "
+"c              36, P.556; CANNING TRADE, 1940, P.198; AGRICULTURAL YEARBOOK  "
+"c              AND STATISTICS; USDA STATISTICAL BULLETIN NO. 23, P.67        "
+"c                                                                            "
+"c              NOTES:   NBER DERIVED DATA FOR 1883-1907 BY MULTIPLYING THE   "
+"c              NUMBER OF CASES OF NO. 3 CANS BY 1.707.                       "
+"c                   DATA INCLUDE CANADA, BUT NBER HAS CANADIAN PART AS       "
+"c              BEING"QUITE NEGLIGIBLE," .03 IN 1885 AND .07 IN 1886.         "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1883.
+1951.
+5.02000
+3.45000
+2.36000
+3.93000
+4.73000
+5.58000
+5.02000
+5.27000
+5.67000
+5.50000
+7.34000
+10.9800
+6.88000
+5.84000
+6.76000
+9.64000
+12.2400
+9.39000
+7.22000
+15.8100
+17.3300
+14.5400
+9.53000
+14.7300
+22.0500
+19.5900
+18.7500
+15.7600
+16.6400
+23.9400
+24.2500
+25.9800
+14.4600
+22.4300
+25.7300
+27.1100
+18.4500
+19.4100
+6.86000
+19.7000
+25.0500
+21.3700
+33.7500
+16.1400
+22.4200
+14.5800
+24.1500
+29.0200
+16.3400
+20.3700
+20.4600
+22.3800
+26.9800
+24.4100
+26.2400
+23.1300
+24.4600
+29.5300
+31.7600
+41.2500
+29.2700
+26.1000
+16.7600
+23.8600
+27.7100
+24.3900
+21.5400
+21.1100
+31.7700

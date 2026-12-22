@@ -1,0 +1,68 @@
+"c           VAR 0079      01033A RYE CR 1R 878-917               MD= 1E-37   "
+"c           REF 0079         LOC  672 WIDTH  9             DK  11 COL 44-52  "
+"c                                                                            "
+"c                                                                            "
+"c              RYE CROP ACREAGE                                              "
+"c              ----------------                                              "
+"c                                                                            "
+"c              NBER SERIES:  01033A                                          "
+"c              AREA COVERED:  GERMANY                                        "
+"c              UNITS:  THOUSANDS OF HECTARES                                 "
+"c              ANNUAL COVERAGE:  1878-1917                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DATA FOR 1878-1885:  STATISTISCHES HANDBUCH, VOL.    "
+"c              1, P. 148.  DATA FOR 1886-1917:  STATISTISCHES JAHRBUCH,      "
+"c              SUCCESSIVE ISSUES.                                            "
+"c                                                                            "
+"c              NOTES:  SERIES 01033A IS PRESENTED HERE AS THREE              "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1878-1917  (2)--ORIGINAL       "
+"c              DATA, 1911-1937  (3)--ORIGINAL DATA, 1933-1944.               "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1878.
+1917.
+5954.00
+5944.00
+5936.00
+5929.00
+5942.00
+5827.00
+5847.00
+5842.00
+5839.00
+5842.00
+5814.00
+5802.00
+5820.00
+5480.00
+5679.00
+6012.00
+6045.00
+5894.00
+5982.00
+5967.00
+5945.00
+5871.00
+5955.00
+5812.00
+6155.00
+6013.00
+6099.00
+6146.00
+6102.00
+6043.00
+6120.00
+6131.00
+6187.00
+6136.00
+6268.00
+6414.00
+6299.00
+6411.00
+5999.00
+5550.00

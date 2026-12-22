@@ -1,0 +1,117 @@
+"c           VAR 0766      02103 WTRFRNTS R 919-925               MD= 1E-37   "
+"c           REF 0766         LOC 1816 WIDTH  9             DK  29 COL 62-70  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              CONTRACTS FOR WATERFRONT DEVELOPMENTS, VALUE, F. W. DODGE     "
+"c              CORP.                                                         "
+"c              ---------------------------------------------------------     "
+"c                                                                            "
+"c              NBER SERIES: 02103                                            "
+"c              AREA COVERED: U.S., 27 STATES                                 "
+"c              UNITS: MILLION CURRENT DOLLARS                                "
+"c              ANNUAL COVERAGE: NONE                                         "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: 01/1919-12/1925                             "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: F. W. DODGE CORP. FILES                               "
+"c                                                                            "
+"c              NOTES: SERIES 02103 IS PRESENTED HERE AS 3 VARIABLES: (1)     "
+"c              ORIGINAL DATA, 27 STATES, 1919-25; (2) ORIGINAL DATA, 36      "
+"c              STATES, 1923-28; (3) ORIGINAL DATA, 37 STATES, 1925-43.       "
+"c                   1919-25: COMPUTED BY NBER BY ADDING ABUTMENTS,           "
+"c              BREAKWATERS, CANALS, DAMS, DITCHING, DREDGING, AND            "
+"c              LIGHTHOUSES; 1926-37: TOTAL ONLY GIVEN; 1938: BY ADDING DAMS  "
+"c              AND RESERVOIRS TO ALL OTHER ITEMS.                            "
+"c                  FOR FURTHER INFORMATION SEE INTRODUCTORY NOTES ON F. W.   "
+"c              DODGE CORP. DATA.                                             "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1919.01
+1925.12
+1.03000
+3.59000
+3.49000
+11.4700
+1.88000
+2.05000
+7.55000
+2.41000
+3.98000
+2.55000
+1.45000
+1.56000
+1.07000
+1.41000
+2.46000
+2.82000
+3.46000
+1.10000
+3.55000
+1.35000
+1.77000
+2.09000
+0.530000
+2.14000
+1.39000
+0.260000
+1.60000
+0.940000
+5.44000
+0.750000
+2.75000
+0.620000
+2.11000
+1.71000
+0.670000
+2.03000
+0.380000
+1.19000
+2.40000
+3.58000
+3.60000
+2.17000
+3.98000
+1.57000
+2.77000
+1.98000
+1.22000
+0.880000
+0.560000
+1.87000
+1.83000
+7.68000
+3.00000
+3.68000
+2.60000
+2.81000
+2.04000
+4.69000
+3.50000
+0.730000
+0.470000
+0.560000
+1.41000
+2.26000
+1.85000
+9.28000
+2.43000
+1.59000
+6.39000
+3.00000
+1.01000
+1.86000
+0.740000
+0.940000
+0.360000
+2.53000
+2.28000
+0.550000
+0.970000
+3.26000
+1.65000
+0.940000
+4.44000
+0.410000

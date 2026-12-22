@@ -1,0 +1,62 @@
+"c           VAR 0269      08139 AVE WGHT A 860-891               MD= 1E-37   "
+"c           REF 0269         LOC 2382 WIDTH  9             DK  38 COL 53-61  "
+"c                                                 EXP DEC=  4                "
+"c                                                                            "
+"c              LABORERS' AVERAGE HOURLY RATE OF WAGES, WEIGHTED              "
+"c              ------------------------------------------------              "
+"c                                                                            "
+"c              NBER SERIES:  08139                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  DOLLARS                                               "
+"c              ANNUAL COVERAGE:  1860-1891                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  NBER COMPILED DATA FROM FIGURES PUBLISHED IN U.S.    "
+"c              SENATE REPORT NO. 1394, THE ALDRICH REPORT,"WHOLESALE         "
+"c              PRICES, WAGES, AND TRANSPORTATION," FINANCE COMMITTEE,        "
+"c              SECOND SESSION OF THE 52ND CONGRESS, 1893.                    "
+"c                                                                            "
+"c              NOTES:  DATA REPRESENT CUMULATIVE WEIGHTED (BASED ON NUMBER   "
+"c              OF WAGE EARNERS) AVERAGES OF HOURLY WAGE RATES OF LABORERS,   "
+"c              EXCLUDING THOSE ENGAGED IN CITY PUBLIC WORKS. DATA COVER 20   "
+"c              ESTABLISHMENTS.                                               "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1860.
+1891.
+0.980000E-01
+0.977000E-01
+0.982000E-01
+0.118300
+0.138100
+0.158300
+0.154600
+0.152400
+0.155900
+0.161800
+0.158200
+0.159600
+0.159200
+0.160600
+0.159400
+0.150600
+0.141600
+0.132600
+0.126000
+0.123900
+0.122000
+0.124000
+0.128000
+0.132600
+0.131400
+0.129800
+0.130500
+0.133000
+0.138200
+0.138300
+0.137000
+0.137900

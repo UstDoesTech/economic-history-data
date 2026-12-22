@@ -1,0 +1,131 @@
+"c           VAR 0690      02111 WRKS&UTL R 956-963               MD= 1E-37   "
+"c           REF 0690         LOC 1132 WIDTH  9             DK  18 COL 71-79  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              CONTRACTS FOR PUBLIC WORKS AND UTILITIES, VALUE, F. W. DODGE  "
+"c              CORP.                                                         "
+"c              ------------------------------------------------------------  "
+"c                                                                            "
+"c              NBER SERIES: 02111                                            "
+"c              AREA COVERED: U.S., 48 STATES                                 "
+"c              UNITS: MILLION CURRENT DOLLARS                                "
+"c              ANNUAL COVERAGE: NONE                                         "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: 01/1956-12/1963                             "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: F. W. DODGE CORP.,"CONSTRUCTION CONTRACTS, UNITED     "
+"c              STATES SUMMARY,""TOTAL HEAVY ENGINEERING CONSTRUCTION"        "
+"c              (BEGINNING FEBRUARY 1963 DESIGNATED"TOTAL NON-BUILDING        "
+"c              CONSTRUCTION" WITH NO CHANGE IN CONTENT). CURRENT DATA ARE    "
+"c              ALSO AVAILABLE IN"SURVEY OF CURRENT BUSINESS" (SUM OF         "
+"c             "PUBLIC WORKS" AND "UTILITIES").                               "
+"c                                                                            "
+"c              NOTES: SERIES 02111 IS PRESENTED HERE AS 5 VARIABLES: (1)     "
+"c              ORIGINAL DATA, 27 STATES, 1919-25; (2) ORIGINAL DATA, 36      "
+"c              STATES, 1923-28; (3) ORIGINAL DATA, 37 STATES, 1925-56; (4)   "
+"c              ORIGINAL DATA, 48 STATES, 1956-63; (5) SEASONALLY ADJUSTED    "
+"c              DATA, RAISED TO 48 STATE LEVEL (SEE INTRODUCTORY NOTES ON F.  "
+"c              W. DODGE CORP. DATA FOR DETAILS), 1919-63.                    "
+"c                  SEE V111                                                  "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-12
+1956.01
+1963.12
+624.500
+534.600
+519.300
+653.300
+662.900
+721.000
+795.500
+795.600
+597.500
+528.300
+508.000
+601.600
+568.800
+465.500
+878.300
+706.700
+982.700
+902.000
+653.100
+526.200
+532.800
+538.200
+562.200
+524.800
+529.900
+475.300
+683.600
+683.000
+932.300
+1479.30
+973.600
+937.100
+863.400
+759.200
+613.100
+553.300
+479.400
+529.600
+886.000
+760.400
+793.000
+842.100
+775.800
+571.300
+585.800
+616.100
+479.800
+440.600
+464.600
+554.500
+685.300
+832.500
+774.200
+879.500
+1115.70
+685.400
+717.000
+764.000
+717.400
+845.800
+698.000
+561.000
+767.600
+793.600
+842.500
+823.000
+872.800
+866.400
+636.600
+786.900
+607.300
+703.600
+615.200
+663.700
+1108.40
+943.200
+915.100
+1001.70
+926.500
+801.800
+735.300
+739.800
+760.800
+1111.30
+514.300
+697.600
+795.800
+786.800
+1337.20
+978.300
+920.400
+856.800
+764.300
+954.100
+1148.40
+984.900

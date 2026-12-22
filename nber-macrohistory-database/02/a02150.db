@@ -1,0 +1,102 @@
+"c           VAR 0070      02150 PVT CNST   889-955               MD= 1E-37   "
+"c           REF 0070         LOC  610 WIDTH  9             DK  10 COL 53-61  "
+"c                                                                            "
+"c                                                                            "
+"c              GROSS PRIVATE CONSTRUCTION, EXCLUDING NONFARM RESIDENTIAL,    "
+"c              KUZNETS (CURRENT DOLLARS)                                     "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  02150                                           "
+"c              AREA COVERED:  U.S. (SEE NOTE)                                "
+"c              UNITS:  MILLION CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE:  1889-1955                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NOT APPLICABLE                          "
+"c              SOURCE:  SIMON KUZNETS,"CAPITAL IN THE AMERICAN ECONOMY:      "
+"c              ITS FORMATION AND FINANCING," (PRINCETON UNIVERSITY PRESS     "
+"c              FOR NBER, 1961) TABLE R-50, PP. 576-587                       "
+"c                                                                            "
+"c              NOTES:  THE ANNUAL ESTIMATES OF THIS SERIES WERE CALCULATED   "
+"c              AS A RESIDUAL BY SUBTRACTING THE FOLLOWING KUZNETS SERIES     "
+"c              FROM"TOTAL CONSTRUCTION" (NBER 02147):  (1) "GROSS PRIVATE    "
+"c              RESIDENTIAL" (NBER 02147); (2)"GROSS PUBLIC CONSTRUCTION      "
+"c              EXCLUDING MILITARY" (NBER 02151); (3)"GROSS MILITARY          "
+"c              CONSTRUCTION" (NBER 02215).                                   "
+"c                  SEE, IN ADDITION TO INTRODUCTORY NOTES ON KUZNETS         "
+"c              SERIES, THE SOURCE WORK CITED ABOVE AND LIPSEY & PRESTON,     "
+"c              PP. 251-253.                                                  "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1889.
+1955.
+635.000
+1394.00
+1320.00
+1743.00
+1390.00
+1282.00
+1295.00
+1046.00
+1219.00
+1174.00
+1205.00
+1761.00
+1809.00
+2228.00
+2085.00
+1903.00
+1721.00
+2307.00
+2750.00
+2245.00
+2589.00
+2764.00
+2459.00
+2765.00
+3183.00
+1808.00
+1490.00
+2083.00
+2483.00
+2407.00
+3022.00
+4163.00
+2815.00
+3177.00
+3940.00
+4086.00
+4593.00
+5250.00
+5200.00
+4993.00
+5327.00
+4308.00
+2473.00
+1286.00
+996.000
+1129.00
+1339.00
+1776.00
+2608.00
+2045.00
+2167.00
+2557.00
+3214.00
+2056.00
+1456.00
+1922.00
+2773.00
+6421.00
+7844.00
+9479.00
+9371.00
+10308.0
+12549.0
+12808.0
+14115.0
+14663.0
+16478.0

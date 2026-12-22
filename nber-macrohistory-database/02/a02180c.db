@@ -1,0 +1,49 @@
+"c           VAR 0311      02180 PVT RES    946-963               MD= 1E-37   "
+"c           REF 0311         LOC  655 WIDTH  9             DK  11 COL 35-43  "
+"c                                                                            "
+"c                                                                            "
+"c              PRIVATE NONFARM RESIDENTIAL BUILDINGS, VALUE IN CONSTANT      "
+"c              DOLLARS, BLS-DEPARTMENT OF COMMERCE                           "
+"c              --------------------------------------------------------      "
+"c                                                                            "
+"c              NBER SERIES:  02180                                           "
+"c              AREA COVERED:  U.S. (SEE NOTE)                                "
+"c              UNITS:  MILLION 1957-59 DOLLARS                               "
+"c              ANNUAL COVERAGE:  1946-63                                     "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  PUBLICATIONS OF BUSINESS AND DEFENSE SERVICES        "
+"c              ADMINISTRATION, BUREAU OF LABOR STATISTICS, AND BUREAU OF     "
+"c              THE CENSUS. (FOR SPECIFICS SEE INTRODUCTORY NOTE ON BLS -     "
+"c              DEPT. OF COMMERCE DATA)                                       "
+"c                                                                            "
+"c              NOTES:  SERIES 02180 IS PRESENTED HERE AS 4 VARIABLES:  (1)   "
+"c              ORIGINAL DATA, 1915-46; (2) ORIGINAL DATA, 1939-46;           "
+"c              (3) SEASONALLY ADJUSTED DATA, 1946-63; (4)                    "
+"c              ORIGINAL DATA, ANNUAL ONLY, 1946-63.                          "
+"c                  SEE V180                                                  "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c                                                                            "
+-1
+1946.
+1963.
+10785.0
+14044.0
+16758.0
+16382.0
+22447.0
+18346.0
+17776.0
+18350.0
+20256.0
+23649.0
+20888.0
+19319.0
+19930.0
+23641.0
+20824.0
+20725.0
+22824.0
+23791.0

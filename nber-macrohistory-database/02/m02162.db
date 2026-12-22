@@ -1,0 +1,175 @@
+"c           VAR 0323      02162 HOME STS R 945-956               MD= 1E-37   "
+"c           REF 0323         LOC  763 WIDTH  9             DK  13 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              NEW HOME STARTS, NUMBER PER WORKDAY, F.H.A., ORIGINAL DATA    "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  02162                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS: NUMBER OF STARTS                                       "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1945 - 02/1956                          "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FEDERAL HOUSING ADMINISTRATION, DIVISION OF          "
+"c              RESEARCH AND STATISTICS                                       "
+"c                                                                            "
+"c              NOTES:  NO ANNUAL VALUES ARE PRESENTED HERE.  ANNUAL VALUES   "
+"c              COULD BE COMPUTED FROM THE MONTHLY DATA, BUT SUCH COMPUTATION "
+"c              WOULD REQUIRE KNOWLEDGE OF THE NUMBER OF WORKDAYS IN EACH     "
+"c              MONTH - A QUANTITY WHICH VARIES FROM MONTH TO MONTH, AND FOR  "
+"c              ANY GIVEN MONTH, FROM YEAR TO YEAR.  A SIMPLE AVERAGE OF THE  "
+"c              MONTHLY VALUES GIVEN HERE WILL BE A BIASED ESTIMATE OF THE    "
+"c              ANNUAL AVERAGE.                                               "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1945.01
+1956.12
+77.0000
+96.0000
+129.000
+130.000
+172.000
+208.000
+212.000
+179.000
+202.000
+170.000
+153.000
+113.000
+122.000
+162.000
+206.000
+256.000
+263.000
+259.000
+256.000
+263.000
+316.000
+366.000
+382.000
+352.000
+312.000
+403.000
+465.000
+620.000
+650.000
+720.000
+823.000
+855.000
+898.000
+941.000
+907.000
+830.000
+686.000
+610.000
+890.000
+1114.00
+1042.00
+1034.00
+989.000
+873.000
+835.000
+767.000
+753.000
+576.000
+464.000
+568.000
+734.000
+933.000
+1132.00
+1097.00
+1092.00
+1099.00
+1204.00
+1325.00
+1288.00
+1034.00
+961.000
+988.000
+984.000
+1277.00
+1551.00
+1638.00
+1693.00
+1741.00
+1400.00
+1301.00
+1192.00
+829.000
+782.000
+665.000
+867.000
+906.000
+1026.00
+868.000
+728.000
+630.000
+617.000
+618.000
+575.000
+549.000
+572.000
+712.000
+770.000
+939.000
+926.000
+1013.00
+1064.00
+994.000
+1070.00
+1012.00
+1014.00
+748.000
+700.000
+794.000
+891.000
+942.000
+935.000
+982.000
+909.000
+951.000
+926.000
+787.000
+782.000
+575.000
+527.000
+696.000
+770.000
+951.000
+1070.00
+1146.00
+1146.00
+1163.00
+1124.00
+1107.00
+1226.00
+909.000
+902.000
+854.000
+1007.00
+1202.00
+1290.00
+1428.00
+1287.00
+1154.00
+1142.00
+875.000
+834.000
+727.000
+604.000
+650.000
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

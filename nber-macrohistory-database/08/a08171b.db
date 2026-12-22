@@ -1,0 +1,56 @@
+"c           VAR 0400      08171 TOT EMPY A 927-943               MD= 1E-37   "
+"c           REF 0400         LOC  834 WIDTH  9             DK  14 COL 35-43  "
+"c                                                                            "
+"c                                                                            "
+"c              TOTAL EMPLOYMENT                                              "
+"c              ----------------                                              "
+"c                                                                            "
+"c              NBER SERIES:  08171                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  THOUSANDS OF PERSONS                                  "
+"c              ANNUAL COVERAGE:  1927-1943                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  NATIONAL INDUSTRIAL CONFERENCE BOARD, THE ECONOMIC   "
+"c              ALMANAC FOR 1944-1945, PP. 44-45.                             "
+"c                                                                            "
+"c              NOTES:  SERIES 08171 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1900-1929  (2)--ORIGINAL       "
+"c              DATA, 1927-1943.                                              "
+"c                   DATA COVER EMPLOYMENT IN AGRICULTURE; FORESTRY AND       "
+"c              FISHING; INDUSTRY -- EXTRACTION OF MINERALS, MANUFACTURING,   "
+"c              CONSTRUCTION, TRANSPORTATION, PUBLIC UTILITIES;               "
+"c              TRANSPORTATION -- DISTRIBUTION AND FINANCING; SERVICE         "
+"c              INDUSTRIES EXCLUDING MILITARY FORCES; MISCELLANEOUS           "
+"c              INDUSTRIES AND SERVICES.                                      "
+"c                   DATA FOR 1927-1929 WERE COMPUTED BY ADDING TO            "
+"c              NONAGRICULTURAL EMPLOYMENT (SERIES 08170) THE FOLLOWING       "
+"c              FIGURES FOR AGRICULTURAL EMPLOYMENT: 1927--11,246;            "
+"c              1928--11,296; 1929--11,289. THESE FIGURES ARE COMPARABLE      "
+"c              WITH THE SERIES USED BY NICB FROM 1930 0N. SEE CROPS AND      "
+"c              MARKETS, APRIL 1945.                                          "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1927.
+1943.
+45790.0
+46542.0
+48414.0
+45818.0
+42270.0
+38473.0
+38575.0
+41216.0
+42384.0
+44529.0
+45957.0
+43081.0
+44624.0
+46110.0
+49720.0
+52032.0
+53097.0

@@ -1,0 +1,122 @@
+"c           VAR 0676      02102 YACHTS     847-937               MD= 1E-37   "
+"c           REF 0676         LOC 1006 WIDTH  9             DK  16 COL 71-79  "
+"c                                                                            "
+"c                                                                            "
+"c              UNITED STATES, GROSS TONNAGE OF YACHTS BUILT, DEPT. OF        "
+"c              COMMERCE-BUREAU OF MARINE INSPECTION AND NAVIGATION           "
+"c              ------------------------------------------------------        "
+"c                                                                            "
+"c              NBER SERIES: 02102                                            "
+"c              AREA COVERED: U.S.                                            "
+"c              UNITS: GROSS TONS                                             "
+"c              ANNUAL COVERAGE: 1847-1937                                    "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: U.S. BUREAU OF NAVIGATION AND STEAMBOAT INSPECTION,   "
+"c             "MERCHANT MARINE STATISTICS," 1933, PP.62-63; 1937.            "
+"c                                                                            "
+"c              NOTES: CONTENT: DATA REFER TO YACHTS BUILT IN U.S. AND        "
+"c              DOCUMENTED DURING FISCAL YEAR ENDING JUNE 30. INCLUDES SAIL   "
+"c              FROM 1847, STEAM FROM 1864, MOTOR FROM 1891, AND HOUSEBOATS   "
+"c              (PREVIOUSLY INCLUDED WITH SAIL) FROM 1921. ZEROES MAY STAND   "
+"c              FOR"NOT REPORTED" FOR THE YEARS 1849, 1850, 1852, 1853,       "
+"c              1856, 1859, 1861, 1862                                        "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c              ----                                                          "
+"c           ...............................................................  "
+-1
+1847.
+1937.
+44.0000
+22.0000
+0.000000
+0.000000
+52.0000
+0.000000
+0.000000
+81.0000
+14.0000
+0.000000
+84.0000
+20.0000
+0.000000
+58.0000
+0.000000
+0.000000
+91.0000
+206.000
+225.000
+186.000
+150.000
+436.000
+391.000
+347.000
+441.000
+613.000
+565.000
+331.000
+400.000
+316.000
+458.000
+518.000
+314.000
+2032.00
+1578.00
+1848.00
+2024.00
+2339.00
+1416.00
+1797.00
+2207.00
+2977.00
+1852.00
+2245.00
+2933.00
+4417.00
+4278.00
+3748.00
+1869.00
+3496.00
+4150.00
+4165.00
+4311.00
+8889.00
+3428.00
+7532.00
+8071.00
+5633.00
+4654.00
+5835.00
+4225.00
+3828.00
+3884.00
+6332.00
+4765.00
+6443.00
+4765.00
+6423.00
+3734.00
+3994.00
+5784.00
+2108.00
+1451.00
+4076.00
+7873.00
+7067.00
+5946.00
+5415.00
+6844.00
+10516.0
+12776.0
+11552.0
+15756.0
+25429.0
+16722.0
+9015.00
+2510.00
+2790.00
+2768.00
+3830.00
+5221.00

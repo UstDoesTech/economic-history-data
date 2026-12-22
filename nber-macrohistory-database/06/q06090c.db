@@ -1,0 +1,92 @@
+"c           VAR 0108      06090 IN ROAD 2R 941-955               MD= 1E-37   "
+"c           REF 0108         LOC  933 WIDTH  9             DK  15 COL 53-61  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              INDEX OF ORDERS OF RAILROAD EQUIPMENT                         "
+"c              -------------------------------------                         "
+"c                                                                            "
+"c              NBER SERIES:  06090                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  1947-1949=100                                         "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1941 - FOURTH, 1955               "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DATA WERE COMPUTED BY NBER FROM SEASONALLY ADJUSTED  "
+"c              DATA OF ORDERS FOR PASSENGER CARS, FREIGHT CARS, AND          "
+"c              LOCOMOTIVES USING FIXED WEIGHTS.  FOR 1945-1951 WEIGHTS WERE  "
+"c              16.1 FOR PASSANGER CARS, 36.7 FOR LOCOMOTIVES, AND 1 FOR      "
+"c              FREIGHTS.  WEIGHTS WERE DERIVED FROM INTERSTATE COMMERCE      "
+"c              COMMISSION DATA ON VALUE AND QUANTITY OF NEW EQUIPMENT        "
+"c              INSTALLED FOR 1942-1955.                                      "
+"c                                                                            "
+"c              NOTES:  SERIES 06090 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1870-1926  (2)--ORIGINAL       "
+"c              DATA, 1922-1942  (3)--ORIGINAL DATA, 1941-1955.               "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1941.1
+1955.4
+112.300
+236.500
+60.9000
+57.8000
+77.8000
+46.5000
+28.4000
+43.2000
+54.8000
+76.2000
+86.3000
+43.2000
+61.5000
+69.0000
+36.2000
+85.6000
+51.9000
+74.5000
+98.9000
+72.7000
+62.2000
+59.8000
+117.700
+78.5000
+116.500
+144.600
+108.400
+175.700
+135.000
+149.600
+84.7000
+116.600
+37.8000
+63.3000
+67.8000
+50.2000
+133.800
+143.300
+333.800
+182.600
+211.800
+179.900
+127.000
+98.7000
+96.0000
+68.8000
+69.4000
+51.3000
+82.7000
+66.5000
+57.2000
+58.7000
+30.6000
+25.6000
+42.7000
+75.9000
+53.8000
+137.500
+133.600
+336.900

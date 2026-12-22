@@ -1,0 +1,43 @@
+"c           VAR 0179      10065 AUTOMO  1R 919-938               MD= 1E-37   "
+"c           REF 0179         LOC 1572 WIDTH  9             DK  25 COL 62-70  "
+"c                                                 EXP DEC=  3                "
+"c                                                                            "
+"c              DEPRECIATION, CONSUMERS' CAPITAL, AUTOMOBILES                 "
+"c              ---------------------------------------------                 "
+"c                                                                            "
+"c              NBER SERIES:  10065                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1919-1938                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  S. FABRICANT, CAPITAL CONSUMPTION AND ADJUSTMENT     "
+"c              (NBER), 1938, TABLE 29, P. 160                                "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1919.
+1938.
+0.865000
+1.10100
+1.25000
+1.34000
+1.57500
+1.80200
+1.99000
+2.22600
+2.34100
+2.38300
+2.51200
+2.48800
+2.21900
+1.86400
+1.53900
+1.36000
+1.37100
+1.52000
+1.70000
+1.60000

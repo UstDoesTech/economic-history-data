@@ -1,0 +1,63 @@
+"c           VAR 0531      01207 COKE    1A 880-919               MD= 1E-37   "
+"c           REF 0531         LOC  951 WIDTH  9             DK  15 COL 71-79  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              COKE PRODUCTION, BEEHIVE AND BYPRODUCT                        "
+"c              --------------------------------------                        "
+"c                                                                            "
+"c              NBER SERIES:  01207                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF SHORT TONS                                "
+"c              ANNUAL COVERAGE:  1880-1919                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. BUREAU OF MINES, MINERAL RESOURCES 1929, PART   "
+"c              II, P.582.                                                    "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 12/15/93.                         "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1880.
+1919.
+3.34000
+4.11000
+4.79000
+5.46000
+4.87000
+5.11000
+6.85000
+7.61000
+8.54000
+10.2600
+11.5100
+10.3500
+12.0100
+9.48000
+9.20000
+13.3300
+11.7900
+13.2900
+16.0500
+19.6700
+20.5300
+21.8000
+25.4000
+25.2700
+23.6600
+32.2300
+36.4000
+40.7800
+26.0300
+39.3200
+41.7100
+35.5500
+43.9800
+46.3000
+34.5600
+41.5800
+54.5300
+55.6100
+56.4800
+44.1800

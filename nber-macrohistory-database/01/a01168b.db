@@ -1,0 +1,37 @@
+"c           VAR 0690      01168 MACHINE 1A 926-933               MD= 1E-37   "
+"c           REF 0690         LOC 2382 WIDTH  9             DK  38 COL 53-61  "
+"c                                                                            "
+"c                                                                            "
+"c              MACHINE TOOL SHIPMENTS INDEX, VALUE                           "
+"c              -----------------------------------                           "
+"c                                                                            "
+"c              NBER SERIES:  01168                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  1922-1924=100                                         "
+"c              ANNUAL COVERAGE:  1926-1933                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  SURVEY OF CURRENT BUSINESS, AND ITS SUPPLEMENTS.     "
+"c                                                                            "
+"c              NOTES:  SERIES 01168 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1901-1923  (2)--ORIGINAL       "
+"c              DATA, 1926-1933.                                              "
+"c                   DATA COVERS CALENDAR YEARS.                              "
+"c                   DATA FOR 1932 AND 1933 COMPUTED BY TAKING MONTHLY        "
+"c              AVERAGES.                                                     "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1926.
+1933.
+167.000
+139.000
+204.000
+285.000
+153.000
+81.0000
+38.0000
+38.0000

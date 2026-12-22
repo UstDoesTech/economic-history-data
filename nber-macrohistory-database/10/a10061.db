@@ -1,0 +1,47 @@
+"c           VAR 0175      10061 CORPNET 1R 923-942               MD= 1E-37   "
+"c           REF 0175         LOC 1536 WIDTH  9             DK  25 COL 26-34  "
+"c                                                 EXP DEC=  3                "
+"c                                                                            "
+"c              DEPRECIATION CHARGES OF CORPORATIONS WITH NO NET INCOME       "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES:  10061                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1923-1942                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. BUREAU OF INTERNAL REVENUE,"STATISTICS OF       "
+"c              INCOME, 1923-1942"                                            "
+"c                                                                            "
+"c              NOTES:  ORIGINAL FIGURES FOR 1923 AND 1924 WERE ADJUSTED BY   "
+"c              NBER TO EXCLUDE AMORTIZATION AND DEPLETION TO CONFORM WITH    "
+"c              REST OF DATA.                                                 "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1923.
+1942.
+0.681000
+0.675000
+0.494000
+0.610000
+0.853000
+0.747000
+0.736000
+1.36300
+2.25700
+2.48300
+1.95400
+1.64100
+1.44600
+0.944000
+0.900000
+1.30100
+0.951000
+0.719000
+0.517000
+0.366000

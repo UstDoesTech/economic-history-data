@@ -1,0 +1,174 @@
+"c           VAR 0560      08015 IRON ST 3R 939-949               MD= 1E-37   "
+"c           REF 0560         LOC 2274 WIDTH  9             DK  37 COL 26-34  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              INDEX OF FACTORY EMPLOYMENT, IRON AND STEEL AND THEIR         "
+"c              PRODUCTS                                                      "
+"c              -----------------------------------------------------         "
+"c                                                                            "
+"c              NBER SERIES:  08015                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  1939=100                                              "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1939-07/1949                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUREAU OF LABOR STATISTICS, FOR 1939-1943 DATA:      "
+"c              MIMEOGRAPHED RELEASE LS46-555; FOR 1944-1949 DATA:            "
+"c              UNNUMBERED RELEASE OF JULY 1948, MONTHLY LABOR REVIEW         "
+"c              THEREAFTER.                                                   "
+"c                                                                            "
+"c              NOTES:  SERIES 08015 IS PRESENTED HERE AS FOUR                "
+"c              VARIABLES--(1)--SEASONALLY ADJUSTED DATA, 1919-1942           "
+"c              (2)--ORIGINAL DATA, 1939-1949 (3)--ORIGINAL DATA, 1947-1951   "
+"c              (4)--ORIGINAL DATA, 1951-1956.                                "
+"c                   THIS SEGMENT IS ROUGHLY COMPARABLE TO THE PREVIOUS ONE   "
+"c              IN INDUSTRY COVERAGE.  HOWEVER, IT INCLUDES IN ADDITION GRAY  "
+"c              AND MALLEABLE IRON FOUNDRIES AND POWER BOILERS.  IT IS        "
+"c              DISCONTINUED IN JULY 1949, AND THE NEW INDUSTRY               "
+"c              CLASSIFICATION ADOPTED HAS CONSIDERABLY AFFECTED THE          "
+"c              CONTINUITY OF THESE DATA. SINCE THERE IS NO GROUP COVERING    "
+"c              THE ENTIRE IRON AND STEEL INDUSTRY, IT HAS BEEN TRIED TO      "
+"c              DERIVE A REPRESENTATIVE SERIES FROM A NUMBER OF COMPONENTS    "
+"c              (SEE WORKSHEETS).  NO INDEXES ARE COMPILED BY THE BLS FOR     "
+"c              THESE REVISED SERIES WHICH REPRESENT THE NUMBER OF            "
+"c              PRODUCTION WORKERS.                                           "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1939.01
+1949.12
+91.3000
+92.7000
+94.3000
+94.7000
+94.5000
+94.9000
+94.7000
+97.7000
+102.100
+111.900
+115.800
+115.400
+112.200
+110.300
+107.300
+105.600
+105.900
+108.600
+111.500
+115.800
+119.100
+122.900
+125.900
+128.400
+129.500
+132.800
+135.300
+138.200
+141.900
+146.100
+149.100
+151.100
+152.200
+151.700
+151.300
+151.500
+152.800
+154.800
+156.600
+157.800
+158.700
+160.500
+161.600
+162.300
+162.400
+164.000
+165.800
+169.600
+173.300
+175.300
+177.300
+177.900
+177.400
+177.700
+177.700
+178.000
+177.900
+178.900
+180.200
+179.400
+178.400
+178.300
+176.500
+174.300
+173.900
+174.800
+175.000
+175.500
+173.800
+172.600
+171.800
+173.500
+175.400
+177.600
+177.700
+176.000
+174.500
+169.900
+163.000
+156.000
+128.900
+129.000
+130.700
+134.900
+137.100
+88.7000
+133.000
+141.600
+140.200
+142.800
+147.300
+152.100
+154.800
+153.600
+157.500
+156.200
+159.300
+160.300
+161.000
+160.900
+159.600
+160.100
+158.200
+161.000
+161.700
+162.300
+163.300
+164.700
+164.900
+164.200
+164.800
+161.700
+161.400
+162.400
+161.400
+164.500
+166.200
+167.100
+166.800
+165.200
+161.100
+158.800
+155.900
+151.100
+146.200
+143.400
+139.100
+NA
+NA
+NA
+NA
+NA

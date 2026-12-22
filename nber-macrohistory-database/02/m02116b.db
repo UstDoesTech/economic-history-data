@@ -1,0 +1,104 @@
+"c           VAR 0065      02116 PVT CNST R 923-928               MD= 1E-37   "
+"c           REF 0065         LOC  565 WIDTH  9             DK   9 COL 71-79  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              TOTAL PRIVATE CONSTRUCTION, VALUE, F. W. DODGE CORP. (NBER    "
+"c              DEFINITION)                                                   "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  02116                                           "
+"c              AREA COVERED:  U.S. (36 STATES)                               "
+"c              UNITS:  MILLION CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1923-12/1928                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  F. W. DODGE CORP. FILES                              "
+"c                                                                            "
+"c              NOTES: THIS SERIES HAS BEEN DECOMPOSED INTO 6 VARIABLES: (1)  "
+"c              ORIGINAL DATA, 27 STATES, NBER DEFINITION, 1919-25; (2)       "
+"c              ORIGINAL DATA, 36 STATES, NBER DEFINITION, 1923-28; (3)       "
+"c              ORIGINAL DATA, 37 STATES, NBER DEFINITION, 1925-56; (4)       "
+"c              ORIGINAL DATA, 37 STATES, DODGE DEFINITION, 1932-1956; (5)    "
+"c              ORIGINAL DATA, DODGE DEFINITION, 48 STATES, 1956-63; (6)      "
+"c              SEASONALLY ADJUSTED DATA, DODGE DEFINITION WITH               "
+"c              EXTRAPOLATION TO 1919, RAISED TO 48 STATE LEVEL, 1919-63.     "
+"c                  SEE V116                                                  "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c                                                                            "
+-12
+1923.01
+1928.12
+184.600
+196.300
+277.900
+276.400
+317.300
+259.000
+203.700
+194.500
+202.000
+254.500
+242.800
+223.100
+237.800
+212.700
+319.200
+334.600
+275.700
+255.100
+207.100
+229.500
+231.900
+303.100
+319.000
+247.700
+227.700
+218.100
+353.000
+400.900
+350.500
+352.200
+366.700
+425.000
+396.500
+406.300
+364.400
+405.400
+365.900
+303.100
+465.600
+404.600
+362.200
+358.600
+322.300
+391.500
+386.700
+365.200
+358.500
+406.500
+290.700
+282.300
+429.700
+397.900
+345.700
+404.100
+314.900
+340.700
+321.100
+384.300
+323.300
+345.200
+322.300
+351.800
+403.500
+450.100
+423.400
+420.900
+365.100
+329.400
+398.900
+395.400
+322.100
+294.300

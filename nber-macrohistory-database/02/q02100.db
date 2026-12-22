@@ -1,0 +1,241 @@
+"c           VAR 0685      02100 VESSELS  R 889-939               MD= 1E-37   "
+"c           REF 0685         LOC 1087 WIDTH  9             DK  18 COL 26-34  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              GERMANY: TONNAGE OF VESSELS UNDER CONSTRUCTION AT END OF      "
+"c              QUARTER, LLOYD'S REGISTER                                     "
+"c              --------------------------------------------------------      "
+"c                                                                            "
+"c              NBER SERIES: 02100                                            "
+"c              AREA COVERED: GERMANY                                         "
+"c              UNITS: THOUSAND GROSS TONS                                    "
+"c              ANNUAL COVERAGE: NONE                                         "
+"c              QUARTERLY COVERAGE: SECOND, 1889 - SECOND, 1914; THIRD, 1922  "
+"c              - SECOND, 1939                                                "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE:"LLOYD'S REGISTER SHIPBUILDING RETURNS" AND LETTER     "
+"c              FROM LONDON OFFICE OF LLOYD'S REGISTER OF SHIPPING.           "
+"c                                                                            "
+"c              NOTES: ONLY MERCHANT VESSELS OF 100 GROSS TONS AND OVER ARE   "
+"c              INCLUDED IN THIS SERIES. ANNUAL FIGURES ARE MEANS OF          "
+"c              QUARTERLY VALUES.                                             "
+"c                  SEASONALLY ADJUSTED DATA NOT USED. RETURNS INCOMPLETE     "
+"c              FOR THIRD AND FOURTH QUARTERS OF 1904 AND FOURTH QUARTER OF   "
+"c              1909 (DANZIG NOT REPORTING); THIRD QUARTER OF 1922 IS AN      "
+"c              APPROXIMATE VALUE. DATA MISSING FROM THIRD QUARTER 1914 TO    "
+"c              SECOND QUARTER 1922, BECAUSE OF WORLD WAR I.                  "
+"c                  GROSS TONNAGE REPRESENTS, IN UNITS OF 100 CUBIC FEET,     "
+"c              THE ENTIRE CAPACITY OF THE VESSEL, INCLUDING CREW AND ENGINE  "
+"c              SPACE.                                                        "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1889.1
+1939.4
+NA
+52.8000
+81.5000
+71.6000
+82.6000
+47.3000
+30.2000
+50.0000
+51.3000
+38.9000
+27.3000
+27.4000
+37.2000
+41.0000
+35.0000
+39.7000
+54.8000
+43.9000
+55.3000
+49.3000
+74.1000
+70.4000
+71.7000
+60.7000
+57.4000
+50.5000
+65.8000
+80.3000
+113.400
+112.900
+113.700
+104.700
+116.000
+101.500
+80.5000
+84.1000
+80.6000
+90.6000
+144.100
+168.100
+199.700
+200.300
+198.900
+200.200
+167.100
+165.600
+152.600
+204.000
+232.600
+180.300
+198.600
+203.800
+188.200
+195.000
+189.400
+181.500
+154.100
+134.700
+112.400
+103.000
+134.500
+124.600
+164.000
+177.800
+204.600
+227.200
+224.600
+270.000
+284.400
+269.200
+263.900
+202.900
+198.700
+278.800
+236.300
+256.400
+222.700
+188.600
+160.800
+163.800
+165.300
+110.300
+108.000
+102.300
+151.900
+129.100
+139.100
+160.900
+215.600
+255.900
+273.200
+350.400
+346.100
+388.200
+467.800
+542.500
+534.400
+566.000
+535.600
+544.700
+572.800
+547.000
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+350.000
+416.100
+333.400
+301.200
+299.100
+324.200
+287.300
+320.300
+378.500
+355.200
+405.500
+407.400
+306.600
+234.100
+216.900
+148.900
+127.300
+211.100
+350.900
+407.600
+516.200
+472.300
+443.900
+407.500
+423.400
+382.400
+407.000
+272.400
+235.500
+253.300
+231.200
+237.500
+194.200
+218.200
+136.000
+130.700
+113.500
+104.000
+103.900
+103.500
+80.8000
+80.3000
+52.6000
+49.9000
+30.3000
+22.5000
+82.6000
+91.1000
+120.800
+139.600
+194.800
+237.000
+268.300
+254.100
+317.100
+365.200
+424.300
+408.500
+352.900
+416.900
+383.500
+369.400
+370.100
+397.000
+382.800
+355.700
+381.300
+347.800
+NA
+NA

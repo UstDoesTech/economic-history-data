@@ -1,0 +1,57 @@
+"c           VAR 0048      08276 FARM INC R 939-945               MD= 1E-37   "
+"c           REF 0048         LOC  393 WIDTH  9             DK   7 COL 17-25  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              FARM INCOME                                                   "
+"c              -----------                                                   "
+"c                                                                            "
+"c              NBER SERIES:  08276                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1939-FOURTH, 1945                 "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  1954 SUPPLEMENT TO THE SURVEY OF CURRENT BUSINESS,   "
+"c              NATIONAL INCOME.                                              "
+"c                                                                            "
+"c              NOTES:  SERIES 08276 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1939-1945 (2)--SEASONALLY      "
+"c              ADJUSTED DATA, 1946-1968.                                     "
+"c                   QUARTERLY FIGURES WERE MULTIPLIED BY FOUR TO DERIVE      "
+"c              TOTALS AT ANNUAL RATES.                                       "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1939.1
+1945.4
+4.40000
+4.00000
+4.00000
+4.80000
+4.40000
+4.40000
+4.40000
+5.20000
+5.60000
+6.40000
+6.80000
+7.20000
+8.00000
+9.60000
+10.8000
+11.6000
+11.6000
+11.6000
+11.2000
+11.2000
+12.0000
+12.4000
+10.4000
+11.2000
+12.4000
+12.0000
+11.2000
+12.0000

@@ -1,0 +1,55 @@
+"c           VAR 0038      03003G THITEN 1R 865-890               MD= 1E-37   "
+"c           REF 0038         LOC  303 WIDTH  9             DK   5 COL 53-61  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              FREIGHT TON-MILES, THIRTEEN RAILROADS                         "
+"c              -------------------------------------                         "
+"c                                                                            "
+"c              NBER SERIES:  03003G                                          "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF TON-MILES                                 "
+"c              ANNUAL COVERAGE:  1865-1890                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  POOR'S MANUAL OF RAILROADS, 1888, PP. XXVII-XXIX;    "
+"c              1889, P. VIII; AND VOLUMES FOR 1890 AND 1891                  "
+"c                                                                            "
+"c              NOTES:  DATA WERE COMPUTED BY ADDING TON-MILES FOR THE SIX    "
+"c              RAILROADS IN SERIES 03003K AND THE TON-MILES FOR THE SEVEN    "
+"c              RAILROADS IN SERIES 03003I.  DATA FOR 1887-1890 WERE          "
+"c              COMPUTED BY ADDING THE TON-MILES OF THE THIRTEEN INDIVIDUAL   "
+"c              RAILROADS.                                                    "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1865.
+1890.
+2.16000
+2.62000
+3.03000
+3.44000
+4.22000
+4.92000
+5.57000
+6.42000
+7.48000
+7.73000
+7.84000
+8.74000
+8.75000
+10.6800
+13.0700
+14.4800
+16.0600
+16.2300
+17.0900
+16.8100
+17.8300
+18.7200
+22.1600
+22.6400
+22.4400
+25.2700

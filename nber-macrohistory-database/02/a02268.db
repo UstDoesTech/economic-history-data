@@ -1,0 +1,78 @@
+"c           VAR 0128      02268 NON-MIL    915-962               MD= 1E-37   "
+"c           REF 0128         LOC 1132 WIDTH  9             DK  18 COL 71-79  "
+"c                                                                            "
+"c                                                                            "
+"c              FEDERAL NONMILITARY CONSTRUCTION, BLS-DEPARTMENT OF COMMERCE  "
+"c              ------------------------------------------------------------  "
+"c                                                                            "
+"c              NBER SERIES:  02268                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLION CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE:  1915-62                                     "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUREAU OF LABOR STATISTICS; BUSINESS AND DEFENSE     "
+"c              SERVICES ADMINISTRATION, DEPT. OF COMMERCE; BUREAU OF THE     "
+"c              CENSUS (SEE NOTES)                                            "
+"c                                                                            "
+"c              NOTES:  THIS SERIES WAS COMPUTED BY NBER AS THE DIFFERENCE    "
+"c              BETWEEN TWO OTHER BLS-DEPT. OF COMMERCE SERIES: FEDERALLY     "
+"c              OWNED PUBLIC NEW CONSTRUCTION (02242) MINUS MILITARY          "
+"c              FACILITIES (02227).                                           "
+"c                  FOR FURTHER INFORMATION CONSULT THE INTRODUCTORY NOTES    "
+"c              ON BLS-DEPT. OF COMMERCE DATA AND LIPSEY & PRESTON, P. 269.   "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-1
+1915.
+1962.
+54.0000
+45.0000
+46.0000
+79.0000
+73.0000
+71.0000
+73.0000
+75.0000
+92.0000
+102.000
+92.0000
+81.0000
+86.0000
+107.000
+136.000
+180.000
+231.000
+299.000
+480.000
+579.000
+777.000
+768.000
+739.000
+655.000
+634.000
+797.000
+2131.00
+4297.00
+3059.00
+1668.00
+1047.00
+682.000
+636.000
+1019.00
+1351.00
+1447.00
+2094.00
+2798.00
+2849.00
+2425.00
+1482.00
+1366.00
+1687.00
+1985.00
+2259.00
+2256.00
+2508.00
+2574.00

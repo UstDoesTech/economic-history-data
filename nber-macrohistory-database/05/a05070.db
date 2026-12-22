@@ -1,0 +1,59 @@
+"c           VAR 0116      05070 IN TORY 1R 918-941               MD= 1E-37   "
+"c           REF 0116         LOC 1005 WIDTH  9             DK  16 COL 62-70  "
+"c                                                                            "
+"c                                                                            "
+"c              INVENTORY HOLDINGS ON DECEMBER 31 IN CURRENT VALUATION,       "
+"c              TOTAL MANUFACTURING                                           "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES:  05070                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1918-1941                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  COMPILED BY MOSES ABRAMOVITZ; SEE INVENTORIES AND    "
+"c              BUSINESS CYCLES, WITH SPECAL REFERENCE TO MANUFACTURERS'      "
+"c              INVENTORIES.                                                  "
+"c                                                                            "
+"c              NOTES:  BEGINNING IN 1934, A CHANGE WAS MADE IN INDUSTRIAL    "
+"c              CLASSIFICATION IN THE"STATISTICS OF INCOME" DATA THAT FORM    "
+"c              THE BASIS OF SIMON KUZNET'S ESTIMATES.  BEGINNING IN 1934,    "
+"c              FIGURES ARE ON THE NEW BASIS OF CLASSIFICATION.  THE 1934     "
+"c              FIGURE ON THE EARLIER BASIS IS 9,468.                         "
+"c                   FIGURES FOR 1938-1941 WERE ESTIMATED BY RAISING TOTALS   "
+"c              FOR NINE INDUSTRIES ACCORDING TO THE AVERAGE PROPORTION OF    "
+"c             "MANUFACTURING NOT ELSEWHERE CLASSIFIED" TO TOTAL              "
+"c              MANUFACTURING, 1936-1937 (3.8%).                              "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1918.
+1941.
+10290.0
+12564.0
+13462.0
+10680.0
+12099.0
+13714.0
+13277.0
+14015.0
+13734.0
+13284.0
+13359.0
+13917.0
+12258.0
+9856.00
+7944.00
+8846.00
+9158.00
+9545.00
+11171.0
+12553.0
+11149.0
+12117.0
+13541.0
+17808.0

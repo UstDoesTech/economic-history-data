@@ -1,0 +1,122 @@
+"c           VAR 0040      10010 SUES US 3R 919-957               MD= 1E-37   "
+"c           REF 0040         LOC  321 WIDTH  9             DK   5 COL 71-79  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              NEW CORPORATE ISSUES, SHORT TERM BONDS AND NOTES, U.S. AND    "
+"c              CANADIAN                                                      "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  10010                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST,1934-FOURTH,1956                   "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  COMPUTED BY NBER FROM DATA IN THE COMMERCIAL AND     "
+"c              FINANCIAL CHRONICLE                                           "
+"c                                                                            "
+"c              NOTES:  NBER COMPUTED DATA BY ADDING U.S. AND CANADIAN DATA,  "
+"c              WHICH ARE GIVEN SEPARATELY IN THE SOURCE FROM JANUARY 1922    "
+"c              ON.                                                           "
+"c                   DATA REFER TO"NEW CAPITAL" ("REFUNDING" NOT INCLUDED).   "
+"c             "MUNICIPAL" AND "GOVERNMENT" ARE EXCLUDED THROUGHOUT.          "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 11/9/93.                          " 
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1934.1
+1956.4
+12.2500
+0.500000
+18.8000
+0.00000
+2.48000
+6.00000
+0.00000
+2.81000
+1.96000
+16.7400
+0.00000
+4.33000
+6.80000
+38.2800
+0.300000
+2.44000
+0.640000
+2.00000
+0.600000
+0.340000
+2.60000
+0.450000
+1.46000
+0.00000
+10.0000
+1.01000
+0.00000
+1.00000
+15.9700
+2.70000
+0.00000
+5.58000
+0.00000
+0.00000
+1.20000
+2.00000
+12.0000
+10.0000
+0.500000
+0.00000
+0.00000
+2.00000
+0.00000
+0.00000
+0.00000
+0.00000
+0.00000
+1.90000
+0.510000
+0.500000
+35.0000
+0.200000
+56.8400
+3.85000
+0.800000
+4.00000
+0.100000
+1.76000
+1.65000
+3.86000
+0.140000
+5.60000
+0.00000
+2.00000
+29.8800
+63.8700
+12.3700
+20.0000
+3.01000
+0.650000
+1.44000
+0.370000
+5.76000
+25.4500
+2.23000
+0.230000
+2.20000
+151.350
+46.6100
+18.0000
+3.40000
+115.000
+7.60000
+10.7500
+55.6500
+18.8900
+1.20000
+4.40000
+5.22000
+17.6700
+0.00000
+3.00000

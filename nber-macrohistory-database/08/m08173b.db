@@ -1,0 +1,169 @@
+"c           VAR 0554      08173 DING MA 3R 947-956               MD= 1E-37   "
+"c           REF 0554         LOC 2220 WIDTH  9             DK  36 COL 35-43  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              FACTORY EMPLOYMENT, BUILDING MATERIALS                        "
+"c              --------------------------------------                        "
+"c                                                                            "
+"c              NBER SERIES:  08173                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  THOUSANDS OF PRODUCTION WORKERS                       "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1947-10/1956                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUREAU OF LABOR STATISTICS, FOR 1947-1952:           "
+"c             "EMPLOYMENT, HOURS, AND EARNINGS," MANUFACTURING DIVISION,     "
+"c              RELEASES OF FEBRUARY 1953, APRIL AND JUNE 1954, FOR           "
+"c              MILLWORK, PLYWOOD, ETC (UNNUMBERED); CEMENT, HYDRAULIC        "
+"c              (LS53-2066); STRUCTURAL CLAY PRODUCTION (REVISED INDEX OF     "
+"c              JUNE 1954,UNNUMBERED); HEATING APPARATUS, ETC. (UNNUMBERED);  "
+"c              FOR 1953-1956: RELEASES OF JUNE 1956 IN BINDERS 3, 4 AND 5    "
+"c              (JUNE 1956 REVISION), AND MONTHLY LABOR REVIEW AND            "
+"c             "EMPLOYMENT AND EARNINGS."                                     "
+"c                                                                            "
+"c              NOTES:  SERIES 08173 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1919-1942 (2)--ORIGINAL DATA,  "
+"c              1947-1956.                                                    "
+"c                   THIS SERIES IS ONLY ROUGHLY COMPARABLE TO THE 1919-1942  "
+"c              SEGMENT.  IT REPRESENTS THE NUMBER OF PRODUCTION WORKERS AND  "
+"c              WAS USED TO OBTAIN AGGREGATE EMPLOYMENT DATA IN BUILDING      "
+"c              MATERIALS MANUFACTURE AS FOLLOWS:  1) MILLWORK, PLYWOOD, AND  "
+"c              PREFABRICATED STRUCTURAL WOOD PRODUCTS (FORMER SERIES:        "
+"c              LUMBER, MILLWORK), 2) CEMENT, HYDRAULIC (FORMER SERIES:       "
+"c              CEMENT), 3) STRUCTURAL CLAY PRODUCTS (FORMER SERIES:          "
+"c              BRICKS, TILE AND TERRA COTTA), 4) HEATING APPARATUS (EXCEPT   "
+"c              ELECTRIC) AND PLUMBERS' SUPPLIES (FORMER SERIES:  STEAM AND   "
+"c              HOT WATER APPARATUS AND STEAM FITTINGS, PLUMBERS' SUPPLIES),  "
+"c              5) FABRICATED STRUCTURAL METAL PRODUCTS (FORMER SERIES:       "
+"c              STRUCTURAL AND ORNAMENTAL METAL WORK).  NO SEPARATE SERIES    "
+"c              IS AVAILABLE FOR CAST IRON PIPE WAS INCLUDED IN A FORMER      "
+"c              SERIES. THE AGGREGATE NUMBER OF PRODUCTION WORKERS PRESENTED  "
+"c              HERE IS UNWEIGHTED.                                           "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1947.01
+1956.12
+485.000
+488.100
+491.200
+492.200
+486.400
+492.800
+483.800
+497.600
+501.600
+507.500
+512.300
+515.900
+512.100
+504.600
+503.500
+496.700
+497.700
+500.500
+495.200
+507.400
+511.900
+515.800
+511.500
+499.900
+473.500
+463.500
+453.800
+446.600
+437.900
+436.700
+431.800
+441.500
+451.200
+444.200
+443.000
+448.900
+441.700
+443.700
+449.700
+460.500
+472.800
+488.800
+494.000
+520.400
+527.800
+534.400
+533.300
+530.100
+525.700
+524.600
+529.300
+531.600
+530.800
+531.400
+519.000
+525.100
+521.400
+521.500
+518.100
+516.500
+505.000
+501.400
+503.600
+505.800
+499.900
+492.100
+485.000
+523.200
+530.300
+536.700
+537.500
+538.900
+530.000
+531.000
+532.500
+535.700
+536.000
+545.300
+539.300
+544.200
+545.400
+543.300
+533.500
+520.900
+502.900
+499.100
+502.900
+504.000
+508.400
+516.000
+507.200
+511.700
+531.700
+530.200
+525.500
+514.500
+501.900
+503.700
+512.300
+520.400
+529.500
+543.900
+539.100
+554.100
+561.500
+557.100
+551.100
+543.700
+535.500
+534.900
+538.600
+544.700
+548.200
+559.000
+536.100
+561.600
+563.600
+558.400
+NA
+NA

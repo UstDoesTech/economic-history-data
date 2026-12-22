@@ -1,0 +1,56 @@
+"c           VAR 0303      08049 OFF EMPL A 914-938               MD= 1E-37   "
+"c           REF 0303         LOC 2688 WIDTH  9             DK  43 COL 44-52  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              AVERAGE WEEKLY EARNINGS OF OFFICE EMPLOYEES IN NEW YORK       "
+"c              STATE FACTORIES                                               "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES:  08049                                           "
+"c              AREA COVERED:  U.S.--NEW YORK STATE                           "
+"c              UNITS:  DOLLARS                                               "
+"c              ANNUAL COVERAGE:  1914-1938                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  N.Y. STATE INDUSTRIAL BULLETIN, DECEMBER 1923, P.    "
+"c              60 AND FOLLOWING ISSUES.                                      "
+"c                                                                            "
+"c              NOTES:  THE EMPLOYEES REPRESENTED IN THIS SERIES ARE THOSE    "
+"c              WHO APPEAR ON FACTORY OFFICE PAYROLLS, SUCH AS OFFICE         "
+"c              CLERKS, STENOGRAPHERS, BOOKKEEPERS, ACCOUNTANTS, CASHIERS,    "
+"c              STOCK CLERKS, OFFICE MANAGERS, SUPERINTENDANTS, ETC.          "
+"c                   1914 AVERAGE WEEKLY EARNINGS ARE THE AVERAGE OF JUNE;    "
+"c              1915-1917 AVERAGES ARE OF DECEMBER; 1918 AND FOLLOWING        "
+"c              YEARLY AVERAGES ARE OF OCTOBER.                               "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+-1
+1914.
+1938.
+19.1800
+18.9100
+19.5800
+21.0700
+24.1100
+27.1300
+31.0600
+31.2700
+31.2000
+32.5600
+33.5800
+34.4900
+35.3800
+35.8800
+36.3700
+36.9400
+37.4800
+35.4900
+31.8600
+31.8500
+32.4500
+32.7100
+33.0500
+33.9300
+34.1900

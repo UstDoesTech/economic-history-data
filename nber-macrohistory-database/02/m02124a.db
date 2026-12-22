@@ -1,0 +1,115 @@
+"c           VAR 0836      02124 BRCK PRD R 919-925               MD= 1E-37   "
+"c           REF 0836         LOC 2446 WIDTH  9             DK  39 COL 62-70  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              BRICK PRODUCTION, ORIGINAL DATA                               "
+"c              -------------------------------                               "
+"c                                                                            "
+"c              NBER SERIES: 02124                                            "
+"c              AREA COVERED: UNITED STATES                                   "
+"c              UNITS: MILLION BRICKS                                         "
+"c              ANNUAL COVERAGE: NONE                                         "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: 1/1919 - 7/1925                             "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE:"SURVEY OF CURRENT BUSINESS", APRIL 1923, P. 53-OCT.   "
+"c              1925; 1932"ANNUAL SUPPLEMENT", PP. 56-57 AND FOLLOWING        "
+"c              MONTHLY ISSUES; REVISIONS, JUNE 1933; 1947, 1949, 1951, 1953  "
+"c             "SUPPLEMENTS" AND FOLLOWING MONTHLY ISSUES.                    "
+"c                                                                            "
+"c              NOTES: SERIES 02124 HAS BEEN SUBDIVIDED INTO THREE VARIABLES: "
+"c              (1) V836 -- ORIGINAL DATA, 1919-1925; (2) V837 -- ORIGINAL    "
+"c              DATA, 1923-1936; (3) V838 -- ORIGINAL DATA, 1943-1946.        "
+"c                  FIGURES FOR 1919 - JULY 1925:TOTAL MONTHLY PRODUCTION OF  "
+"c              32 IDENTICAL FIRMS.                                           "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1919.01
+1925.12
+5.00000
+4.70000
+7.90000
+11.3000
+18.1000
+18.4000
+19.7000
+22.8000
+22.1000
+23.0000
+20.1000
+14.6000
+17.3000
+16.8000
+21.2000
+21.4000
+22.3000
+21.4000
+20.4000
+18.8000
+15.4000
+17.6000
+14.7000
+12.9000
+7.00000
+5.40000
+7.40000
+13.8000
+19.2000
+22.3000
+21.8000
+23.9000
+19.6000
+21.5000
+18.6000
+16.2000
+11.4000
+10.5000
+19.8000
+22.6000
+29.3000
+28.7000
+21.9000
+25.8000
+24.1000
+28.6000
+23.7000
+23.3000
+20.1000
+16.0000
+23.0000
+23.5000
+26.1000
+24.6000
+25.5000
+26.8000
+21.9000
+25.8000
+21.6000
+20.9000
+17.4000
+19.3000
+21.1000
+26.4000
+28.0000
+25.9000
+25.6000
+27.6000
+24.8000
+26.9000
+22.6000
+22.9000
+17.9000
+13.7000
+19.4000
+23.2000
+27.9000
+25.1000
+25.5000
+NA
+NA
+NA
+NA
+NA

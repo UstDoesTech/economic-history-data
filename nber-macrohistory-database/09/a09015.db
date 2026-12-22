@@ -1,0 +1,55 @@
+"c           VAR 0100      09015 DEFMAN  1A 916-940               MD= 1E-37   "
+"c           REF 0100         LOC  861 WIDTH  9             DK  14 COL 44-52  "
+"c                                                                            "
+"c                                                                            "
+"c              DEFICITS, MANUFACTURING COMPANIES                             "
+"c              ---------------------------------                             "
+"c                                                                            "
+"c              NBER SERIES:  09015                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  THOUSANDS OF DOLLARS                                  "
+"c              ANNUAL COVERAGE:  1916-1940                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUREAU OF INTERNAL REVENUE, STATISTICS OF INCOME,    "
+"c              1916 AND SUCCEEDING ISSUES.                                   "
+"c                                                                            "
+"c              NOTES:  1936-1940 DATA WERE COMPUTED FROM DATA IN STATISTICS  "
+"c              OF INCOME.  THE FIGURE FOR 1938 GIVEN HERE IS ADJUSTED TO     "
+"c              CONFORM TO THE 1937 INDUSTRIAL CLASSIFICATION.  THE FIGURES   "
+"c              FOR 1939 AND 1940 HAVE BEEN ADJUSTED TO CONFORM TO THE 1938   "
+"c              STANDARD INDUSTRIAL CLASSIFICATION.  THE FIGURE FOR 1938, IF  "
+"c              ADJUSTED TO THE 1938 STANDARD, WOULD BE 891559.               "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1916.
+1940.
+221382.
+177273.
+157376.
+366746.
+834146.
+0.189883E+07
+813413.
+701012.
+832203.
+682255.
+786687.
+851053.
+833735.
+810244.
+0.163984E+07
+0.228759E+07
+0.256385E+07
+0.125659E+07
+926189.
+666326.
+389694.
+446095.
+907340.
+398760.
+337975.

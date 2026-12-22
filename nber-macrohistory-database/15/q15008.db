@@ -1,0 +1,87 @@
+"c           VAR 0083      15008 PO RCPT 2R 926-936               MD= 1E-37   "
+"c           REF 0083         LOC  708 WIDTH  9             DK  12 COL 17-25  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              POSTAL RECEIPTS                                               "
+"c              ---------------                                               "
+"c                                                                            "
+"c              NBER SERIES:  15008                                           "
+"c              AREA COVERED:  GERMANY                                        "
+"c              UNITS:  MILLIONS OF DEUTSCHE MARKS                            "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1926 - THIRD, 1936                "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DEUTSCHE REICHSPOST, DIE VERKEHRSNACHRICHTEN FUR     "
+"c              POST UND TELEGRAPHIE, MARCH 5, 1927, P. 89; AUGUST 20, 1927,  "
+"c              P. 329 AND LATER ISSUES.                                      "
+"c                                                                            "
+"c              NOTES:  SERIES 15008 IS PRESENTED HERE AS FOUR                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1875-1914  (2)--ORIGINAL DATA, "
+"c              1919-1923  (3)--ORIGINAL DATA, 1926-1936.                     "
+"c                   RECEIPTS CONSIST OF POST, POSTAL CHECK, TELEGRAPH,       "
+"c              TELEPHONE, WIRELESS, OTHER.  THROUGH THE FOURTH QUARTER OF    "
+"c              1931 DATA IS LISTED IN THE SOURCE UNDER THE HEADING"FINANZ    "
+"c              UND WIRTSCHAFTSWESEN-KASSENABSCHLUSS-EINNAHMEN"; IN JANUARY   "
+"c              AND FEBRUARY 1932 AS"EINNAHMEN"; THEREAFTER AS                "
+"c             "BETRIEBS-EINNAHMEN."                                          "
+"c                   AS DATA FOR THE FULL QUARTER IS NEVER GIVEN, ONLY THE    "
+"c              SUM FOR JANUARY AND FEBRUARY, DATA WERE COMPUTED BY APPLYING  "
+"c              THE DIFFERENCE BETWEEN THE SUM FOR THE FISCAL YEAR (APRIL     "
+"c              1-MARCH 31) AND ELEVEN MONTHS OF THAT PERIOD TO THE QUARTER   "
+"c              OF JANUARY-MARCH.                                             "
+"c                   FOR THIRD QUARTER, 1931:"OHNE DIE DURCH DURCHLANFENDEN   "
+"c              GEBUHREN IM BETRAGE VON 298 MILLION R.M. DIE IN DEN           "
+"c              EINNAHMEN FUR 1930 MITTENHALTEN SIND."  FOR FOURTH QUARTER,   "
+"c              1931:"SAME AS THIRD QUARTER, 321 MILLION R.M."                "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1926.1
+1936.4
+270.900
+388.100
+420.700
+458.900
+465.100
+431.300
+504.800
+559.500
+563.400
+513.000
+543.700
+576.200
+568.500
+535.600
+565.000
+591.200
+5780.00
+532.400
+552.100
+571.300
+550.600
+482.900
+487.100
+496.500
+447.600
+405.900
+406.300
+437.000
+409.700
+386.100
+394.700
+428.800
+426.100
+394.600
+411.200
+435.900
+420.700
+401.300
+435.600
+457.500
+444.000
+439.600
+468.600
+NA

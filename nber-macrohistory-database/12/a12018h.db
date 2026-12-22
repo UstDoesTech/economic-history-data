@@ -1,0 +1,88 @@
+"c           REF 0059         LOC  492 WIDTH  9             DK   8 COL 53-61  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              DEFLATED CLEARINGS, DECEMBER SERIES                           "
+"c              -----------------------------------                           "
+"c                                                                            "
+"c              NBER SERIES: 12018H                                           "
+"c              AREA COVERED: U.S.                                            "
+"c              UNITS:  MILLIONS OF DOLLARS PER DAY                           "
+"c              ANNUAL COVERAGE:  1875-1935                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  F.R. MACAULAY, THE MOVEMENTS OF INTEREST RATES,      "
+"c              BOND YIELDS AND STOCK PRICES IN THE U.S. SINCE 1956, NBER     "
+"c              PUBLICATION #33, NEW YORK CITY, 1938, APPENDIX--TABLE 27,     "
+"c              COLUMN 2.                                                     "
+"c                                                                            "
+"c              NOTES:  THE FIGURES ARE FOR DECEMBER OF ORIGINGAL MONTHLY     "
+"c              SERIES, I.E. SEASONALLY UNADJUSTED.                           "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.
+"c           ...............................................................  "
+"
+"
+-1
+1875.
+1935.
+33.1100
+34.5800
+34.1100
+32.6200
+45.1000
+53.1100
+56.9400
+54.7400
+57.1900
+54.3200
+62.3200
+70.4700
+70.9800
+75.8800
+81.2400
+86.9100
+92.8100
+104.320
+84.1000
+90.2900
+99.0100
+93.4100
+106.210
+119.410
+125.960
+126.930
+138.050
+143.900
+146.160
+162.260
+174.860
+178.570
+145.910
+181.120
+203.100
+201.080
+202.230
+215.190
+219.130
+199.640
+240.890
+263.590
+269.370
+278.690
+380.520
+368.100
+356.190
+387.610
+395.780
+419.160
+449.100
+462.040
+491.340
+537.500
+499.300
+471.760
+394.290
+323.080
+324.730
+361.770
+407.360

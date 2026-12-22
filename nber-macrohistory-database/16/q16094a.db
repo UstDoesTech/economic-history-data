@@ -1,0 +1,38 @@
+"c           VAR 0066      16094 TAXRATE 2S 920-921               MD= 1E-37   "
+"c           REF 0066         LOC  555 WIDTH  9             DK   9 COL 53-61  "
+"c                                                                            "
+"c                                                                            "
+"c              DIFFUSION INDEX, PROFITS AFTER TAXES, 17-244 CORPORATIONS,    "
+"c              SPECIFIC CYCLE SPAN, SEASONALLY ADJUSTED                      "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  16094                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  PER CENT EXPANDING                                    "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST,1920 - FIRST,1921                  "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY NBER             "
+"c              SOURCE:  G.H. MOORE, BUSINESS CYCLE INDICATORS, VOL. 2,       "
+"c              NBER, P. 162                                                  "
+"c                                                                            "
+"c              NOTES:  SERIES 16094 IS PRESENTED HERE AS EIGHT SEASONALLY    "
+"c              ADJUSTED VARIABLES--(1)--1920-1921  (2)--1921-1923            "
+"c              (3)--1923-1924  (4)--1924-1926 (5)--1926-1927                 "
+"c              (6)--1927-1929 (7)--1929-1933  (8)--1933-1938.                "
+"c                   DATA FOR THIS VARIABLE COVER SEVENTEEN CORPORATIONS.     "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1920.1
+1921.4
+47.0000
+47.0000
+30.0000
+18.0000
+29.0000
+NA
+NA
+NA

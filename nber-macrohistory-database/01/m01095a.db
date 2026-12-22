@@ -1,0 +1,169 @@
+"c           VAR 0437      01095 KNITUND 3R 920-930               MD= 1E-37   "
+"c           REF 0437         LOC  105 WIDTH  9             DK   2 COL 44-52  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              KNIT UNDERWEAR PRODUCTION                                     "
+"c              -------------------------                                     "
+"c                                                                            "
+"c              NBER SERIES:  01095                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOZENS                                    "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1920-12/1930                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. DEPARTMENT OF COMMERCE, RECORD BOOK OF          "
+"c              BUSINESS STATISTICS, PT. I, P. 37; SURVEY OF CURRENT          "
+"c              BUSINESS, 1931 SUPPLEMENT.                                    "
+"c                                                                            "
+"c              NOTES:  SERIES 01095 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1920-1930  (2)--ORIGINAL DATA, " 
+"c              1930-1933.                                                    "
+"c                   DATA FOR JUNE-AUGUST 1924 ARE INTERPOLATED DATA.         "
+"c                   DATA BEGINNING SEPTEMBER 1924, COMPILED BY USDC, BUREAU  "
+"c              OF CENSUS FROM REPORTS OF 162-176 ESTABLISHMENTS EACH MONTH,  "
+"c              WHICH REPRESENT 60% OF THE INDUSTRY.  PREVIOUS FIGURES WERE   "
+"c              COMPUTED TO 60% OF THE INDUSTRY FOR COMPARISION FROM REPORTS  "
+"c              OF THE ASSOCIATED KNIT UNDERWEAR MANUFACTURERS OF AMERICA     "
+"c              FROM 50 TO 60 MILLS EACH MONTH PRORATED TO A BASIS OF AN      "
+"c              ESTIMATED NORMAL PRODUCTION OF 900,000 DOZEN GARMENTS PER     "
+"c              MONTH.                                                        "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1920.01
+1930.12
+1.23000
+1.20000
+1.23000
+1.23000
+1.23000
+1.21000
+1.10000
+1.01000
+1.11000
+0.760000
+0.350000
+0.170000
+0.260000
+0.420000
+0.750000
+0.740000
+0.830000
+0.980000
+0.870000
+1.00000
+1.03000
+1.13000
+1.12000
+1.00000
+1.03000
+1.08000
+1.11000
+1.08000
+1.11000
+1.08000
+0.900000
+1.03000
+0.970000
+1.14000
+1.11000
+0.920000
+1.06000
+1.04000
+1.15000
+1.12000
+1.26000
+1.22000
+1.05000
+1.23000
+1.11000
+1.29000
+1.30000
+1.20000
+1.26000
+1.22000
+1.30000
+1.22000
+1.18000
+1.18000
+1.00000
+1.11000
+0.840000
+1.02000
+0.900000
+1.04000
+1.08000
+1.20000
+1.32000
+1.33000
+1.22000
+1.15000
+1.03000
+1.01000
+1.12000
+1.22000
+1.09000
+1.07000
+1.06000
+1.09000
+1.24000
+1.17000
+1.04000
+1.06000
+0.820000
+0.930000
+1.00000
+1.02000
+0.980000
+0.930000
+0.910000
+0.960000
+1.20000
+1.11000
+1.08000
+1.13000
+0.880000
+1.08000
+1.06000
+1.18000
+1.18000
+0.970000
+1.02000
+1.13000
+1.22000
+1.15000
+1.15000
+1.11000
+0.880000
+1.10000
+1.02000
+1.30000
+1.15000
+0.950000
+1.05000
+1.08000
+1.25000
+1.27000
+1.32000
+1.19000
+1.09000
+1.15000
+1.10000
+1.41000
+1.23000
+1.02000
+1.11000
+1.13000
+1.19000
+1.15000
+1.02000
+1.02000
+0.870000
+0.830000
+0.910000
+1.13000
+0.980000
+0.820000

@@ -1,0 +1,119 @@
+"c           VAR 0262      08348 TOT COMP S 947-969               MD= 1E-37   "
+"c           REF 0262         LOC 2319 WIDTH  9             DK  37 COL 53-61  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              TOTAL LABOR COMPENSATION PER WORK HOUR, PRIVATE ECONOMY,      "
+"c              SEASONALLY ADJUSTED                                           "
+"c              --------------------------------------------------------      "
+"c                                                                            "
+"c              NBER SERIES:  08348                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  1957-1959=100                                         "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1947 - THIRD, 1969                "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY BLS              "
+"c              SOURCE:  BUREAU OF LABOR STATISTICS, 1947-1965 DATA ARE FROM  "
+"c              UNPUBLISHED TABULATIONS FURNISHED BY EDGAR R. FIEDLER,        "
+"c              CONFIDENTIAL; 1966-1969 DATA ARE FROM BLS QUARTERLY RELEASE,  "
+"c             "PRODUCTIVITY, WAGES, AND PRICES", TABLE 1, BEGINNING WITH     "
+"c              SECOND QUARTER ISSUE, 1969.                                   "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 2/20/94.                          "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1947.1
+1969.4
+53.8000
+54.3000
+54.5000
+56.6000
+57.8000
+58.8000
+60.5000
+61.7000
+60.4000
+59.8000
+60.8000
+61.4000
+63.0000
+63.8000
+65.4000
+66.4000
+68.7000
+70.7000
+71.7000
+72.7000
+73.0000
+74.7000
+75.8000
+77.5000
+78.7000
+79.8000
+80.7000
+80.9000
+81.3000
+82.4000
+82.7000
+83.6000
+83.6000
+84.6000
+84.6000
+85.4000
+87.6000
+89.2000
+90.4000
+92.7000
+94.2000
+95.3000
+96.0000
+97.6000
+98.4000
+98.8000
+100.500
+101.500
+103.000
+103.500
+104.900
+106.100
+108.400
+108.300
+108.100
+108.900
+109.500
+112.500
+113.300
+114.700
+115.400
+117.000
+118.100
+119.400
+120.300
+121.200
+122.900
+124.300
+126.400
+127.200
+129.200
+130.500
+131.300
+132.400
+134.500
+136.300
+139.200
+142.000
+144.000
+146.500
+147.900
+150.300
+152.200
+154.300
+158.500
+160.800
+163.700
+167.800
+170.500
+172.700
+175.700
+NA

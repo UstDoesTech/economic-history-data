@@ -1,0 +1,117 @@
+"c           VAR 0209      10091 PER SON 2S 945-966               MD= 1E-37   "
+"c           REF 0209         LOC 1842 WIDTH  9             DK  30 COL 17-25  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              PERSONAL SAVING, SEASONALLY ADJUSTED                          "
+"c              ------------------------------------                          "
+"c                                                                            "
+"c              NBER SERIES:  10091                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS AT ANNUAL RATE                    "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST,1945 - THIRD,1966                  "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY SOURCE           "
+"c              SOURCE:  U.S. DEPARTMENT OF COMMERCE, SURVEY OF CURRENT       "
+"c              BUSINESS, AUGUST 1965 AND FOLLOWING ISSUES; ALTERNATE         "
+"c              SOURCE:  AUGUST 1966 SUPPLEMENT TO SCB,"THE NATIONAL INCOME   "
+"c              AND PRODUCT ACCOUNTS OF THE UNITED STATES,1929-1965"          "
+"c                                                                            "
+"c              NOTES:  SERIES 10091 IS PRESENTED HERE AS WO                  "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1939-1945  (2)--SEASONALLY     "
+"c              ADJUSTED, 1945-1966.                                          "
+"c                   DATA FOR 1945 WERE RAISED TO THE LEVEL OF THIS VARIABLE  "
+"c              (REVISION OF AUGUST 1965) BY RATIO OF THE 1945 ANNUAL         "
+"c              TOTALS:  29582/28656 (SCB, AUGUST 1965/U.S. INCOME AND        "
+"c              OUTPUT, 1958) = 1.03231.                                      "
+"c                                                                            "
+"c              CHECKED MANAULLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c                                                                            "
+-4
+1946.1
+1966.4
+17.9000
+16.7000
+13.4000
+12.8000
+10.4000
+4.50000
+8.10000
+6.60000
+9.10000
+12.8000
+16.4000
+15.4000
+11.4000
+9.10000
+9.30000
+8.10000
+17.8000
+12.9000
+6.70000
+14.7000
+10.3000
+20.1000
+19.4000
+18.9000
+18.1000
+16.5000
+20.6000
+17.0000
+16.8000
+19.0000
+18.5000
+19.2000
+18.6000
+15.7000
+15.3000
+16.0000
+13.7000
+14.9000
+16.8000
+17.3000
+18.7000
+20.4000
+21.2000
+22.0000
+20.4000
+21.8000
+21.5000
+19.9000
+21.2000
+20.7000
+23.2000
+24.1000
+20.6000
+21.2000
+15.9000
+18.4000
+18.1000
+16.5000
+18.3000
+16.0000
+18.4000
+20.2000
+22.1000
+23.3000
+22.3000
+23.9000
+20.9000
+18.9000
+19.3000
+19.2000
+18.8000
+22.5000
+22.0000
+26.6000
+22.8000
+26.6000
+22.8000
+22.4000
+29.0000
+28.5000
+26.7000
+26.6000
+24.5000
+NA

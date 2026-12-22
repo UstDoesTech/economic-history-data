@@ -1,0 +1,63 @@
+"c           VAR 0199      03010C ALL RA 1R 888-916               MD= 1E-37   "
+"c           REF 0199         LOC 1752 WIDTH  9             DK  28 COL 53-61  "
+"c                                                 EXP DEC=  3                "
+"c                                                                            "
+"c              REVENUE PER PASSENGER-MILE, ALL RAILROADS                     "
+"c              -----------------------------------------                     "
+"c                                                                            "
+"c              NBER SERIES:  03010C                                          "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  CENTS                                                 "
+"c              ANNUAL COVERAGE:  1888-1916                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  INTERSTATE COMMERCE COMMISSION,"STATISTICS OF        "
+"c              RAILWAYS", DATA FOR 1888-1889:  1893 EDITION, P.63; DATA FOR  "
+"c              1890-1916:  1926, NO. 53, PP. CI-CII; 1939, NO. 53, PP.       "
+"c              5-113.                                                        "
+"c                                                                            "
+"c              NOTES:  SERIES 03010C IS PRESENTED HERE AS TWO                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1888-1916  (2)--ORIGINAL       "
+"c              DATA, 1916-1935.                                              "
+"c                   DATA ARE FOR FISCAL YEARS.                               "
+"c                   DATA FOR 1908-1916 EXCLUDE SWITCHING AND TERMINAL        "
+"c              COMPANIES.                                                    "
+"c                   DATA FOR 1913-1916 INCLUDE CLASS I AND II RAILROADS      "
+"c              ONLY.                                                         "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1888.
+1916.
+2.34900
+2.16500
+2.16700
+2.14200
+2.12600
+2.10800
+1.98600
+2.04000
+2.01900
+2.02200
+1.97300
+1.97800
+2.00300
+2.01300
+1.98600
+2.00600
+2.00600
+1.96200
+2.00300
+2.01400
+1.93700
+1.92800
+1.93800
+1.97400
+1.98700
+2.00800
+1.99000
+1.99100
+2.01000

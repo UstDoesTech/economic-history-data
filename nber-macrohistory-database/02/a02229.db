@@ -1,0 +1,65 @@
+"c           VAR 0764      02229 HWY CNST   902-937               MD= 1E-37   "
+"c           REF 0764         LOC 1798 WIDTH  9             DK  29 COL 44-52  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              MUNICIPAL CAPITAL OUTLAYS FOR HIGHWAY CONSTRUCTION, 145       "
+"c              CITIES, WOLKIND                                               "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES: 02229                                            "
+"c              AREA COVERED: U.S., 145 CITIES                                "
+"c              UNITS: MILLION CURRENT DOLLARS                                "
+"c              ANNUAL COVERAGE: 1902-37                                      "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: HAROLD WOLKIND,"FLUCTUATIONS IN CAPITAL OUTLAYS OF    "
+"c              MUNICIPALITIES," U.S. DEPT. OF COMMERCE ECONOMIC SERIES,      "
+"c              NO.10, P. 11.                                                 "
+"c                                                                            "
+"c              NOTES: 1913, 1919, AND 1921 ARE MISSING DATA.                 "
+"c                   DATA FOR 1920, PARTLY ESTIMATED; DATA FOR 1932-37        "
+"c              ESTIMATED ON BASIS OF OUTLAY PAYMENTS IN 83 CITIES.           "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1902.
+1937.
+36.2000
+56.0000
+65.7000
+63.1000
+62.0000
+81.7000
+85.9000
+82.4000
+86.4000
+100.100
+94.4000
+NA
+109.200
+93.5000
+99.3000
+99.2000
+77.3000
+NA
+142.700
+NA
+162.900
+172.500
+210.100
+276.100
+284.700
+334.100
+340.100
+337.400
+375.600
+265.400
+166.000
+94.1000
+92.9000
+75.7000
+97.7000
+124.500

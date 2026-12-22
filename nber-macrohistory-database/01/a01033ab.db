@@ -1,0 +1,47 @@
+"c           VAR 0081      01033A RYE CR 1R 933-944               MD= 1E-37   "
+"c           REF 0081         LOC  690 WIDTH  9             DK  11 COL 62-70  "
+"c                                                                            "
+"c                                                                            "
+"c              RYE CROP ACREAGE                                              "
+"c              ----------------                                              "
+"c                                                                            "
+"c              NBER SERIES:  01033A                                          "
+"c              AREA COVERED:  GERMANY                                        "
+"c              UNITS:  THOUSANDS OF HECTARES                                 "
+"c              ANNUAL COVERAGE:  1933-1944                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DATA FOR 1933-1938:  SUCESSIVE ISSUES OF             "
+"c              STATISTICHES JAHRRBUCH; ALSO ANNUAL ISSUES OF STATISTIK DES   "
+"c              DEUTSCHEN REICHES; AND WIRSCHAFT UND STATISTIK.  ALTERNATE    "
+"c              FOR 1933-1934:  INTERNATIONAL INSTITUTE OF AGRICULTURE        "
+"c              INTERNATIONAL YEARBOOK OF AGRICULTURAL STATISTICS 1941/42 TO  "
+"c              1944/45.                                                      "
+"c                                                                            "
+"c              NOTES:  SERIES 01033A IS PRESENTED HERE AS THREE              "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1878-1917  (2)--ORIGINAL       "
+"c              DATA, 1911-1937  (3)--ORIGINAL DATA, 1933-1944.               "
+"c                   BEGINNING 1933, DATA INCLUDE THE SAARLAND.  THE FIGURE   "
+"c              FOR 1935 WAS COMPUTED BY ADDING ACREAGE FOR THE SAAR TO A     "
+"c              TOTAL FIGURE EXCLUDING THE REGION (SEE STATISTICHES JAHRBUCH  "
+"c              FUR DAS DEUTSCHE REICH, 1936, P. 40).                         "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1933.
+1944.
+4540.00
+4508.00
+4555.00
+4514.00
+4156.00
+4263.00
+4260.00
+3976.00
+4097.00
+3377.00
+4007.00
+3848.00

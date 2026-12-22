@@ -1,0 +1,89 @@
+"c           VAR 0228      05057 SIT PUB 3R 919-923               MD= 1E-37   "
+"c           REF 0228         LOC 2013 WIDTH  9             DK  32 COL 62-70  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              NEWSPRINT STOCKS AT PUBLISHERS AND IN TRANSIT TO PUBLISHERS,  "
+"c              INCLUDING MAGAZINES, END OF MONTH                             "
+"c              ------------------------------------------------------------  "
+"c                                                                            "
+"c              NBER SERIES:  05057                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  THOUSANDS OF SHORT TONS                               "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1919-05/1923                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FEDERAL TRADE COMMISSION, NEWSPRINT PAPER REVIEW     "
+"c              (CHECKED WITH THE SURVEY OF CURRENT BUSINESS, JUNE 1922 AND   "
+"c              FOLLOWING ISSUES)                                             "
+"c                                                                            "
+"c              NOTES:  SERIES 05057 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1919-1938 (2)--ORIGINAL DATA,  " 
+"c              1919-1923 (3)--ORIGINAL, 1938-1956.                           "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1919.01
+1923.12
+188.200
+195.500
+192.900
+177.700
+165.700
+145.800
+146.500
+141.600
+140.000
+133.500
+119.900
+115.000
+107.800
+100.900
+96.8000
+105.900
+111.300
+129.300
+150.100
+173.900
+188.800
+184.100
+188.800
+198.900
+202.000
+206.600
+211.900
+214.000
+193.400
+166.200
+169.100
+186.900
+187.900
+179.800
+178.400
+169.300
+163.500
+173.500
+167.500
+151.600
+150.400
+166.400
+171.400
+193.600
+193.800
+179.300
+176.200
+166.100
+172.300
+171.800
+163.600
+165.500
+176.300
+NA
+NA
+NA
+NA
+NA
+NA
+NA

@@ -1,0 +1,50 @@
+"c           VAR 0283      08054 BLDG TRD A 913-933               MD= 1E-37   "
+"c           REF 0283         LOC 2508 WIDTH  9             DK  40 COL 53-61  "
+"c                                                 EXP DEC=  3                "
+"c                                                                            "
+"c              AVERAGE UNION HOURLY EARNINGS IN BUILDING TRADES              "
+"c              ------------------------------------------------              "
+"c                                                                            "
+"c              NBER SERIES:  08054                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  DOLLARS                                               "
+"c              ANNUAL COVERAGE:  1913-1933                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUREAU OF LABOR STATISTICS, BULLETIN 354 AND         "
+"c              FOLLOWING ISSUES; ALSO MISS FRANKEL'S FILES IN MONTHLY LABOR  "
+"c              REVIEW.                                                       "
+"c                                                                            "
+"c              NOTES:  SERIES 08054 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1890-1928  (2)--ORIGINAL       "
+"c              DATA, 1913-1933.                                              "
+"c                   1929 DATA EXCLUDE PRICE MARKERS.                         "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1913.
+1933.
+0.516000
+0.526000
+0.531000
+0.547000
+0.583000
+0.650000
+0.748000
+1.01700
+1.03200
+0.963000
+1.06800
+1.15400
+1.19900
+1.27800
+1.32300
+1.33400
+1.35200
+1.41000
+1.42800
+1.21600
+1.20100

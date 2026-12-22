@@ -1,0 +1,165 @@
+"c           VAR 0132      03009 SURPLUS 3R 907-917               MD= 1E-37   "
+"c           REF 0132         LOC 1149 WIDTH  9             DK  19 COL 17-25  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              FREIGHT CAR SURPLUS                                           "
+"c              -------------------                                           "
+"c                                                                            "
+"c              NBER SERIES:  03009                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  THOUSANDS OF CARS                                     "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  05/1907-09/1914; 01/1915-11/1917           "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE: AMERICAN RAILWAY ASSOCIATION,"UNFILLED CAR            "
+"c              REQUISITIONS", BULLETIN NO. 6, AUGUST 17, 1917; QUARTERLY     "
+"c              JOURNAL OF ECONOMICS, VOL. 33, P. 179.                        "
+"c                                                                            "
+"c              NOTES:  SERIES 03009 IS PRESETED HERE AS TWO                  "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1907-1917, (2)--ORIGINAL DATA, "
+"c              1915-1944.                                                    "
+"c                   THE RAILROADS INCLUDED IN THESE DATA ARE THE SAME        "
+"c              THROUGHOUT, EXCEPT THAT THE ACTUAL NUMBER OF ROADS DECREASED  "
+"c              DUE TO CONSOLIDATIONS, FROM ABOUT 175 TO 118.  THE FIGURES    "
+"c              THROUGHOUT, HOWEVER, ARE COMPARABLE.                          "
+"c                   DATA ARE THE AVERAGE OF BI-WEEKLY STATISTICS.            "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1907.01
+1917.12
+NA
+NA
+NA
+NA
+23.2000
+32.6000
+54.6000
+39.2000
+13.7000
+4.10000
+26.3000
+164.300
+342.500
+323.800
+302.300
+394.700
+393.200
+331.600
+301.200
+246.600
+153.700
+113.000
+127.000
+225.700
+311.900
+300.700
+294.000
+289.500
+279.200
+268.300
+232.200
+183.300
+66.1000
+33.4000
+38.1000
+56.8000
+51.8000
+45.4000
+45.1000
+93.5000
+121.300
+130.800
+124.800
+69.4000
+48.7000
+31.4000
+38.8000
+68.5000
+133.500
+184.100
+202.400
+188.400
+176.600
+166.400
+140.300
+98.4000
+64.6000
+44.1000
+46.1000
+103.200
+79.0000
+47.9000
+49.4000
+123.100
+122.000
+75.5000
+70.6000
+47.3000
+27.1000
+20.0000
+23.3000
+38.6000
+57.6000
+55.6000
+63.4000
+62.3000
+60.7000
+70.9000
+73.0000
+71.4000
+51.9000
+37.7000
+56.8000
+149.000
+214.600
+179.400
+136.800
+221.900
+241.000
+226.900
+213.700
+169.800
+135.700
+NA
+NA
+NA
+280.600
+322.300
+327.400
+292.300
+300.100
+276.400
+266.300
+191.300
+88.4000
+55.8000
+60.8000
+70.4000
+53.6000
+43.0000
+52.3000
+63.3000
+70.3000
+68.0000
+49.8000
+45.0000
+34.2000
+24.8000
+21.2000
+39.6000
+27.1000
+25.3000
+19.5000
+19.0000
+23.8000
+28.7000
+43.5000
+50.8000
+24.3000
+11.3000
+12.1000
+NA

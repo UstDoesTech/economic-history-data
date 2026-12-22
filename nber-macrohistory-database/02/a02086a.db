@@ -1,0 +1,118 @@
+"c           VAR 0647      02086ARR MLG     829-913               MD= 1E-37   "
+"c           REF 0647         LOC  745 WIDTH  9             DK  12 COL 62-70  "
+"c                                                                            "
+"c                                                                            "
+"c              FRANCE: INCREASES IN RAILROAD MILEAGE OPERATED, ALL           "
+"c              RAILROADS, (MAIN SYSTEMS, INDUSTRIAL AND LOCAL RAILWAYS),     "
+"c              MINISTERE DES TRAVAUX PUBLICS                                 "
+"c              ---------------------------------------------------------     "
+"c                                                                            "
+"c              NBER SERIES: 02086A                                           "
+"c              AREA COVERED: FRANCE                                          "
+"c              UNITS: KILOMETERS                                             "
+"c              ANNUAL COVERAGE: 1829-1913                                    "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: MINISTERE DES TRAVAUX PUBLICS ET DES TRANSPORTS,      "
+"c             "STATISTIQUE DES CHEMINS DE FER FRANCAIS," 1913, VOL. 1,       "
+"c              PP.3-6.                                                       "
+"c                                                                            "
+"c              NOTES: CONTENT: INCREASE COMPUTED BY NBER BY SUCCESSIVE       "
+"c              SUBTRACTIONS OF LENGTH OF LINE IN OPERATION ON DEC. 31 OF     "
+"c              EACH YEAR. 1829-34: MAIN SYSTEMS ONLY, 1835-66: MAIN SYSTEMS  "
+"c              PLUS INDUSTRIAL RAILROADS, 1867-1913: MAIN SYSTEMS PLUS       "
+"c              INDUSTRIAL AND LOCAL RAILROADS. ADJUSTED FOR TRANSFER OF      "
+"c              ALSACE-LORRRAINE TO GERMANY IN 1870.                          "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1829.
+1913.
+0.000000
+15.0000
+0.000000
+21.0000
+23.0000
+67.0000
+27.0000
+0.000000
+19.0000
+15.0000
+90.0000
+197.000
+141.000
+27.0000
+229.000
+10.0000
+52.0000
+455.000
+510.000
+372.000
+639.000
+151.000
+544.000
+316.000
+190.000
+589.000
+889.000
+669.000
+1263.00
+1224.00
+393.000
+365.000
+683.000
+1019.00
+964.000
+1020.00
+521.000
+964.000
+1198.00
+613.000
+797.000
+625.000
+-82.0000
+902.000
+1265.00
+767.000
+989.000
+906.000
+857.000
+923.000
+722.000
+1020.00
+1424.00
+1263.00
+830.000
+1507.00
+1269.00
+850.000
+887.000
+1035.00
+1107.00
+525.000
+1051.00
+699.000
+934.000
+627.000
+247.000
+725.000
+391.000
+361.000
+508.000
+621.000
+831.000
+997.000
+569.000
+550.000
+693.000
+663.000
+697.000
+298.000
+459.000
+812.000
+838.000
+751.000
+445.000

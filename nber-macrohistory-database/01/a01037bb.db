@@ -1,0 +1,45 @@
+"c           VAR 0093      01037 ACREAGE 1R 929-944               MD= 1E-37   "
+"c           REF 0093         LOC  798 WIDTH  9             DK  13 COL 44-52  "
+"c                                                                            "
+"c                                                                            "
+"c              POTATO CROP ACREAGE                                           "
+"c              -------------------                                           "
+"c                                                                            "
+"c              NBER SERIES:  01037                                           "
+"c              AREA COVERED:  FRANCE                                         "
+"c              UNITS:  THOUSANDS OF HECTARES                                 "
+"c              ANNUAL COVERAGE:  1929-1944                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  STATISTIQUE AGRICOLE ANNUELLE.                       "
+"c                                                                            "
+"c              NOTES:  SERIES 01037 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1829-1919  (2)--ORIGINAL       "
+"c              DATA, 1914-1938  (3)--ORIGINAL DATA, 1929-1944.               "
+"c                   DATA FOR 1933-1944 EXCLUDE ALSACE.                       "
+"c                   DATA FOR 1943-1944 EXCLUDE LA CORSE (AMOUNT IS VERY      "
+"c              SMALL).                                                       "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c                                                                            "
+-1
+1929.
+1944.
+1315.00
+1341.00
+1342.00
+1326.00
+1305.00
+1323.00
+1325.00
+1334.00
+1348.00
+1337.00
+1279.00
+1061.00
+829.000
+777.000
+796.000
+797.000

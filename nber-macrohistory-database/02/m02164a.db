@@ -1,0 +1,80 @@
+"c           VAR 0429      02164 HM MTGS  R 938-941               MD= 1E-37   "
+"c           REF 0429         LOC 1717 WIDTH  9             DK  28 COL 26-34  "
+"c                                                                            "
+"c                                                                            "
+"c              NEW HOME MORTGAGE APPLICATIONS, NUMBER PER WORKDAY, F.H.A.    "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES: 02164                                            "
+"c              AREA COVERED: U.S.                                            "
+"c              UNITS: NUMBER PER WORKDAY                                     "
+"c              ANNUAL COVERAGE: NONE                                         "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: 01/1938-12/1941                             "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: FEDERAL HOUSING ADMINISTRATION, DIVISION OF RESEARCH  "
+"c              AND STATISTICS                                                "
+"c                                                                            "
+"c              NOTES: SERIES 02164 IS PRESENTED HERE AS 2 VARIABLES: (1)     "
+"c              ORIGINAL DATA, 1938-41; (2) ORIGINAL DATA, 1947-56.           "
+"c                    FIGURES FOR 11/1946-3/1948, AND 5/1950                  "
+"c              ADJUSTED DOWNWARD BY SOURCE TO"ELIMINATE                      "
+"c              EFFECTS OF AMENDMENTS TO THE NATIONAL HOUSING ACT OR OF       "
+"c              ADMINISTRATIVE CHANGES AFFECTING THE MAGNITUDE OF THESE DATA  "
+"c              SERIES." - LETTER OF 6/6/1956 TO NBER BY A. F. THORNTON,      "
+"c              DIRECTOR, DIV. OF RES. & STATISTICS, F.H.A.                   "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1938.01
+1941.12
+99.0000
+210.000
+495.000
+546.000
+588.000
+558.000
+629.000
+625.000
+658.000
+645.000
+600.000
+536.000
+537.000
+712.000
+836.000
+837.000
+787.000
+718.000
+638.000
+665.000
+725.000
+774.000
+661.000
+592.000
+540.000
+754.000
+1017.00
+1093.00
+1084.00
+1000.00
+997.000
+1017.00
+1069.00
+926.000
+784.000
+651.000
+693.000
+961.000
+1194.00
+1464.00
+1645.00
+1554.00
+1349.00
+1210.00
+1080.00
+886.000
+930.000
+712.000

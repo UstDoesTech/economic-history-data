@@ -1,0 +1,156 @@
+"c           VAR 0016      05103 GRO VAT 2S 939-968               MD= 1E-37   "
+"c           REF 0016         LOC  105 WIDTH  9             DK   2 COL 44-52  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              GROSS PRIVATE DOMESTIC INVESTMENT CHANGE IN BUSINESS          "
+"c              INVENTORIES, SEASONALLY ADJUSTED                              "
+"c              ----------------------------------------------------          "
+"c                                                                            "
+"c              NBER SERIES:  05103                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLLARS AT ANNUAL RATES                  "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST,1939 - FIRST,1968                  "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY SOURCE           "
+"c              SOURCE:  U.S. DEPARTMENT OF COMMERCE, DATA FOR 1939-1945:     "
+"c             "NATIONAL INCOME," 1954 EDITION, A SUPPLEMENT TO THE SURVEY    "
+"c              OF CURRENT BUSINESS; DATA FOR 1946-1949: "U.S. INCOME AND     "
+"c              OUTPUT," A SUPPLEMENT TO SCB, NOVEMBER 1958; DATA FOR         "
+"c              1950-1968:  SCB, AUGUST 1965 AND SUBSEQUENT ISSUES;           "
+"c              ALTERNATE SOURECES:"THE NATIONAL INCOME AND PRODUCT           "
+"c              ACCOUNTS OF THE UNITED STATES, 1929-1965," SCB SUPPLEMENT,    "
+"c              AUGUST 1966; SCB, JULY 1967, PP. 1 AND 13                     "
+"c                                                                            "
+"c              NOTES:  SERIES 05103 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--SEASONALLY ADJUSTED DATA, 1921-1939           "
+"c              (2)--SEASONALLY ADJUSTED DATA, 1939-1968.                     "
+"c                   UNADJUSTED FIGURES WERE MULTIPLIED BY FOUR TO DERIVE     "
+"c              TOTALS AT ANNUAL RATES.                                       "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 2/27/94.                          "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1939.1
+1968.4
+0.700000
+-0.900000
+1.40000
+0.400000
+1.90000
+1.30000
+3.20000
+2.40000
+2.90000
+5.30000
+4.00000
+5.70000
+5.20000
+3.70000
+-2.10000
+0.500000
+-3.70000
+-0.500000
+0.100000
+1.00000
+0.500000
+-0.600000
+-0.900000
+-3.10000
+-1.60000
+0.000000
+-1.80000
+-0.800000
+5.90000
+8.80000
+6.10000
+4.70000
+0.400000
+-1.00000
+-2.70000
+1.40000
+3.30000
+5.10000
+6.10000
+4.30000
+0.000000
+-5.30000
+-1.70000
+-5.30000
+2.40000
+4.80000
+4.90000
+15.1000
+10.5000
+15.2000
+10.4000
+5.10000
+5.20000
+-2.30000
+4.30000
+5.40000
+2.40000
+3.20000
+0.700000
+-4.50000
+-2.50000
+-2.70000
+-2.20000
+1.30000
+4.60000
+6.10000
+6.00000
+7.10000
+6.00000
+4.30000
+4.10000
+4.30000
+2.10000
+2.30000
+3.20000
+-2.20000
+-5.40000
+-5.10000
+0.100000
+4.10000
+3.90000
+9.10000
+0.400000
+6.30000
+9.90000
+3.90000
+3.10000
+-2.40000
+-3.50000
+2.10000
+3.80000
+5.50000
+6.70000
+6.10000
+5.20000
+6.40000
+4.70000
+4.80000
+6.00000
+8.10000
+4.80000
+6.10000
+4.80000
+7.70000
+10.6000
+8.80000
+9.40000
+9.90000
+9.90000
+14.0000
+11.4000
+18.5000
+7.10000
+0.500000
+3.80000
+9.20000
+3.90000
+NA
+NA
+NA

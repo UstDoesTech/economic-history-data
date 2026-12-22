@@ -1,0 +1,95 @@
+"c           VAR 0391      01243 CORN    1A 885-951               MD= 1E-37   "
+"c           REF 0391         LOC 3480 WIDTH  9             DK  56 COL 17-25  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              CANNED CORN PACK                                              "
+"c              ----------------                                              "
+"c                                                                            "
+"c              NBER SERIES:  01243                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF CASES OF 24 NUMBER 2 CANS                 "
+"c              ANNUAL COVERAGE:  1885-1951                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  UNITED STATES DEPARTMENT OF AGRICULTURE,             "
+"c              STATISTICAL BULLETIN, NO. 22, P.67; CANNING TRADE, 1940,      "
+"c              P.190; AGRICULTURAL STATISTICS; NATIONAL CANNERS'             "
+"c              ASSOCIATION CANNED FOOD PACK STATISTICS, 1951, VOL. 1.        "
+"c                                                                            "
+"c              NOTES:  NBER RESOLVED SOME DIFFERENCES AMONG THE VARIOUS      "
+"c              SOURCES.                                                      "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1885.
+1951.
+1.06000
+1.67000
+2.28000
+3.44000
+1.73000
+1.52000
+2.84000
+3.42000
+4.18000
+3.28000
+2.99000
+2.54000
+2.79000
+4.31000
+5.25000
+6.19000
+4.76000
+4.21000
+4.69000
+11.1600
+13.0200
+9.14000
+6.65000
+6.78000
+5.79000
+10.0600
+14.3000
+13.1100
+7.28000
+9.79000
+10.1200
+9.13000
+10.8000
+11.7200
+13.5500
+15.0400
+8.84000
+11.4200
+14.1100
+12.1300
+24.3200
+19.0700
+10.3500
+14.5000
+17.4900
+15.6900
+19.4100
+9.36000
+10.1900
+11.2700
+21.4700
+14.6200
+23.5400
+20.4700
+14.5700
+15.5200
+26.1100
+32.1200
+28.7600
+25.0900
+28.2400
+30.9500
+26.0900
+31.4800
+29.8000
+18.2400
+25.5800

@@ -1,0 +1,99 @@
+"c           VAR 0434      08023 EMP SOCI S 924-929               MD= 1E-37   "
+"c           REF 0434         LOC 1140 WIDTH  9             DK  19 COL 26-34  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              EMPLOYED MEMBERS OF SICKNESS SOCIETIES, MALE AND FEMALE       "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES:  08023                                           "
+"c              AREA COVERED:  GERMANY                                        "
+"c              UNITS:  1928=100                                              "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  12/1924-12/1929                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  REICHSARBEITSBLATT, 1928, II, P.135 UNDER            "
+"c             "BESCHAPTIGUNSGRAD..." AND FOLLOWING BEILAGES.                 "
+"c                                                                            "
+"c              NOTES:  SERIES 08023 IS PRESENTED HERE AS SIX                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1904-1913 (2)--ORIGINAL DATA,  "
+"c              1914-1920, (3)--ORIGINAL DATA, 1924-1929 (4)--ORIGINAL DATA,  "
+"c              1924-1929 (5)--ORIGINAL DATA, 1928-1934 (6)--ORIGINAL DATA,   "
+"c              1928-1934.                                                    "
+"c                   THE SIX VARIABLES IN THIS SERIES ARE BROKEN DOWN AS      "
+"c              FOLLOWS:  1904-1913 DATA ARE ON A DECEMBER 31, 1904 BASE OF   "
+"c              100.  1914-1920 DATA ARE ON A BASE OF MAY 31, 1914=100.  THE  "
+"c              DATA FOR 1924-1929 WERE CONVERTED BY NBER TO A BASE OF        "
+"c              1928=100 FROM AN ORIGINAL INDEX BASED ON DECEMBER 31,         "
+"c              1924=100.  THE 1924-1929 DATA ARE ALSO PRESENTED AS BASED ON  "
+"c              THE ORIGINAL DECEMBER DATE.  THE 1928-1934 DATA ARE           "
+"c              PRESENTED AS ORIGINALLY GIVEN, IN MILLIONS OF MEMBERS.        "
+"c              HOWEVER, THE NBER HAS ALSO CONVERTED THAT ORIGINAL DATA TO    "
+"c              AN INDEX BASED ON 1928=100.                                   "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1925.01
+1929.12
+92.2000
+93.2000
+94.4000
+97.8000
+99.9000
+99.9000
+99.0000
+98.7000
+98.9000
+97.8000
+94.4000
+87.8000
+85.1000
+85.1000
+85.9000
+89.0000
+90.0000
+90.2000
+90.3000
+90.9000
+91.4000
+92.2000
+92.2000
+87.8000
+86.7000
+87.9000
+93.1000
+96.8000
+99.6000
+100.500
+101.100
+101.500
+101.900
+102.300
+99.9000
+94.6000
+95.0000
+95.8000
+97.2000
+100.600
+102.700
+103.200
+103.300
+103.300
+103.000
+102.300
+99.8000
+93.7000
+90.7000
+88.4000
+93.9000
+100.700
+103.100
+103.600
+103.400
+103.200
+102.600
+101.800
+99.3000
+93.6000

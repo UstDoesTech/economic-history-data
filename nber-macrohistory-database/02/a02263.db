@@ -1,0 +1,50 @@
+"c           VAR 0757      02263 HWY CNST   902-915               MD= 1E-37   "
+"c           REF 0757         LOC 1735 WIDTH  9             DK  28 COL 44-52  "
+"c                                                                            "
+"c                                                                            "
+"c              GROSS STATE AND LOCAL GOVERNMENT HIGHWAY CONSTRUCTION, SIMON  "
+"c              KUZNETS                                                       "
+"c              ------------------------------------------------------------  "
+"c                                                                            "
+"c              NBER SERIES: 02263                                            "
+"c              AREA COVERED: U.S.                                            "
+"c              UNITS: MILLION CURRENT DOLLARS                                "
+"c              ANNUAL COVERAGE: 1902-15                                      "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: SEE INTRODUCTORY NOTES ON KUZNETS DATA.               "
+"c                                                                            "
+"c              NOTES: THESE ARE THE SUM OF SEPARATE ESTIMATES FOR STATE      "
+"c              GOVERNMENTS, COUNTIES, AND LOCAL GOVERNMENTS, ALL BASED       "
+"c              MAINLY ON CENSUS BUREAU REPORTS ON GOVERNMENT FINANCES,       "
+"c              PARTICULARLY THE CENSUSES OF"WEALTH, DEBT, AND TAXATION,"     "
+"c              FOR 1902 AND 1913, THE"FINANCIAL STATISTICS OF STATES," AND   "
+"c              THE"FINANCIAL STATISTICS OF CITIES." A CONSIDERABLE AMOUNT    "
+"c              OF INTERPOLATION WAS REQUIRED TO DERIVE THE ESTIMATES FOR     "
+"c              STATES, COUNTIES, AND SMALL CITIES.                           "
+"c                  THIS SERIES IS TREATED IN THE SOURCE AS A CONTINUATION    "
+"c              OF THE BLS- COMMERCE SERIES PUBLISHED IN"CONSTRUCTION AND     "
+"c              BUILDING MATERIALS, STATISTICAL SUPPLEMENT, MAY 1954," EVEN   "
+"c              THOUGH THERE WERE SOME DIFFERENCES BETWEEN THE TWO FOR 1915   "
+"c              AND LATER YEARS.                                              "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             " 
+"c           ...............................................................  "
+-1
+1902.
+1915.
+84.0000
+112.000
+115.000
+114.000
+118.000
+154.000
+163.000
+163.000
+180.000
+206.000
+201.000
+219.000
+262.000
+302.000

@@ -1,0 +1,74 @@
+"c           VAR 0409      02054 RES BLD    890-935               MD= 1E-37   "
+"c           REF 0409         LOC 1537 WIDTH  9             DK  25 COL 35-43  "
+"c                                                                            "
+"c                                                                            "
+"c              VALUE OF PERMITS FOR RESIDENTIAL BUILDINGS, PHILADELPHIA      "
+"c              --------------------------------------------------------      "
+"c                                                                            "
+"c              NBER SERIES: 02054                                            "
+"c              AREA COVERED: U.S., PHILADELPHIA                              "
+"c              UNITS: THOUSAND CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE: 1890-1935                                    "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: 1890-95: PHILADELPHIA, MAYOR'S MESSAGE AND REPORTS    "
+"c              OF DEPT. OF PUBLIC SAFETY AND INSPECTOR OF BUILDINGS;         "
+"c              1896-1935: RECORDS OF OFFICE OF INSPECTOR OF PUBLIC           "
+"c              BUILDINGS.                                                    "
+"c                                                                            "
+"c              NOTES: INCLUDES ALL DETACHED AND MULTI-FAMILY DWELLINGS, BUT  "
+"c              EXCLUDES NON- HOUSEKEEPING RESIDENCES.                        "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1890.
+1935.
+17024.0
+10530.0
+12833.0
+12215.0
+12648.0
+17918.0
+14819.0
+15778.0
+12031.0
+7671.00
+7572.00
+11492.0
+9813.00
+12018.0
+15321.0
+21178.0
+23406.0
+18940.0
+15143.0
+23152.0
+22995.0
+21637.0
+14663.0
+15142.0
+16310.0
+23155.0
+22162.0
+10598.0
+3405.00
+28126.0
+12590.0
+12707.0
+53662.0
+51992.0
+66656.0
+85730.0
+53762.0
+53535.0
+50932.0
+26169.0
+7881.00
+4712.00
+2140.00
+1926.00
+2390.00
+4311.00

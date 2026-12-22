@@ -1,0 +1,89 @@
+"c           VAR 0398      02264 PVT RES  R 915-963               MD= 1E-37   "
+"c           REF 0398         LOC 1438 WIDTH  9             DK  23 COL 62-70  "
+"c                                                                            "
+"c                                                                            "
+"c              PRIVATE NONFARM RESIDENTIAL ADDITIONS AND ALTERATIONS, VALUE  "
+"c              IN CURRENT DOLLARS, BLS-DEPARTMENT OF COMMERCE, ORIGINAL      "
+"c              DATA, 1915-1963                                               "
+"c              ------------------------------------------------------------  "
+"c                                                                            "
+"c              NBER SERIES:  02264                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLION CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE:  1915-63                                     "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1939 - 12/1963                          "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUSINESS AND DEFENSE SERVICES ADMINISTRATION,        "
+"c              BUREAU OF LABOR STATISTICS, AND BUREAU OF THE CENSUS          "
+"c              PUBLICATIONS (SEE INTRODUCTORY NOTES ON BLS-COMMERCE DATA)    "
+"c                                                                            "
+"c              NOTES:  RESIDENTIAL ADDITIONS AND ALTERATIONS CONSIST  OF     "
+"c              SUCH PROJECTS AS ADDITION OF FLOOR AREA OR LIVING SPACE BY    "
+"c              FINISHING BASEMENTS OR ATTICS, ENCLOSING PORCHES, OR          "
+"c              CONSTRUCTION OF A NEW WING OR STORY; CONVERSION OF SPACE TO   "
+"c              PROVIDE AN ADDITIONAL DWELLING UNIT; NEW RETAINING WALLS,     "
+"c              WALKS, DRIVEWAYS AND PATIOS; GENERAL REMODELING OR            "
+"c              MODERNIZATION BY INSTALLING AN ADDITIONAL BATHROOM,           "
+"c              ENLARGING A KITCHEN, ETC.; ADDITIONAL LANDSCAPING; INITIAL    "
+"c              INSTALLATION OF A FURNACE, HOT-WATER HEATER, ELECTRICAL       "
+"c              WIRING, PLUMBING, AIR CONDITIONING, ETC. EXCLUDED ARE         "
+"c              APPLIANCES, SUCH AS REFRIGERATORS, STOVES, AND WINDOW AIR     "
+"c              CONDITIONERS; AND NORMAL MAINTENANCE AND REPAIR WORK.         "
+"c                  FOR FURTHER INFORMATION CONSULT INTRODUCTORY NOTES ON     "
+"c              BLS-DEPT. OF COMMERCE DATA AND LIPSEY AND PRESTON, P. 261.    "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-1
+1915.
+1963.
+140.000
+145.000
+125.000
+110.000
+130.000
+175.000
+185.000
+200.000
+210.000
+230.000
+250.000
+270.000
+290.000
+315.000
+340.000
+305.000
+175.000
+105.000
+145.000
+200.000
+250.000
+295.000
+320.000
+295.000
+320.000
+335.000
+375.000
+225.000
+160.000
+220.000
+516.000
+1307.00
+1960.00
+2467.00
+2200.00
+2400.00
+2484.00
+2767.00
+2916.00
+2960.00
+3296.00
+3588.00
+3769.00
+3711.00
+4253.00
+4431.00
+4431.00
+4430.00
+4438.00

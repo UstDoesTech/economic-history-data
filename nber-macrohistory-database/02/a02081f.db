@@ -1,0 +1,78 @@
+"c           VAR 0424      02081FAPT CNST   885-935               MD= 1E-37   "
+"c           REF 0424         LOC 1672 WIDTH  9             DK  27 COL 44-52  "
+"c                                                                            "
+"c                                                                            "
+"c              GERMANY: NUMBER OF APARTMENTS CONSTRUCTED, HAMBURG,           "
+"c              STATISTICHES LANDESAMT                                        "
+"c              ---------------------------------------------------           "
+"c                                                                            "
+"c              NBER SERIES: 02081F                                           "
+"c              AREA COVERED: GERMANY, HAMBURG                                "
+"c              UNITS: NUMBER OF APARTMENTS                                   "
+"c              ANNUAL COVERAGE: 1885-1935                                    "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: HAMBURG STATISTICHES JAHRBUCH 1910, P.87; 1920,       "
+"c              P. 131-132; 1925, P.114; 1935/1936, P.7.                      " 
+"c                                                                            "
+"c              NOTES: CONTENT: APARTMENTS IN DWELLING HOUSES AND APARTMENTS  "
+"c              IN OTHER THAN DWELLING HOUSES.                                "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 1/10/94.                          "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1885.
+1935.
+1325.00
+2239.00
+3688.00
+4195.00
+6616.00
+8675.00
+7238.00
+8077.00
+6492.00
+4639.00
+2517.00
+3014.00
+2388.00
+2130.00
+2761.00
+2659.00
+3196.00
+5540.00
+8226.00
+9452.00
+10782.0
+12725.0
+10735.0
+8820.00
+9277.00
+17649.0
+11560.0
+11445.0
+8146.00
+4786.00
+1552.00
+463.000
+74.0000
+55.0000
+124.000
+435.000
+1222.00
+2165.00
+2729.00
+1097.00
+2895.00
+4019.00
+7406.00
+8960.00
+10499.0
+11075.0
+9325.00
+2151.00
+678.000
+682.000
+2578.00

@@ -1,0 +1,70 @@
+"c           VAR 0012      04049 WI BRADS R 899-937               MD= 1E-37   "
+"c           REF 0012         LOC   69 WIDTH  9             DK   1 COL 71-79  "
+"c                                                 EXP DEC=  3                "
+"c                                                                            "
+"c              INDEX OF WHOLESALE PRICES, BRADSTREET'S, END OF MONTH         "
+"c              -----------------------------------------------------         "
+"c                                                                            "
+"c              NBER SERIES:  04049                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  DOLLARS                                               "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1892-FOURTH, 1901                 "
+"c              MONTHLY COVERAGE:  01/1899-11/1937                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BRADSTREET'S, JANUARY 15, 1910 (P.42); JANUARY, 15,  "
+"c              1916 (P.40); MAY, 5, 1923, (P.297); JUNE 4, 1927 (P.377) AND  "
+"c              SUCCEEDING SERIES. DUN AND BRADSTREET'S MONTHLY REVIEW FOR    "
+"c              APRIL, 1933-DECEMBER, 1936; DUN'S REVIEW FOR 1937.            "
+"c                                                                            "
+"c              NOTES:  THIS SERIES IS CONCLUDED WITH THE FEBRUARY, 1938      "
+"c              ISSUE OF DUN'S REVIEW; NOVEMBER, 1937 IS THE LAST AVAILABLE   "
+"c              DATUM (SEE JANUARY, 1938 ISSUE, P.33).                        "
+"c                   QUARTERLY FIGURES ARE FIRST OF QUARTER DATA.             "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1892.1
+1901.4
+8.13800
+7.97800
+7.38300
+7.60900
+7.83200
+7.84000
+7.28700
+7.17200
+6.93900
+6.66600
+6.57700
+6.55700
+6.82200
+5.97200
+6.42000
+6.52400
+6.30800
+5.86900
+5.70200
+5.77100
+6.11600
+6.04600
+5.85400
+6.44800
+6.57800
+6.42900
+6.58200
+6.69600
+6.80200
+6.87900
+7.09200
+7.64000
+8.01700
+8.12800
+7.72200
+7.75100
+7.56700
+7.52600
+7.51500
+7.72800

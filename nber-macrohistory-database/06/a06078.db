@@ -1,0 +1,48 @@
+"c           VAR 0271      06078 OUT TAN 1R 919-943               MD= 1E-37   "
+"c           REF 0271         LOC 2400 WIDTH  9             DK  38 COL 71-79  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              CONSUMER OUTLAY, SERVICES, IN CONSTANT 1929 PRICES            "
+"c              --------------------------------------------------            "
+"c                                                                            "
+"c              NBER SERIES:  06078                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1919-1943                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  SIMON KUZNETS, NATIONAL PRODUCT SINCE 1869 (NBER),   "
+"c              1946, TABLE I-5, P. 35.                                       "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1919.
+1943.
+17.8000
+19.8000
+20.1000
+20.0000
+22.0000
+24.8000
+22.0000
+25.1000
+25.5000
+26.9000
+27.8000
+30.6000
+26.1000
+21.6000
+21.7000
+25.2000
+22.3000
+23.3000
+27.6000
+29.6000
+30.8000
+32.1000
+33.3000
+34.0000
+34.0000

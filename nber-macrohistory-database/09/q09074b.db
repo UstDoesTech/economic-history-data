@@ -1,0 +1,110 @@
+"c           VAR 0008      09074 PROFTAX 2R 946-965               MD= 1E-37   "
+"c           REF 0008         LOC   33 WIDTH  9             DK   1 COL 35-43  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              CORPORATE PROFITS TAX LIABILITY, DEPARTMENT OF COMMERCE,      "
+"c              --------------------------------------------------------      "
+"c                                                                            "
+"c              NBER SERIES:  09074                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS AT ANNUAL RATES                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1946 - FOURTH, 1965               "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  SURVEY OF CURRENT BUSINESS, AUGUST, 1965 FOR DATA    "
+"c              THROUGH 1962. THEREAFTER, DATA FURNISHED BY SURVEY OF         "
+"c              CURRENT BUSINESS, JULY, 1966 AND FOLLOWING MONTHLY ISSUES.    "
+"c              ALTERNATE SOURCES INCLUDE THE NATIONAL INCOME AND PRODUCT     "
+"c              ACCOUNTS OF THE UNITED STATES, 1929-1965; A SUPPLEMENT TO     "
+"c              THE SURVEY OF CURRENT BUSINESS (AUGUST, 1966).                "
+"c                                                                            "
+"c              NOTES:  SERIES 09074 IS PRESENTED  HERE AS 2 VARIABLES--      "
+"c              (1)--ORIGINAL DATA, 1939-1946  (2)--ORIGINAL DATA, 1946-1965. "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1946.1
+1965.4
+5.60000
+8.00000
+10.4000
+12.8000
+10.8000
+10.8000
+10.8000
+12.4000
+11.6000
+12.4000
+12.8000
+13.2000
+10.4000
+10.0000
+10.4000
+10.8000
+12.4000
+16.0000
+20.4000
+22.0000
+24.4000
+22.8000
+20.0000
+22.0000
+19.2000
+19.2000
+18.8000
+20.4000
+20.8000
+22.0000
+21.2000
+16.8000
+16.8000
+17.6000
+17.6000
+19.2000
+20.0000
+22.0000
+21.6000
+23.2000
+21.6000
+22.4000
+20.4000
+22.4000
+22.0000
+22.0000
+21.2000
+20.0000
+16.4000
+17.6000
+19.6000
+22.8000
+21.6000
+26.4000
+23.2000
+23.2000
+23.6000
+24.4000
+22.0000
+22.0000
+19.2000
+22.8000
+23.6000
+26.8000
+22.4000
+24.8000
+24.0000
+25.6000
+22.8000
+27.6000
+26.0000
+28.8000
+25.6000
+29.2000
+28.4000
+30.0000
+28.4000
+32.4000
+30.0000
+34.0000

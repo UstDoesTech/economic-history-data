@@ -1,0 +1,119 @@
+"c           VAR 0319      02161 PVT HSNG R 889-945               MD= 1E-37   "
+"c           REF 0319         LOC  727 WIDTH  9             DK  12 COL 44-52  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              NUMBER OF NEW PRIVATE NONFARM HOUSING UNITS STARTED,          "
+"c              BLANK-BLS-BUREAU OF THE CENSUS                                "
+"c              ----------------------------------------------------          "
+"c                                                                            "
+"c              NBER SERIES:  02161                                           "
+"c              AREA COVERED:  U.S. (SEE NOTE)                                "
+"c              UNITS:  THOUSAND UNITS STARTED                                "
+"c              ANNUAL COVERAGE:  1889-1945                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1939-12/1945                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  1889-1919:  DAVID M. BLANK,"THE VOLUME OF            "
+"c              RESIDENTIAL CONSTRUCTION,"  1889-1950, NEW YORK, NBER,        "
+"c              TECHNICAL PAPER 9, 1954.  1920- 1938: "NONFARM HOUSING        "
+"c              STARTS 1889-1958,"  BLS BULLETIN 1260, 1959.  1939-1945:      "
+"c             "CONSTRUCTION DURING FIVE DECADES HISTORICAL STATISTICS,       "
+"c              1907-52,"  BLS BULLETIN 1146, 1954.                           "
+"c                                                                            "
+"c              NOTES:  THE SERIES IS PRESENTED HERE AS 2 VARIABLES:  (1)     "
+"c              ORIGINAL DATA, BLANK-BLS, 1889-1945; (2) ORIGINAL DATA,       "
+"c              CENSUS, 1945-63.                                              "
+"c                  THIS SERIES, TAKEN FROM THREE SOURCES, PROVIDES DATA      "
+"c              ON PRIVATE NONFARM HOUSING STARTS.  FOR DEFINITIONS AND       "
+"c              FURTHER NOTES, SEE INTRODUCTORY DOCUMENTATION ON              "
+"c              BLANK-BLS-BUREAU OF THE CENSUS DATA.                          "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-12
+1939.01
+1945.12
+29.7000
+29.6000
+41.8000
+41.9000
+44.2000
+41.2000
+37.9000
+42.8000
+39.2000
+41.4000
+38.0000
+30.7000
+24.1000
+30.9000
+43.7000
+52.4000
+53.0000
+47.8000
+52.4000
+51.2000
+50.4000
+52.0000
+38.2000
+33.5000
+36.5000
+35.2000
+51.2000
+61.6000
+65.1000
+64.1000
+68.0000
+61.2000
+53.8000
+51.0000
+41.8000
+30.0000
+27.8000
+35.5000
+47.7000
+42.0000
+20.4000
+18.7000
+20.7000
+21.6000
+21.6000
+18.1000
+14.5000
+12.6000
+9.30000
+9.80000
+14.9000
+15.2000
+18.9000
+17.6000
+16.7000
+19.6000
+16.3000
+18.0000
+14.4000
+13.0000
+12.2000
+11.7000
+13.4000
+12.8000
+14.7000
+15.1000
+12.4000
+11.1000
+9.40000
+9.70000
+9.00000
+7.20000
+7.00000
+7.50000
+10.6000
+12.4000
+14.6000
+18.3000
+16.6000
+17.0000
+20.1000
+25.6000
+29.3000
+29.1000

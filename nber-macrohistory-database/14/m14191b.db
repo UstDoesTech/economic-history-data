@@ -1,0 +1,89 @@
+"c           VAR 0375      14191 NET IND 3R 965-969               MD= 1E-37   "
+"c           REF 0375         LOC 3336 WIDTH  9             DK  53 COL 62-70  "
+"c                                                                            "
+"c                                                                            "
+"c              NET CHANGE IN COMMERCIAL AND INDUSTRIAL LOANS, WEEKLY         "
+"c              REPORTING LARGE COMMERCIAL BANKS                              "
+"c              -----------------------------------------------------         "
+"c                                                                            "
+"c              NBER SERIES:  14191                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1966-1968                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  07/1965-04/1969                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FEDERAL RESERVE BOARD, FEDERAL RESERVE BULLETINS,    "
+"c              SUCCESSIVE ISSUES.                                            "
+"c                                                                            "
+"c              NOTES:  SERIES 14191 IS PRESENTED HERE AS FOUR                "
+"c              VARIABLES--(1)--ORIGINAL DATA,1937-1965  (2)--SEASONALLY      "
+"c              ADJUSTED DATA, 1937-1965  (3)--ORIGINAL DATA, 1965-1969       "
+"c              (4)--SEASONALLY ADJUSTED DATA, 1965-1969.                     "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 2/8/94.                           "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1965.01
+1969.12
+NA
+NA
+NA
+NA
+NA
+NA
+884.000
+298.000
+751.000
+770.000
+732.000
+960.000
+816.000
+1147.00
+1270.00
+547.000
+745.000
+1420.00
+1466.00
+35.0000
+174.000
+611.000
+398.000
+612.000
+229.000
+-470.000
+1178.00
+590.000
+74.0000
+675.000
+960.000
+-1017.00
+-51.0000
+572.000
+348.000
+1214.00
+634.000
+-656.000
+904.000
+1501.00
+40.0000
+820.000
+897.000
+-560.000
+309.000
+1028.00
+866.000
+1604.00
+1356.00
+-190.000
+1263.00
+1350.00
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

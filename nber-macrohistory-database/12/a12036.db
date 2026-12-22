@@ -1,0 +1,53 @@
+"c           VAR 0034      12036 CASHSAL 1A 915-943               MD= 1E-37   "
+"c           REF 0034         LOC  267 WIDTH  9             DK   5 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              CASH RECEIPTS FROM SALES, TOTAL, LARGE MANUFACTURING          "
+"c              CORPORATIONS                                                  "
+"c              ----------------------------------------------------          "
+"c                                                                            "
+"c              NBER SERIES:  12036                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1915-1943                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FRIEDRICH A. LUTZ, CORPORATE CASH BALANCES           "
+"c              1914-1943, MANUFACTURING AND TRADE (1945), P. 114.            "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 10/4/93.                          "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1915.
+1943.
+2981.00
+4546.00
+5678.00
+7398.00
+7446.00
+7496.00
+5243.00
+5355.00
+6926.00
+6592.00
+8113.00
+9190.00
+9242.00
+9472.00
+10401.0
+9115.00
+7006.00
+5155.00
+4983.00
+6270.00
+7380.00
+8838.00
+10291.0
+8225.00
+8887.00
+10021.0
+13426.0
+16001.0
+20338.0

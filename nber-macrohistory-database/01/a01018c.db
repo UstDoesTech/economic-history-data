@@ -1,0 +1,64 @@
+"c           VAR 0121      01018 RYE GER 1A 911-937               MD= 1E-37   "
+"c           REF 0121         LOC 1050 WIDTH  9             DK  17 COL 44-52  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              RYE CROP                                                      "
+"c              --------                                                      "
+"c                                                                            "
+"c              NBER SERIES:  01018                                           "
+"c              AREA COVERED:  GERMANY                                        "
+"c              UNITS:  MILLIONS OF BUSHELS (FIFTY-SIX POUNDS)                "
+"c              ANNUAL COVERAGE:  1911-1937                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DATA FOR 1911-1919, 1934:  VIERTELJAHRSHEFTE, 1926,  "
+"c              I, P. 51; 1935, I, P. 50.  DATA FOR 1920-1933:  STATISTICHES  "
+"c              JAHRBUCH, SUCCESSIVE ISSUES.  DATA FOR 1935-1937:             "
+"c              WIRTSCHAFT UND STATISTIK, 1939, P. 127; STATISTIK JAHRBUCH,   "
+"c              ANNUAL ISSUES.                                                "
+"c                                                                            "
+"c              NOTES:  SERIES 01018 IS PRESENTED HERE AS FOUR                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1878-1898  (2)--ORIGINAL       "
+"c              DATA, 1893-1917  (3)--ORIGINAL DATA, 1911-1937                "
+"c              (4)--ORIGINAL DATA, 1933-1944.                                "
+"c                   DATA ARE CONVERTED BY NBER TO BUSHELS FOM ORIGINAL       "
+"c              UNITS OF METRIC TONS BY DIVIDING NUMBER OF METRIC TONS BY     "
+"c              39.368.                                                       "
+"c                   DATA EXCLUDE CEDED TERRITORY (THE SAARLAND).             "
+"c                   DATA FOR 1916-1919 ARE ESTIMATES BASED ON INFORMATION    "
+"c              FROM INDIVIDUAL FARMERS.                                      "
+"c                                                                            " 
+"c              NOT CHECKED AGAINST ORIGINALS.                                "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1911.
+1937.
+352.100
+381.200
+398.800
+347.200
+300.500
+287.300
+228.100
+260.000
+237.600
+194.200
+267.600
+206.000
+263.000
+225.600
+317.400
+352.200
+269.000
+335.500
+321.000
+302.300
+263.000
+329.300
+343.600
+299.500
+294.400
+289.700
+271.500

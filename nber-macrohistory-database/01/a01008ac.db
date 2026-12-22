@@ -1,0 +1,42 @@
+"c           VAR 0031      01008A ITRIAL 1R 925-937               MD= 1E-37   "
+"c           REF 0031         LOC  240 WIDTH  9             DK   4 COL 53-61  "
+"c                                                                            "
+"c                                                                            "
+"c              INDEX OF PRODUCTION                                           "
+"c              -------------------                                           "
+"c                                                                            "
+"c              NBER SERIES:  01008A                                          "
+"c              AREA COVERED:  GERMANY                                        "
+"c              UNITS:  1913=100                                              "
+"c              ANNUAL COVERAGE:  1925-1937                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  INSTITUT FUR KONJUNKTURFORSCHUNG, COMPUTED FROM      "
+"c              DATA IN VIERTELJAHRSHEFTE ZUR KONJUNKURFORSCHUNG, SONDERHEFT  "
+"c              31, PP. 23, 28, 64; WOCHENBERICHT, JUNE 19, 1935, P. 97.      "
+"c                                                                            "
+"c              NOTES:  SERIES 01008A IS PRESENTED HERE AS FIVE               "
+"c              VARIBLES--(1)--ORIGINAL DATA, 1860-1913  (2)--ORIGINAL DATA,  "
+"c              1913-1931  (3)--ORIGINAL DATA, 1925-1937  (4)--ORIGINAL       "
+"c              DATA, 1919-1931  (5)--ORIGINAL DATA, 1925-1937.               "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c                                                                            "
+-1
+1925.
+1937.
+85.0000
+78.0000
+98.0000
+102.000
+102.000
+89.0000
+71.0000
+59.0000
+67.0000
+85.0000
+97.0000
+110.000
+120.000

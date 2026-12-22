@@ -1,0 +1,106 @@
+"c           VAR 0038      05001 OFWHEAT 3R 884-889               MD= 1E-37   "
+"c           REF 0038         LOC  303 WIDTH  9             DK   5 COL 53-61  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              VISIBLE SUPPLY OF WHEAT, SATURDAY NEAREST MONTH'S END         "
+"c              -----------------------------------------------------         "
+"c                                                                            "
+"c              NBER SERIES:  05001                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF BUSHELS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  02/1884-12/1889                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  CHICAGO BOARD OF TRADE, ANNUAL REPORTS               "
+"c                                                                            "
+"c              NOTES:  SERIES 05001 IS PRESENTED HERE AS SIX                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1873-1885 (2)--ORIGINAL DATA,  "
+"c              1884-1889 (3)--ORIGINAL, 1888-1905 (4)--ORIGINAL, 1904-1928   "
+"c              (5)--ORIGINAL, 1927-1954 (6)--ORIGINAL, 1953-1956.            "
+"c                   THE QUANTITY IN TRANSIT BY RAIL WAS ELIMATED JULY 4      "
+"c              1885-1891. IN 1886, NO ESTIMATE WAS MADE OF THE QUANTITY OF   "
+"c              GRAIN ON"RAIL" (SEE 1886 REPORT, PP. 112-113; THIS,           "
+"c              HOWEVER, IS RELATIVELY UNIMPORTANT).                          "
+"c                   MINNEAPOLIS AND ST. PAUL ARE INCLUDED IN ADDITION TO     "
+"c              THE N.Y. PRODUCE EXCHANGE COVERAGE, FOR THE YEARS 1884-1889.  "
+"c              CANADA IS INCLUDED UNTIL 1889.                                "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1884.01
+1889.12
+NA
+34.6000
+31.9400
+23.9000
+18.9100
+15.4400
+14.1000
+17.7700
+23.9500
+36.1000
+43.1500
+47.9900
+47.9100
+48.4400
+48.0900
+43.6500
+40.7100
+41.3300
+40.2600
+43.1400
+45.1400
+51.7000
+55.5400
+58.4300
+54.9900
+52.1500
+48.9700
+43.2500
+34.8900
+28.2200
+34.6600
+41.3000
+51.2200
+56.1500
+59.5700
+62.7300
+61.8900
+57.6300
+51.5900
+47.1700
+43.2100
+34.4100
+33.1400
+30.6900
+30.6000
+33.9300
+40.2600
+44.4200
+41.7600
+37.5200
+34.3900
+32.4600
+26.4200
+23.6200
+22.1900
+29.2700
+31.4400
+33.6900
+36.0800
+38.3200
+34.8700
+32.0000
+29.4400
+26.0500
+20.2100
+15.3000
+12.6900
+14.3900
+17.8500
+25.7100
+31.4700
+33.9700

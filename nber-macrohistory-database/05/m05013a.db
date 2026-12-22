@@ -1,0 +1,344 @@
+"c           VAR 0114      05013 RUDE TO 3R 918-941               MD= 1E-37   "
+"c           REF 0114         LOC  987 WIDTH  9             DK  16 COL 44-52  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              CRUDE PETROLEUM STOCKS, END OF THE MONTH                      "
+"c              ----------------------------------------                      "
+"c                                                                            "
+"c              NBER SERIES:  05013                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF BARRELS (OF 42 U.S. GALLONS)              "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1918-02/1941; 04-07/1941                "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. BUREAU OF MINES, DATA FOR 1918-1929:            "
+"c              PETROLEUM REFINERY STATISTICS, BULLETIN NO. 339, PP. 12-23    "
+"c              (FOR 1924 OVERLAP SEE MINERAL RESOURCES, 1925, PT. 2, P.      "
+"c              350); DATA FOR 1930:  BULLETIN NO. 367, AND MINERAL           "
+"c              RESOURCES, 1930, PT. 2, P. 834; DATA FOR 1931:  MINERALS      "
+"c              YEARBOOK, 1931, PT. 2, PP. 599 AND 636; DATA FOR 1932:        "
+"c              STATISTICAL APPENDIX TO MINERALS YEARBOOK, 1932-1933, PP.     "
+"c              330 AND 349; FOR 1933-1934:  MINERALS YEARBOOKS; FOR          "
+"c              1935-1938:  ECONOMIC PAPER NO. 20; FOR 1939-1941:  MONTHLY    "
+"c              PETROLEUM STATEMENTS                                          "
+"c                                                                            "
+"c              NOTES:  SERIES 05013 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1918-1941 (2)--ORIGINAL DATA,  "
+"c              1938-1956.                                                    "
+"c                    DATA FOR 1930-1933 WERE COMPUTED BY NBER FROM SOURCES   "
+"c              BY ADDING THE TOTAL U.S. CRUDE FIGURE TO CALIFORNIA HEAVY     "
+"c              AND CRUDE OIL.                                                "
+"c                   DATA CONSIST OF STOCKS EAST OF CALIFORNIA -- AT          "
+"c              REFINERIES, PIPE LINES AND TANK FORMS, PRODUCERS' STOCKS,     "
+"c              FOREIGN HELD BY IMPORTERS -- AND STOCKS IN CALIFORNIA --      "
+"c              LIGHT CRUDE, HEAVY CRUDE AND FUEL OIL.                        "
+"c                   BEGINNING IN 1924, THE CALIFORNIA PORTION OF THE DATA    "
+"c              WAS PUT ON A NEW BASIS OF REPORTING AND HEREON INCLUDES FUEL  "
+"c              OIL NOT FORMERLY COVERED; CALIFORNIA DATA NOW SPECIFICALLY    "
+"c              REPRESENT"HEAVY CRUDE AND FUEL OIL, AND LIGHT CRUDE."  THE    "
+"c              BUSINESS ADVISORY AND PLANNING COUNCIL FOR THE DEPARTMENT OF  "
+"c              COMMERCE, IN"NOTES ON EXISTING SERIES OF DATA," (P. 28)       "
+"c              STATES: "BECAUSE OF THE CHANGE IN THE METHOD OF REPORTING     "
+"c              THE CALIFORNIA DATA, THE SERIES IS NOT COMPARABLE             "
+"c              THROUGHOUT, ESPECIALLY SINCE THE INCLUSION IN CALIFORNIA OF   "
+"c              FUEL OIL ADDS A FINISHED PRODUCT.  THE LACK OF COMPARABILITY  "
+"c              AS HERE REPRESENTED, HOWEVER, IS NOT SERIOUS." (SEE MINERAL   "
+"c              RESOURCES, 1925, PT. 2, P. 350.)                              "
+"c                   BEGINNING IN 1930, THERE WAS A CURTAILEMNT OF            "
+"c              PRODUCTION.                                                   "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1918.01
+1941.12
+170.600
+167.700
+166.900
+164.200
+160.800
+163.300
+160.800
+157.900
+154.000
+152.300
+148.500
+144.300
+144.700
+143.600
+146.300
+148.100
+149.000
+153.000
+157.700
+153.900
+153.500
+152.500
+149.400
+146.400
+148.300
+147.600
+147.400
+147.700
+147.700
+151.200
+153.000
+156.000
+156.900
+159.200
+164.200
+167.300
+150.400
+158.500
+164.600
+171.500
+180.300
+187.800
+192.400
+190.700
+195.600
+197.400
+205.100
+217.300
+228.400
+241.100
+258.800
+274.900
+289.100
+298.800
+303.700
+304.100
+305.000
+305.700
+305.900
+306.800
+296.700
+297.500
+304.800
+310.400
+319.800
+331.100
+342.200
+350.700
+356.700
+367.100
+375.600
+376.600
+390.400
+396.000
+398.100
+405.000
+410.400
+415.400
+420.100
+425.500
+426.400
+425.600
+422.700
+417.600
+419.400
+420.300
+420.600
+423.700
+430.100
+431.100
+431.900
+431.200
+433.400
+433.300
+433.500
+428.800
+429.900
+427.800
+427.800
+417.700
+416.400
+410.600
+406.900
+404.300
+402.200
+401.500
+400.700
+402.300
+405.300
+410.800
+415.800
+423.900
+431.600
+440.400
+448.900
+456.500
+462.900
+466.800
+472.900
+473.400
+481.700
+486.200
+490.800
+492.400
+492.500
+491.900
+490.300
+488.900
+486.900
+488.300
+488.200
+490.800
+497.500
+505.900
+513.000
+516.200
+519.000
+523.100
+530.000
+539.000
+543.600
+545.200
+539.800
+540.900
+534.900
+539.200
+538.200
+535.800
+533.700
+531.100
+530.700
+526.800
+520.900
+518.700
+517.000
+512.200
+508.500
+503.100
+498.200
+497.400
+495.300
+492.700
+489.800
+476.000
+464.800
+460.700
+462.300
+464.200
+461.300
+461.200
+463.200
+463.200
+462.000
+457.300
+452.600
+449.700
+449.200
+447.400
+443.800
+435.600
+432.300
+431.700
+438.900
+434.400
+443.400
+448.100
+450.600
+455.200
+454.800
+449.300
+445.400
+443.100
+440.500
+435.700
+435.700
+433.400
+432.500
+432.300
+429.300
+422.300
+418.900
+413.900
+405.300
+399.200
+399.100
+398.000
+398.900
+398.600
+397.500
+392.700
+388.000
+383.300
+379.400
+377.400
+375.900
+376.100
+376.100
+374.600
+376.700
+379.300
+379.200
+375.000
+371.100
+366.900
+360.600
+357.300
+354.200
+354.100
+352.100
+354.200
+360.000
+366.100
+370.400
+371.200
+371.600
+373.800
+373.500
+373.700
+371.900
+374.500
+378.800
+381.600
+387.100
+388.000
+381.500
+376.100
+374.000
+371.400
+369.500
+364.600
+361.200
+362.200
+359.900
+360.400
+362.700
+364.700
+363.700
+358.300
+356.300
+322.500
+317.500
+313.600
+315.100
+319.100
+319.200
+323.400
+329.500
+337.000
+340.200
+340.400
+341.000
+340.600
+338.500
+364.500
+336.200
+335.800
+332.800
+334.300
+NA
+333.300
+328.400
+324.800
+320.600
+NA
+NA
+NA
+NA
+NA

@@ -1,0 +1,77 @@
+"c           VAR 0807      02117ACNST MTR   886-936               MD= 1E-37   "
+"c           REF 0807         LOC 2185 WIDTH  9             DK  35 COL 53-61  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              SHIPMENTS OF CONSTRUCTION, MATERIALS BY RAILWAYS AND INLAND   "
+"c              WATERWAYS, ANNUAL DATA ONLY                                   "
+"c              -----------------------------------------------------------   "
+"c                                                                            "
+"c              NBER SERIES: 02117A                                           "
+"c              AREA COVERED: FRANCE                                          "
+"c              UNITS: MILLION METRIC TONS                                    "
+"c              ANNUAL COVERAGE: 1886 - 1913; 1926 - 1936                     "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: STATISTIQUE GENERALE,"ANNUAIRE STATISTIQUE", 1936,    "
+"c              PP. 150*-151*                                                 "
+"c                                                                            "
+"c              NOTES: DATA FROM 1926-1936 INCLUDES ALSACE-LORRAINE           "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1886.
+1936.
+17.0000
+17.2000
+17.9000
+17.8000
+18.5000
+20.1000
+20.6000
+20.4000
+20.9000
+21.2000
+22.6000
+24.3000
+26.4000
+28.1000
+27.8000
+27.4000
+28.1000
+29.9000
+29.0000
+29.7000
+31.3000
+33.1000
+34.1000
+34.5000
+36.8000
+41.3000
+44.3000
+49.2000
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+64.9000
+59.1000
+64.6000
+68.8000
+65.5000
+66.0000
+59.1000
+53.5000
+45.1000
+41.2000
+41.9000

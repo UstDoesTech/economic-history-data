@@ -1,0 +1,138 @@
+"c           VAR 0212      02076 BLD ACTV A 919-927               MD= 1E-37   "
+"c           REF 0212         LOC 1888 WIDTH  9             DK  30 COL 71-79  "
+"c                                                                            "
+"c                                                                            "
+"c              FRANCE:  INDEX OF BUILDING ACTIVITY, SEASONALLY ADJUSTED,     "
+"c              STATISTIQUE GENERALE                                          "
+"c              ---------------------------------------------------------     "
+"c                                                                            "
+"c              NBER SERIES:  02076                                           "
+"c              AREA COVERED:  FRANCE                                         "
+"c              UNITS:  1913=100                                              "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1919 -12/1927                           "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY SOURCE           "
+"c              SOURCE:  ANNUAIRE STATISTIQUE, 1933, PP. 73-76                "
+"c                                                                            "
+"c              NOTES:  DATA FOR SERIES 02076 ARE AVAILABLE ONLY IN           "
+"c              SEASONALLY ADJUSTED FORM.                                     "
+"c                  THE SERIES CONSISTS OF TWO VARIABLES COMPARABLE EXCEPT    "
+"c              FOR CHANGES IN THE INDEX BASE.  FOR THE 1919-27 SEGMENT, THE  "
+"c              BASE IS 1913=100; FOR THE 1928-39 SEGMENT, 1928=100.  THE     "
+"c              FIRST SEGMENT, HOWEVER, CAN BE ADJUSTED TO THE LEVEL OF THE   "
+"c              SECOND BY MULTIPLYING BY 1.04.                                "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-12
+1919.01
+1927.12
+12.0000
+12.0000
+12.0000
+11.0000
+11.0000
+11.0000
+13.0000
+16.0000
+18.0000
+20.0000
+24.0000
+25.0000
+26.0000
+28.0000
+28.0000
+29.0000
+27.0000
+28.0000
+28.0000
+26.0000
+24.0000
+24.0000
+28.0000
+31.0000
+28.0000
+28.0000
+24.0000
+21.0000
+18.0000
+18.0000
+19.0000
+22.0000
+23.0000
+26.0000
+28.0000
+30.0000
+29.0000
+32.0000
+31.0000
+28.0000
+29.0000
+31.0000
+37.0000
+41.0000
+41.0000
+44.0000
+47.0000
+51.0000
+51.0000
+51.0000
+50.0000
+51.0000
+56.0000
+61.0000
+61.0000
+58.0000
+59.0000
+60.0000
+64.0000
+65.0000
+73.0000
+72.0000
+72.0000
+68.0000
+72.0000
+73.0000
+75.0000
+76.0000
+78.0000
+76.0000
+75.0000
+71.0000
+68.0000
+77.0000
+81.0000
+86.0000
+79.0000
+78.0000
+77.0000
+76.0000
+76.0000
+81.0000
+90.0000
+96.0000
+100.000
+108.000
+112.000
+118.000
+120.000
+120.000
+119.000
+113.000
+114.000
+117.000
+120.000
+117.000
+110.000
+99.0000
+83.0000
+73.0000
+68.0000
+70.0000
+74.0000
+77.0000
+80.0000
+81.0000
+84.0000
+84.0000

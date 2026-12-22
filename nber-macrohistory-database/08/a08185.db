@@ -1,0 +1,51 @@
+"c           VAR 0070      08185 DVD RECV A 919-939               MD= 1E-37   "
+"c           REF 0070         LOC  591 WIDTH  9             DK  10 COL 26-34  "
+"c                                                                            "
+"c                                                                            "
+"c              DIVIDENDS RECEIVED BY INDIVIDUALS                             "
+"c              ---------------------------------                             "
+"c                                                                            "
+"c              NBER SERIES:  08185                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1919-1939                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  SIMON KUZNETS, NATIONAL INCOME AND ITS COMPOSITION,  "
+"c              1919-1938, (NBER NO. 40) 1941, VOLUME I, TABLE 57, PP.        "
+"c              322-323.                                                      "
+"c                                                                            "
+"c              NOTES:  THE DATA WERE COMPUTED BY ADDING DIVIDENDS AND        "
+"c              BALANCE OF INTERNATIONAL PAYMENTS OF DIVIDENDS AND INTEREST.  "
+"c              THE TOTALS ARE GIVEN IN TABLE 70, PP.348-9 OF THE SOURCE      "
+"c              (THEY PRESENT SMALL DISCREPANCIES). 1939 FIGURES WERE         "
+"c              ESTIMATED ON THE BASIS OF DEPARTMENT OF COMMERCE DATA.        "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1919.
+1939.
+2886.00
+3215.00
+2963.00
+3048.00
+3839.00
+3812.00
+4424.00
+4725.00
+5050.00
+5493.00
+6300.00
+5992.00
+4646.00
+3016.00
+2471.00
+3013.00
+3770.00
+4838.00
+4946.00
+3486.00
+4040.00

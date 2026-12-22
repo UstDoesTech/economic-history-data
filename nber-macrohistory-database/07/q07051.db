@@ -1,0 +1,47 @@
+"c           VAR 0069      07051 IM  CNSP R 929-953               MD= 1E-37   "
+"c           REF 0069         LOC  582 WIDTH  9             DK  10 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              VALUE INDEX OF IMPORTS FOR CONSUMPTION                        "
+"c              --------------------------------------                        "
+"c                                                                            "
+"c              NBER SERIES: 07051                                            "
+"c              AREA COVERED: U.S.                                            "
+"c              UNITS: 1936-1938=100                                          "
+"c              ANNUAL COVERAGE: NONE                                         "
+"c              QUARTERLY COVERAGE:  FIRST, 1929-SECOND, 1933                 "
+"c              MONTHLY COVERAGE: 07/1933-04/1953                             "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE: SURVEY OF CURRENT BUSINESS JULY, 1951, PP. 27-28 FOR  "
+"c              1929-1949 DATA; QUARTERLY SUMMARY OF FOREIGN COMMERCE FOR     "
+"c              1950-1952.  1953 DATA ARE FROM SURVEY OF CURRENT BUSINESS.    "
+"c                                                                            "
+"c              NOTES: THESE DATA ARE FOR GENERAL IMPORTS THROUGH 1933 AND    "
+"c              FOR CONSUMPTION FROM 1934-1953.                               "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1929.1
+1933.4
+182.000
+189.000
+174.000
+169.000
+145.000
+137.000
+108.000
+107.000
+92.0000
+88.0000
+83.0000
+77.0000
+65.0000
+57.0000
+44.0000
+50.0000
+45.0000
+52.0000
+NA
+NA

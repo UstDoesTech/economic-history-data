@@ -1,0 +1,74 @@
+"c           VAR 0387      01026 WINE    1A 878-917               MD= 1E-37   "
+"c           REF 0387         LOC 3444 WIDTH  9             DK  55 COL 44-52  "
+"c                                                                            "
+"c                                                                            "
+"c              WINE CROP                                                     "
+"c              ---------                                                     "
+"c                                                                            "
+"c                                                                            "
+"c              NBER SERIES:  01026                                           "
+"c              AREA COVERED:  GERMANY                                        "
+"c              UNITS:  THOUSANDS OF HECTOLITRES                              "
+"c              ANNUAL COVERAGE:  1878-1898, 1902-1917                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  VIERTELJAHRSHEFTE ZUR STATISTIK, 1909, I, P. 175;    "
+"c              1918, I, P. 56.                                               "
+"c                                                                            "
+"c              NOTES:  SERIES 01026 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1878-1917  (2)--ORIGINAL       "
+"c              DATA, 1911-1934.                                              "
+"c                   DATA REFER TO THE AMOUNT OF LIQUID PRESSED FROM THE      "
+"c              GRAPE CROP.                                                   "
+"c                   ONE HECTOLITRE = 26.417 GALLONS.                         "
+"c                   THE WINE CROP WAS NOT ESTIMATED FOR 1899-1901.           "
+"c                   DATA FOR 1878-1905 ALSO CHECKED FROM STATISTICHES        "
+"c              HANDBUCH, I, 1907, P. 176.                                    "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 12/15/93.                         "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1878.
+1917.
+3061.00
+986.000
+524.000
+2674.00
+1884.00
+3196.00
+3358.00
+3727.00
+1503.00
+2392.00
+2860.00
+2022.00
+2975.00
+748.000
+1674.00
+3820.00
+2824.00
+2012.00
+5051.00
+2776.00
+1407.00
+NA
+NA
+NA
+2476.00
+3786.00
+4244.00
+3856.00
+1636.00
+2492.00
+3136.00
+2021.00
+846.000
+2923.00
+2019.00
+1005.00
+921.000
+2699.00
+1076.00
+1956.00

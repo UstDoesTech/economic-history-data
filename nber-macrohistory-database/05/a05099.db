@@ -1,0 +1,57 @@
+"c           VAR 0006      05099 TOT VEN 1R 918-938               MD= 1E-37   "
+"c           REF 0006         LOC   15 WIDTH  9             DK   1 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              TOTAL INVENTORIES, DECEMBER 31, ALL INDUSTRIAL DIVISIONS, IN  "
+"c              CURRENT VALUATION                                             "
+"c              ------------------------------------------------------------  "
+"c                                                                            "
+"c              NBER SERIES:  05099                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1918-1938                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  MOSES ABRAMOVITZ, SEE INVENTORIES AND BUSINESS       "
+"c              CYCLES, WITH SPECIAL REFERENCE TO MANUFACTURERS'              "
+"c              INVENTORIES.                                                  "
+"c                                                                            "
+"c              NOTES:  THIS SERIES COMPRISES THE VALUE OF INVENTORIES HELD   "
+"c              IN MANUFACTURING, TRADE, TRANSPORTATION AND OTHER PUBLIC      "
+"c              UTILITIES, MINING AND QUARRYING, FARMING, CONSTRUCTION,       "
+"c              SERVICE, FINANCE, AND NATURE OF BUSINESS NOT GIVEN.  THE      "
+"c              DATA FOR MANUFACTURING AND FARMING ARE BASED ON SIMON         "
+"c              KUZNET'S ESTIMATES AS REVISED AND EXTENDED BY ABRAMOVITZ;     "
+"c              THE OTHER INDUSTRIAL DIVISIONS ARE KUZNET'S ESTIMATES.  DATA  "
+"c              FOR 1934 AND FOLLOWING YEARS HAVE BEEN ADJUSTED TO THE LEVEL  "
+"c              OF THE 1933 BASIS OF CLASSIFICATION.  ORIGINAL DATA ARE IN    "
+"c              THE ABRAMOVITZ FILES.                                         "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1918.
+1938.
+30579.0
+36408.0
+36217.0
+28177.0
+30480.0
+33619.0
+33466.0
+35202.0
+34963.0
+34824.0
+34678.0
+36252.0
+29695.0
+23748.0
+19097.0
+21013.0
+22402.0
+24195.0
+26935.0
+29504.0
+27487.0

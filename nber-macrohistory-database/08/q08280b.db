@@ -1,0 +1,113 @@
+"c           VAR 0022      08280 GRO NATL S 946-966               MD= 1E-37   "
+"c           REF 0022         LOC  159 WIDTH  9             DK   3 COL 35-43  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              GROSS NATIONAL PRODUCT, INCOME ESTIMATE, SEASONALLY ADJUSTED  "
+"c              ------------------------------------------------------------  "
+"c                                                                            "
+"c              NBER SERIES:  08280                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS AT ANNUAL RATES                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1946 - THIRD, 1966                "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY NBER             "
+"c              SOURCE:  SURVEY OF CURRENT BUSINESS, AUGUST 1965 AND          "
+"c              SUBSEQUENT ISSUES.                                            "
+"c                                                                            "
+"c              NOTES:  SERIES 08280 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1939-1945 (2)--SEASONALLY      "
+"c              ADJUSTED DATA, 1946-1966.                                     "
+"c                   THE DATA REPRESENT GROSS NATIONAL PRODUCT IN CURRENT     "
+"c              DOLLARS MINUS"STATISTICAL DISCREPANCY"                        "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1946.1
+1966.4
+195.200
+203.700
+213.800
+220.900
+224.100
+226.500
+230.500
+240.300
+249.600
+258.600
+263.900
+266.000
+259.400
+255.400
+256.300
+253.800
+262.700
+274.000
+292.300
+303.900
+315.700
+322.100
+328.100
+334.400
+336.700
+338.100
+343.900
+354.800
+360.900
+364.500
+363.800
+357.100
+357.700
+357.800
+361.800
+371.200
+382.700
+392.700
+400.600
+408.100
+411.400
+417.200
+421.800
+430.500
+437.200
+440.400
+445.600
+441.000
+435.000
+436.600
+448.300
+462.500
+473.800
+488.100
+485.200
+490.500
+503.900
+507.400
+505.700
+502.200
+503.300
+515.300
+524.800
+539.500
+548.800
+557.200
+563.300
+570.100
+577.100
+585.700
+595.200
+605.200
+616.400
+628.300
+640.200
+647.500
+664.900
+675.000
+687.300
+704.000
+722.000
+733.200
+744.900
+NA

@@ -1,0 +1,127 @@
+"c           VAR 0238      08212 PA EQUIP R 947-954               MD= 1E-37   "
+"c           REF 0238         LOC 2103 WIDTH  9             DK  34 COL 26-34  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              FACTORY PAYROLLS, ELECTRICAL EQUIPMENT                        "
+"c              --------------------------------------                        "
+"c                                                                            "
+"c              NBER SERIES:  08212                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1947-03/1954                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUREAU OF LABOR STATISTICS; 1947-1952 DATA ARE FROM  "
+"c              EMPLOYMENT, HOURS, AND EARNINGS, MANUFACTURING DIVISION,      "
+"c              DURABLE GOODS SUBDIVISION, ELECTRICAL MACHINERY, RELEASES LS  "
+"c              53-2836, FEBRUARY 1953 AND APRIL 1953; 1953-1954 DATA ARE     "
+"c              FROM THE MONTHLY LABOR REVIEW.                                "
+"c                                                                            "
+"c              NOTES:  SERIES 08212 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1920-1942  (2)--ORIGINAL DATA, "
+"c              1947-1954.                                                    "
+"c                   DATA WERE DERIVED BY MULTIPLYING EMPLOYMENT (SEE SERIES  "
+"c              08213) BY AVERAGE WEEKLY EARNINGS.                            "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+-12
+1947.01
+1954.12
+35.8000
+35.5300
+36.0000
+33.8800
+34.1100
+35.7200
+34.9000
+34.8100
+36.5200
+37.6900
+38.2600
+38.9700
+38.0000
+37.4700
+36.8300
+35.4500
+34.3800
+34.8700
+34.6500
+35.9300
+36.8200
+37.4500
+37.6100
+37.3800
+35.5500
+34.5900
+33.1200
+31.1800
+30.0500
+29.0800
+28.3400
+28.9800
+30.9800
+32.1200
+31.8400
+33.2800
+33.5800
+34.3200
+34.9300
+36.1900
+37.4000
+37.4800
+38.4200
+41.3300
+43.5600
+48.3300
+49.0200
+50.1200
+48.3900
+48.8600
+49.7400
+49.6200
+49.1000
+49.5200
+47.1600
+48.3000
+50.6800
+51.2600
+52.5100
+53.9600
+54.2200
+53.8400
+54.1600
+52.5100
+52.1700
+52.6800
+49.7500
+53.1500
+57.5900
+60.3300
+61.6700
+63.9100
+64.4800
+65.2900
+66.7900
+66.5400
+65.2400
+65.0500
+62.9600
+64.8300
+65.4500
+64.7200
+63.6800
+61.9400
+58.6400
+58.7500
+57.1700
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

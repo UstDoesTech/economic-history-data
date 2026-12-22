@@ -1,0 +1,115 @@
+"c           VAR 0540      02030 RFNR&PPS R 919-925               MD= 1E-37   "
+"c           REF 0540         LOC 2716 WIDTH  9             DK  44 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              CONTRACTS FOR PETROLEUM REFINERIES AND PIPE LINES, VALUE, F.  "
+"c              W. DODGE CORP.                                                "
+"c              ------------------------------------------------------------  "
+"c                                                                            "
+"c              NBER SERIES: 02030                                            "
+"c              AREA COVERED: U.S., 27 STATES                                 "
+"c              UNITS: THOUSAND CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE: NONE                                         "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: 01/1919-12/1925                             "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: F. W. DODGE CORP. FILES                               "
+"c                                                                            "
+"c              NOTES: SERIES 02030 IS PRESENTED HERE AS 3 VARIABLES: (1)     "
+"c              ORIGINAL DATA, 27 STATES, 1919-25; (2) ORIGINAL DATA, 36      "
+"c              STATES, 1923-28; (3) ORIGINAL DATA, 37 STATES, 1925-56.       "
+"c                  NO SIGNIFICANT SEASONAL TREND WAS FOUND IN THESE DATA;    "
+"c              THEREFORE THE SERIES WAS NOT SEASONALLY ADJUSTED.             "
+"c                  FOR FURTHER INFORMATION SEE INTRODUCTORY NOTES ON F. W.   "
+"c              DODGE CORP. DATA.                                             "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1919.01
+1925.12
+440.000
+220.000
+243.000
+555.000
+5200.00
+1920.00
+1595.00
+6579.00
+1801.00
+764.000
+1129.00
+1677.00
+638.000
+1590.00
+1501.00
+116.000
+786.000
+5490.00
+252.000
+283.000
+3165.00
+296.000
+550.000
+180.000
+1039.00
+340.000
+271.000
+525.000
+148.000
+0.000000
+24.0000
+180.000
+197.000
+125.000
+266.000
+2057.00
+164.000
+1590.00
+70.0000
+25.0000
+279.000
+389.000
+80.0000
+95.0000
+110.000
+622.000
+1124.00
+9.00000
+165.000
+415.000
+92.0000
+1194.00
+4058.00
+72.0000
+950.000
+88.0000
+258.000
+840.000
+91.0000
+170.000
+89.0000
+42.0000
+0.000000
+56.0000
+174.000
+319.000
+1631.00
+1048.00
+334.000
+324.000
+208.000
+298.000
+612.000
+115.000
+326.000
+393.000
+80.0000
+197.000
+2622.00
+503.000
+559.000
+1535.00
+290.000
+846.000

@@ -1,0 +1,87 @@
+"c           VAR 0633      01183B STEEL  1A 868-924               MD= 1E-37   "
+"c           REF 0633         LOC 1869 WIDTH  9             DK  30 COL 44-52  "
+"c                                                                            "
+"c                                                                            "
+"c              STEEL PRODUCTION                                              "
+"c              ----------------                                              "
+"c                                                                            "
+"c              NBER SERIES:  01183B                                          "
+"c              AREA COVERED:  GREAT BRITAIN                                  "
+"c              UNITS:  THOUSANDS OF LONG TONS                                "
+"c              ANNUAL COVERAGE:  1868-1924                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  NATIONAL FEDERATION OF IRON AND STEEL                "
+"c              MANUFACTURERS, DATA FOR 1868-1870:  IRON AND COAL TRADE       "
+"c              REVIEW, DECEMBER 1927, P. 134.  DATA FOR 1871-1924:           "
+"c              STATISTICS OF THE IRON AND STEEL INDUSTRIES, 1934, P. 9.      "
+"c                                                                            "
+"c              NOTES:  SERIES 01183B IS PRESENTED HERE AS TWO                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1868-1924  (2)--ORIGINAL       "
+"c              DATA, 1915-1938.                                              "
+"c                   DATA REPRESENT STEEL INGOTS ONLY.                        "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1868.
+1924.
+110.000
+160.000
+215.000
+329.000
+410.000
+573.000
+630.000
+708.000
+828.000
+887.000
+982.000
+1009.00
+1295.00
+1778.00
+2109.00
+2008.00
+1774.00
+1887.00
+2264.00
+3044.00
+3304.00
+3571.00
+3579.00
+3157.00
+2920.00
+2950.00
+3111.00
+3260.00
+4132.00
+4486.00
+4566.00
+4855.00
+4901.00
+4904.00
+4909.00
+5034.00
+5027.00
+5812.00
+6462.00
+6523.00
+5296.00
+5882.00
+6374.00
+6462.00
+6796.00
+7664.00
+7835.00
+8371.00
+8834.00
+9487.00
+9251.00
+7731.00
+8860.00
+3600.00
+5795.00
+8331.00
+8033.00

@@ -1,0 +1,91 @@
+"c           VAR 0108      02193 PUB CNST R 915-963               MD= 1E-37   "
+"c           REF 0108         LOC  952 WIDTH  9             DK  16 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              PUBLIC CONSTRUCTION, BLS-DEPARTMENT OF COMMERCE (CURRENT      "
+"c              DOLLARS), ORIGINAL DATA                                       "
+"c              --------------------------------------------------------      "
+"c                                                                            "
+"c              NBER SERIES:  02193                                           "
+"c              AREA COVERED:  U.S. (SEE NOTE)                                "
+"c              UNITS:  MILLION CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE:  1915-63                                     "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1939-12/1963                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUREAU OF THE CENSUS (SEE NOTE)                      "
+"c                                                                            "
+"c              NOTES:  INCLUDED IN THIS SERIES ARE ALL NEW CONSTRUCTION      "
+"c              PROJECTS OWNED BY FEDERAL, STATE, OR LOCAL GOVERNMENT.        "
+"c              PRIVATELY OWNED PROJECTS FINANCED OR SUBSIDIZED BY            "
+"c              GOVERNMENT FUNDS ARE EXCLUDED.  THESE SERIES ARE AGGREGATES   "
+"c              OF THE FOLLOWING CATEGORIES, FOR WHICH SEPARATE DATA ARE      "
+"c              PRESENTED IN THE SOURCE:  RESIDENTIAL BUILDING;               "
+"c              NONRESIDENTIAL BUILDING (INCLUDING SUBCATEGORIES OF           "
+"c              INDUSTRIAL, EDUCATIONAL, HOSPITAL AND INSTITUTIONAL,          "
+"c              ADMINISTRATIVE AND SERVICE, AND OTHER NONRESIDENTIAL);        "
+"c              MILITARY FACILITIES, HIGHWAYS; SEWER AND WATER SYSTEMS        "
+"c              (SHOWN SEPARATELY AND COMBINED); PUBLIC SERVICE ENTERPRISES;  "
+"c              CONSERVATION AND DEVELOPMENT; AND"ALL OTHER PUBLIC." FOR A    "
+"c              DESCRIPTION OF THE CLASSIFICATION SCHEME AND A LIST OF TYPES  "
+"c              OF PROJECTS INCLUDED, SEE CONSTRUCTION REPORTS, CONSTRUCTION  "
+"c              ACTIVITY, C30-61 SUPPLEMENT, U.S. BUREAU OF THE CENSUS,       "
+"c              OCTOBER 1964, PP. 79-80.                                      "
+"c                  SEE ALSO THE INTRODUCTORY NOTES ON BLS-DEPT. OF COMMERCE  "
+"c              DATA, AND LIPSEY & PRESTON PP. 266-67.                        "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             " 
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1915.
+1963.
+719.000
+708.000
+1279.00
+2238.00
+1976.00
+1352.00
+1564.00
+1684.00
+1622.00
+1901.00
+2138.00
+2144.00
+2409.00
+2485.00
+2486.00
+2858.00
+2659.00
+1862.00
+1648.00
+2211.00
+2233.00
+3516.00
+3096.00
+3420.00
+3809.00
+3628.00
+5751.00
+10660.0
+6322.00
+3073.00
+2398.00
+2231.00
+3319.00
+4704.00
+6269.00
+6866.00
+9255.00
+10779.0
+11242.0
+11712.0
+11715.0
+12732.0
+14059.0
+15457.0
+16070.0
+15863.0
+17148.0
+17758.0
+18679.0

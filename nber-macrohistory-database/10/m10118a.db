@@ -1,0 +1,289 @@
+"c           VAR 0026      10118 RAT PRO 3R 934-953               MD= 1E-37   "
+"c           REF 0026         LOC  195 WIDTH  9             DK   3 COL 71-79  "
+"c                                                                            "
+"c                                                                            "
+"c              NEW CORPORATE SECURITIES OFFERED FOR CASH, PROPOSED USE OF    "
+"c              ESTIMATED NET PROCEEDS OTHER THAN NEW MONEY AND RETIREMENT    "
+"c              OF SECURITIES                                                 "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  10118                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1934-12/1941; 01-06,09,12/1942;         "
+"c              01/1943-12/1953                                               "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FOR 1934-1940 DATA:  BANKING AND MONETARY            "
+"c              STATISTICS, 1943, TABLE 138 IN THE SECTION ENTITLED"MONEY     "
+"c              RATES AND SECURITY MARKETS";  DATA FOR 1941-1953 WERE         "
+"c              FURNISHED BY THE SURVEY OF CURRENT BUSINESS, 1947             "
+"c              STATISTICAL SUPPLEMENT AND SUBSEQUENT ISSUES                  "
+"c                                                                            "
+"c              NOTES:  SERIES 10118 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1934-1953  (2)--ORIGINAL       "
+"c              DATA, 1953-1964.                                              "
+"c                   THESE ESTIMATES INCLUDE SECURITY OFFERINGS FOR"GENERAL   "
+"c              CORPORATE PURPOSES," FOR AQUISITION OF PROPERTY, WORKING      "
+"c              CAPITAL, OTHER SECURITIES, AND REPAYMENT OF DEBTS THAT ARE    "
+"c              NOT SECURITIES (BANK LOANS, MORTGAGES).  DATA HAVE BEEN       "
+"c              DERIVED BY ADDING SECURITIES ISSUED FOR"REPAYMENT OF OTHER    "
+"c              DEBT" AND FOR"OTHER PURPOSES."                                "
+"c                   DATA FOR THE MONTHS OF AUGUST, OCTOBER AND DECEMBER OF   "
+"c              1942 ARE NOT LISTED BECAUSE THE DATA FOR EACH OF THESE        "
+"c              MONTHS WERE LESS THAN $500,000.                               "
+"c                   1953 FIGURES WERE OBTAINED FROM THE SURVEY OF CURRENT    "
+"c              BUSINESS, FEBRUARY 1954, AFTER WHICH ONE FIGURE IS SHOWN FOR  "
+"c              SECURITIES ISSUED FOR"OTHER PURPOSES" AND FOR "REPAYMENT OF   "
+"c              OTHER DEBT."  HOWEVER, THE NEW FIGURE IN EACH MONTH OF 1953   "
+"c              IS NOT IDENTICAL WITH THE SUM OF THE EARLIER FIGURES.  THE    "
+"c              REVISIONS MADE IN ADDITION TO THE RECLASSIFICATION HAVE NOT   "
+"c              BEEN EXPLAINED.                                               "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1934.01
+1953.12
+0.000000
+0.000000
+0.000000
+0.000000
+8.00000
+0.000000
+31.0000
+6.00000
+4.00000
+20.0000
+6.00000
+19.0000
+19.0000
+1.00000
+0.000000
+7.00000
+18.0000
+0.000000
+4.00000
+25.0000
+9.00000
+56.0000
+12.0000
+41.0000
+13.0000
+8.00000
+25.0000
+26.0000
+1.00000
+56.0000
+13.0000
+23.0000
+3.00000
+13.0000
+10.0000
+11.0000
+27.0000
+14.0000
+11.0000
+9.00000
+1.00000
+17.0000
+41.0000
+2.00000
+5.00000
+18.0000
+0.000000
+2.00000
+0.000000
+8.00000
+3.00000
+3.00000
+12.0000
+40.0000
+14.0000
+37.0000
+6.00000
+64.0000
+13.0000
+24.0000
+3.00000
+11.0000
+7.00000
+6.00000
+0.000000
+6.00000
+21.0000
+7.00000
+5.00000
+17.0000
+9.00000
+4.00000
+20.0000
+36.0000
+6.00000
+70.0000
+7.00000
+7.00000
+5.00000
+18.0000
+6.00000
+4.00000
+7.00000
+7.00000
+7.00000
+18.0000
+17.0000
+7.00000
+6.00000
+17.0000
+12.0000
+19.0000
+3.00000
+19.0000
+22.0000
+23.0000
+9.00000
+14.0000
+16.0000
+36.0000
+52.0000
+13.0000
+8.00000
+NA
+24.0000
+NA
+1.00000
+NA
+1.00000
+3.00000
+8.00000
+2.00000
+3.00000
+3.00000
+22.0000
+9.00000
+6.00000
+23.0000
+7.00000
+12.0000
+4.00000
+12.0000
+8.00000
+4.00000
+7.00000
+23.0000
+12.0000
+3.00000
+9.00000
+10.0000
+1.00000
+3.00000
+1.00000
+8.00000
+11.0000
+19.0000
+19.0000
+5.00000
+17.0000
+56.0000
+12.0000
+53.0000
+35.0000
+32.0000
+15.0000
+19.0000
+19.0000
+108.000
+46.0000
+82.0000
+82.0000
+69.0000
+33.0000
+70.0000
+21.0000
+47.0000
+18.0000
+32.0000
+23.0000
+108.000
+43.0000
+42.0000
+41.0000
+35.0000
+37.0000
+43.0000
+26.0000
+76.0000
+49.0000
+45.0000
+40.0000
+73.0000
+63.0000
+76.0000
+164.000
+12.0000
+61.0000
+25.0000
+30.0000
+84.0000
+28.0000
+101.000
+64.0000
+167.000
+74.0000
+127.000
+45.0000
+34.0000
+65.0000
+86.0000
+40.0000
+120.000
+102.000
+33.0000
+34.0000
+74.0000
+148.000
+120.000
+83.0000
+29.0000
+68.0000
+123.000
+36.0000
+133.000
+36.0000
+29.0000
+78.0000
+91.0000
+38.0000
+70.0000
+23.0000
+41.0000
+20.0000
+79.0000
+47.0000
+40.0000
+12.0000
+12.0000
+28.0000
+83.0000
+43.0000
+34.0000
+20.0000
+14.0000
+23.0000
+159.000
+47.0000
+71.0000
+31.0000
+31.0000
+41.0000
+31.0000
+84.0000
+88.0000
+22.0000
+28.0000
+58.0000
+26.0000
+24.0000
+31.0000

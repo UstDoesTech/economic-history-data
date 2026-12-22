@@ -1,0 +1,65 @@
+"c           VAR 0313      02204 PVT RES  R 915-946               MD= 1E-37   "
+"c           REF 0313         LOC  673 WIDTH  9             DK  11 COL 53-61  "
+"c                                                                            "
+"c                                                                            "
+"c              PRIVATE NONFARM HOUSEKEEPING RESIDENTIAL BUILDINGS, CURRENT   "
+"c              DOLLARS, BLS-DEPARTMENT OF COMMERCE                           "
+"c              -----------------------------------------------------------   "
+"c                                                                            "
+"c              NBER SERIES:  02204                                           "
+"c              AREA COVERED:  U.S. (SEE NOTE)                                "
+"c              UNITS:  MILLION CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE:  1915-46                                     "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1939 - 12/1946                          "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  PUBLICATIONS OF BUSINESS AND DEFENSE SERVICES        "
+"c              ADMINISTRATION, BUREAU OF LABOR STATISTICS, AND BUREAU OF     "
+"c              THE CENSUS (SEE INTRODUCTORY NOTES ON BLS-DEPT. OF COMMERCE   "
+"c              DATA)                                                         "
+"c                                                                            "
+"c              NOTES:  SERIES 02204 IS PRESENTED HERE AS 2 VARIABLES:  (1)   "
+"c              ORIGINAL DATA, 1915-46; (2) ORIGINAL DATA, 1946-63.           "
+"c                  THIS SERIES WAS COMPILED BY THE NBER AS THE SUM OF        "
+"c              PRIVATE NONFARM NEW HOUSING UNITS (02181) AND RESIDENTIAL     "
+"c              ADDITIONS AND ALTERATIONS (02264).                            "
+"c               FOR DETAILS SEE INTRODUCTORY NOTES ON BLS-DEPT. OF COMMERCE  "
+"c              DATA.                                                         "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-1
+1915.
+1946.
+1180.00
+1315.00
+1125.00
+870.000
+1775.00
+1885.00
+1980.00
+3155.00
+4170.00
+4805.00
+5160.00
+5190.00
+4830.00
+4510.00
+3380.00
+1875.00
+1495.00
+590.000
+435.000
+580.000
+960.000
+1505.00
+1795.00
+1915.00
+2590.00
+2895.00
+3415.00
+1665.00
+870.000
+790.000
+1236.00
+4607.00

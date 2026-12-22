@@ -1,0 +1,77 @@
+"c           VAR 0394      08180 TOT POPU A 900-944               MD= 1E-37   "
+"c           REF 0394         LOC  780 WIDTH  9             DK  13 COL 44-52  "
+"c                                                                            "
+"c                                                                            "
+"c              TOTAL POPULATION, JULY 1                                      "
+"c              ------------------------                                      "
+"c                                                                            "
+"c              NBER SERIES:  08180                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  THOUSANDS                                             "
+"c              ANNUAL COVERAGE:  1900-1944                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FOR 1900-1908 DATA:  WILFORD ISBELL KING'S           "
+"c              WORKSHEET; FOR 1909 DATA: KING, THE NATIONAL INCOME AND ITS   "
+"c              PURCHASING POWER (NBER), 1930, P. 47; FOR 1910-1944: BUREAU   "
+"c              OF THE CENSUS, STATISTICAL ABSTRACT OF THE UNITED STATES,     "
+"c              1944-1945, P. 8.                                              "
+"c                                                                            "
+"c              NOTES:  BUREAU OF CENSUS FIGURES EXCLUDE ARMED FORCES         "
+"c              OUTSIDE THE CONTINENTAL UNITED STATES AT LEAST FOR THE        "
+"c              PERIOD 1940-1944. KING'S FIGURES FOR 1917-1919 EVIDENTLY      "
+"c              INCLUDE ARMED FORCES OUTSIDE THE UNITED STATES BASED ON       "
+"c              COMPARISON WITH CENSUS FIGURES.                               "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1900.
+1944.
+76110.0
+77273.0
+78601.0
+80143.0
+81493.0
+83150.0
+85041.0
+87198.0
+88587.0
+90508.0
+92407.0
+93868.0
+95331.0
+97227.0
+99118.0
+100549.
+101966.
+103266.
+103203.
+104512.
+106466.
+108541.
+110055.
+111950.
+114113.
+115832.
+117399.
+119038.
+120501.
+121770.
+123077.
+124040.
+124840.
+125579.
+126374.
+127250.
+128053.
+128825.
+129825.
+130880.
+131954.
+133060.
+133770.
+133966.
+132563.

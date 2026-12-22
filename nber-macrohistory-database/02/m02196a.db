@@ -1,0 +1,131 @@
+"c           VAR 0187      02196 BLD CNST R 915-946               MD= 1E-37   "
+"c           REF 0187         LOC 1663 WIDTH  9             DK  27 COL 35-43  "
+"c                                                                            "
+"c                                                                            "
+"c              NONFARM BUILDING CONSTRUCTION, BLS-DEPARTMENT OF COMMERCE     "
+"c              (CONSTANT DOLLARS)                                            "
+"c              ---------------------------------------------------------     "
+"c                                                                            "
+"c              NBER SERIES:  02196                                           "
+"c              AREA COVERED:  U.S. (SEE NOTE)                                "
+"c              UNITS:  MILLION 1947-49 DOLLARS                               "
+"c              ANNUAL COVERAGE:  1915-46                                     "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1939 - 12/1946                          "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUSINESS & DEFENSE SERVICES ADMINISTRATION AND       "
+"c              BUREAU OF LABOR STATISTICS PUBLICATIONS (SEE NOTE)            "
+"c                                                                            "
+"c              NOTES:  SERIES 02196 IS PRESENTED HERE AS 4 VARIABLES:  (1)   "
+"c              ORIGINAL DATA, 1915-46; (2) ORIGINAL DATA,                    "
+"c              1939-46; (3) SEASONALLY ADJUSTED DATA, 1946-63; (4) ORIGINAL  "
+"c              DATA, ANNUAL ONLY, 1946-63.                                   "
+"c                  THIS SERIES WAS COMPILED BY THE NBER AS THE SUM OF        "
+"c              PRIVATE NONFARM RESIDENTIAL BUILDINGS (02180), PRIVATE        "
+"c              NONFARM NONRESIDENTIAL BUILDINGS (02184), PUBLIC NONFARM      "
+"c              RESIDENTIAL BUILDINGS, AND PUBLIC NONRESIDENTIAL BUILDINGS.   "
+"c                  FOR DETAILS ON SOURCES AND NOTES ON DERIVATION OF         "
+"c              CONSTANT DOLLAR ESTIMATES, SEE INTRODUCTORY NOTES ON          "
+"c              BLS-DEPT. OF COMMERCE DATA AND LIPSEY & PRESTON, P. 266.      "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-12
+1939.01
+1946.12
+718.000
+647.000
+683.000
+785.000
+829.000
+886.000
+913.000
+895.000
+876.000
+836.000
+807.000
+737.000
+680.000
+587.000
+619.000
+698.000
+798.000
+893.000
+932.000
+952.000
+957.000
+941.000
+918.000
+876.000
+852.000
+813.000
+881.000
+1015.00
+1161.00
+1278.00
+1343.00
+1315.00
+1268.00
+1224.00
+1132.00
+1006.00
+922.000
+855.000
+895.000
+973.000
+1000.00
+981.000
+984.000
+985.000
+1023.00
+962.000
+886.000
+724.000
+614.000
+569.000
+571.000
+552.000
+572.000
+567.000
+571.000
+523.000
+488.000
+448.000
+420.000
+398.000
+404.000
+382.000
+381.000
+378.000
+383.000
+386.000
+379.000
+380.000
+360.000
+353.000
+335.000
+324.000
+320.000
+313.000
+341.000
+373.000
+409.000
+422.000
+445.000
+452.000
+445.000
+479.000
+527.000
+569.000
+626.000
+673.000
+752.000
+858.000
+969.000
+1065.00
+1127.00
+1141.00
+1150.00
+1136.00
+1112.00
+993.000

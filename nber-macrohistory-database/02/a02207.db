@@ -1,0 +1,105 @@
+"c           VAR 0016      02207 NET CNST   889-955               MD= 1E-37   "
+"c           REF 0016         LOC  124 WIDTH  9             DK   2 COL 71-79  "
+"c                                                                            "
+"c                                                                            "
+"c              NET TOTAL CONSTRUCTION, INCLUDING OIL AND GAS WELL DRILLING,  "
+"c              KUZNETS (CURRENT DOLLARS)                                     "
+"c              ------------------------------------------------------------  "
+"c                                                                            "
+"c              NBER SERIES:  02207                                           "
+"c              AREA COVERED:  U.S. (SEE NOTE)                                "
+"c              UNITS:  MILLION CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE:  1889-1955                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NOT APPLICABLE                          "
+"c              SOURCE:  ANNUAL ESTIMATES UNDERLYING FIVE-YEAR MOVING         "
+"c              AVERAGES FROM:  KUZNETS, SIMON,"CAPITAL IN THE AMERICAN       "
+"c              ECONOMY:  ITS FORMATION AND FINANCING," (PRINCETON            "
+"c              UNIVERSITY PRESS FOR NBER, 1961).                             "
+"c                                                                            "
+"c              NOTES:  KUZNETS DERIVED THIS SERIES BY ADDING FOUR COMPONENT  "
+"c              SERIES:  NONFARM RESIDENTIAL (NBER 02209), PRIVATE            "
+"c              NONRESIDENTIAL (NBER 02211), PUBLIC, EXCLUDING MILITARY       "
+"c              (NBER 02213) AND MILITARY (NBER 02215).                       "
+"c                  KUZNETS' MEASURES OF CAPITAL CONSUMPTION ARE INTENDED TO  "
+"c              INCLUDE NOT ONLY PHYSICAL DETERIORATION BUT ALSO DEPLETION,   "
+"c              OBSOLESCENCE, ACCIDENTAL LOSSES OR DAMAGE TO CAPITAL, AND     "
+"c              DEMOLITION.  THEY ARE CALCULATED ON A REPLACEMENT-COST        "
+"c              BASIS.                                                        "
+"c                  SEE LIPSEY AND PRESTON, P. 253, AND THE KUZNETS SOURCE    "
+"c              WORK CITED ABOVE.                                             "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1889.
+1955.
+787.000
+1555.00
+1293.00
+1859.00
+1303.00
+1202.00
+1276.00
+918.000
+1125.00
+962.000
+911.000
+1244.00
+1463.00
+1797.00
+1675.00
+1598.00
+1766.00
+2216.00
+2487.00
+2037.00
+2515.00
+2373.00
+2008.00
+2310.00
+2637.00
+1276.00
+1011.00
+1300.00
+1038.00
+693.000
+1200.00
+365.000
+1094.00
+3058.00
+4131.00
+5030.00
+6039.00
+6485.00
+6161.00
+5490.00
+4323.00
+2276.00
+220.000
+-2110.00
+-2843.00
+-2590.00
+-1859.00
+156.000
+240.000
+-54.0000
+1224.00
+1482.00
+4251.00
+5405.00
+-1218.00
+-4564.00
+-4570.00
+427.000
+2384.00
+5650.00
+6459.00
+11419.0
+12376.0
+13323.0
+14725.0
+16675.0
+20526.0

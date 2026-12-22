@@ -1,0 +1,90 @@
+"c           VAR 0315      04089 WP OAK   R 940-944               MD= 1E-37   "
+"c           REF 0315         LOC  969 WIDTH  9             DK  16 COL 26-34  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              WHOLESALE PRICE OF OAK, WHITE PLAIN                           "
+"c              -----------------------------------                           "
+"c                                                                            "
+"c              NBER SERIES:  04089                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  DOLLARS PER 1000 FEET                                 "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  07/1940-04/1944                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BLS BULLETINS.  FROM JULY, 1943, ON DATA TAKEN FROM  "
+"c              BLS"AVERAGE WHOLESALE PRICES AND INDEX NUMBERS OF             "
+"c              INDIVIDUAL COMMODITIES" (MIMEOGRAPHED RELEASE, MONTHLY).      "
+"c                                                                            "
+"c              NOTES:  SERIES 04089 IS PRESENTED HERE AS THREE VARIIABLES    "
+"c              -- (1)--ORIGINAL DATA, 1890-1923 (2)--ORIGINAL DATA,          "
+"c              1920-1940 (3)-- ORIGINAL DATA, 1940-1944.                     "
+"c                   PRICES ARE FOR WHITE, PLAIN, NO. 1 COMMON, 4/4, ROUGH,   "
+"c              R.W., LOOSE, CARLOT OR MIXED CAR, F.O.B. MILL.                "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1940.01
+1944.12
+NA
+NA
+NA
+NA
+NA
+NA
+29.1000
+29.1000
+30.1000
+32.5000
+32.5000
+33.3000
+34.2000
+34.3000
+35.8000
+36.0000
+34.8000
+34.8000
+36.0000
+35.0000
+35.6000
+34.5000
+34.7000
+37.3000
+35.0000
+35.6000
+35.7000
+36.9000
+36.8000
+37.2000
+37.4000
+40.3000
+41.3000
+41.3000
+41.3000
+41.2000
+41.6000
+41.4000
+41.3000
+41.4000
+41.4000
+41.5000
+41.5000
+41.5000
+47.2000
+49.8000
+51.1000
+51.0000
+51.2000
+51.1000
+51.0000
+51.2000
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

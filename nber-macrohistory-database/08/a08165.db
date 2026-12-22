@@ -1,0 +1,61 @@
+"c           VAR 0024      08165 CURR PRI A 919-955               MD= 1E-37   "
+"c           REF 0024         LOC  177 WIDTH  9             DK   3 COL 53-61  "
+"c                                                                            "
+"c                                                                            "
+"c              GROSS NATIONAL PRODUCT IN CURRENT PRICES                      "
+"c              ----------------------------------------                      "
+"c                                                                            "
+"c              NBER SERIES:  08165                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1919-1955                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  NATIONAL BUREAU OF ECONOMIC RESEARCH                 "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c              NOTE:  THIS DATA WAS LIKELY PRODUCED AROUND 1955.  FOR UPDATED"
+"c              DATA, VISIT http://www.bea.gov/bea/dn/nipaweb/index.asp       "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1919.
+1955.
+75027.0
+86815.0
+71081.0
+71825.0
+83711.0
+84954.0
+88530.0
+95021.0
+93409.0
+95537.0
+101465.
+87481.0
+71489.0
+53373.0
+50993.0
+59465.0
+67316.0
+77941.0
+85845.0
+79889.0
+85086.0
+93636.0
+112516.
+122974.
+132764.
+141855.
+149631.
+187969.
+214483.
+234115.
+229302.
+259803.
+288993.
+296367.
+308581.
+312239.
+341563.

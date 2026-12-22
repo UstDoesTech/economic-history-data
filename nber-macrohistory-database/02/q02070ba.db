@@ -1,0 +1,94 @@
+"c           VAR 0402      02070BBLD PLNS R 923-939               MD= 1E-37   "
+"c           REF 0402         LOC 1474 WIDTH  9             DK  24 COL 35-43  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              GREAT BRITAIN:  ESTIMATED COST OF BUILDING PLANS PASSED,      "
+"c              RESIDENTIAL BUILDINGS, MINISTRY OF LABOUR, ORIGINAL DATA      "
+"c              --------------------------------------------------------      "
+"c                                                                            "
+"c              NBER SERIES:  02070B                                          "
+"c              AREA COVERED:  146 TOWNS (SEE NOTE)                           "
+"c              UNITS:  MILLION CURRENT POUNDS                                "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  03/1923 - 06/1939                        "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  1923-33: "ABSTRACT OF LABOUR STATISTICS," 1919/33    "
+"c              PP. 204-5; 1934-39: "MINISTRY OF LABOUR GAZETTE"              "
+"c                                                                            "
+"c              NOTES:  THESE DATA COVER 146 TOWNS.                           "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1923.1
+1939.4
+7.04000
+7.68000
+7.24000
+9.82000
+10.4800
+9.47000
+8.66000
+9.06000
+10.1500
+12.4200
+10.8600
+11.9300
+13.5400
+11.5400
+11.0200
+10.1100
+11.2600
+9.99000
+8.95000
+9.69000
+9.70000
+10.2000
+10.2100
+10.0200
+9.46000
+12.8000
+10.2400
+11.7600
+11.3000
+13.1800
+10.9100
+11.3800
+10.0600
+10.8900
+11.3400
+8.21000
+9.82000
+13.1000
+9.94000
+14.0200
+13.7800
+16.5300
+15.8700
+16.1300
+17.1000
+19.3700
+15.4500
+17.6700
+19.0200
+20.5400
+18.3500
+20.5200
+18.6400
+20.9100
+17.6700
+17.8400
+15.7200
+18.5800
+15.4700
+17.8600
+15.6800
+17.3000
+14.1400
+12.8900
+13.9700
+12.9600
+NA
+NA

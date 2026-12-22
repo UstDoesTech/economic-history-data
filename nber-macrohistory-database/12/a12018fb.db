@@ -1,0 +1,46 @@
+"c           VAR 0057      12018F DDEBIT 1A 918-934               MD= 1E-37   "
+"c           REF 0057         LOC  474 WIDTH  9             DK   8 COL 35-43  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              DEFLATED BANK DEBITS, OUTSIDE NEW YORK CITY                   "
+"c              -------------------------------------------                   "
+"c                                                                            "
+"c              NBER SERIES: 12018F                                           "
+"c              AREA COVERED: U.S.                                            "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1918-1934                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  F.R. MACAULAY, THE MOVEMENTS OF INTEREST RATES,      "
+"c              BOND YIELDS AND STOCK PRICES IN THE U.S. SINCE 1956, NBER     "
+"c              PUBLICATION #33, NEW YORK CITY, 1938, APPENDIX--TABLE 27, P.  "
+"c              A255-A269.                                                    "
+"c                                                                            "
+"c              NOTES:  SERIES 12018F IS PRESENTED HERE AS 2                  "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1876-1922 AND (2)--ORIGINAL    "
+"c              DATA, 1918-1934.                                              "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1918.
+1934.
+3649.30
+3856.60
+4174.50
+3947.10
+3988.00
+4395.30
+4420.80
+4735.70
+5065.20
+5274.90
+5571.30
+5821.10
+5925.70
+5112.10
+4289.70
+3578.20
+3891.60

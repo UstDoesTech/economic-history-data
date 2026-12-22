@@ -1,0 +1,145 @@
+"c           VAR 0517      01218 TALLOW  3R 919-954               MD= 1E-37   "
+"c           REF 0517         LOC  825 WIDTH  9             DK  13 COL 71-79  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              INEDIBLE TALLOW PRODUCTION                                    "
+"c              --------------------------                                    "
+"c                                                                            "
+"c              NBER SERIES:  01218                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF POUNDS                                    "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1946-12/1954                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. BUREAU OF THE CENSUS, FACTS FOR INDUSTRY,       "
+"c             "ANIMAL AND VEGETABLE FATS AND OILS."                          "
+"c                                                                            "
+"c              NOTES:  BEGINNING IN JULY 1949, ABOUT 1000 PRODUCERS AND      "
+"c              CONSUMERS OF SMALL QUANTITIES OF FATS AND OILS HAVE NOT       "
+"c              FILED MONTHLY BUT ONLY ANNUAL REPORTS.  BY 1954, THE NUMBER   "
+"c              OF SUCH FIRMS HAD GROWN TO ABOUT 1500.  MONTHLY FIGURES FOR   "
+"c              SUCH PLANTS ARE ESTIMATED ON THE BASIS OF THE PERFORMANCE IN  "
+"c              THE PRECEEDING YEAR, AND SIGNIFICANT DISCREPENCIES BETWEEN    "
+"c              ESTIMATED AND REPORTED ANNUAL TOTALS ARE ADJUSTED IN THE      "
+"c              ANNUAL ISSUES OF"ANIMAL AND VEGETABLE FATS AND OILS"          "
+"c              (SOURCE, INTRODUCTION).                                       "
+"c                   BEGINNING WITH JANUARY 1955, FIGURES FOR INEDIBLE        "
+"c              TALLOW WERE COMBINED WITH FIGURES FOR GREASE, OTHER THAN      "
+"c              WOOL (SEE"FATS AND OILS, SERIES M17-1-15, FOR JANUARY         "
+"c              1955).                                                        "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c              QUARTERLY COVERAGE CHANGED FROM FIRST, 1919 - FOURTH, 1946    "
+"c              TO NONE BY JROTH@NBER.ORG 5/15/2001                           "
+-12
+1946.01
+1954.12
+88.1000
+94.0000
+89.0000
+79.7000
+75.5000
+56.2000
+71.4000
+79.7000
+44.0000
+56.5000
+77.0000
+76.3000
+96.3000
+89.5000
+87.2000
+97.3000
+102.800
+96.7000
+91.6000
+84.4000
+81.2000
+98.7000
+95.0000
+97.5000
+103.800
+92.9000
+93.7000
+97.5000
+90.2000
+89.5000
+84.6000
+78.1000
+84.4000
+89.1000
+94.8000
+105.900
+113.900
+114.100
+112.800
+103.100
+106.700
+103.600
+97.3000
+109.000
+97.8000
+99.8000
+104.400
+111.100
+111.600
+107.000
+112.700
+105.300
+110.900
+105.500
+94.7000
+107.100
+99.6000
+105.300
+116.800
+113.400
+120.900
+106.600
+109.200
+104.600
+113.600
+97.4000
+96.2000
+108.600
+101.600
+110.500
+118.700
+113.000
+124.700
+123.900
+111.100
+115.900
+115.400
+111.400
+113.000
+119.700
+115.900
+139.600
+129.700
+128.200
+147.600
+140.600
+137.400
+144.500
+144.700
+138.400
+140.100
+136.200
+130.600
+145.100
+143.200
+142.500
+152.800
+141.400
+136.500
+142.300
+141.500
+137.000
+143.800
+140.400
+142.200
+144.000
+144.200
+153.400

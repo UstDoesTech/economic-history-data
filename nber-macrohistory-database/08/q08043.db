@@ -1,0 +1,76 @@
+"c           VAR 0379      08043 SKI SHOP R 921-943               MD= 1E-37   "
+"c           REF 0379         LOC  645 WIDTH  9             DK  11 COL 35-43  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              AVERAGE WEEKLY EARNINGS, SKILLED AND SEMI-SKILLED SHOP        "
+"c              EMPLOYEES OF FIRST CLASS RAILROADS                            "
+"c              ------------------------------------------------------        "
+"c                                                                            "
+"c              NBER SERIES:  08043                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  DOLLARS                                               "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST AND SECOND, 1921; THIRD, 1924 -    "
+"c              FOURTH, 1934                                                  "
+"c              MONTHLY COVERAGE:  07/1921-06/1943                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  COMPUTED BY NATIONAL INDUSTRIAL CONFERENCE BOARD     "
+"c              FROM DATA IN"WAGE STATISTICS", INTERSTATE COMMERCE            "
+"c              COMMISSION.                                                   "
+"c                                                                            "
+"c              NOTES:  FOR METHOD OF COMPUTATION SEE DESCRIPTION OF THE      "
+"c              SERIES. DATA FOR JULY 1930-1932 WERE COMPUTED BY THE SAME     "
+"c              METHOD BY NBER.                                               "
+"c                   IN FEBRUARY 1932 THERE WAS A 10% PAY CUT. FOR OTHER PAY  "
+"c              CUTS BEFORE AND AFTER SEE THE SOURCE, PP. 5-26.               "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1924.1
+1934.4
+33.9900
+33.5000
+33.0500
+34.1600
+34.3900
+34.1800
+33.7500
+34.2600
+34.3100
+34.5000
+34.7700
+35.3700
+35.8400
+35.9200
+35.0700
+35.1200
+35.5400
+35.4000
+35.0000
+35.7000
+36.8400
+37.9800
+37.7000
+37.5900
+37.3300
+36.2300
+34.3700
+33.9000
+33.7000
+33.4700
+31.9300
+30.6200
+28.8400
+27.3800
+25.9000
+26.3000
+26.5200
+27.0200
+28.6000
+28.3900
+29.1700
+30.0000
+29.7100
+29.7900

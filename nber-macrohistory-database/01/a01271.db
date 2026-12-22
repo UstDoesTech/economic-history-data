@@ -1,0 +1,75 @@
+"c           VAR 0622      01271 STEEL   1A 914-960               MD= 1E-37   "
+"c           REF 0622         LOC 1770 WIDTH  9             DK  28 COL 71-79  "
+"c                                                                            "
+"c                                                                            "
+"c              STEEL INGOT CAPACITY AS OF JANUARY FIRST                      "
+"c              ----------------------------------------                      "
+"c                                                                            "
+"c              NBER SERIES:  01271                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  THOUSANDS OF NET TONS                                 "
+"c              ANNUAL COVERAGE:  1914-1960                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  AMERICAN IRON AND STEEL INSTITUTE, ANNUAL            "
+"c              STATISTICAL REPORTS OF 1956 AND 1960.                         "
+"c                                                                            "
+"c              NOTES:  DATA ARE CONSIDERED TO BE AS OF THE MIDDLE OF THE     "
+"c              FISCAL YEAR.  THESE FIGURES DO NOT INCLUDE FOUNDRIES WHICH    "
+"c              NORMALLY PRODUCE STEEL ONLY FOR CASTINGS, NOR DO THEY         "
+"c              INCLUDE CAPACITY OF LONG IDLE PLANTS.                         "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1914.
+1960.
+42678.0
+44454.0
+49266.0
+53914.0
+57083.0
+59174.0
+60220.0
+61928.0
+63135.0
+63383.0
+64137.0
+65962.0
+62925.0
+65344.0
+66960.0
+69584.0
+71042.0
+75328.0
+76898.0
+76767.0
+78128.0
+78452.0
+78164.0
+78148.0
+80186.0
+81829.0
+81619.0
+84152.0
+88570.0
+90293.0
+93652.0
+95505.0
+91891.0
+91241.0
+94233.0
+96121.0
+99393.0
+104230.
+108588.
+117547.
+124330.
+125828.
+128363.
+133459.
+140743.
+147634.
+148571.

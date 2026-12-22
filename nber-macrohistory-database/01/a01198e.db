@@ -1,0 +1,39 @@
+"c           VAR 0056      01198 PRO GOD 1R 925-934               MD= 1E-37   "
+"c           REF 0056         LOC  465 WIDTH  9             DK   8 COL 26-34  "
+"c                                                                            "
+"c                                                                            "
+"c              INDEX OF PRODUCTION, PRODUCERS' GOODS                         "
+"c              -------------------------------------                         "
+"c                                                                            "
+"c              NBER SERIES:  01198                                           "
+"c              AREA COVERED:  GERMANY                                        "
+"c              UNITS:  1913=100                                              "
+"c              ANNUAL COVERAGE:  1925-1934                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  COMPUTED BY NBER FROM DATA FOUND IN                  "
+"c              VIERTELJAHRSHEFTE ZUR KONJUNKTURFORSCHUNG, SONDERHEFT VOL.    "
+"c              31; KONJUTUR-STATISTICHES HANDBUCH 1936, P. 47.               "
+"c                                                                            "
+"c              NOTES:  SERIES 01198 IS PRESENTED HERE AS FIVE                "
+"c              VARIABLES--ORIGINAL DATA, 1860-1913  (2)--ORIGINAL DATA,      "
+"c              1919-1931  (3)--ORIGINAL DATA, 1925-1934  (4)--ORIGINAL       "
+"c              DATA, 1919-1931  (5)-ORIGINAL DATA, 1925-1934                 "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 12/15/93.                         "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1925.
+1934.
+78.0000
+76.0000
+95.0000
+101.000
+103.000
+85.0000
+63.0000
+47.0000
+57.0000
+76.0000

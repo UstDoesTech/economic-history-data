@@ -1,0 +1,104 @@
+"c           VAR 0202      02248 NON-RES    868-936               MD= 1E-37   "
+"c           REF 0202         LOC 1798 WIDTH  9             DK  29 COL 44-52  "
+"c                                                                            "
+"c                                                                            "
+"c              INDEX OF VALUE OF TOTAL NONRESIDENTIAL BUILDINGS, LONG        "
+"c              ------------------------------------------------------        "
+"c                                                                            "
+"c              NBER SERIES: 02248                                            "
+"c              AREA COVERED:  U.S., 1 TO 27 CITIES                           "
+"c              UNITS:  1920-30=100                                           "
+"c              ANNUAL COVERAGE:  1868-1936                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  CLARENCE D. LONG, JR.,"BUILDING CYCLES AND THE       "
+"c              THEORY OF INVESTMENT," (PRINCETON UNIVERSITY PRESS, 1940)     "
+"c              APPENDIX B, SECTION 2                                         "
+"c                                                                            "
+"c              NOTES:  COVERAGE FOR THIS SERIES CONSISTED OF MANHATTAN ONLY  "
+"c              THROUGH 1874, AND WAS INCREASED GRADUALLY THEREAFTER UNTIL    "
+"c              THE FULL COMPLEMENT OF TWENTY-SEVEN CITIES WAS INCLUDED IN    "
+"c              1911.  VALUE OF ALTERATIONS IN THESE CITIES IS SHOWN IN THE   "
+"c              SOURCE AS A SEPARATE SERIES. THE BASE IS THE ANNUAL AVERAGE   "
+"c              IN 1920-1930 OF THE AGGREGATE VALUE OF BUILDING, IN THE       "
+"c              RESPECTIVE CATEGORIES, IN THE CITIES INCLUDED IN THE INDEX    "
+"c              FOR THE PARTICULAR YEAR BEING MEASURED.                       "
+"c                  FOR FURTHER INFORMATION CONSULT THE INTRODUCTORY NOTES    "
+"c              ON LONG'S INDEXES, LIPSEY & PRESTON, PP. 240-242, AND THE     "
+"c              SOURCE WORK CITED ABOVE.                                      "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             " 
+"c           ...............................................................  "
+-1
+1868.
+1936.
+5.00000
+8.00000
+5.00000
+6.00000
+4.00000
+6.00000
+2.00000
+3.00000
+3.00000
+1.00000
+2.00000
+2.00000
+2.00000
+7.00000
+5.00000
+6.00000
+5.00000
+4.00000
+6.00000
+8.00000
+11.0000
+12.0000
+16.0000
+14.0000
+15.0000
+16.0000
+12.0000
+17.0000
+18.0000
+17.0000
+9.00000
+17.0000
+12.0000
+22.0000
+27.0000
+24.0000
+22.0000
+27.0000
+28.0000
+27.0000
+23.0000
+30.0000
+34.0000
+37.0000
+41.0000
+33.0000
+27.0000
+28.0000
+40.0000
+32.0000
+18.0000
+56.0000
+71.0000
+59.0000
+80.0000
+93.0000
+106.000
+136.000
+127.000
+116.000
+118.000
+118.000
+76.0000
+54.0000
+26.0000
+8.00000
+14.0000
+21.0000
+24.0000

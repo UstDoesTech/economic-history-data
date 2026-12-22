@@ -1,0 +1,157 @@
+"c           VAR 0140      09043 KRUP CY 3R 895-934               MD= 1E-37   "
+"c           REF 0140         LOC 1221 WIDTH  9             DK  20 COL 26-34  "
+"c                                                                            "
+"c                                                                            "
+"c              BANKRUPTCY PROCEEDINGS STARTED PLUS BANKRUPTCIES DECLINED     "
+"c              BECAUSE OF LACK OF ASSETS                                     "
+"c              ---------------------------------------------------------     "
+"c                                                                            "
+"c              NBER SERIES:  09043                                           "
+"c              AREA COVERED:  GERMANY                                        "
+"c              UNITS:  NUMBER                                                "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1895-FIRST, 1911; FIRST,          "
+"c              1912-FOURTH, 1924                                             "
+"c              MONTHLY COVERAGE:  01/1925-12/1934                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  STATISTISCHES REICHSAMT, VIERTELJAHRSHEFTE ZUR       "
+"c              STATISTIK; MONTHLY FIGURES FOR 1925-1932 ALSO FROM            "
+"c              KONJUNKTURSTATISTISCHES JAHRBUCH, 1933, P. 170.               "
+"c                                                                            "
+"c              NOTES:  DATA IS LISTED AS"SUMME DER NEUEN KONKURSE."  DATA    "
+"c              FOR 1895 WERE COMPUTED BY ADDING"EROFFNUNG DER                "
+"c              KONKURSVERFAHRUNGS" AND ALL ITEMS UNDER"WEGEN                 "
+"c              NICHTVORHANDENSEINS" (SEE SOURCE, 1896, I, P. 156).           "
+"c                   ONLY FIRST QUARTER DATA ARE AVAILABLE FOR 1911 (SEE      "
+"c              SOURCE FOOTNOTE, 1913, II, P. 208).  FOR 1913 DATA SEE        "
+"c              SOURCE, 1913, III, P. 10.                                     "
+"c                   BEGINNING IN THE FOURTH QUARTER OF 1918                  "
+"c              ALSAICE-LORRAINE IS EXCLUDED; BEGINNING IN THE FOURTH         "
+"c              QUARTER OF 1921 THE SAAR IS ALSO EXCLUDED.                    "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 11/24/93.                         " 
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1895.1
+1924.4
+1868.00
+1699.00
+1379.00
+1918.00
+1927.00
+1723.00
+1374.00
+1740.00
+1932.00
+1727.00
+1491.00
+1804.00
+2006.00
+1839.00
+1564.00
+1955.00
+2182.00
+1980.00
+1625.00
+1933.00
+2266.00
+2145.00
+1765.00
+2371.00
+2663.00
+2583.00
+2337.00
+2983.00
+2858.00
+2478.00
+2049.00
+2416.00
+2770.00
+2332.00
+2105.00
+2402.00
+2555.00
+2466.00
+2040.00
+2438.00
+2663.00
+2290.00
+2015.00
+2361.00
+2697.00
+2305.00
+2064.00
+2322.00
+2516.00
+2630.00
+2205.00
+2535.00
+3189.00
+2905.00
+2515.00
+2972.00
+3221.00
+2783.00
+2313.00
+2679.00
+2883.00
+2652.00
+2497.00
+2744.00
+2988.00
+NA
+NA
+NA
+2980.00
+2994.00
+2785.00
+3335.00
+3511.00
+3324.00
+2899.00
+3022.00
+3294.00
+2827.00
+2189.00
+2170.00
+2111.00
+1730.00
+1397.00
+1254.00
+1208.00
+990.000
+810.000
+823.000
+776.000
+671.000
+529.000
+516.000
+490.000
+430.000
+361.000
+361.000
+516.000
+574.000
+463.000
+471.000
+429.000
+435.000
+564.000
+696.000
+991.000
+1176.00
+1111.00
+851.000
+644.000
+485.000
+337.000
+235.000
+158.000
+173.000
+80.0000
+86.0000
+251.000
+1512.00
+3577.00
+2694.00

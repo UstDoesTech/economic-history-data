@@ -1,0 +1,110 @@
+"c           VAR 0169      09034 OF LURE 3R 934-939               MD= 1E-37   "
+"c           REF 0169         LOC 1482 WIDTH  9             DK  24 COL 35-43  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              LIABILITIES OF BUSINESS FAILURES, MANUFACTURING COMPANIES     "
+"c              ---------------------------------------------------------     "
+"c                                                                            "
+"c              NBER SERIES:  09034                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  06/1934-12/1939                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DATA FOR 1934-AUGUST, 1937: SURVEY OF CURRENT        "
+"c              BUSINESS, DECEMBER 1938; DATA FOR SEPTEMBER, 1937-1939: DUN   "
+"c              AND BRADSTREET, INC., DUN'S STATISTICAL REVIEW.               "
+"c                                                                            "
+"c              NOTES:  SERIES 09034 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1984-1938  (2)--ORIGINAL DATA, "
+"c              1934-1939  (3)--ORIGINAL DATA, 1939-1948.                     "
+"c                   IN SEPTEMBER, 1938 THE SEPARATE CLASSIFICATION OF        "
+"c              REORGANIZATION CASES WAS DISCONTINUED, SUBSEQUENT TO          "
+"c              ELIMINATION OF PARAGRAPH 77-B FROM THE NATIONAL BANKRUPTCY    "
+"c              ACT, AND THE DATA WERE REVISED ACCORDINGLY BACK TO JUNE,      "
+"c              1934 (SEE DUN'S STATISTICAL REVIEW, FEBRUARY, 1939).          "
+"c                   THIS SEGMENT ENDS DUE TO A REVISION OF MARCH 1940,       "
+"c              EFFECTED BY CHANGE TO A MORE COMPLETE COVERAGE OF VOLUNTARY   "
+"c              DISCONTINUANCES WITH LOSSES TO CREDITORS AND OF SMALL         "
+"c              FAILURES NOT PREVIOUSLY COVERED BY DUN AND BRADSTREET (SEE    "
+"c              SOURCE, MARCH, 1940).                                         "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1934.01
+1939.12
+NA
+NA
+NA
+NA
+NA
+15.5400
+20.5800
+18.1300
+14.8600
+9.05000
+12.3100
+14.0000
+13.2400
+11.8900
+13.6800
+11.1900
+15.7300
+8.38000
+11.6300
+8.76000
+13.4400
+18.9000
+12.3600
+11.9700
+10.9900
+11.1100
+10.6900
+11.4300
+12.6000
+8.08000
+5.52000
+4.50000
+6.47000
+5.08000
+9.64000
+5.74000
+5.90000
+7.51000
+15.7700
+6.79000
+5.69000
+6.34000
+7.16000
+8.73000
+4.46000
+7.62000
+8.71000
+18.7100
+9.33000
+10.9000
+28.0200
+8.74000
+7.62000
+7.17000
+6.34000
+7.28000
+6.01000
+4.72000
+5.14000
+7.08000
+7.42000
+5.95000
+9.09000
+9.03000
+6.03000
+5.61000
+7.06000
+4.83000
+4.11000
+7.76000
+4.93000
+5.90000

@@ -1,0 +1,82 @@
+"c           VAR 0401      14139 WEE REP 3S 946-949               MD= 1E-37   "
+"c           REF 0401         LOC 3570 WIDTH  9             DK  57 COL 44-52  "
+"c                                                                            "
+"c                                                                            "
+"c              INTERBANK DEPOSITS, WEEKLY REPORTING MEMBER BANKS, FEDERAL    "
+"c              RESERVE SYSTEM, NEW YORK CITY                                 "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  14139                                           "
+"c              AREA COVERED:  U.S. -- NEW YORK CITY                          "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  07/1946-12/1949                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FEDERAL RESERVE BOARD, FEDERAL RESERVE BULLETIN,     "
+"c              SUCCESSIVE ISSUES.                                            "
+"c                                                                            "
+"c              NOTES:  SERIES 14139 IS PRESENTED HERE AS FOUR                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1920-1935  (2)--ORIGINAL       "
+"c              DATA, 1934-1942  (3)--ORIGINAL DATA, 1942-1947                "
+"c              (4)--ORIGINAL DATA, 1946-1949.                                "
+"c                   DATA WERE REVISED IN THE AUGUST 1947 FEDERAL RESERVE     "
+"c              BULLETIN (SEE ISSUE OF JUNE 1947, P. 692 FOR DESCRIPTION).    "
+"c              THE REVISION RESULTED IN AN IMPROVEMENT IN COVERAGE.          "
+"c                   DATA ARE FOR ALL INTERBANK DEPOSITS -- DEMAND, DOMESTIC  "
+"c              AND FOREIGN PLUS TIME, DOMESTIC AND FOREIGN.                  "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1946.01
+1949.12
+NA
+NA
+NA
+NA
+NA
+NA
+4304.00
+4237.00
+4299.00
+4241.00
+4178.00
+4234.00
+4269.00
+4113.00
+4180.00
+4144.00
+4142.00
+4124.00
+4122.00
+4093.00
+4287.00
+4317.00
+4245.00
+4304.00
+4310.00
+4077.00
+4013.00
+3974.00
+3906.00
+3997.00
+4041.00
+3978.00
+4093.00
+4044.00
+4039.00
+4123.00
+4166.00
+3922.00
+3841.00
+3803.00
+3763.00
+3874.00
+3987.00
+3881.00
+3935.00
+4029.00
+3946.00
+3988.00

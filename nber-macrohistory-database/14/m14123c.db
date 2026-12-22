@@ -1,0 +1,103 @@
+"c           VAR 0326      14123 MINU BO 3R 944-949               MD= 1E-37   "
+"c           REF 0326         LOC 2895 WIDTH  9             DK  46 COL 62-70  "
+"c                                                                            "
+"c                                                                            "
+"c              RESERVES HELD MINUS BORROWINGS AT FEDERAL RESERVE BANKS, ALL  "
+"c              MEMBER BANKS                                                  "
+"c              ------------------------------------------------------------  "
+"c                                                                            "
+"c              NBER SERIES:  14123                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1944-04/1949                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  COMPUTED BY NBER FROM FEDERAL RESERVE BOARD DATA.    "
+"c                                                                            "
+"c              NOTES:  SERIES 14123 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1917-1934  (2)--ORIGINAL DATA, "
+"c              1929-1941  (3)--ORIGINAL DATA, 1944-1949.                     "
+"c                   DATA WERE COMPUTED BY SUBTRACTING SERIES 14067 (BILLS    "
+"c              DISCOUNTED, ALL MEMBER BANKS) FROM SERIES 14064 (TOTAL        "
+"c              MEMBER BANK RESERVES) AND ARE MONTHLY AVERAGES OF DAILY       "
+"c              FIGURES.                                                      "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1944.01
+1949.12
+12903.0
+12314.0
+12368.0
+12500.0
+12802.0
+13364.0
+12866.0
+12934.0
+13368.0
+13617.0
+14084.0
+13903.0
+13930.0
+13808.0
+14185.0
+14261.0
+14524.0
+14825.0
+14591.0
+14595.0
+15026.0
+15317.0
+15451.0
+15693.0
+15736.0
+15361.0
+15010.0
+15138.0
+15577.0
+15869.0
+15896.0
+15905.0
+16011.0
+16060.0
+16099.0
+16360.0
+16293.0
+15803.0
+15833.0
+15805.0
+15871.0
+16019.0
+16255.0
+16354.0
+16733.0
+16902.0
+16714.0
+17037.0
+17247.0
+16590.0
+16836.0
+16815.0
+16789.0
+17296.0
+17431.0
+17603.0
+18381.0
+19707.0
+19717.0
+19856.0
+19822.0
+19460.0
+19269.0
+19087.0
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

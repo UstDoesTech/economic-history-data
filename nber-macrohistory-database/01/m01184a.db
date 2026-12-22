@@ -1,0 +1,103 @@
+"c           VAR 0469      01184 WOOL    3R 920-925               MD= 1E-37   "
+"c           REF 0469         LOC  393 WIDTH  9             DK   7 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              CONDITIONED WOOL OUTPUT                                       "
+"c              -----------------------                                       "
+"c                                                                            "
+"c              NBER SERIES:  01184                                           "
+"c              AREA COVERED:  FRANCE                                         "
+"c              UNITS:  METRIC TONS                                           "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1920-12/1925                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BULLETIN DE LA STATISTIQUE GENERALE, JANUARY 1923,   "
+"c              P. 118, AND FOLLOWING ISSUES.                                 "
+"c                                                                            "
+"c              NOTES:  SERIES 01184 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1920-1925  (2)--ORIGINAL DATA, "
+"c              1922-1939                                                     "
+"c                   DATA REFERS TO TWO OF THE THREE PRINCIPAL FRENCE         "
+"c              CENTERS FOR CONDITIONING, ROUBOIX AND TOURCAING.              "
+"c                   CONDITIONING REFERS TO THE DETERMINATION AND ADJUSTING   "
+"c              OF THE MOISTURE CONTENT.                                      "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1920.01
+1925.12
+5187.00
+6179.00
+3453.00
+6121.00
+5479.00
+4953.00
+4729.00
+5856.00
+7017.00
+5047.00
+5373.00
+3600.00
+3126.00
+3784.00
+3229.00
+3923.00
+4042.00
+5268.00
+4498.00
+2756.00
+1503.00
+2287.00
+5772.00
+6638.00
+6491.00
+6169.00
+7300.00
+7331.00
+8253.00
+7634.00
+7460.00
+8003.00
+8671.00
+9240.00
+8107.00
+7310.00
+9741.00
+8238.00
+8448.00
+7403.00
+7695.00
+7903.00
+6889.00
+7757.00
+7138.00
+7918.00
+7868.00
+9275.00
+10705.0
+9211.00
+8141.00
+5832.00
+6226.00
+6555.00
+6707.00
+7081.00
+8365.00
+7742.00
+7178.00
+7252.00
+5799.00
+5435.00
+6923.00
+5601.00
+5119.00
+6937.00
+7260.00
+7632.00
+8056.00
+9842.00
+7860.00
+7451.00

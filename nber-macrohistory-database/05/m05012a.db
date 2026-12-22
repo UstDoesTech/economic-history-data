@@ -1,0 +1,244 @@
+"c           VAR 0211      05012 NEWSPEA 3R 917-933               MD= 1E-37   "
+"c           REF 0211         LOC 1860 WIDTH  9             DK  30 COL 35-43  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              PAPER, ALL GRADES, STOCKS AT MILLS, END OF MONTH              "
+"c              ------------------------------------------------              "
+"c                                                                            "
+"c              NBER SERIES:  05012                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  THOUSANDS OF SHORT TONS                               "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  12/1917-12/1933                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DATA FOR 1917-1922:  FEDERAL TRADE COMMISSION,       "
+"c             "STATISTICAL SUMMARY OF THE PAPER INDUSTRY"; DATA FOR          "
+"c              1923-1932:  U.S. DEPARTMENT OF COMMERCE, SURVEY OF CURRENT    "
+"c              BUSINESS, 1932 ANNUAL SUPPLEMENT AND SUCCESSIVE ISSUES; DATA  "
+"c              FOR 1933:  SCB FILES, LETTER TO NBER OF DECEMBER 1934         "
+"c                                                                            "
+"c              NOTES:  SERIES 05012 IS PRESENTED HERE AS FIVE                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1917-1933 (2)--ORIGINAL DATA,  " 
+"c              1934-1947 (3)--ORIGINAL, 1947-1955 (4)--ORIGINAL, 1934-1947   " 
+"c              (5)--ORIGINAL, 1947-1956.                                     "
+"c                   DATA INCLUDE BOOK PAPER, BOX BOARD, NEWSPRINT, WRITING,  "
+"c              WRAPPING, AND"ALL OTHER" GRADES.                              "
+"c                   DATA UNTIL MAY 1923, FROM THE FTC, REPRESENT             "
+"c              PRACTICALLY COMPLETE PRODUCTION; BEGINNING JUNE 1923,         "
+"c              PRODUCTION WAS COMPILED FROM REPORTS OF THE AMERICAN PAPER    "
+"c              AND PULP ASSOCIATION AND WAS PRORATED TO REPRESENT COMPLETE   "
+"c              PRODUCTION.                                                   "
+"c                   ALL DATA AND FOOTNOTES HAVE BEEN CHECKED FROM SCB        "
+"c              FILES.  STOCKS WERE NOT REVISED AS WERE PRODUCTION.           "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1917.01
+1933.12
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+238.100
+208.000
+189.700
+177.300
+191.800
+192.300
+181.900
+187.900
+180.800
+183.600
+187.800
+189.900
+199.900
+229.600
+249.200
+271.900
+288.000
+284.100
+278.700
+260.900
+240.000
+219.200
+198.200
+184.000
+164.300
+167.900
+200.100
+184.700
+196.200
+179.100
+168.300
+169.500
+170.600
+165.300
+174.000
+192.800
+214.400
+248.900
+273.200
+297.300
+293.800
+291.100
+288.800
+279.500
+274.000
+262.800
+244.700
+248.900
+253.600
+265.000
+274.700
+289.500
+284.900
+285.700
+293.100
+280.700
+264.500
+249.500
+239.800
+238.100
+258.000
+254.000
+262.700
+197.500
+230.200
+245.900
+279.500
+292.900
+311.800
+311.800
+310.500
+318.100
+326.400
+341.300
+328.100
+330.000
+336.500
+358.600
+369.900
+356.500
+353.100
+343.300
+335.200
+341.400
+348.500
+354.400
+346.900
+349.500
+360.100
+365.400
+381.900
+384.500
+371.800
+351.200
+330.300
+319.000
+324.500
+318.400
+313.700
+324.000
+323.700
+337.100
+356.700
+342.000
+344.700
+341.300
+321.100
+324.900
+315.700
+323.200
+319.600
+329.400
+330.200
+341.000
+351.200
+348.900
+361.300
+355.300
+348.200
+345.000
+341.800
+345.300
+357.800
+360.000
+373.700
+393.800
+405.700
+395.800
+395.600
+378.500
+370.100
+376.000
+385.900
+387.900
+375.100
+350.900
+355.900
+364.600
+362.400
+355.000
+359.500
+358.300
+353.100
+363.700
+367.100
+375.600
+374.000
+391.100
+411.800
+426.800
+433.700
+419.500
+421.200
+421.200
+419.700
+419.300
+425.200
+409.300
+408.400
+410.600
+414.100
+416.100
+415.700
+413.000
+408.300
+406.100
+397.000
+437.900
+433.400
+424.400
+414.300
+420.600
+408.000
+420.500
+430.500
+408.300
+403.500
+381.700
+359.800
+366.700
+364.000
+353.700
+355.500
+358.100
+351.200
+368.200
+355.000
+342.800
+347.300
+331.600
+331.600
+347.300
+340.800

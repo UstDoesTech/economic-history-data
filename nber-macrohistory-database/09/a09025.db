@@ -1,0 +1,54 @@
+"c           VAR 0123      09025 ITS FIN 1R 917-940               MD= 1E-37   "
+"c           REF 0123         LOC 1068 WIDTH  9             DK  17 COL 62-70  "
+"c                                                                            "
+"c                                                                            "
+"c              DEFICITS, FINANCE COMPANIES                                   "
+"c              ---------------------------                                   "
+"c                                                                            "
+"c              NBER SERIES:  09025                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  THOUSANDS OF DOLLARS                                  "
+"c              ANNUAL COVERAGE:  1917-1940                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUREAU OF INTERNAL REVENUE:  STATISTICS OF INCOME,   "
+"c              1916 AND SUCCESSIVE YEARS.                                    "
+"c                                                                            "
+"c              NOTES:  1936-1940 DATA WERE COMPUTED BY NBER FROM DATA IN     "
+"c              STATISTICS OF INCOME (SEE NOTES).  THE 1938 DATA WERE         "
+"c              ADJUSTED BY NBER TO CONFORM TO 1937 INDUSTRIAL                "
+"c              CLASSIFICATION (SEE NOTES).                                   "
+"c                   DATA FOR 1939-1940 ARE BASED ON 1938 STANDARD            "
+"c              INDUSTRIAL CLASSIFICATION.                                    "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1917.
+1940.
+116597.
+205975.
+145149.
+293936.
+363166.
+397661.
+410813.
+460597.
+456219.
+528032.
+566177.
+566199.
+0.100883E+07
+0.156668E+08
+0.225684E+07
+0.233550E+07
+0.227381E+07
+0.165719E+07
+0.138159E+07
+908420.
+949839.
+902667.
+968838.
+0.136449E+07

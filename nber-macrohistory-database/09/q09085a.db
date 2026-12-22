@@ -1,0 +1,66 @@
+"c           VAR 0085      09085 UNDISTR 2R 939-945               MD= 1E-37   "
+"c           REF 0085         LOC  726 WIDTH  9             DK  12 COL 35-43  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              UNDISTRIBUTED PROFITS, QUARTERLY TOTALS AT ANNUAL RATES,      "
+"c              DEPARTMENT OF COMMERCE, OFFICE OF BUSINESS ECONOMICS          "
+"c              --------------------------------------------------------      "
+"c                                                                            "
+"c              NBER SERIES:  09085                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1939 - FOURTH, 1945               "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  NATIONAL INCOME, 1954 EDITION.  A SUPPLEMENT TO THE  "
+"c              SURVEY OF CURRENT BUSINESS, FOR DATA THROUGH 1945;            "
+"c              THEREAFTER, DATA FURNISHED BY SURVEY OF CURRENT BUSINESS,     "
+"c              JULY ISSUES OF 1958-1963.                                     "
+"c                                                                            "
+"c              NOTES:  SERIES 09085 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1939-1945  (2)--SEASONALLY     "
+"c              ADJUSTED DATA, 1946-1966.                                     "
+"c                   FOR AN ALTERNATE SOURCE, SEE"U.S. INCOME AND OUTPUT" A   "
+"c              SUPPLEMENT TO THE SURVEY OF CURRENT BUSINESS, NOVEMBER, 1958  "
+"c              FOR DATA AFTER 1945.                                          "
+"c                   1946 DATA WAS DERIVED BY DEDUCTING DIVIDENDS FROM        "
+"c              CORPORATE PROFITS AFTER TAXES (FOR LATTER SEE SERIES 09073).  "
+"c              UNADJUSTED FIGURES ARE MULTIPLIED AT ANNUAL RATES.            "
+"c                   AFTER 1945, ESTIMATES WITHOUT SEASONAL ADJUSTMENT NO     "
+"c              LONGER AVAILABLE.                                             "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 11/24/93.                         "
+"c                                                                            "
+"c                                                                            "
+-4
+1939.1
+1945.4
+-0.400000
+0.800000
+1.60000
+2.40000
+1.60000
+2.40000
+2.40000
+3.60000
+3.20000
+5.20000
+6.40000
+5.20000
+4.40000
+5.20000
+6.00000
+5.20000
+6.00000
+6.80000
+6.80000
+4.80000
+6.40000
+6.40000
+5.60000
+4.00000
+6.00000
+5.60000
+2.40000
+0.400000

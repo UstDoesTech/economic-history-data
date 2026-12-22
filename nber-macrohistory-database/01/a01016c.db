@@ -1,0 +1,43 @@
+"c           VAR 0145      01016 TUBER   1A 929-938               MD= 1E-37   "
+"c           REF 0145         LOC 1266 WIDTH  9             DK  20 COL 71-79  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              POTATO CROP                                                   "
+"c              -----------                                                   "
+"c                                                                            "
+"c              NBER SERIES:  01016                                           "
+"c              AREA COVERED:  GERMANY                                        "
+"c              UNITS:  MILLIONS OF BUSHELS                                   "
+"c              ANNUAL COVERAGE:  1929-1938                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:   WIRTSCHAFT UND STATISTIK, 1938, PP. 177, 853.       "
+"c                                                                            "
+"c              NOTES:  SERIES 01016 IS PRESENTED HERE AS FOUR                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1878-1898  (2)--ORIGINAL       "
+"c              DATA, 1893-1917  (3)--ORIGINAL DATA, 1911-1934                "
+"c              (4)--ORIGINAL DATA, 1929-1938.                                "
+"c                   DATA CONVERTED BY NBER, TO BUSHELS FROM METRIC TONS.     "
+"c              ONE METRIC TON=36.743 AMERICAN BUSHELS OF 60 LBS.             "
+"c                   DATA REFLECT NEW METHOD OF CROP ACREAGE.                 "
+"c                   DATA FOR 1938 REFLECT A SMALL QUANTITY OF"EARLY"         "
+"c              POTATOES FROM THE SAAR REGION.  TOTAL"EARLY" POTATOES=66.1    "
+"c              MILLION BUSHELS.                                              "
+"c                                                                            "
+"c              NOT CHECKED AGAINST ORIGINALS.                                "
+"c                                                                            "
+"c                                                                            "
+-1
+1929.
+1938.
+1384.10
+1624.60
+1513.80
+1624.80
+1523.80
+1626.00
+1507.10
+1690.50
+2022.30
+1860.70

@@ -1,0 +1,74 @@
+"c           VAR 0061      15027 GO GODS 2R 939-946               MD= 1E-37   "
+"c           REF 0061         LOC  510 WIDTH  9             DK   8 COL 71-79  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              GOVERNMENT PURCHASES OF GOODS AND SERVICES, FEDERAL           "
+"c              ---------------------------------------------------           "
+"c                                                                            "
+"c              NBER SERIES:  15027                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS AT ANNUAL RATE                    "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1939 - FOURTH, 1946               "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. DEPARTMENT OF COMMERCE, FOR 1939-1945 DATA:     "
+"c              NATIONAL INCOME, 1954 EDITON, A SUPPLEMENT TO THE SURVEY OF   "
+"c              CURRENT BUSINESS; FOR 1946: SURVEY OF CURRENT BUSINESS,       "
+"c              AUGUST 1965.                                                  "
+"c                                                                            "
+"c              NOTES:  SERIES 15027 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1939-1946  (2)--ORIGINAL DATA, "
+"c              1946-1967.                                                    "
+"c                   UNADJUSTED QUARTERLY FIGURES WERE MULTIPLIED BY 4 TO     "
+"c              DERIVE TOTALS AT ANNUAL RATES.  FIGURES HAVE BEEN REVISED TO  "
+"c              ELIMINATE FEDERAL CASH GRANTS ABROAD, PREVIOUSLY TREATED AS   "
+"c              GOVERNMENT PURCHASES ABROAD, AND REFLECTED IN THE NET         "
+"c              FOREIGN INVESTMENT COMPONENT OF THE GNP.  CASH GRANTS ARE     "
+"c              NOW OMITTED, THE ENTRY FOR FOREIGN TRANSACTIONS BEING         "
+"c              LABELED"NET EXPORTS OF GOODS AND SERVICES," WHILE THE         "
+"c              FEDERAL PURCHASES FORMERLY CLASSIFIED INTO"NATIONAL           "
+"c              SECURITY" AND"OTHER", WITH THE LATTER BROKEN DOWN INTO        "
+"c             "NATIONAL DEFENSE" AND "OTHER NATIONAL SECURITY" (MOSTLY       "
+"c              CONSISTING OF CASH GRANTS ABROAD) ARE NOW CALLED"NATIONAL     "
+"c              DEFENSE" AND"OTHER" PURCHASES, LESS GOVERNMENT SALES (SEE     "
+"c              SURVEY OF CURRENT BUSINESS, DECEMBER 1958, P. 12).            "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "        
+"c                                                                            "
+"c                                                                            "
+-4
+1939.1
+1946.4
+5.20000
+5.20000
+4.80000
+5.20000
+5.60000
+5.60000
+5.60000
+7.60000
+11.2000
+13.6000
+18.0000
+24.8000
+31.2000
+46.0000
+60.4000
+70.4000
+77.6000
+81.2000
+81.2000
+84.8000
+87.6000
+88.8000
+89.2000
+90.4000
+90.8000
+89.6000
+72.0000
+46.8000
+26.0000
+20.4000
+18.0000
+18.0000

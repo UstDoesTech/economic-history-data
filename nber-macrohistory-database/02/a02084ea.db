@@ -1,0 +1,46 @@
+"c           VAR 0640      02084ERAILS      915-935               MD= 1E-37   "
+"c           REF 0640         LOC  682 WIDTH  9             DK  11 COL 62-70  "
+"c                                                                            "
+"c                                                                            "
+"c              GREAT BRITAIN-UNITED KINGDOM: STEEL RAIL CONSUMPTION,         "
+"c              NATIONAL BUREAU OF ECONOMIC RESEARCH                          "
+"c              -----------------------------------------------------         "
+"c                                                                            "
+"c              NBER SERIES: 02084E                                           "
+"c              AREA COVERED: GREAT BRITAIN-UNITED KINGDOM (SEE NOTE)         "
+"c              UNITS: THOUSAND LONG TONS                                     "
+"c              ANNUAL COVERAGE: 1915-1935                                    "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: SEE V639                                              "
+"c                                                                            "
+"c              NOTES: SEE V639                                               "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1915.
+1935.
+204.000
+224.000
+301.000
+349.000
+347.000
+408.000
+239.000
+258.000
+358.000
+423.000
+414.000
+114.000
+410.000
+276.000
+326.000
+267.000
+329.000
+259.000
+231.000
+282.000
+281.000

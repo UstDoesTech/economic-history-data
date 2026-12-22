@@ -1,0 +1,41 @@
+"c           VAR 0334      05051 COM MOD 1R 919-934               MD= 1E-37   "
+"c           REF 0334         LOC 2967 WIDTH  9             DK  47 COL 71-79  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              VALUE OF RETAIL INVENTORIES OF DURABLE COMMODITIES IN 1929    "
+"c              PRICES                                                        "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  05051                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1919-1934                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  NBER WORKSHEETS ON COMMODITY FLOW AND CAPITAL        "
+"c              FORMATION                                                     "
+"c                                                                            "
+"c              NOTES:  DATA ARE IN 1929 PRICES, FIRST VARIANT.               "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+-1
+1919.
+1934.
+1.54000
+1.70000
+1.84000
+1.72000
+1.86000
+2.20000
+2.23000
+2.42000
+2.59000
+2.45000
+2.58000
+2.82000
+2.37000
+1.94000
+1.60000
+1.64000

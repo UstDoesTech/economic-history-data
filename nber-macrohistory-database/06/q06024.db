@@ -1,0 +1,76 @@
+"c           VAR 0061      06024 TEE RAT 2R 902-911               MD= 1E-37   "
+"c           REF 0061         LOC  510 WIDTH  9             DK   8 COL 71-79  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              U.S. STEEL CORPORATION, UNFILLED ORDERS                       "
+"c              ---------------------------------------                       "
+"c                                                                            "
+"c              NBER SERIES:  06024                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF MIXED TONS (LONG AND SHORT COMBINED)      "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  SECOND, 1902 - FOURTH, 1911              "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. STEEL, DATA FOR 1902-1908:  STANDARD            "
+"c              STATISTICS BULLETIN, BASE BOOK, 1932, P. 263; DATA FOR        "
+"c              1909-1911:  U.S. BUREAU OF THE CENSUS, RECORD BOOK OF         "
+"c              BUSINESS STATISTICS, PART II, P. 22.                          "
+"c                                                                            "
+"c              NOTES:  SERIES 06024 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1902-1911  (2)--ORIGINAL DATA, "
+"c              1910-1933.                                                    "
+"c                   UNFILLED ORDERS REFER TO THOSE OF CUSTOMERS AND NOT      "
+"c              UNFILLED ORDERS OF SUBSIDIARY COMPANIES.                      "
+"c                   DATA WERE ALSO CHECKED WITH THE"COMMERCIAL AND           "
+"c              FINANCIAL CHRONICLE" AND THE"STANDARD CORPORATION RECORD      "
+"c              REPORT CARD OF U.S. STEEL CORPORATION", MARCH 26, 1920.       "
+"c              FINALLY, THE ENTIRE SERIES WAS REMITTED BY LETTER FROM U.S.   "
+"c              STEEL (JANUARY 22, 1935) AND ALL DISCREPANCIES WERE SETTLED.  "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1902.1
+1911.4
+NA
+3.99000
+4.02000
+4.43000
+4.21000
+3.77000
+3.00000
+2.61000
+3.38000
+2.56000
+2.43000
+3.80000
+4.70000
+3.90000
+5.02000
+6.50000
+5.96000
+5.75000
+6.85000
+7.50000
+6.97000
+6.48000
+5.35000
+4.62000
+3.77000
+3.31000
+3.42000
+3.60000
+3.54000
+4.06000
+4.80000
+5.93000
+5.40000
+4.26000
+3.16000
+2.67000
+3.45000
+3.36000
+3.61000
+5.08000

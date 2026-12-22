@@ -1,0 +1,115 @@
+"c           VAR 0525      02026 FOOD FCT R 919-925               MD= 1E-37   "
+"c           REF 0525         LOC 2581 WIDTH  9             DK  41 COL 71-79  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              CONTRACTS FOR FOOD FACTORIES, VALUE, F. W. DODGE CORP.        "
+"c              ------------------------------------------------------        "
+"c                                                                            "
+"c              NBER SERIES: 02026                                            "
+"c              AREA COVERED: U.S., 27 STATES                                 "
+"c              UNITS: MILLION CURRENT DOLLARS                                "
+"c              ANNUAL COVERAGE: NONE                                         "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: 01/1919-12/1925                             "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: F. W. DODGE CORP. FILES                               "
+"c                                                                            "
+"c              NOTES: SERIES 02026 IS PRESENTED HERE AS 3 VARIABLES: (1)     "
+"c              ORIGINAL DATA, 27 STATES, 1919-25; (2) ORIGINAL DATA, 36      "
+"c              STATES, 1923-28; (3) ORIGINAL DATA, 37 STATES, 1925-44.       "
+"c                  CONTENT: BAKERIES, BREWERIES, CANNING & PRESERVING,       "
+"c              CEREALS, CONFECTIONERY, CREAMERIES, ICE, COLD STORAGE,        "
+"c              PACKING AND SLAUGHTERING, ETC.                                "
+"c                  FOR FURTHER INFORMATION SEE INTRODUCTORY NOTES ON F. W.   "
+"c              DODGE CORP. DATA.                                             "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c              ----                                                          "
+"c                                                                            "
+-12
+1919.01
+1925.12
+1.53000
+2.27000
+4.20000
+3.15000
+4.46000
+4.70000
+4.54000
+9.00000
+4.76000
+7.30000
+7.72000
+7.99000
+7.14000
+5.40000
+5.33000
+3.65000
+3.33000
+3.85000
+5.20000
+2.01000
+2.00000
+2.06000
+9.73000
+1.63000
+1.43000
+1.10000
+2.80000
+3.52000
+1.54000
+2.55000
+0.950000
+1.47000
+3.18000
+3.00000
+4.66000
+2.51000
+3.60000
+1.94000
+2.91000
+2.99000
+5.13000
+2.99000
+1.35000
+2.80000
+4.67000
+4.61000
+5.23000
+2.39000
+1.48000
+2.37000
+5.13000
+3.44000
+2.99000
+1.93000
+1.91000
+2.32000
+2.23000
+3.83000
+5.16000
+2.19000
+3.24000
+1.78000
+1.70000
+2.97000
+2.36000
+1.77000
+1.87000
+2.75000
+1.81000
+2.03000
+1.97000
+3.34000
+1.83000
+2.44000
+3.26000
+2.71000
+2.94000
+2.33000
+2.20000
+3.03000
+5.84000
+4.36000
+5.39000
+3.73000

@@ -1,0 +1,138 @@
+"c           VAR 0394      14079 TIME IT 3R 946-953               MD= 1E-37   "
+"c           REF 0394         LOC 3507 WIDTH  9             DK  56 COL 44-52  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              TIME DEPOSITS, REPORTING MEMBER BANKS, FEDERAL RESERVE        "
+"c              SYSTEM                                                        "
+"c              ------------------------------------------------------        "
+"c                                                                            "
+"c              NBER SERIES:  14079                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  07/1946-02/1953                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FEDERAL RESERVE BOARD, FEDERAL RESERVE BULLETIN,     "
+"c              JULY 1947 AND FOLLOWING MONTHLY ISSUES.                       "
+"c                                                                            "
+"c              NOTES:  SERIES 14079 IS PRESENTED HERE AS FOUR                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1919-1934  (2)--ORIGINAL       "
+"c              DATA, 1934-1947  (3)--ORIGINAL DATA, 1946-1953                "
+"c              (4)--ORIGINAL DATA, 1952-1956.                                "
+"c                   COVERAGE OF SERIES IMPROVED IN 1946 TO COVER BRANCHES    "
+"c              OF REPORTING BANK REGARDLESS OF LOCATION; NUMBER OF CITIES    "
+"c              DECREASED, BUT NUMBER OF BANKS INCREASED.                     "
+"c                   DATA INCLUDE FIGURES ON:  OVER 98 PERCENT OF THE         "
+"c              DEPOSITS OF CENTRAL RESERVE CITY BANKS; 96 PERCENT OF THE     "
+"c              DEPOSITS OF RESERVE CITY BANKS; 17 PERCENT OF THE DEPOSITS    "
+"c              OF COUNTRY.                                                   "
+"c                   DATA ARE DERIVED FROM THREE COMPONENTS REPRESENTING      "
+"c              TIME DEPOSITS EXCEPT INTERBANK:  THOSE OF INDIVIDUALS,        "
+"c              PARTNERSHIPS, AND CORPORATIONS; OF STATES AND POLITICAL       "
+"c              SUBDIVISIONS; OF U.S. GOVERNMENT AND POSTAL SAVINGS. FOR      "
+"c              DESCRIPTION OF REVISIONS SEE FEDERAL RESERVE BULLETIN, JUNE   "
+"c              1947, PP. 692-693.                                            "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1946.01
+1953.12
+NA
+NA
+NA
+NA
+NA
+NA
+13.5700
+13.7000
+13.7600
+13.8500
+13.9100
+13.9600
+14.1000
+14.1700
+14.3000
+14.3400
+14.4000
+14.4300
+14.4600
+14.4900
+14.5500
+14.5800
+14.5500
+14.5100
+14.6100
+14.7200
+14.7800
+14.8000
+14.8200
+14.9300
+14.9700
+14.9200
+14.9300
+14.9500
+14.9200
+14.9100
+15.0800
+15.1000
+15.1500
+15.1900
+15.2400
+15.3100
+15.3100
+15.2700
+15.2600
+15.2500
+15.2100
+15.2200
+15.3400
+15.3500
+15.4000
+15.4200
+15.4800
+15.5300
+15.4700
+15.3600
+15.3100
+15.3200
+15.2800
+15.2800
+15.3700
+15.3300
+15.3500
+15.3900
+15.3500
+15.4700
+15.5500
+15.5800
+15.6400
+15.7500
+15.8200
+15.8900
+16.0600
+16.1600
+16.3100
+16.3500
+16.4500
+16.5700
+16.6400
+16.6700
+16.7500
+16.8900
+16.9900
+17.0900
+17.2100
+17.3000
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

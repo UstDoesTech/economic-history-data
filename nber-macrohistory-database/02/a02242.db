@@ -1,0 +1,87 @@
+"c           VAR 0120      02242 PUB CNST   915-963               MD= 1E-37   "
+"c           REF 0120         LOC 1060 WIDTH  9             DK  17 COL 62-70  "
+"c                                                                            "
+"c                                                                            "
+"c              PUBLIC CONSTRUCTION, FEDERALLY OWNED, BLS-DEPT. OF COMMERCE   "
+"c              -----------------------------------------------------------   "
+"c                                                                            "
+"c              NBER SERIES:  02242                                           "
+"c              AREA COVERED:  U.S. (SEE NOTE)                                "
+"c              UNITS:  MILLION CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE:  1915-63                                     "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  1915-46,"CONSTRUCTION VALUE AND COSTS, 1915-56,"     "
+"c              STATISTICAL SUPPLEMENT TO VOLUME 3 OF"CONSTRUCTION REVIEW,"   "
+"c              BUSINESS AND DEFENSE SERVICES ADMINISTRATION AND BUREAU OF    "
+"c              LABOR STATISTICS, 1958; 1947-63,"VALUE OF NEW PUBLIC          "
+"c              CONSTRUCTION PUT IN PLACE BY SOURCES OF FUNDS, OWNERSHIP AND  "
+"c              TYPE OF CONSTRUCTION, 1947-1963 REVISED,"BUREAU OF THE        "
+"c              CENSUS, 1964.                                                 "
+"c                                                                            "
+"c              NOTES:  WITH SERIES 02243 (PUBLIC CONSTRUCTION, STATE AND     "
+"c              LOCALLY OWNED) THIS SERIES REPRESENTS A BREAKDOWN BY          "
+"c              OWNERSHIP OF THE OFFICIAL SERIES ON TOTAL PUBLIC              "
+"c              CONSTRUCTION (02193).                                         "
+"c                  FEDERALLY OWNED CONSTRUCTION COVERS PROJECTS ON FEDERAL   "
+"c              PROPERTY FINANCED WITH FEDERAL FUNDS. BOTH FORCE-ACCOUNT AND  "
+"c              CONTRACT WORK ARE INCLUDED.  BEGINNING 1959, ALASKA AND       "
+"c              HAWAII ARE INCLUDED.                                          "
+"c                  FOR ESTIMATING PROCEDURES, COVERAGE, ETC., SEE LIPSEY &   "
+"c              PRESTON, P. 268, AND THE INTRODUCTORY DOCUMENTATION.          "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c                                                                            "
+-1
+1915.
+1963.
+71.0000
+66.0000
+654.000
+1634.00
+1162.00
+232.000
+122.000
+100.000
+108.000
+111.000
+100.000
+92.0000
+98.0000
+122.000
+155.000
+209.000
+271.000
+333.000
+516.000
+626.000
+814.000
+797.000
+776.000
+717.000
+759.000
+1182.00
+3751.00
+9313.00
+5609.00
+2505.00
+1737.00
+870.000
+840.000
+1177.00
+1488.00
+1624.00
+2981.00
+4185.00
+4139.00
+3428.00
+2769.00
+2726.00
+2974.00
+3387.00
+3724.00
+3622.00
+3879.00
+3796.00
+4050.00

@@ -1,0 +1,152 @@
+"c           VAR 0082      07021 VALU RAW R 878-887               MD= 1E-37   "
+"c           REF 0082         LOC  699 WIDTH  9             DK  11 COL 71-79  "
+"c                                                                            "
+"c                                                                            "
+"c              RAW MATERIALS - IMPORTS, VALUE                                "
+"c              ------------------------------                                "
+"c                                                                            "
+"c              NBER SERIES:  07021                                           "
+"c              AREA COVERED:  FRANCE                                         "
+"c              UNITS: MILLIONS OF FRANCS                                     "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1878-12/1887                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FOR 1878-1887 DATA, SEE BULLETIN DE STATISTIQUE ET   "
+"c              DE LEGISLATION COMPAREE (FINANCE MINISTERE) 1879 AND          "
+"c              MONTHLY.  WHERE GAPS OCCUR IN THIS SOURCE THE BULLETIN DE     "
+"c              STATISTIQUE GEN. AND L'ECONOMISTE FRANCAIS WERE USED.         "
+"c                                                                            "
+"c              NOTES:  SERIES 07021 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1878-1887 (2)--ORIGINAL DATA,  "
+"c              1885-1939.                                                    "
+"c                   FOR 1878-1887 DATA, FIGURES ARE NOT STRICTLY COMPARABLE  "
+"c              WITH 1885-1934 DATA ALTHOUGH BEING TAKEN FROM THE BEST        "
+"c              AVAILABLE OFFICIAL SOURCE.                                    "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1878.01
+1887.12
+197.000
+221.000
+220.000
+104.000
+180.000
+167.000
+179.000
+163.000
+169.000
+157.000
+156.000
+173.000
+163.000
+199.000
+207.000
+145.000
+180.000
+197.000
+164.000
+164.000
+213.000
+155.000
+166.000
+160.000
+145.000
+173.000
+207.000
+179.000
+230.000
+227.000
+160.000
+204.000
+186.000
+197.000
+185.000
+218.000
+153.000
+159.000
+157.000
+268.000
+191.000
+205.000
+152.000
+201.000
+198.000
+237.000
+203.000
+200.000
+144.000
+214.000
+226.000
+163.000
+188.000
+198.000
+180.000
+185.000
+197.000
+186.000
+194.000
+192.000
+180.000
+163.000
+233.000
+194.000
+124.000
+235.000
+171.000
+175.000
+197.000
+179.000
+184.000
+245.000
+125.000
+244.000
+222.000
+255.000
+147.000
+190.000
+152.000
+138.000
+170.000
+168.000
+163.000
+171.000
+149.000
+226.000
+250.000
+197.000
+90.0000
+166.000
+143.000
+151.000
+138.000
+125.000
+140.000
+175.000
+143.000
+178.000
+216.000
+188.000
+110.000
+173.000
+174.000
+147.000
+181.000
+158.000
+170.000
+186.000
+130.000
+214.000
+191.000
+167.000
+157.000
+151.000
+128.000
+137.000
+169.000
+142.000
+173.000
+192.000

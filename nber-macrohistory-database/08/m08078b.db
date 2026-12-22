@@ -1,0 +1,205 @@
+"c           VAR 0123      08078 PAY FACT R 935-948               MD= 1E-37   "
+"c           REF 0123         LOC 1068 WIDTH  9             DK  17 COL 62-70  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              INDEX OF FACTORY PAYROLLS                                     "
+"c              -------------------------                                     "
+"c                                                                            "
+"c              NBER SERIES:  08078                                           "
+"c              AREA COVERED:  U.S.--NEW YORK STATE                           "
+"c              UNITS:  1935-1939=100                                         "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1935-05/1948                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  NEW YORK STATE DEPARTMENT OF LABOR, BUREAU OF        "
+"c              RESEARCH AND STATISTICS.  THE INDUSTRIAL BULLETIN, JULY       "
+"c              1944, FOR 1935-1943; THE INDUSTRIAL BULLETIN,                 "
+"c              JANUARY-FEBRUARY, 1945 FOR 1944 DATA; STATISTICAL SUMMARY,    "
+"c              CALENDAR YEAR 1945, FOR 1945 DATA; LABOR MARKET LETTER,       "
+"c              STATISTICAL REVIEW, ANNUAL SUMMARY 1946, FOR 1946 DATA;       "
+"c              LABOR MARKET REVIEW 1948, FOR 1947-1948.                      "
+"c                                                                            "
+"c              NOTES:  SERIES 08078 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1914-1941 (2)--ORIGINAL DATA,  "
+"c              1935-1948.                                                    "
+"c                   THE SERIES IS BASED ON SHOP WORKERS ONLY INSTEAD OF      "
+"c              OFFICE AND SHOP WORKERS COMBINED.  THE LIST OF REPORTING      "
+"c              FACTORIES HAS BEEN EXPANDED TO COVER APPROXIMATELY 50 PER     "
+"c              CENT OF ALL FACTORY EMPLOYEES IN THE STATE (OLD INDEX FOR     "
+"c              THE END OF 1940 COVERED 38 PER CENT).                         "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1935.01
+1948.12
+80.0000
+85.4000
+90.0000
+87.9000
+83.5000
+81.1000
+78.8000
+88.8000
+95.1000
+93.9000
+88.9000
+91.4000
+88.9000
+89.9000
+96.6000
+93.9000
+93.3000
+90.4000
+91.9000
+102.200
+101.400
+106.500
+105.500
+110.300
+109.000
+114.800
+122.500
+119.400
+118.100
+116.200
+110.600
+120.100
+118.200
+116.100
+102.700
+98.8000
+91.5000
+97.8000
+97.7000
+92.3000
+85.8000
+82.6000
+85.2000
+97.6000
+105.700
+103.400
+96.5000
+101.300
+98.6000
+103.800
+109.200
+101.800
+98.9000
+99.9000
+99.3000
+108.900
+110.100
+117.600
+116.100
+118.000
+112.800
+114.700
+119.600
+111.500
+111.300
+111.100
+111.600
+123.200
+132.100
+132.200
+131.500
+138.200
+136.600
+144.000
+151.500
+153.800
+161.300
+166.200
+170.400
+184.300
+194.500
+190.000
+186.700
+194.200
+197.800
+210.000
+216.400
+218.000
+219.400
+212.000
+220.300
+229.800
+239.900
+248.400
+252.800
+261.100
+264.500
+274.600
+285.800
+288.600
+284.900
+287.700
+283.600
+291.400
+294.600
+299.700
+304.300
+297.400
+299.600
+299.700
+298.500
+285.900
+284.300
+283.000
+273.900
+278.500
+288.500
+286.700
+285.500
+284.400
+290.400
+289.800
+294.200
+283.500
+267.600
+263.500
+249.100
+231.500
+215.000
+216.700
+219.500
+224.100
+226.600
+205.900
+229.300
+244.500
+244.700
+248.600
+244.400
+258.600
+264.700
+266.900
+269.000
+273.600
+281.100
+283.500
+286.100
+271.300
+269.500
+270.500
+264.900
+276.300
+287.900
+296.500
+293.900
+304.400
+301.500
+301.100
+298.900
+280.200
+277.400
+NA
+NA
+NA
+NA
+NA
+NA
+NA

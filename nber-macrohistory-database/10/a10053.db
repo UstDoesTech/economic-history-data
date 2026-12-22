@@ -1,0 +1,57 @@
+"c           VAR 0095      10053 END RAT 1R 920-945               MD= 1E-37   "
+"c           REF 0095         LOC  816 WIDTH  9             DK  13 COL 62-70  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              MARKETABLE SECURITIES HELD, YEAR END, LARGE CORPORATIONS      "
+"c              --------------------------------------------------------      "
+"c                                                                            "
+"c              NBER SERIES:  10053                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1920-1945                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE: "CORPORATE FINANCIAL DATA FOR STUDIES IN BUSINESS     "
+"c              FINANCE," SECTION A--LARGE CORPORATIONS, TABLE A38, A          "
+"c              CONFIDENTIAL REPORT COMPILED BY NBER FROM SOURCE MATERIAL     "
+"c              SUCH AS MOODY'S"INDUSTRIALS", POOR'S "INDUSTRIAL MANUALS",    "
+"c              THE COMMERCIAL AND FINANCIAL CHRONICLE, ANNUAL REPORTS OF     "
+"c              CORPORATIONS, ETC.                                            "
+"c                                                                            "
+"c              NOTES:  MARKETABLE SECURITIES FOR DEPARTMENT STORES ARE       "
+"c              INCLUDED IN INVESTMENTS RATHER THAN FIGURES FOR MARKETABLE    "
+"c              SECURITIES.                                                   "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 10/30/93.                         " 
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1920.
+1945.
+10.8000
+22.7000
+13.6000
+8.50000
+9.80000
+11.6000
+23.2000
+35.9000
+24.0000
+22.2000
+23.0000
+93.5000
+76.1000
+72.2000
+56.5000
+53.6000
+54.4000
+53.6000
+48.6000
+53.2000
+45.5000
+81.1000
+228.400
+271.000
+383.500
+423.100

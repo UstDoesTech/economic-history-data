@@ -1,0 +1,118 @@
+"c           VAR 0183      05040 TEN WAR 2R 922-943               MD= 1E-37   "
+"c           REF 0183         LOC 1608 WIDTH  9             DK  26 COL 35-43  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              SHORTENING, STOCKS AT FACTORIES AND WAREHOUSES, END OF        "
+"c              QUARTER                                                       "
+"c              ------------------------------------------------------        "
+"c                                                                            "
+"c              NBER SERIES:  05040                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF POUNDS OF SHORTENING                      "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST,1922 - FOURTH,1943                 "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. BUREAU OF THE CENSUS,"ANIMAL AND VEGETABLE      "
+"c              FATS AND OILS," FACTS FOR INDUSTRY SERIES M-17                "
+"c                                                                            "
+"c              NOTES:  SERIES 05040 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1922-1943 (2)--ORIGINAL,       "  
+"c              1942-1954.                                                    "
+"c                   DATA REFER TO LARD COMPOUNDS AND OTHER LARD              "
+"c              SUBSTITUTES.                                                  "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1922.1
+1943.4
+17.6000
+17.7000
+11.9000
+15.5000
+16.0000
+12.2000
+8.20000
+10.7000
+17.0000
+14.8000
+13.4000
+19.5000
+18.2000
+17.6000
+16.1000
+22.9000
+16.7000
+15.5000
+18.1000
+22.9000
+30.1000
+23.8000
+22.9000
+26.8000
+26.4000
+27.3000
+23.5000
+29.9000
+27.8000
+28.9000
+30.8000
+31.7000
+22.9000
+24.0000
+21.2000
+26.7000
+26.1000
+25.1000
+21.7000
+24.8000
+26.5000
+23.5000
+24.5000
+26.3000
+25.3000
+21.8000
+23.6000
+2.70000
+26.6000
+25.1000
+25.0000
+27.7000
+32.9000
+29.7000
+32.6000
+39.9000
+42.8000
+39.2000
+40.7000
+44.9000
+47.1000
+46.4000
+38.3000
+46.0000
+50.8000
+44.7000
+45.3000
+55.7000
+52.0000
+56.3000
+36.5000
+56.6000
+57.3000
+52.9000
+48.1000
+53.7000
+46.4000
+46.0000
+50.5000
+53.3000
+60.8000
+63.2000
+43.6000
+42.6000
+38.3000
+48.6000
+45.3000
+46.3000

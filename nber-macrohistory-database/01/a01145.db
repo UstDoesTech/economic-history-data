@@ -1,0 +1,71 @@
+"c           VAR 0767      01145 MO BILE 1R 904-944               MD= 1E-37   "
+"c           REF 0767         LOC 3075 WIDTH  9             DK  49 COL 53-61  "
+"c                                                                            "
+"c                                                                            "
+"c              AUTOMOBILE REGISTRATIONS, TOTAL, TRUCK                        "
+"c              --------------------------------------                        "
+"c                                                                            "
+"c              NBER SERIES:  01145                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  NUMBER OF TRUCKS                                      "
+"c              ANNUAL COVERAGE:  1904-1944                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. BUREAU OF PUBLIC ROADS, DATA FOR 1904-1939:     "
+"c              NATIONAL AUTOMOBILE CHAMBER OF COMMERCE,"FACTS AND FIGURES    "
+"c              OF THE AUTOMOBILE INDUSTRY", 1933, P. 10; 1939, P. 16; 1943,  "
+"c              P. 48.  DATA FOR 1940-1944:  PUBLIC ROADS ADMINISTRATION,     "
+"c             "COMPARISON OF MOTOR VEHICLE REGISTRATIONS, 1940-1944".        "
+"c                                                                            "
+"c                                                                            "
+"c              NOTES:  ALL FIGURES ARE AS OF DECEMBER 31.  THE FIGURE FOR    "
+"c              1944 HAS BEEN ESTIMATED.                                      "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1904.
+1944.
+700.000
+1400.00
+2200.00
+2900.00
+4000.00
+6050.00
+10000.0
+20000.0
+41400.0
+63800.0
+85600.0
+136000.
+215000.
+326000.
+525000.
+794372.
+0.100608E+07
+0.111710E+07
+0.137572E+07
+0.161257E+07
+0.213472E+07
+0.244085E+07
+0.276422E+07
+0.291402E+07
+0.311400E+07
+0.337985E+07
+0.348602E+07
+0.346657E+07
+0.322931E+07
+0.323067E+07
+0.341925E+07
+0.366443E+07
+0.398734E+07
+0.425530E+07
+0.422403E+07
+0.441369E+07
+0.459039E+07
+0.485924E+07
+0.460809E+07
+0.448018E+07
+0.446920E+07

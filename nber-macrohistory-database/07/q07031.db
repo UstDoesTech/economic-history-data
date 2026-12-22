@@ -1,0 +1,130 @@
+"c           VAR 0078      07031 IMP VALU R 892-935               MD= 1E-37   "
+"c           REF 0078         LOC  663 WIDTH  9             DK  11 COL 35-43  "
+"c                                                                            "
+"c                                                                            "
+"c              VALUE OF IMPORTS (EINFAHR)                                    "
+"c              --------------------------                                    "
+"c                                                                            "
+"c              NBER SERIES:  07031                                           "
+"c              AREA COVERED: GERMANY                                         "
+"c              UNITS:  MILLIONS OF MARKS                                     "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1892 - SECOND, 1914               "
+"c              MONTHLY COVERAGE:  01/1909-16/1914, 01/1919-12/1919,          "
+"c              05/1921-08/1922, 10/1923-11/1935.                             "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  MONATLICHE NACHWEISE UBER DEN AUSWARTIGAN HANDEL     "
+"c              DEUTSCHLAND                                                   "
+"c                   SOURCE FOR 1919, VOLKWIRTSCHAFTLICHS CHRONILE, 1924,     "
+"c              P.53.                                                         "
+"c                                                                            "
+"c              NOTES:  INCLUDES PRECIOUS METALS THROUGHOUT.                  "
+"c                   THE DATA ARE TAKEN FROM CUMULATIVE MONTHLY TOTALS AS     "
+"c              PUBLISHED THE SECOND TIME (ONE YEAR LATER).                   "
+"c                   FOR 1906 DATA, SEE REVISION OF ECONOMIC STATISTICS,      "
+"c              OCTOBER, 1925, P.284.                                         "
+"c                   FOR 1906 DATA, NEW TARIFF LAW; STATISTICS COVER PERIODS  "
+"c              JANUARY 1, TO MARCH 1, AND MARCH 1, TO JULY 1.                "
+"c                   DATA FOR 01/1920-04/1921, 09/1922-12/1922,               "
+"c              04/1923-09/1923 ARE NOT AVAILABLE                             "
+"c                   FROM OCTOBER, 1924 OCCUPIED TERRITORIES ARE INCLUDED.    "
+"c                   FROM DECEMBER, 1934 ON THE FIGURES ARE UNREVISED.        "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1892.1
+1914.4
+1063.00
+1053.00
+1070.00
+1041.00
+993.000
+955.000
+990.000
+1024.00
+991.000
+954.000
+958.000
+1035.00
+939.000
+1085.00
+1027.00
+1070.00
+1059.00
+1048.00
+1034.00
+1166.00
+1112.00
+1169.00
+1156.00
+1244.00
+1221.00
+1273.00
+1244.00
+1342.00
+1317.00
+1406.00
+1334.00
+1425.00
+1466.00
+1465.00
+1387.00
+1448.00
+1280.00
+1402.00
+1356.00
+1384.00
+1338.00
+1444.00
+1372.00
+1477.00
+1511.00
+1499.00
+1397.00
+1595.00
+1607.00
+1544.00
+1461.00
+1743.00
+1606.00
+1660.00
+1605.00
+2257.00
+1772.00
+2261.00
+1747.00
+2242.00
+2089.00
+2256.00
+2179.00
+2223.00
+1894.00
+1922.00
+1804.00
+2044.00
+1987.00
+2177.00
+2089.00
+2274.00
+2191.00
+2228.00
+2099.00
+2412.00
+2282.00
+2400.00
+2334.00
+2697.00
+2636.00
+2665.00
+2602.00
+2823.00
+2719.00
+2713.00
+2551.00
+2827.00
+2729.00
+2740.00
+NA
+NA

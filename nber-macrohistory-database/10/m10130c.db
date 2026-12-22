@@ -1,0 +1,85 @@
+"c           VAR 0115      10130 MOR DEB 3R 965-968               MD= 1E-37   "
+"c           REF 0115         LOC  996 WIDTH  9             DK  16 COL 53-61  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              MORTGAGE DEBT HELD BY FINANCIAL INSTITUTIONS AND LIFE         "
+"c              INSURANCE COMPANIES, END OF MONTH                             "
+"c              -----------------------------------------------------         "
+"c                                                                            "
+"c              NBER SERIES:  10130                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  07/1965-12/1968                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DATA DERIVED BY NBER FROM THE FOLLOWING SOURCES:     "
+"c              FEDERAL RESERVE BULLETINS; FHLB"SELECTED BALANCE SHEET        "
+"c              DATA, ALL OPERATING SAVINGS AND LOAN ASSOCIATIONS"; SAVINGS   "
+"c              BANK JOURNAL; STATISTICAL BULLETIN, NATIONAL ASSOCIATION OF   "
+"c              MUTUAL SAVINGS BANKS;"TRENDS IN SAVINGS AND LENDING AT        "
+"c              SAVINGS AND LOAD ASSOCIATIONS";"THE LIFE INSURANCE TALLY"     "
+"c                                                                            "
+"c              NOTES:  SERIES 10130 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1955-1959 (2)--ORIGINAL DATA,  "
+"c              1959-1966  (3)--ORIGINAL DATA, 1965-1968.                     "
+"c                   THE FIGURES FOR JANUARY OF BOTH 1966 AND 1967 REFLECT    "
+"c              CHANGES IN COVERAGE FOR SAVINGS AND LOAN ASSOCIATIONS.        "
+"c              MONTH TO MONTH CHANGES ARE DERIVED FROM THE FIRST JANUARY     "
+"c              FIGURE FOR DECEMBER-JANUARY; FROM THE SECOND JANUARY FIGURE   "
+"c              FOR JANUARY-FEBRUARY.                                         "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1965.01
+1968.12
+NA
+NA
+NA
+NA
+NA
+NA
+235.660
+237.620
+239.480
+241.250
+242.970
+245.100
+247.070
+248.500
+250.380
+252.130
+253.640
+255.030
+256.230
+257.450
+258.430
+259.280
+260.000
+260.840
+261.290
+261.880
+262.810
+263.810
+265.190
+266.910
+268.360
+270.430
+272.190
+273.870
+275.600
+277.460
+278.840
+280.060
+281.620
+283.220
+285.180
+286.890
+288.430
+290.170
+291.700
+293.530
+295.220
+297.530

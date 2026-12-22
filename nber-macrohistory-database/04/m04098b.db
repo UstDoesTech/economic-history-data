@@ -1,0 +1,208 @@
+"c           VAR 0374      04098 WP BRICK R 931-944               MD= 1E-37   "
+"c           REF 0374         LOC 1500 WIDTH  9             DK  24 COL 53-61  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              WHOLESALE PRICE, BRICK, COMMON, COMPOSITE                     "
+"c              -----------------------------------------                     "
+"c                                                                            "
+"c              NBER SERIES:  04098                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  DOLLARS PER THOUSAND                                  "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  11/1931-05/1944                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BLS BULLETINS                                        "
+"c                                                                            "
+"c              NOTES:  SERIES 04098 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1921-1932 (2)--ORIGINAL DATA,  "
+"c              1932-1944.                                                    "
+"c                   A LETTER FROM I. LUBIN, DATED 2/9/37, QUOTED BY THE      "
+"c              NBER, READS"THE WHOLESALE PRICE DATA ON COMMON BRICK          "
+"c              COMPOSITE PRICE WAS FURNISHED BY THE COMMON BRICK             "
+"c              MANUFACTURERS ASSOCIATION THROUGH 1930.  THE ASSOCIATION      "
+"c              FURNISHED A TRANSCRIPT OF ACTUAL SCHEDULES REPORTED BY BRICK  "
+"c              MANUFACTURERS SHOWING F.O.B. YARD PRICES FOR 82 PLANTS.       "
+"c              WHEN TH COMMON BRICK MANUFACTURERS ASSOCIATION DISCONTINUED   "
+"c              COLLECTING PRICE DATA, THE BUREAU SELECTED, IN CONJUNCTION    "
+"c              WITH THE ASSOCIATION, 50 MANUFACTURERS OF COMMON BUILDING     "
+"c              BRICK SCATTERED THROUGHOUT THE COUNTRY FOR REPORTING PRICE    "
+"c              DATA.  SINCE 1930, THE BUREAU HAS USED IN CONSTRUCTING THE    "
+"c              INDEX PRICES FROM THE 50 MANUFACTURERS SELECTED."             "
+"c                   FROM MARCH TO OCTOBER, 1932, THERE ARE NO QUOTATIONS IN  "
+"c              BULLETINS THROUGH OCTOBER, 1932.  BEGINNING WITH THE          "
+"c              NOVEMBER, 1932 BULLETIN, THE PRICE FOR NOVEMBER, 1931 WAS     "
+"c              GIVEN AS 11.46.  THEREAFTER, THE DATA ARE GIVEN ON THIS       "
+"c              LOWER LEVEL BUT THERE IS NO CHANGE IN THE TITLE, NOR IS       "
+"c              THERE ANY EXPLANATION GIVEN FOR THE CHANGE.  HENCE, THIS      "
+"c              SERIES IS PRESENTED AS TWO VARIABLES.                         "
+"c                   THE SOURCE FOR JANUARY-JUNE, 1939 AND                    "
+"c              SEPTEMBER-DECEMBER, 1941 (SURVEY OF CURRENT BUSINESS, 1942    "
+"c              SUPPLEMENT), INCLUDES REVISIONS NOT PUBLISHED BY BLS          "
+"c             "WHOLESALE PRICES."                                            "
+"c                   FROM JULY, 1943 TO THE END OF THE SERIES, DATA TAKEN     "
+"c              FROM BLS"AVERAGE WHOLESALE PRICES AND INDEX NUMBERS OF        "
+"c              INDIVIDUAL COMMODITIES" (MONTHLY MIMEOGRAPHED RELEASE).       "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1932.01
+1944.12
+11.0600
+11.0600
+10.9700
+10.9500
+10.8000
+10.6600
+10.6200
+10.5300
+10.5400
+10.5300
+10.3900
+10.2300
+10.2100
+10.1500
+10.1400
+10.1700
+10.2400
+10.3100
+10.5000
+10.7200
+10.8600
+10.9200
+10.9600
+11.1800
+11.3600
+11.5700
+11.9000
+11.9600
+12.1000
+12.1100
+12.2100
+12.2600
+12.1900
+12.1200
+12.1300
+12.1300
+12.0600
+11.9300
+11.9300
+11.8800
+11.8800
+11.8300
+11.7600
+11.7100
+11.5900
+11.5500
+11.5900
+11.6200
+11.6000
+11.6000
+11.6800
+11.6900
+11.7400
+11.7800
+11.7800
+11.7800
+11.8100
+11.7900
+11.7800
+11.8200
+11.8900
+11.9400
+11.9200
+12.0300
+12.1000
+12.1100
+12.1200
+12.1200
+12.0800
+12.1100
+12.1100
+12.0400
+12.0700
+12.0700
+12.0500
+12.0500
+12.0100
+11.9300
+11.9700
+11.9000
+11.9000
+11.9200
+12.0400
+12.0500
+12.0200
+12.0200
+12.0300
+12.0300
+12.0800
+12.1200
+12.0600
+12.0400
+12.0400
+12.0400
+12.0800
+12.0800
+12.1100
+12.1300
+12.1200
+12.1300
+12.1600
+12.1200
+12.1000
+12.0900
+12.1200
+12.1500
+12.1500
+12.2000
+12.2000
+12.2900
+12.3800
+12.3200
+12.4300
+12.5000
+12.5800
+12.7200
+12.8500
+12.8800
+12.9200
+12.9400
+13.0700
+13.1200
+13.1900
+13.2500
+13.2200
+13.2200
+13.2600
+13.2600
+13.2600
+13.2100
+13.2200
+13.2400
+13.2900
+13.2700
+13.2600
+13.2800
+13.3800
+13.4300
+13.4300
+13.4200
+13.4200
+13.4300
+13.8000
+13.7200
+13.7400
+13.8200
+13.8800
+13.9200
+14.0000
+NA
+NA
+NA
+NA
+NA
+NA
+NA

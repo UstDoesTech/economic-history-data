@@ -1,0 +1,51 @@
+"c           VAR 0056      16088 PROP ON 2R 953-958               MD= 1E-37   "
+"c           REF 0056         LOC  465 WIDTH  9             DK   8 COL 26-34  "
+"c                                                                            "
+"c                                                                            "
+"c              DIFFUSION INDEX, NEW CAPITAL APPROPRIATIONS, 500              "
+"c              MANUFACTURING COMPANIES, FOUR QUARTER SPAN                    "
+"c              ------------------------------------------------              "
+"c                                                                            "
+"c              NBER SERIES:  16088                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  PER CENT EXPANDING                                    "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  THIRD,1953 - FOURTH,1958                 "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  G.H. MOORE, BUSINESS CYCLE INDICATORS, VOL. 2,       "
+"c              NBER, P. 159 (NATIONAL INDUSTRIAL CONFERENCE BOARD DATA)      "
+"c                                                                            "
+"c              NOTES:  DATA COVER MANUFACTURING COMPANIES WITH ASSETS OVER   "
+"c              $15 MILLION.                                                  "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1953.1
+1958.4
+NA
+NA
+50.0000
+48.0000
+46.0000
+52.0000
+60.0000
+64.0000
+66.0000
+70.0000
+65.0000
+57.0000
+53.0000
+48.0000
+49.0000
+44.0000
+42.0000
+41.0000
+33.0000
+36.0000
+48.0000
+54.0000
+65.0000
+70.0000

@@ -1,0 +1,61 @@
+"c           VAR 0086      01286 TO MATO 1R 918-951               MD= 1E-37   "
+"c           REF 0086         LOC  735 WIDTH  9             DK  12 COL 44-52  "
+"c                                                                            "
+"c                                                                            "
+"c              TOMATO CROP FOR MARKET, ACREAGE                               "
+"c              -------------------------------                               "
+"c                                                                            "
+"c              NBER SERIES:  01286                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  THOUSANDS OF ACRES                                    "
+"c              ANNUAL COVERAGE:  1918-1951                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. DEPARTMENT OF AGRICULTURE,"AGRICULTURAL         "
+"c              STATISTICS", 1942, 1950, 1951.                                "
+"c                                                                            "
+"c              NOTES:  DATA ARE FOR ACREAGE FOR HARVEST, INCLUDING ACREAGE   "
+"c              PARTIALLY HARVESTED OR NOT HARVESTED BECAUSE OF LOW PRICES    "
+"c              OR OTHER ECONOMIC FACTORS.                                    "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1918.
+1951.
+75.0000
+83.0000
+81.0000
+74.0000
+101.000
+97.0000
+129.000
+128.000
+116.000
+133.000
+143.000
+158.000
+171.000
+168.000
+173.000
+171.000
+194.000
+190.000
+193.000
+203.000
+220.000
+216.000
+208.000
+204.000
+217.000
+225.000
+250.000
+280.000
+294.000
+242.000
+239.000
+234.000
+232.000
+229.000

@@ -1,0 +1,65 @@
+"c           VAR 0011      08362 RAT CHNG S 939-946               MD= 1E-37   "
+"c           REF 0011         LOC   60 WIDTH  9             DK   1 COL 62-70  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              RATE OF CHANGE IN CURRENT PRICES, GROSS NATIONAL PRODUCT,     "
+"c              SEASONALLY ADJUSTED                                           "
+"c              ---------------------------------------------------------     "
+"c                                                                            "
+"c              NBER SERIES:  08362                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  PER CENT                                              "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  SECOND, 1939 - SECOND, 1946              "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY NBER             "
+"c              SOURCE:  OFFICE OF BUSINESS ECONOMICS, BARGER AND KLEIN (SEE  "
+"c              SERIES 08260).                                                "
+"c                                                                            "
+"c              NOTES:  SERIES 08362 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--SEASONALLY ADJUSTED DATA, 1921-1939           "
+"c              (2)--SEASONALLY ADJUSTED DATA, 1939-1946 (3)--SEASONALLY      "
+"c              ADJUSTED DATA, 1946-1968                                      "
+"c                   DATA REPRESENT ONE QUARTER SPAN AT ANNUAL RATE, DEFINED  "
+"c              AS: THE DIFFERENCE BETWEEN THE VALUE OF THE MONTH M AND THE   "
+"c              VALUE OF THE MONTH M+3 IS DIVIDED BY THE MONTH M AND          "
+"c              MULTIPLIED BY 4.                                              "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1939.1
+1946.4
+NA
+1.40000
+15.7000
+5.60000
+14.5000
+4.90000
+13.0000
+12.6000
+29.0000
+36.6000
+21.2000
+29.1000
+8.60000
+33.6000
+26.0000
+34.2000
+11.3000
+19.0000
+7.50000
+13.1000
+8.60000
+7.40000
+9.00000
+4.50000
+8.70000
+4.50000
+-20.6000
+-28.5000
+1.80000
+NA
+NA
+NA

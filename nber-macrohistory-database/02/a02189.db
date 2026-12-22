@@ -1,0 +1,91 @@
+"c                                                                            "
+"c           REF 0088         LOC  772 WIDTH  9             DK  13 COL 26-34  "
+"c                                                                            "
+"c                                                                            "
+"c              PRIVATE NONFARM NONRESIDENTIAL BUILDINGS OTHER THAN           "
+"c              COMMERCIAL AND INDUSTRIAL, BLS-DEPARTMENT OF COMMERCE         "
+"c              (CURRENT DOLLARS), ORIGINAL DATA                              "
+"c              -----------------------------------------------------         "
+"c                                                                            "
+"c              NBER SERIES:  02189                                           "
+"c              AREA COVERED:  U.S. (SEE NOTE)                                "
+"c              UNITS:  MILLION CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE:  1920-63                                     "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1939-12/1963                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUSINESS & DEFENSE SERVICES ADMINISTRATION AND       "
+"c              BUREAU OF LABOR STATISTICS PUBLICATIONS (SEE NOTE)            "
+"c                                                                            "
+"c              NOTES:  THESE SERIES REPRESENT THE SUM OF FIVE BUILDING       "
+"c              CATEGORIES:  RELIGIOUS, EDUCATIONAL, HOSPITAL AND             "
+"c              INSTITUTIONAL, SOCIAL AND RECREATIONAL, AND MISCELLANEOUS     "
+"c              NONRESIDENTIAL.  SEPARATE DATA FOR EACH GROUP ARE AVAILABLE   "
+"c              IN THE SOURCES FOR 1920 AND FOLLOWING YEARS.  FOR THE YEARS   "
+"c              1915-19, DATA ON THIS CATEGORY ARE NOT SEPARABLE FROM         "
+"c             "COMMERCIAL BUILDINGS," AS DEFINED IN SERIES NBER 02187 &      "
+"c              02188 IN GENERAL, THIS CATEGORY COVERS ALL PRIVATE NONFARM    "
+"c              NONRESIDENTIAL BUILDINGS NOT INCLUDED IN"INDUSTRIAL" OR       "
+"c             "COMMERCIAL," EXCEPT BUILDINGS CONSTRUCTED BY RAILROADS,       "
+"c              LOCAL TRANSIT COMPANIES, AND PUBLIC UTILITY COMPANIES FOR     "
+"c              THEIR OWN USE.  FOR A DETAILED LISTING OF TYPES OF BUILDINGS  "
+"c              INCLUDED, SEE"CONSTRUCTION REPORTS, CONSTRUCTION ACTIVITY,"   "
+"c              C30-61 SUPPLEMENT, U.S. BUREAU OF THE CENSUS, OCTOBER 1964,   "
+"c              P. 73.  BECAUSE OF A CHANGE IN THE CLASSIFICATION OF ONE      "
+"c              TYPE OF WAREHOUSE FROM"MISCELLANEOUS NONRESIDENTIAL" TO       "
+"c             "COMMERCIAL," THE DATA BEGINNING IN 1956 FOR THESE TWO         "
+"c              CATEGORIES, AND FOR"OTHER PRIVATE NONRESIDENTIAL BUILDINGS"   "
+"c              ARE NOT STRICTLY COMPARABLE TO THOSE FOR THE PERIOD BEFORE    "
+"c              THAT DATE.  SEE LIPSEY & PRESTON, P. 262 FOR DETAILS.         "
+"c                  FOR FURTHER INFORMATION SEE THE INTRODUCTORY NOTES ON     "
+"c              BLS-DEPT. OF COMMERCE DATA                                    "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c                                                                            "
+-1
+1920.
+1963.
+240.000
+290.000
+377.000
+432.000
+475.000
+607.000
+679.000
+693.000
+650.000
+610.000
+578.000
+424.000
+205.000
+100.000
+92.0000
+103.000
+157.000
+206.000
+247.000
+240.000
+235.000
+272.000
+134.000
+44.0000
+87.0000
+175.000
+520.000
+584.000
+971.000
+1229.00
+1427.00
+1664.00
+1557.00
+1660.00
+2008.00
+1994.00
+2103.00
+2435.00
+2704.00
+2823.00
+3118.00
+3280.00
+3622.00
+3697.00

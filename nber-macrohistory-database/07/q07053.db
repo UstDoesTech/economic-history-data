@@ -1,0 +1,163 @@
+"c           VAR 0141      07053 NET EXPT R 939-967               MD= 1E-37   "
+"c           REF 0141         LOC 1230 WIDTH  9             DK  20 COL 35-43  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              NET EXPORTS OF GOODS AND SERVICES, DEPARTMENT OF COMMERCE,    "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  07053                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1939-SECOND, 1968                 "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  NATIONAL INCOME, 1954 EDITION.  A SUPPLEMENT TO THE  "
+"c              SURVEY OF CURRENT BUSINESS FOR DATA THROUGH 1945;  SURVEY OF  "
+"c              CURRENT BUSINESS, JULY, 1958, JULY, 1959 AND FOLLOWING        "
+"c              ISSUES.  OTHER SOURCES ARE THE NATIONAL INCOME AND PRODUCT    "
+"c              ACCOUNTS OF THE UNITED STATES, 1929-1965:  A SUPPLEMENT TO    "
+"c              THE SURVEY OF CURRENT BUSINESS, AUGUST, 1965;  SURVEY OF      "
+"c              CURRENT BUSINESS, JULY, 1968 AND SUBSEQUENT JULY ISSUES FOR   "
+"c              ANNUAL REVISIONS.  SEE ALSO THE MONTHLY SURVEY OF CURRENT     "
+"c              BUSINESS FOR QUARTERLY FIGURES.                               "
+"c                                                                            "
+"c              NOTES:  THESE DATA ARE QUARTERLY TOTALS AT ANNUAL RATES.      "
+"c              UNADJUSTED QUARTERLY FIGURES  WERE MULTIPLIED BY FOUR TO      "
+"c              DERIVE TOTALS AT ANNUAL RATES.                                "
+"c                  "NET FOREIGN INVESTMENT" WAS REVISED AND NOW REPRESENTS   "
+"c              THE EXCESS OF EXPORTS OVER IMPORTS PLUS GOVERNMENT PURCHASES  "
+"c              ABROAD, BUT OMITTING CASH GRANTS ABROAD, THE LATTER HAVING    "
+"c              FORMERLY BEEN A COMPONENT OF"FEDERAL PUCHASES OF GOODS AND    "
+"c              SERVICES, OTHER NATIONAL SECURITY".  THE SERIES IS            "
+"c              CONSIDERED COMPARABLE THROUGHOUT, SINCE SUCH GOVERNMENT       "
+"c              PAYMENTS WERE NEGLIBLE PRIOR TO 1947.  DATA ARE NOW CALLED    "
+"c             "NET EXPORTS OF GOODS AND SERVICES" IN SOURCE.                 "
+"c                   GOVERNMENT CASH GRANTS WILL NOT BE REPRESENTED IN THE    "
+"c              GROSS NATIONAL PRODUCT HEREAFTER, BUT WILL APPEAR IN THE      "
+"c              QUARTERLY STATEMENT ON GOVERNMENT AND FOREIGN TRANSACTIONS,   "
+"c              WHERE THE SERIES ON"NET FOREIGN INVESTMENT" WILL STILL BE     "
+"c              SHOWN.                                                        "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 3/11/94.                          "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1939.1
+1967.4
+0.800000
+0.800000
+1.20000
+1.20000
+1.60000
+1.60000
+1.20000
+1.20000
+1.20000
+0.800000
+0.800000
+2.00000
+0.800000
+-0.800000
+0.000000
+-0.800000
+-1.60000
+-2.40000
+-2.00000
+-2.80000
+-2.80000
+-2.80000
+-1.20000
+-1.60000
+-2.80000
+-2.80000
+-1.20000
+0.800000
+6.40000
+8.40000
+7.60000
+7.20000
+11.2000
+12.8000
+11.2000
+10.4000
+8.00000
+6.80000
+4.80000
+6.00000
+7.20000
+8.00000
+5.20000
+4.40000
+2.80000
+3.20000
+0.000000
+1.20000
+0.800000
+3.60000
+4.00000
+6.40000
+4.40000
+3.60000
+0.000000
+1.20000
+0.000000
+0.000000
+-0.800000
+2.00000
+0.800000
+1.60000
+0.800000
+4.00000
+2.40000
+1.60000
+0.800000
+3.20000
+2.00000
+4.00000
+2.80000
+6.80000
+6.40000
+6.80000
+4.00000
+6.00000
+2.40000
+2.80000
+0.800000
+2.80000
+0.400000
+-0.400000
+-1.20000
+2.00000
+2.40000
+3.60000
+2.40000
+7.60000
+6.80000
+5.60000
+2.80000
+7.20000
+4.80000
+6.40000
+2.80000
+6.80000
+5.60000
+6.80000
+2.40000
+8.80000
+9.60000
+8.40000
+5.20000
+10.8000
+6.80000
+8.80000
+3.60000
+8.40000
+6.80000
+6.00000
+0.800000
+6.80000
+6.00000
+6.00000
+1.60000
+6.00000

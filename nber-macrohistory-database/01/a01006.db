@@ -1,0 +1,115 @@
+"c           VAR 0099      01006 IND ROP 1R 866-947               MD= 1E-37   "
+"c           REF 0099         LOC  852 WIDTH  9             DK  14 COL 35-43  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              INDEX OF CROP PRODUCTION                                      "
+"c              ------------------------                                      "
+"c                                                                            "
+"c              NBER SERIES:  01006                                           "
+"c              AREA COVERED:  GREAT BRITIAN                                  "
+"c              UNITS:  1909-13=100                                           "
+"c              ANNUAL COVERAGE:  1866-1947                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DATA FOR 1866-1931:  DR. LEO DRESCHER,"DIE           "
+"c              ENTRUICKLUNG DER AGRARPRODUKTION GROSSBRITANNIENS UND         "
+"c              IRLANDS SIET BEGINN DES 19 JAHRHUNDERTS",                     "
+"c              WELTWIRTSCHAFTLICHES ARCHIV, VOL. 41, MARCH 1935, PP.         "
+"c              293-294.  DATA FOR 1932-1947 WERE COMPUTED BY NBER ACCORDING  "
+"c              TO DRESCHER'S METHOD FROM DATA FOUND IN"AGRICULTURAL          "
+"c              STATISTICS", GREAT BRITAIN.                                   "
+"c                                                                            "
+"c              NOTES:  DATA INCLUDE WHEAT, BARLEY, OATS, RYE, BEANS, PEAS,   "
+"c              POTATOES, TURNIPS, AND BEETS.  DATA FOR 1937 ON INCLUDE       "
+"c              TURNIPS FOR STOCKFEEDING ONLY, LITTLE DIFFERENCE EXISTS       "
+"c              HOWEVER, BETWEEN ALL TURNIPS AND STOCKFEED TURNIPS ONLY.      "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIOSN NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1866.
+1947.
+101.100
+98.0000
+118.900
+111.100
+115.600
+111.200
+100.500
+103.400
+121.700
+119.600
+108.500
+94.4000
+112.200
+73.1000
+109.500
+110.700
+100.400
+109.200
+113.000
+104.600
+109.700
+100.300
+104.200
+110.000
+109.900
+107.600
+103.500
+94.1000
+108.000
+96.9000
+100.800
+98.8000
+105.100
+96.9000
+90.3000
+96.4000
+107.100
+94.0000
+95.0000
+101.700
+104.200
+103.600
+103.200
+108.800
+104.400
+95.0000
+94.6000
+97.2000
+102.900
+100.800
+92.8000
+102.700
+123.400
+100.700
+104.900
+97.5000
+100.900
+92.4000
+94.3000
+92.5000
+91.2000
+85.1000
+87.8000
+91.4000
+77.3000
+71.0000
+79.1000
+80.9000
+82.1000
+78.0000
+74.9000
+71.4000
+83.0000
+78.8000
+93.0000
+109.500
+129.700
+139.300
+133.800
+132.600
+122.600
+100.700

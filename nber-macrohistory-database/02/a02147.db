@@ -1,0 +1,107 @@
+"c           VAR 0014      02147 TTL CNST   889-955               MD= 1E-37   "
+"c           REF 0014         LOC  106 WIDTH  9             DK   2 COL 53-61  "
+"c                                                                            "
+"c                                                                            "
+"c              GROSS TOTAL CONSTRUCTION, INCLUDING OIL AND GAS WELL          "
+"c              DRILLING, KUZNETS (CURRENT DOLLARS)                           "
+"c              ----------------------------------------------------          "
+"c                                                                            "
+"c              NBER SERIES:  02147                                           "
+"c              AREA COVERED:  U.S. (SEE NOTE)                                "
+"c              UNITS:  MILLION CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE:  1889-1955                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT: NOT APPLICABLE                           "
+"c              SOURCE:  ANNIA; ESTIMATES UNDERLYING FIVE-YEAR MOVING         "
+"c              AVERAGES FROM:  KUZNETS, SIMON,"CAPITAL IN THE AMERICAN       "
+"c              ECONOMY:  ITS FORMATION AND FINANCING," (PRINCETON            "
+"c              UNIVERSITY PRESS FOR NBER, 1961).                             "
+"c                                                                            "
+"c              NOTES:  FOR YEARS SINCE 1915, THESE DATA ARE MAINLY           "
+"c              BLS-COMMERCE ESTIMATES; HENCE FOR LATER YEARS THIS SERIES IS  "
+"c              SUPERSEDED---EXCEPT FOR COMPARISON WITH EARLIER YEARS---BY    "
+"c              NBER SERIES 02260.                                            "
+"c                  FOR YEARS BEFORE 1952, KUZNETS CALCULATED TOTAL GROSS     "
+"c              CONSTRUCTION AS THE SUM OF (1) COST OF OIL AND GAS WELLS      "
+"c              DRILLED, AND (2) ALL OTHER CONSTRUCTION.  THE ESTIMATION      "
+"c              PROCEDURE FOLLOWED WAS COMPLEX, AND IS DESCRIBED IN THE       "
+"c              SOURCE WORK CITED ABOVE, Q.V.; SEE ALSO LIPSEY AND PRESTON,   "
+"c              PP. 251, 252.                                                 "
+"c                  DATA FOR 1952-55 ARE BASED ON COMMERCE DEPARTMENT         "
+"c              FIGURES PUBLISHED IN THE"SURVEY OF CURRENT BUSINESS" FOR      "
+"c              JULY, 1956.                                                   "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1889.
+1955.
+1645.00
+2393.00
+2141.00
+2718.00
+2190.00
+2093.00
+2192.00
+1875.00
+2088.00
+1982.00
+2069.00
+2471.00
+2705.00
+3107.00
+3063.00
+3023.00
+3327.00
+3951.00
+4342.00
+3891.00
+4467.00
+4425.00
+4144.00
+4546.00
+4988.00
+3659.00
+3509.00
+4162.00
+4641.00
+5126.00
+6396.00
+6727.00
+6359.00
+8016.00
+9732.00
+10792.0
+11891.0
+12584.0
+12439.0
+11988.0
+11193.0
+9041.00
+6627.00
+3738.00
+3079.00
+3920.00
+4532.00
+6797.00
+7499.00
+7380.00
+8566.00
+9080.00
+12380.0
+14381.0
+8648.00
+5785.00
+6231.00
+12653.0
+17462.0
+22729.0
+23858.0
+29733.0
+32750.0
+34624.0
+37172.0
+39792.0
+45153.0

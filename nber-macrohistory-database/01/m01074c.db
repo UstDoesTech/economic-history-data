@@ -1,0 +1,102 @@
+"c           VAR 0371      01074 ICECREM 3R 937-942               MD= 1E-37   "
+"c           REF 0371         LOC 3300 WIDTH  9             DK  53 COL 26-34  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              ICE CREAM PRODUCTION                                          "
+"c              --------------------                                          "
+"c                                                                            "
+"c              NBER SERIES:  01074                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF GALLONS                                   "
+"c              ANNUAL COVERAGE:  NOEN                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1937-12/1942                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  AGRICULTURAL STATISTICS AND UNITED STATES            "
+"c              DEPARTMENT OF AGRICULTURE, PRODUCTION BY STATES OF ALL        "
+"c              MANUFACTURED DAIRY PRODUCTS.                                  "
+"c                                                                            "
+"c              NOTES:  SERIES 01074 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1918-1940 (2)--ORIGINAL DATA,  "
+"c              1937-1942.                                                    "
+"c                   DATA INCLUDE PRODUCTION BY COUNTER FREEZERS AND OTHER    "
+"c              SMALL RETAIL PLACES AS WELL AS BY FACTORIES.                  "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1937.01
+1942.12
+11.7800
+12.1700
+16.3800
+22.0500
+31.5100
+37.8600
+42.4000
+39.7200
+25.6800
+16.1800
+13.3000
+11.8500
+12.1800
+13.3000
+18.9300
+23.4600
+29.5500
+35.7400
+39.6200
+40.3200
+23.5700
+18.3400
+14.4200
+12.5100
+13.0700
+13.5100
+19.4900
+22.9400
+35.1800
+39.4300
+42.3700
+40.0900
+29.2300
+19.7200
+14.9100
+14.5800
+12.2300
+15.2800
+19.4700
+25.0300
+34.7200
+39.9200
+46.4700
+40.8000
+28.6300
+22.4600
+17.0200
+16.0800
+17.4200
+17.3400
+22.5700
+33.4900
+43.4500
+47.3300
+54.6800
+47.8100
+37.1400
+28.0900
+20.1300
+20.7400
+18.9100
+19.8900
+27.8700
+36.9500
+44.1700
+55.1800
+64.0900
+57.4100
+46.5900
+37.0000
+30.3300
+23.9100

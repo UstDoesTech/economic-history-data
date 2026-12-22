@@ -1,0 +1,91 @@
+"c           VAR 0047      16022 DIF IND 3S 949-953               MD= 1E-37   "
+"c           REF 0047         LOC  384 WIDTH  9             DK   6 COL 71-79  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              DIFFUSION INDEX, MANUFACTURERS' NEW ORDERS FOR DURABLE        "
+"c              GOODS, TWENTY-ONE INDUSTRIES, NINE MONTH SPAN, SEASONALLY     "
+"c              ADJUSTED                                                      "
+"c              ---------------------------------------------------------     "
+"c                                                                            "
+"c              NBER SERIES:  16022                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  PER CENT EXPANDING                                    "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  06/1949-12/1953                            "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY NBER             "
+"c              SOURCE:  NBER                                                 "
+"c                                                                            "
+"c              NOTES:  SERIES 16022 IS PRESENTED HERE AS TWO                 "
+"c              FARIABLES--(1)--SEASONALLY ADJUSTED DATA, 1949-1953           "
+"c              (2)--SEASONALLY ADJUSTED DATA, 1954-1964.                     "
+"c                   NBER DERIVED THIS INDEX FROM NBER SERIES 16043           "
+"c              (CUMULATED NET DIFFUSION INDEX, NEW ORDERS FOR DURABLE        "
+"c              GOODS, MANUFACTURING INDUSTRIES, NINE MONTH SPAN).            "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c                                                                            "
+-12
+1949.01
+1953.12
+NA
+NA
+NA
+NA
+NA
+52.4000
+66.7000
+57.1000
+95.2000
+85.7000
+95.2000
+90.5000
+90.5000
+95.2000
+100.000
+100.000
+100.000
+100.000
+95.2000
+95.2000
+100.000
+90.5000
+95.2000
+85.7000
+57.1000
+57.1000
+47.6000
+50.0000
+9.50000
+9.50000
+23.8000
+9.50000
+4.80000
+9.50000
+28.6000
+38.1000
+33.3000
+66.7000
+42.9000
+26.2000
+50.0000
+57.1000
+38.1000
+52.4000
+52.4000
+85.7000
+47.6000
+66.7000
+66.7000
+47.6000
+52.4000
+28.6000
+42.9000
+8.30000
+6.90000
+8.30000
+6.90000
+11.1000
+26.4000
+25.0000

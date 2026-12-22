@@ -1,0 +1,274 @@
+"c           VAR 0093      05053 CRUDRUB 3R 938-956               MD= 1E-37   "
+"c           REF 0093         LOC  798 WIDTH  9             DK  13 COL 44-52  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              CRUDE RUBBER STOCKS, U.S.-- NATURAL, END OF MONTH             "
+"c              -------------------------------------------------             "
+"c                                                                            "
+"c              NBER SERIES:  05053                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  THOUSANDS OF LONG TONS                                "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1938-02/1956                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DATA FOR 1938-1941:  U.S. DEPARTMENT OF COMMERCE,    "
+"c              SURVEY OF CURRENT BUSINESS, MONTHLY ISSUES (SEE ISSUE OF MAY  "
+"c              1940, P. 52), 1942 SUPPLEMENT AND SUBSEQUENT SUPPLEMENTS;     "
+"c              DATA FOR 1942-1955:  INTERNATIONAL RUBBER REGULATION          "
+"c              COMMITTEE AND RUBBER STUDY GROUP, STATISTICAL BULLETIN,       "
+"c              VARIOUS ISSUES BEGINNING WITH VOL. 7, 1941                    "
+"c                                                                            "
+"c              NOTES:  SERIES 05053 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1923-1941  (2)--ORIGINAL       "
+"c              DATA, 1938-1955.                                              "
+"c                   FIGURES FOR DECEMBER 1939-DECEMBER 1941 WERE DERIVED BY  "
+"c              DEDUCTING GOVERNMENT STOCKS SHOWN IN THE SOURCE (RUBBER       "
+"c              STATISTICAL BULLETIN) FROM TOTALS SHOWN IN THE SURVEY OF      "
+"c              CURRENT BUSINESS.                                             "
+"c                   BEGINNING IN 1942, GOVERNMENT STOCKS ARE NOT SHOWN       "
+"c              SEPARATELY UNTIL JUNE 1947.  THE OCTOBER 1948 RUBBER          "
+"c              STATISTICAL BULLETIN SHOWS DECEMBER 1946 AND JUNE 1947.       "
+"c              ACCORDING TO THE DEPARTMENT OF COMMERCE, OFFICE OF BUSINESS   "
+"c              ECONOMICS, NO INFORMATION ON GOVERNMENT STOCKS IS AVAILABLE   "
+"c              AT ALL.  HOWEVER, THE TOTALS COVERING BOTH INDUSTRY --        "
+"c              MANUFACTURERS, DEALERS, IMPORTERS -- AND GOVERNMENT STOCKS    "
+"c              IN THE RUBBER STATISTICAL BULLETIN AGREE WITH THE SCB         "
+"c              TOTALS; THUS THE GOVERNMENT STOCKS SHOWN THERE WERE DERIVED   "
+"c              FROM THE TOTALS IN ORDER TO OBTAIN TWO MORE YEARS ON A        "
+"c              COMPARABLE BASIS.                                             "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1938.01
+1956.12
+276.500
+292.100
+301.800
+303.900
+300.900
+294.800
+282.800
+273.800
+268.100
+259.100
+242.600
+231.500
+220.700
+207.900
+201.800
+188.100
+188.000
+173.500
+165.400
+152.000
+136.800
+119.400
+105.200
+124.400
+137.700
+126.700
+130.200
+146.500
+126.300
+125.900
+141.400
+153.000
+167.900
+178.200
+164.700
+176.100
+175.200
+174.800
+174.500
+152.000
+172.700
+131.700
+146.800
+185.800
+197.600
+186.900
+155.000
+165.400
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+131.600
+130.000
+122.100
+114.100
+110.800
+129.000
+136.200
+148.100
+130.300
+123.200
+112.700
+119.800
+128.400
+129.600
+123.900
+118.200
+113.300
+141.500
+125.000
+118.800
+117.700
+112.900
+111.900
+103.600
+103.000
+99.8000
+100.600
+90.7000
+99.2000
+106.600
+108.800
+104.500
+101.700
+106.100
+100.800
+99.5000
+93.7000
+87.1000
+87.4000
+83.2000
+81.7000
+89.2000
+93.1000
+87.2000
+76.3000
+71.7000
+68.5000
+68.4000
+67.8000
+67.5000
+56.9000
+63.5000
+63.7000
+76.6000
+75.5000
+74.0000
+61.6000
+59.4000
+64.0000
+73.0000
+84.8000
+84.7000
+84.2000
+82.9000
+86.2000
+95.3000
+97.7000
+94.2000
+98.6000
+108.900
+113.500
+113.000
+118.800
+119.300
+121.600
+114.200
+112.700
+112.300
+112.700
+115.200
+112.800
+106.600
+104.400
+104.500
+109.600
+124.800
+119.200
+116.000
+105.000
+102.900
+101.000
+97.2000
+102.100
+101.600
+106.600
+100.900
+105.800
+109.100
+113.200
+110.800
+103.800
+109.500
+111.400
+111.300
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

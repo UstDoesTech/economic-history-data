@@ -1,0 +1,54 @@
+"c           VAR 0098      09017 DEFCONS 1A 917-940               MD= 1E-37   "
+"c           REF 0098         LOC  843 WIDTH  9             DK  14 COL 26-34  "
+"c                                                                            "
+"c                                                                            "
+"c              DEFICITS, CONSTRUCTION CORPORATIONS                           "
+"c              -----------------------------------                           "
+"c                                                                            "
+"c              NBER SERIES:  09017                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  THOUSANDS OF DOLLARS                                  "
+"c              ANNUAL COVERAGE:  1916-1940                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUREAU OF INTERNAL REVENUE, STATISTICS OF INCOME,    "
+"c              1916 AND SUCCEEDING ISSUES.                                   "
+"c                                                                            "
+"c              NOTES:  1936-1940 DATA WERE COMPUTED FROM DATA IN STATISTICS  "
+"c              OF INCOME.  THE FIGURE FOR 1938 GIVEN HERE IS ADJUSTED TO     "
+"c              CONFORM TO THE 1937 INDUSTRIAL CLASSIFICATION.  THE FIGURES   "
+"c              FOR 1939 AND 1940 HAVE BEEN ADJUSTED TO CONFORM TO THE 1938   "
+"c              STANDARD INDUSTRIAL CLASSIFICATION.  THE FIGURE FOR 1938, IF  "
+"c              ADJUSTED TO THE 1938 STANDARD, WOULD BE 38016.                "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1917.
+1940.
+25044.0
+16614.0
+21862.0
+28209.0
+51507.0
+52529.0
+42809.0
+42011.0
+43346.0
+53621.0
+59417.0
+71369.0
+70066.0
+82488.0
+111048.
+141060.
+91445.0
+66482.0
+55737.0
+39233.0
+37816.0
+41342.0
+38252.0
+34498.0

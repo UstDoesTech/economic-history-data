@@ -1,0 +1,46 @@
+"c           VAR 0522      02186 PVT NDST   946-963               MD= 1E-37   "
+"c           REF 0522         LOC 2554 WIDTH  9             DK  41 COL 44-52  "
+"c                                                                            "
+"c                                                                            "
+"c              PRIVATE NEW CONSTRUCTION ACTIVITY, INDUSTRIAL BUILDINGS,      "
+"c              VALUE IN CONSTANT PRICES, DEPARTMENT OF COMMERCE              "
+"c              --------------------------------------------------------      "
+"c                                                                            "
+"c              NBER SERIES: 02186                                            "
+"c              AREA COVERED: U.S.                                            "
+"c              UNITS: MILLION 1957-59 DOLLARS                                "
+"c              ANNUAL COVERAGE: 1946-63                                      "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: SEE INTRODUCTORY NOTES ON BLS-DEPT. OF COMMERCE DATA  "
+"c                                                                            "
+"c              NOTES: SERIES 02186 IS PRESENTED HERE AS 4 VARIABLES: (1)     "
+"c              ORIGINAL DATA, 1915-46; (2) ORIGINAL DATA,                    "
+"c              1939-46; (3) SEASONALLY ADJUSTED DATA, 1946-63; (4) ANNUAL    "
+"c              DATA ONLY, 1946-63.                                           "
+"c                  SEE V186                                                  "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-1
+1946.
+1963.
+3050.00
+2595.00
+1917.00
+1363.00
+1447.00
+2568.00
+2736.00
+2587.00
+2400.00
+2807.00
+3316.00
+3582.00
+2392.00
+2080.00
+2803.00
+2712.00
+2833.00
+2774.00

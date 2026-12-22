@@ -1,0 +1,46 @@
+"c           VAR 0240      03012B RAN IN 1R 926-939               MD= 1E-37   "
+"c           REF 0240         LOC 2121 WIDTH  9             DK  34 COL 44-52  "
+"c                                                 EXP DEC=  3                "
+"c                                                                            "
+"c              TOTAL REVENUE PASSENGERS, STREET RAILWAYS AND BUSES           "
+"c              ---------------------------------------------------           "
+"c                                                                            "
+"c              NBER SERIES:  03012B                                          "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF REVENUE PASSENGERS                        "
+"c              ANNUAL COVERAGE:  1926-1939                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  AMERICAN TRANSIT ASSOCIATION FILES;"BUS              "
+"c              TRANSPORTATION", VARIOUS ISSUES.                              "
+"c                                                                            "
+"c              NOTES:  SERIES 03012B IS PRESENTED HERE AS TWO                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1917-1927  (2)-- ORIGINAL      "
+"c              DATA 1926-1939.                                               "
+"c                   DATA INCLUDE PASSENGERS ON SUBWAYS, ELEVATED TRAINS,     "
+"c              STREET CAR, AND BUSES OPERATED BY STREET CAR COMPANIES,       "
+"c              THEIR AFFILIATES, AND COMPANIES FORMERLY IN THE STREET        "
+"c              RAILWAY BUSINESS ALONG WITH PASSENGERS ON INDEPENDENT         "
+"c              BUSLINES.                                                     "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 1/15/94.                          "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1926.
+1939.
+13.5130
+13.4300
+13.2810
+13.0730
+12.1300
+10.8920
+9.45000
+8.96200
+9.79400
+9.98600
+10.8140
+10.8420
+10.5730
+10.6480

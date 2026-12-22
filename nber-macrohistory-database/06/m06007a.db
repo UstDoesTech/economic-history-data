@@ -1,0 +1,77 @@
+"c           VAR 0262      06007 REST IN 3R 920-923               MD= 1E-37   "
+"c           REF 0262         LOC 2319 WIDTH  9             DK  37 COL 53-61  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              RESTAURANT CHAINS, SALES PER STORE                            "
+"c              ----------------------------------                            "
+"c                                                                            "
+"c              NBER SERIES:  06007                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  THOUSANDS OF DOLLARS                                  "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1920-12/1923                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  COMPUTED BY NBER FROM PUBLISHED DATA ON SALES AND    "
+"c              NUMBER OF STORES IN SURVEY OF CURRENT BUSINESS, JULY 1927,    "
+"c              P. 21                                                         "
+"c                                                                            "
+"c              NOTES:  SERIES 06007 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1920-1923 (2)--ORIGINAL DATA,  "
+"c              1923-1938.                                                    "
+"c                   THESE DATA ARE FOR THE CHILD'S COMPANY.                  "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1920.01
+1923.12
+18.3800
+17.5400
+20.5100
+20.2200
+21.2100
+20.8200
+22.8800
+24.3700
+23.3000
+23.1300
+21.5500
+22.3700
+23.3900
+20.9900
+23.9500
+21.7800
+21.6700
+21.6800
+21.5300
+24.2200
+21.7600
+21.9900
+21.6900
+22.3800
+20.8500
+19.8200
+21.1200
+20.7000
+21.2100
+20.2500
+20.7200
+23.1300
+21.9200
+22.1500
+21.9400
+22.3900
+22.2900
+19.7700
+22.3400
+21.2700
+22.3100
+20.7900
+20.9400
+24.0400
+22.2900
+23.0800
+21.1600
+22.7400

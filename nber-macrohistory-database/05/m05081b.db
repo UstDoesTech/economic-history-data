@@ -1,0 +1,152 @@
+"c           VAR 0166      05081 IN LARD 3R 946-954               MD= 1E-37   "
+"c           REF 0166         LOC 1455 WIDTH  9             DK  23 COL 71-79  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              STORAGE HOLDINGS OF LARD, TOTAL COLD AND DRY, END OF THE      "
+"c              MONTH                                                         "
+"c              --------------------------------------------------------      "
+"c                                                                            "
+"c              NBER SERIES:  05081                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF POUNDS OF LARD                            "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1946-12/1954                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. BUREAU OF THE CENSUS, FACTS FOR INDUSTRY,       "
+"c              SERIES M-17-1,"ANIMAL AND VEGETABLE FATS AND OILS," VARIOUS   "
+"c              ANNUAL ISSUES; FOR THE LATEST FIGURES, SEE"FATS AND OILS,"    "
+"c              MONTHLY, SERIES M-17-1                                        "
+"c                                                                            "
+"c              NOTES:  SERIES 05081 IS PRESENTED HERE AS FOUR                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1915-1952 (2)--ORIGINAL,       " 
+"c              1946-1954 (3)--ORIGINAL, 1949-1954 (4)--SEASONALLY            "
+"c              ADJUSTED, 1916-1930.                                          "
+"c                   THESE FIGURES REPRESENT TOTAL STORAGE HOLDINGS OF LARD   "
+"c              AT FACTORIES AS WELL AS WAREHOUSES (EXCLUDING LARD HELD BY    "
+"c              RETAILERS).  REFRIGERATED STORAGE IS INCLUDED, BUT CANNOT BE  "
+"c              SEGREGATED.                                                   "
+"c                   FIGURES REFER TO RENDERED LARD (INCLUDING NEUTRAL LARD   "
+"c              AND RENDERED PORK FAT); FROM 1949 ON REFINED LARD (FEDERALLY  "
+"c              INSPECTED) IS AVAILABLE, BUT HAS BEEN EXCLUDED FROM THESE     "
+"c              DATA.  PRIOR TO 1949 THERE WAS NO DISTINCTION BETWEEN THE     "
+"c              TWO CATEGORIES AND ACCORDING TO THE SOURCE RENDERED LARD MAY  "
+"c              HAVE INCLUDED CERTAIN QUANTITIES OF"REFINED" LARD IN THIS     "
+"c              SEGMENT.                                                      "
+"c                   AFTER 1954 THE SOURCE SHOWS ONE FIGURE FOR THE COMBINED  "
+"c              HOLDINGS OF RENDERED AND REFINED LARD.                        "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1946.01
+1954.12
+102.900
+105.900
+89.5000
+82.2000
+52.2000
+39.9000
+49.9000
+35.7000
+27.9000
+35.8000
+59.8000
+109.900
+180.000
+172.400
+153.900
+197.300
+212.200
+234.000
+236.100
+202.100
+141.700
+98.6000
+108.700
+166.600
+191.100
+197.400
+183.200
+187.600
+204.300
+224.400
+217.400
+165.200
+117.200
+88.6000
+106.100
+173.300
+208.100
+209.300
+183.400
+162.100
+141.900
+109.400
+95.8000
+70.9000
+49.4000
+41.3000
+48.3000
+99.7000
+130.200
+109.200
+112.800
+132.600
+145.900
+150.300
+112.600
+77.8000
+57.6000
+58.3000
+67.4000
+83.8000
+110.500
+110.300
+100.200
+100.700
+90.3000
+83.3000
+59.2000
+44.4000
+35.2000
+37.4000
+42.4000
+66.5000
+85.6000
+97.9000
+108.100
+128.600
+137.600
+158.700
+158.800
+124.900
+106.100
+80.7000
+96.8000
+154.200
+173.400
+172.500
+168.100
+160.400
+146.700
+124.200
+80.8000
+35.3000
+24.2000
+27.8000
+31.3000
+45.7000
+46.6000
+45.1000
+50.2000
+49.1000
+45.2000
+41.0000
+35.7000
+26.3000
+30.8000
+31.8000
+47.7000
+65.4000

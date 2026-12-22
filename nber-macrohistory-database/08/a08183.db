@@ -1,0 +1,51 @@
+"c           VAR 0045      08183 ENTRP WD A 919-939               MD= 1E-37   "
+"c           REF 0045         LOC  366 WIDTH  9             DK   6 COL 53-61  "
+"c                                                                            "
+"c                                                                            "
+"c              ENTREPRENURIAL WITHDRAWALS                                    "
+"c              --------------------------                                    "
+"c                                                                            "
+"c              NBER SERIES:  08183                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1919-1939                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  1919-1938 DATA ARE FROM SIMON KUZNETS, NATIONAL      "
+"c              INCOME AND ITS COMPOSITION, (NBER, 1941), VOL. I, TABLE 65,   "
+"c              PP. 338-339.  THE FIGURE GIVEN FOR 1939 WAS EXTRAPOLATED      "
+"c              WITH THE AID OF DEPARTMENT OF COMMERCE DATA.                  "
+"c                                                                            "
+"c              NOTES:  THE FIGURE FOR 1934 (GIVEN HERE AS 9099) IS THE       "
+"c              AVERAGE OF 9090 AND 9108.  SEE TABLE 52, P. 317 IN SOURCE     "
+"c              GIVEN ABOVE.  FOR THE REASON WHY TWO 1934 FIGURES ARE GIVEN,  "
+"c              SEE THE NOTE ON P. 309 OF THE SOURCE.                         "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1919.
+1939.
+11782.0
+13477.0
+10269.0
+10789.0
+11345.0
+11946.0
+12503.0
+12452.0
+12621.0
+12876.0
+13385.0
+12774.0
+11208.0
+9747.00
+9019.00
+9099.00
+9516.00
+10120.0
+11228.0
+11056.0
+11375.0

@@ -1,0 +1,162 @@
+"c           VAR 0610      02224 PUB BLD    791-919               MD= 1E-37   "
+"c           REF 0610         LOC  412 WIDTH  9             DK   7 COL 44-52  "
+"c                                                                            "
+"c                                                                            "
+"c              FEDERAL CONSTRUCTION EXPENDITURES FOR PUBLIC BUILDINGS,       "
+"c              FEDERAL WORKS AGENCY- DEPT. OF THE TREASURY                   "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES: 02224                                            "
+"c              AREA COVERED: U.S.                                            "
+"c              UNITS: THOUSAND CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE: 1791-1919, FISCAL YEARS                      "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE:"HISTORICAL STATISTICS OF THE UNITED STATES,           "
+"c              1789-1945" SERIES H30, P. 169                                 "
+"c                                                                            "
+"c              NOTES: THE BLS-COMMERCE SERIES ON FEDERAL NONRESIDENTIAL      "
+"c              BUILDING IN"CONSTRUCTION VOLUME AND COSTS 1915-56," TABLE     "
+"c              4, P. 11, APPEARS TO BE CONTINUOUS WITH THIS SERIES, EVEN     "
+"c              THOUGH THE BLS-COMMERCE DATA PURPORT TO INCLUDE ONLY NEW      "
+"c              CONSTRUCTION PUT IN PLACE, NOT REPAIRS. THE BLS-COMMERCE      "
+"c              CALENDAR-YEAR FIGURES ARE VERY CLOSE TO AVERAGES OF           "
+"c              ADJOINING FISCAL-YEAR FIGURES OF THIS SERIES.                 "
+"c                  SEE, ALSO, THE SOURCE CITED ABOVE AND INTRODUCTORY NOTES  "
+"c              ON BLS-COMMERCE DEPT. DATA.                                   "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             " 
+"c           ...............................................................  "
+-1
+1791.
+1919.
+0.000000
+7.00000
+12.0000
+0.000000
+0.000000
+0.000000
+0.000000
+0.000000
+0.000000
+6.00000
+0.000000
+53.0000
+0.000000
+21.0000
+0.000000
+15.0000
+7.00000
+10.0000
+2.00000
+0.000000
+0.000000
+0.000000
+0.000000
+0.000000
+0.000000
+139.000
+61.0000
+144.000
+75.0000
+129.000
+0.000000
+1.00000
+13.0000
+0.000000
+4.00000
+0.000000
+38.0000
+8.00000
+61.0000
+88.0000
+41.0000
+54.0000
+261.000
+130.000
+447.000
+538.000
+333.000
+352.000
+353.000
+368.000
+185.000
+137.000
+51.0000
+112.000
+374.000
+177.000
+93.0000
+121.000
+280.000
+698.000
+483.000
+673.000
+657.000
+1273.00
+2633.00
+2123.00
+2940.00
+2572.00
+1972.00
+761.000
+839.000
+63.0000
+405.000
+318.000
+1257.00
+287.000
+1280.00
+1412.00
+1799.00
+2513.00
+3318.00
+4141.00
+7224.00
+7759.00
+8741.00
+4835.00
+5106.00
+2912.00
+3484.00
+2838.00
+3231.00
+2867.00
+4889.00
+4746.00
+4915.00
+3915.00
+4973.00
+5086.00
+6140.00
+6463.00
+6202.00
+8291.00
+6491.00
+5457.00
+5173.00
+4544.00
+4854.00
+4585.00
+4880.00
+7770.00
+12340.0
+8306.00
+11469.0
+14093.0
+15946.0
+14461.0
+13859.0
+15659.0
+18510.0
+22391.0
+18522.0
+17994.0
+16296.0
+12010.0
+19018.0
+15177.0
+16982.0
+17870.0
+22320.0

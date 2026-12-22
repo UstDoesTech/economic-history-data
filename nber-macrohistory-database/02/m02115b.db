@@ -1,0 +1,103 @@
+"c           VAR 0103      02115 PUB CNST R 923-928               MD= 1E-37   "
+"c           REF 0103         LOC  907 WIDTH  9             DK  15 COL 35-43  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              TOTAL PUBLIC CONSTRUCTION, VALUE, F. W. DODGE CORP. (NBER     "
+"c              DEFINITION)                                                   "
+"c              ---------------------------------------------------------     "
+"c                                                                            "
+"c              NBER SERIES:  02115                                           "
+"c              AREA COVERED:  U.S., 36 STATES                                "
+"c              UNITS:  MILLION CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1923-12/1928                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  F. W. DODGE CORP. FILES                              "
+"c                                                                            "
+"c              NOTES: THIS SERIES HAS BEEN DECOMPOSED INTO 5 VARIABLES:  (1) "
+"c              ORIGINAL DATA, 27 STATES, NBER DEFINITION, 1919-25; (2)       "
+"c              ORIGINAL DATA, 36 STATES, NBER DEFINITION, 1923-28; (3)       "
+"c              ORIGINAL DATA, 37 STATES, NBER DEFINITION, 1925-56; (4)       "
+"c              ORIGINAL DATA, 37 STATES, DODGE DEFINITION, 1932-1956; (5)    "
+"c              ORIGINAL DATA, DODGE DEFINITION, 48 STATES, 1956-63.          "
+"c              EXTRAPOLATION TO 1919, RAISED TO 48 STATE LEVEL, 1919-63.     "
+"c                  SEE V115                                                  "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-12
+1923.01
+1928.12
+51.1000
+73.0000
+81.4000
+106.500
+98.1000
+91.5000
+93.1000
+88.0000
+75.3000
+89.8000
+65.8000
+68.4000
+49.5000
+76.3000
+91.3000
+129.800
+124.500
+110.600
+116.700
+106.700
+90.1000
+88.5000
+49.8000
+68.6000
+47.6000
+61.6000
+110.400
+120.400
+114.500
+154.100
+132.300
+128.500
+129.300
+93.4000
+85.1000
+87.2000
+63.7000
+76.7000
+111.800
+123.100
+134.500
+140.900
+151.300
+166.600
+130.800
+110.200
+90.4000
+87.9000
+66.0000
+78.7000
+134.900
+150.600
+152.500
+176.500
+172.200
+163.200
+160.700
+143.700
+101.900
+100.200
+77.4000
+77.7000
+143.700
+148.900
+186.300
+174.700
+173.300
+148.900
+148.700
+166.600
+112.200
+108.300

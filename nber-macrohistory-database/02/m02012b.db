@@ -1,0 +1,99 @@
+"c           VAR 0279      02012 RES BLD  R 923-928               MD= 1E-37   "
+"c           REF 0279         LOC  367 WIDTH  9             DK   6 COL 62-70  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              TOTAL RESIDENTIAL BUILDING CONTRACTS, FLOOR SPACE, F.W.       "
+"c              DODGE CORPORATION                                             "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES:  02012                                           "
+"c              AREA COVERED:  U.S., 36 STATES                                "
+"c              UNITS:  MILLION SQUARE FEET                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1923 - 12/1928                          "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  F.W. DODGE CORP. FILES                               "
+"c                                                                            "
+"c              NOTES:  SERIES 02012 IS PRESENTED HERE AS 4 VARIABLES:  (1)   "
+"c              ORIGINAL DATA, 27 STATES, 1919-26; (2) ORIGINAL DATA, 36      "
+"c              STATES, 1923-28; (3) ORIGINAL DATA, 37 STATES, 1925-56; (4)   "
+"c              ORIGINAL DATA, 48 STATES, 1956-63.                            "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-12
+1923.01
+1928.12
+26.7000
+25.7000
+42.4000
+42.3000
+39.6000
+28.2000
+26.8000
+27.5000
+25.3000
+39.3000
+36.2000
+33.2000
+37.9000
+31.3000
+49.5000
+47.7000
+39.8000
+34.0000
+25.5000
+28.0000
+28.2000
+32.1000
+34.6000
+33.2000
+26.8000
+27.9000
+45.5000
+51.5000
+48.1000
+43.0000
+48.1000
+52.1000
+46.8000
+52.2000
+50.3000
+48.3000
+37.7000
+31.9000
+49.1000
+51.8000
+48.8000
+44.2000
+35.0000
+39.8000
+40.2000
+41.8000
+41.7000
+37.0000
+29.8000
+31.0000
+47.9000
+47.7000
+38.2000
+42.0000
+34.8000
+39.4000
+38.1000
+45.6000
+41.0000
+38.7000
+37.5000
+42.6000
+54.6000
+55.3000
+56.7000
+52.0000
+43.1000
+42.9000
+39.3000
+48.3000
+40.5000
+36.2000

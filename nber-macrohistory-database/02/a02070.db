@@ -1,0 +1,51 @@
+"c           VAR 0209      02070 BLD PLNS   911-930               MD= 1E-37   "
+"c           REF 0209         LOC 1861 WIDTH  9             DK  30 COL 44-52  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              GREAT BRITAIN:  ESTIMATED COST OF BUILDINGS FOR WHICH PLANS   "
+"c              WERE PASSED, MINISTRY OF LABOUR                               "
+"c              -----------------------------------------------------------   "
+"c                                                                            "
+"c              NBER SERIES:  02070                                           "
+"c              AREA COVERED:  GREAT BRITAIN, 78 CITIES                       "
+"c              UNITS:  MILLION CURRENT POUNDS                                "
+"c              ANNUAL COVERAGE:  1911-1930                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  MINISTRY OF LABOUR PUBLICATIONS                      "
+"c                                                                            "
+"c              NOTES:  SERIES 02070 IS PRESENTED HERE AS FOUR VARIABLES:     "
+"c              (1) ORIGINAL DATA, 80-102 CITIES, 1909-20; (2) ORIGINAL       "
+"c              DATA, 146 CITIES, 1923-39; (3) SEASONALLY ADJUSTED DATA,      "
+"c              80-102 CITIES, 1909-15; (4) SEASONALLY ADJUSTED DATA, 146     "
+"c              CITIES, 1923-39.                                              "
+"c                  DATA REPRESENT TOTAL VALUE REPORTED FROM ALL CITIES.      "
+"c                  DATA WERE NOT COLLECTED IN 1922.                          "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1911.
+1930.
+11.2000
+10.8000
+12.1800
+11.1800
+7.29000
+5.26000
+4.93000
+5.23000
+25.0700
+45.1500
+18.5900
+NA
+28.8500
+33.8000
+37.7300
+41.3200
+39.6100
+39.5500
+42.7100
+41.9600

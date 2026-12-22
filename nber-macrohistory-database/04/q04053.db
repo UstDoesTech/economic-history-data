@@ -1,0 +1,46 @@
+"c           VAR 0018      04053 WI ALLCM R 885-951               MD= 1E-37   "
+"c           REF 0018         LOC  123 WIDTH  9             DK   2 COL 62-70  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              WHOLESALE PRICE INDEX, ALL COMMODITIES                        "
+"c              --------------------------------------                        "
+"c                                                                            "
+"c              NBER SERIES:  04053                                           "
+"c              AREA COVERED:  GREAT BRITAIN                                  "
+"c              UNITS:  1867-1877=100                                         "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1884-SECOND, 1886                 "
+"c              MONTHLY COVERAGE:  01/1885-05/1951                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  JOURNAL OF THE ROYAL STATISTICAL SOCIETY, VOL. 50,   "
+"c              P.727, AND FOLLOWING JOURNALS.  THE STATIST, JUNE 28, P.134   "
+"c              AND FOLLOWING ISSUES.                                         "
+"c                                                                            "
+"c              NOTES:  THE STATIST, BEGINNING FEBRUARY, 1913, COMPILES THE   "
+"c              DATA ACCORDING TO AUGUSTUS SAUERBECK'S METHOD.                "
+"c                   THE BASE FOR JULY, 1886-MARCH, 1895 IS 69.0695.  THE     "
+"c              BASE FOR APRIL, 1895-SEPTEMBER, 1904 IS 67.2868.  THE BASE    "
+"c              FOR OCTOBER, 1904- SEPTEMBER, 1909 IS 75.1466.  THE BASE FOR  "
+"c              OCTOBER, 1909-SEPTEMBER, 1914 IS 81.960.  THE BASE FOR        "
+"c              OCTOBER, 1914-APRIL, 1919 IS 151.66. THE BASE FOR MAY,        "
+"c              1919-JUNE, 1921 IS 220.79.  THE BASE FOR JULY, 1921-JULY,     "
+"c              1926 IS 134.58                                                "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1884.1
+1886.4
+78.4000
+76.1000
+75.9000
+73.3000
+72.5000
+72.8000
+71.8000
+70.8000
+70.2000
+69.0000
+NA
+NA

@@ -1,0 +1,104 @@
+"c           VAR 0406      14121 ROW FED 3R 944-949               MD= 1E-37   "
+"c           REF 0406         LOC 3615 WIDTH  9             DK  58 COL 26-34  "
+"c                                                                            "
+"c                                                                            "
+"c              BORROWINGS AT FEDERAL RESERVE BANKS, MEMBER BANKS OUTSIDE     "
+"c              NEW YORK CITY                                                 "
+"c              ---------------------------------------------------------     "
+"c                                                                            "
+"c              NBER SERIES:  14121                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1944-04/1949                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  COMPUTED BY NBER FROM FEDERAL RESERVE BOARD ANNUAL   "
+"c              REPORTS OF 1918-1921; AND BANKING AND MONETARY STATISTICS,    "
+"c              PP. 396-400.                                                  "
+"c                                                                            "
+"c              NOTES:  SERIES 14121 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1918-1934  (2)--ORIGINAL DATA, "
+"c              1929-1941  (3)--ORIGINAL DATA, 1944-1949.                     "
+"c                   DATA WERE COMPUTED BY SUBTRACTING NEW YORK CITY BANK     "
+"c              BORROWINGS FROM THE TOTAL FOR ALL MEMBER BANKS.  DATA ARE     "
+"c              MONTHLY AVERAGES OF DAILY FIGURES.                            "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1944.01
+1949.12
+19.0000
+18.0000
+31.0000
+39.0000
+107.000
+95.0000
+28.0000
+46.0000
+53.0000
+71.0000
+175.000
+79.0000
+79.0000
+150.000
+135.000
+233.000
+302.000
+191.000
+88.0000
+234.000
+277.000
+265.000
+376.000
+142.000
+91.0000
+190.000
+229.000
+254.000
+143.000
+121.000
+114.000
+107.000
+120.000
+105.000
+183.000
+151.000
+104.000
+176.000
+152.000
+122.000
+99.0000
+124.000
+90.0000
+101.000
+89.0000
+101.000
+214.000
+186.000
+115.000
+210.000
+227.000
+104.000
+94.0000
+77.0000
+64.0000
+70.0000
+73.0000
+81.0000
+93.0000
+84.0000
+71.0000
+87.0000
+96.0000
+79.0000
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

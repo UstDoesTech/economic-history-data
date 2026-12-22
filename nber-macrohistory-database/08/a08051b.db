@@ -1,0 +1,41 @@
+"c           VAR 0342      08051 PULP MAN A 921-935               MD= 1E-37   "
+"c           REF 0342         LOC  312 WIDTH  9             DK   6 COL 17-25  "
+"c                                                 EXP DEC=  3                "
+"c                                                                            "
+"c              AVERAGE HOURLY EARNINGS IN BOOK AND JOB PRINTING              "
+"c              ------------------------------------------------              "
+"c                                                                            "
+"c              NBER SERIES:  08051                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  DOLLARS                                               "
+"c              ANNUAL COVERAGE:  1921-1935                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DOUGLAS AND LEO WOLMAN, BUREAU OF LABOR STATISTICS   "
+"c              (MS FRANKEL'S FILES) BULLETINS AND MONTHLY LABOR REVIEW       "
+"c                                                                            "
+"c              NOTES:  SERIES 08051 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1890-1928 (2)--ORIGINAL DATA,  "
+"c              1921-1935.                                                    "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+-1
+1921.
+1935.
+0.888000
+0.892000
+0.926000
+0.965000
+0.975000
+0.997000
+1.02100
+1.03600
+1.04900
+1.07400
+1.06800
+1.08400
+1.00600
+1.04800
+1.07400

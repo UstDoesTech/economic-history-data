@@ -1,0 +1,89 @@
+"c           VAR 0213      03015 GRO EAR 2R 869-883               MD= 1E-37   "
+"c           REF 0213         LOC 1878 WIDTH  9             DK  30 COL 53-61  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              GROSS EARNINGS OF RAILROADS                                   "
+"c              ---------------------------                                   "
+"c                                                                            "
+"c              NBER SERIES:  03015                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST,1869 - FOURTH,1883                 "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  JOHN E. PARTINGTON, RAILROAD PURCHASING AND THE      "
+"c              BUSINESS CYCLE, BROOKINGS INSTITUTION, 1929, PP. 302-305.     "
+"c              DATA ORIGINALLY APPEARED IN THE COMMERCIAL AND FINANCIAL      "
+"c              CHRONICLE.                                                    "
+"c                                                                            "
+"c              NOTES:  SERIES 03015 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1869-1883  (2)--ORIGINAL DATA, "
+"c              1882-1909                                                     "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c                                                                            "
+-4
+1869.1
+1883.4
+11.1000
+13.6900
+14.7900
+15.0900
+10.9500
+14.1800
+15.9300
+15.8600
+11.7800
+14.5200
+16.8900
+16.4100
+11.5600
+15.4900
+17.1000
+18.0300
+13.1200
+18.1600
+19.9000
+19.1000
+14.4000
+17.9200
+18.4500
+19.7400
+13.6800
+18.6600
+19.3500
+20.8600
+14.9300
+18.7800
+19.0500
+20.7200
+14.5700
+16.9300
+19.5500
+21.8300
+16.4500
+18.7200
+20.2000
+21.6700
+15.5500
+19.0100
+20.2400
+24.8600
+20.1600
+23.6000
+26.9100
+29.9300
+21.4400
+29.3200
+31.3900
+34.4300
+27.8700
+31.3400
+34.9200
+37.1000
+28.0900
+32.4400
+36.2200
+37.5900

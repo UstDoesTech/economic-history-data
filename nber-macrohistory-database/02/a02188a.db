@@ -1,0 +1,56 @@
+"c           VAR 0489      02188 CMR BLD  R 920-963               MD= 1E-37   "
+"c           REF 0489         LOC 2257 WIDTH  9             DK  36 COL 62-70  "
+"c                                                                            "
+"c                                                                            "
+"c              PRIVATE NEW CONSTRUCTION ACTIVITY, COMMERCIAL BUILDINGS,      "
+"c              VALUE IN CONSTANT DOLLARS, BLS-DEPARTMENT OF COMMERCE         "
+"c              --------------------------------------------------------      "
+"c                                                                            "
+"c              NBER SERIES: 02188                                            "
+"c              AREA COVERED: U.S.                                            "
+"c              UNITS: MILLION 1947-49 DOLLARS                                "
+"c              ANNUAL COVERAGE: 1920-46                                      "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: 01/1939-12/1946                             "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: SEE INTRODUCTORY NOTES ON BLS-DEPT. OF COMMERCE DATA  "
+"c                                                                            "
+"c              NOTES: SERIES 02188 IS PRESENTED HERE AS 4 VARIABLES: (1)     "
+"c              ORIGINAL DATA, 1920-46; (2) ORIGINAL  DATA,                   "
+"c              1939-46; (3) SEASONALLY ADJUSTED DATA, 1946-63; (4) ANNUAL    "
+"c              DATA ONLY, 1946-63.                                           "
+"c                  SEE V187                                                  "
+"c                  1946 BREAK RESULTS FROM 1964 CENSUS REVISIONS.            "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c                                                                            "
+-1
+1920.
+1946.
+1069.00
+1189.00
+1377.00
+1460.00
+1506.00
+1950.00
+2269.00
+2365.00
+2306.00
+2263.00
+1811.00
+1040.00
+598.000
+376.000
+455.000
+561.000
+740.000
+866.000
+633.000
+653.000
+764.000
+840.000
+290.000
+64.0000
+99.0000
+338.000
+1624.00

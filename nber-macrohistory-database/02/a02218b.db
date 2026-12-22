@@ -1,0 +1,37 @@
+"c           VAR 0366      02218 NEW CNST   946-958               MD= 1E-37   "
+"c           REF 0366         LOC 1150 WIDTH  9             DK  19 COL 26-34  "
+"c                                                                            "
+"c                                                                            "
+"c              PRIVATE NEW CONSTRUCTION EXPENDITURE, NONFARM RESIDENTIAL,    "
+"c              1-4 FAMILY DWELLING, GOLDSMITH                                "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  02218                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLION CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE:  1946-58                                     "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  RAYMOND W. GOLDSMITH, THE NATIONAL WEALTH OF THE     "
+"c              UNITED STATES IN THE POSTWAR PERIOD, TABLE B-1, P. 225.       "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c                                                                            "
+-1
+1946.
+1958.
+3150.00
+5124.00
+6900.00
+6426.00
+10666.0
+9370.00
+9440.00
+10049.0
+11579.0
+14487.0
+12980.0
+12098.0
+12855.0

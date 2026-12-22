@@ -1,0 +1,77 @@
+"c           VAR 0056      12018F DCLEAR 1A 876-919               MD= 1E-37   "
+"c           REF 0056         LOC  465 WIDTH  9             DK   8 COL 26-34  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              DEFLATED CLEARINGS, OUTSIDE NEW YORK CITY                     "
+"c              -----------------------------------------                     "
+"c                                                                            "
+"c              NBER SERIES: 12018F                                           "
+"c              AREA COVERED: U.S.                                            "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1876-1922                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  F.R. MACAULAY, THE MOVEMENTS OF INTEREST RATES,      "
+"c              BOND YIELDS AND STOCK PRICES IN THE U.S. SINCE 1856, NBER     "
+"c              PUBLICATION #33, NEW YORK CITY, 1938, APPENDIX--TABLE 27, P.  "
+"c              A255-A269.                                                    "
+"c                                                                            "
+"c                                                                            "
+"c              NOTES:  SERIES 12018F IS PRESENTED HERE AS 2                  "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1876-1922 AND (2)--ORIGINAL    "
+"c              DATA, 1918-1934.                                              "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 10/4/93.                          " 
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1876.
+1922.
+399.560
+394.940
+390.340
+409.280
+510.980
+578.620
+631.250
+642.370
+648.260
+595.660
+679.500
+794.000
+818.580
+875.170
+972.330
+1023.79
+1076.80
+1149.86
+937.350
+1026.54
+1085.01
+1024.26
+1192.46
+1342.43
+1421.20
+1499.90
+1629.39
+1682.78
+1670.77
+1813.36
+1982.01
+2099.93
+1936.64
+2068.30
+2288.16
+2286.39
+2362.32
+2496.24
+2496.69
+2359.36
+2665.49
+3002.08
+3163.91
+3343.65
+3619.29
+3422.14
+3457.60

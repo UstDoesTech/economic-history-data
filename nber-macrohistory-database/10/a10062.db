@@ -1,0 +1,51 @@
+"c           VAR 0176      10062 CAP TAL 1R 919-946               MD= 1E-37   "
+"c           REF 0176         LOC 1545 WIDTH  9             DK  25 COL 35-43  "
+"c                                                 EXP DEC=  3                "
+"c                                                                            "
+"c              DEPRECIATION, BUSINESS CAPITAL                                "
+"c              ------------------------------                                "
+"c                                                                            "
+"c              NBER SERIES:  10062                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1919-1946                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  S. FABRICANT, CAPITAL CONSUMPTION AND ADJUSTMENT     "
+"c              (NBER), 1938, TABLE 29, P. 160                                "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c                                                                            "
+-1
+1919.
+1946.
+3.41100
+3.58500
+3.63200
+3.94900
+4.04400
+4.15400
+4.38600
+4.86100
+4.87700
+5.17500
+5.49800
+5.54900
+5.48100
+5.11900
+4.87900
+4.74500
+4.72100
+4.70000
+4.90000
+5.00000
+5.10000
+5.10000
+5.70000
+6.40000
+6.90000
+7.80000
+7.80000
+6.30000

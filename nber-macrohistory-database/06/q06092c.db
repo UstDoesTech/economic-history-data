@@ -1,0 +1,87 @@
+"c           VAR 0136      06092 FAT HIP 3S 926-963               MD= 1E-37   "
+"c           REF 0136         LOC 1185 WIDTH  9             DK  19 COL 53-61  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              MANUFACTURERS' SHIPMENTS, TOTAL, VALUE, SEASONALLY ADJUSTED   "
+"c              -----------------------------------------------------------   "
+"c                                                                            "
+"c              NBER SERIES:  06092                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST,1926 - FOURTH,1938                 "
+"c              MONTHLY COVERAGE:  01/1939-09/1963                            "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY SOURCE           "
+"c              SOURCE:  U.S. DEPARTMENT OF COMMERCE, DATA FOR 1942-1945 AND  "
+"c              1948-1949 ARE FROM UNPUBLISHED TABLES OBTAINED FROM THE       "
+"c              OFFICE OF BUSINESS ECONOMICS; DATA FOR 1946-1947 AND          "
+"c              1950-1962 ARE FROM SURVEY OF CURRENT BUSINESS, OCTOBER 1950,  "
+"c              MAY 1955 AND FOLLOWING MONTHLY ISSUES (ALSO SEE 1961          "
+"c              SUPPLEMENT)                                                   "
+"c                                                                            "
+"c              NOTES:  SERIES 06092 IS PRESENTED HERE AS FOUR                "
+"c              VARIABLES--(1)--SEASONALLY ADJUSTED DATA, 1929-1944           "
+"c              (2)--ORIGINAL DATA, 1942-1963  (3)--SEASONALLY ADJUSTED       "
+"c              DATA, 1926-1963  (4)--ORIGINAL DATA, 1947-1969.               "
+"c                   THE SEGMENT WAS DISCONTINUED AFTER SEPTEMBER 1963 AND    "
+"c              WAS REPLACED BY NEW ESTIMATES COMPILED BY THE BUREAU OF THE   "
+"c              CENSUS AND BASED ON THE ANNUAL SURVEY OF MANUFACTURERS.       "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1926.1
+1938.4
+15.2700
+15.0700
+15.6200
+15.7000
+15.8300
+15.7400
+15.7300
+15.3800
+15.8200
+15.9500
+16.8200
+17.3300
+17.3100
+17.8200
+18.2100
+16.9200
+15.4200
+14.9400
+13.7400
+12.9300
+11.3300
+11.3400
+10.6400
+9.64000
+8.27000
+7.44000
+7.26000
+7.80000
+7.02000
+8.54000
+10.0200
+8.75000
+10.8000
+11.3700
+10.3800
+10.5900
+12.1800
+11.9200
+12.4400
+13.8700
+13.5300
+14.4500
+15.2900
+16.9300
+17.0500
+17.2000
+16.9100
+14.6000
+12.6900
+12.1700
+13.5600
+15.5800

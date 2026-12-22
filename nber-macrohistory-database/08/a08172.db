@@ -1,0 +1,45 @@
+"c           VAR 0411      08172 NAG EMPL A 919-938               MD= 1E-37   "
+"c           REF 0411         LOC  933 WIDTH  9             DK  15 COL 71-79  "
+"c                                                                            "
+"c                                                                            "
+"c              NONAGRICULTURAL EMPLOYMENT                                    "
+"c              --------------------------                                    "
+"c                                                                            "
+"c              NBER SERIES:  08172                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  THOUSANDS OF PERSONS                                  "
+"c              ANNUAL COVERAGE:  1919-1938                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  SIMON KUZNETS, NATIONAL INCOME AND ITS COMPOSITION,  "
+"c              1919-38, PP. 314 AND 814, 1941.                               "
+"c                                                                            "
+"c              NOTES:  THIS SERIES EXCLUDES THE MILITARY.                    "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "         
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1919.
+1938.
+27265.0
+28322.0
+34680.0
+26276.0
+29116.0
+28856.0
+29484.0
+30828.0
+30966.0
+31168.0
+32821.0
+30753.0
+27405.0
+24065.0
+23996.0
+26460.0
+27596.0
+29463.0
+31272.0
+28793.0

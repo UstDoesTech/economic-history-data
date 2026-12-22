@@ -1,0 +1,160 @@
+"c           VAR 0219      05012 NEWPEAK 3R 947-956               MD= 1E-37   "
+"c           REF 0219         LOC 1932 WIDTH  9             DK  31 COL 44-52  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              PAPER STOCKS, EXCLUDING BUILDING PAPER, NEWSPRINT, AND        "
+"c              PAPERBOARD, END OF THE MONTH                                  "
+"c              ------------------------------------------------------        "
+"c                                                                            "
+"c              NBER SERIES:  05012                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  THOUSANDS OF SHORT TONS                               "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1947-12/1956                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. DEPARTMENT OF COMMERCE, DATA FOR 1947-1951:     "
+"c              OFFICE OF BUSINESS ECONOMICS, CURRENT BUSINESS ANALYSIS       "
+"c              DIVISION, DIRECT FROM FILES TO NBER, AUGUST 23, 1954; DATA    "
+"c              FOR 1955-1956:  SURVEY OF CURRENT BUSINESS, 1955 STATISTICAL  "
+"c              SUPPLEMENT AND MONTHLY ISSUES, JULY 1955 AND SUBSEQUENT       "
+"c              ISSUES                                                        "
+"c                                                                            "
+"c              NOTES:  SERIES 05012 IS PRESENTED HERE AS FIVE                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1917-1933 (2)--ORIGINAL DATA,  "
+"c              1934-1947 (3)--ORIGINAL, 1947-1955 (4)--ORIGINAL, 1934-1947   " 
+"c              (5)--ORIGINAL, 1947-1956.                                     "
+"c                   ACCORDING TO A NEW METHOD USED BY THE AMERICAN PAPER     "
+"c              AND PULP ASSOCIATION, PRODUCTION FIGURES EMPLOYED IN          "
+"c              COMPILING STOCKS ARE ADJUSTED IN SUCH A WAY THAT THE          "
+"c              PRODUCTION REPORTED BY INDIVIDUAL ASSOCIATIONS IS WEIGHTED    "
+"c              ACCORDING TO ITS RATIO TO PRODUCTION REPORTED BY THE U.S.     "
+"c              BUREAU OF THE CENSUS (INFORMATION IS IN THE OBE LETTER OF     "
+"c              APRIL 11, 1955.)                                              "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1947.01
+1956.12
+198.800
+188.200
+199.900
+198.200
+202.200
+210.300
+207.400
+201.600
+209.500
+205.900
+212.700
+209.700
+219.700
+219.500
+223.800
+229.800
+233.600
+248.500
+242.200
+254.800
+267.600
+270.900
+279.500
+286.400
+292.100
+295.700
+303.300
+303.800
+312.300
+320.300
+307.400
+308.900
+302.500
+302.400
+304.900
+302.000
+305.900
+306.300
+303.800
+303.100
+306.500
+304.200
+298.100
+287.200
+281.500
+275.900
+268.000
+254.400
+269.200
+276.100
+273.100
+272.300
+272.400
+283.200
+287.600
+287.600
+310.000
+306.900
+322.200
+325.600
+368.800
+383.700
+398.500
+402.900
+398.300
+404.800
+399.100
+410.000
+414.700
+410.200
+408.800
+402.300
+398.400
+393.500
+407.900
+419.200
+414.500
+401.000
+383.900
+388.100
+387.200
+382.400
+397.300
+405.600
+394.600
+406.200
+412.500
+410.400
+417.900
+414.400
+410.600
+421.600
+428.200
+432.500
+437.800
+436.200
+445.700
+420.600
+413.500
+422.700
+426.700
+433.000
+436.900
+446.900
+446.100
+459.400
+471.100
+442.000
+391.000
+401.800
+397.500
+401.700
+401.600
+399.000
+397.700
+408.000
+410.800
+409.000
+429.800
+431.000

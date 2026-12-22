@@ -1,0 +1,46 @@
+"c           VAR 0277      05078 STONE   1R 918-934               MD= 1E-37   "
+"c           REF 0277         LOC 2454 WIDTH  9             DK  39 COL 62-70  "
+"c                                                                            "
+"c                                                                            "
+"c              INVENTORY HOLDINGS ON DECEMBER 31 IN CURRENT VALUATION,       "
+"c              STONE, CLAY, AND GLASS AND RELATED PRODUCTS COMPANIES         "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES:  05078                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1918-1934                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  COMPILED BY MOSES ABRAMOVITZ;  SEE HIS INVENTORIES   "
+"c              AND BUSINESS CYCLES, WITH SPECIAL REFERENCE TO                "
+"c              MANUFACTURERS' INVENTORIES.                                   "
+"c                                                                            "
+"c              NOTES:  SERIES 05078 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1918-1934 (2)--ORIGINAL DATA,  "
+"c              1934-1941.                                                    "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1918.
+1934.
+179.000
+213.000
+321.000
+279.000
+278.000
+293.000
+295.000
+312.000
+358.000
+366.000
+358.000
+375.000
+375.000
+305.000
+250.000
+241.000
+243.000

@@ -1,0 +1,120 @@
+"c           VAR 0145      06110 NET RAT 3R 947-969               MD= 1E-37   "
+"c           REF 0145         LOC 1266 WIDTH  9             DK  20 COL 71-79  "
+"c                                                                            "
+"c                                                                            "
+"c              NET SALES, ALL MANUFACTURING CORPORATIONS                     "
+"c              -----------------------------------------                     "
+"c                                                                            "
+"c              NBER SERIES:  06110                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1947-THIRD,1969                   "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  QUARTERLY FINANCIAL REPORTS, U.S. MANUFACTURING      "
+"c              CORPORATIONS.                                                 "
+"c                                                                            "
+"c              NOTES:  THESE FIGURES HAVE BEEN ADJUSTED FOR SAMPLE CHANGES   "
+"c              BY T. HULTGREN.                                               "
+"c                   NEWSPAPERS ARE INCLUDED BEGINNING IN 1969.               "
+"c                                                                            "
+"c              DECK IDENTIFICATION IS: '21'                  DK  21 COL   1- 2"
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 3/3/94.                           "
+"c                                                                            "
+-4
+1947.1
+1969.4
+42361.0
+44132.0
+44630.0
+49285.0
+47844.0
+48812.0
+50346.0
+51293.0
+47113.0
+46105.0
+46490.0
+45691.0
+46139.0
+52128.0
+58235.0
+61245.0
+63574.0
+64243.0
+61100.0
+65120.0
+62817.0
+63685.0
+62964.0
+69975.0
+68446.0
+71291.0
+68927.0
+67074.0
+63111.0
+64930.0
+62826.0
+66824.0
+68069.0
+72551.0
+71773.0
+76302.0
+74517.0
+76958.0
+74697.0
+81084.0
+79649.0
+80943.0
+79621.0
+79826.0
+72486.0
+74428.0
+76015.0
+81663.0
+80695.0
+88422.0
+83188.0
+85675.0
+85755.0
+88092.0
+84854.0
+86989.0
+82592.0
+89847.0
+88831.0
+95154.0
+92833.0
+99158.0
+96218.0
+101708.
+96648.0
+105066.
+102951.
+108013.
+104565.
+111864.
+110152.
+116491.
+114862.
+123968.
+121454.
+131917.
+129911.
+140969.
+137822.
+145457.
+136989.
+145126.
+141536.
+151776.
+148862.
+158913.
+155727.
+168409.
+162781.
+176057.
+172419.
+NA

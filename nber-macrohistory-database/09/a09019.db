@@ -1,0 +1,55 @@
+"c           VAR 0108      09019 TRSPORT 1R 916-940               MD= 1E-37   "
+"c           REF 0108         LOC  933 WIDTH  9             DK  15 COL 53-61  "
+"c                                                                            "
+"c                                                                            "
+"c              DEFICITS, TRANSPORTATION AND OTHER PUBLIC UTILITY COMPANIES   "
+"c              -----------------------------------------------------------   "
+"c                                                                            "
+"c              NBER SERIES:  09019                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1916-1940                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUREAU OF INTERNAL REVENUE:  STATISTICS OF INCOME,   "
+"c              1916 AND SUCCESSIVE YEARS.                                    "
+"c                                                                            "
+"c              NOTES:  THE DATA FOR 1936-1940 WERE COMPUTED BY NBER FROM     "
+"c              DATA IN STATISTICS OF INCOME (SEE NOTES); 1938 WAS ADJUSTED   "
+"c              BY NBER TO CONFORM TO 1937 INDUSTRIAL CLASSIFICATION (SEE     "
+"c              NOTES).                                                       "
+"c                   THE DATA FOR 1939-1940 ARE BASED ON 1938 STANDARD        "
+"c              INDUSTRIAL CLASSIFICATION.                                    "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1916.
+1940.
+77000.0
+60145.0
+98779.0
+84109.0
+150505.
+323369.
+196480.
+125650.
+13753.0
+134745.
+120174.
+197472.
+173170.
+190692.
+333528.
+605249.
+839051.
+743116.
+642896.
+572047.
+382567.
+444825.
+566585.
+377274.
+295585.

@@ -1,0 +1,51 @@
+"c           VAR 0099      03082 CO TEAM 2R 935-939               MD= 1E-37   "
+"c           REF 0099         LOC  852 WIDTH  9             DK  14 COL 35-43  "
+"c                                                                            "
+"c                                                                            "
+"c              AGGREGATE COAL CONSUMPTION BY FREIGHT STEAM LOCOMOTIVES       "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES:  03082                                           "
+"c              AREA COVERED:  GREAT BRITAIN                                  "
+"c              UNITS:  MILLIONS OF POUNDS OF COAL                            "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST,1935 - FIRST,1939                  "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  COMPUTED BY NBER FROM MINISTRY OF TRANSPORT DATA IN  "
+"c             "RAILWAY STATISTICS".                                          "
+"c                                                                            "
+"c              NOTES:  SERIES 03082 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1921-1935  (2)--ORIGINAL DATA, "
+"c              1935-1939                                                     "
+"c                   DATA WERE DERIVED BY ADDING FREIGHT STEAM LOOCOMOTIVE    "
+"c              MILES TO DEPARTMENTAL MILES AND MULTIPLYING THE RESULT BY     "
+"c              POUNDS OF COAL CONSUMED PER ENGINE-MILE OF FREIGHT            "
+"c              (INCLUDING DEPARTMENTAL AND SHUNTING).                        "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1935.1
+1939.4
+3947.00
+3533.00
+3394.00
+3972.00
+4204.00
+3653.00
+3537.00
+4090.00
+4260.00
+3886.00
+3690.00
+4140.00
+4246.00
+3585.00
+3319.00
+3777.00
+3979.00
+NA
+NA
+NA

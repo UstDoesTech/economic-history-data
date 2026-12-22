@@ -1,0 +1,67 @@
+"c           VAR 0073      01032 EAT AGE 1R 878-917               MD= 1E-37   "
+"c           REF 0073         LOC  618 WIDTH  9             DK  10 COL 53-61  "
+"c                                                                            "
+"c                                                                            "
+"c              WHEAT CROP ACREAGE                                            "
+"c              ------------------                                            "
+"c                                                                            "
+"c              NBER SERIES:  01032                                           "
+"c              AREA COVERED:  GERMANY                                        "
+"c              UNITS:  THOUSAND OF HECTARES                                  "
+"c              ANNUAL COVERAGE:  1878-1917                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DATA FOR 1818-1885: STATISTICHES HANDBUCH I, P.      "
+"c              148.  DATA FOR 1886-1917:  STATISTICHES JAHRBUCH.             "
+"c                                                                            "
+"c              NOTES:  SERIES 01032 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1878-1917  (2)--ORIGINAL       "
+"c              DATA, 1911-1937  (3)--ORIGINAL DATA, 1933-1944.               "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1878.
+1917.
+1819.00
+1821.00
+1821.00
+1823.00
+1827.00
+1926.00
+1924.00
+1919.00
+1917.00
+1920.00
+1933.00
+1956.00
+1960.00
+1885.00
+1976.00
+2044.00
+1980.00
+1931.00
+1927.00
+1921.00
+1969.00
+2016.00
+2049.00
+1581.00
+1912.00
+1807.00
+1918.00
+1927.00
+1936.00
+1747.00
+1885.00
+1831.00
+1943.00
+1974.00
+1926.00
+1974.00
+1996.00
+2003.00
+1683.00
+1518.00

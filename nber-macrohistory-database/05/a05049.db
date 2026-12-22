@@ -1,0 +1,48 @@
+"c           VAR 0331      05049 ALL AIL 1R 919-938               MD= 1E-37   "
+"c           REF 0331         LOC 2940 WIDTH  9             DK  47 COL 44-52  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              VALUE OF ALL RETAIL INVENTORIES IN 1929 PRICES                "
+"c              ----------------------------------------------                "
+"c                                                                            "
+"c              NBER SERIES:  05049                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1919-1938                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DATA FOR THIS VARIABLE WERE DERIVED BY NBER FROM     "
+"c              STATISTICS ON COMMODITY FLOW AND CAPITAL FORMATION; DATA FOR  "
+"c              1934-1937 ARE FROM NOTES OF THE THE CAPITAL FORMATION STUDY   "
+"c                                                                            "
+"c              NOTES:  COVERAGE INCLUDES INVENTORIES OF PERISHABLES (SERIES  "
+"c              05052), DURABLES (SERIES 05051), AND SEMI-DURABLE             "
+"c              COMMODITIES (05050), IN 1929 PRICES, FIRST VARIANT.           "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1919.
+1938.
+4.59000
+5.44000
+6.18000
+6.21000
+6.38000
+7.09000
+6.97000
+7.15000
+7.70000
+7.46000
+7.71000
+8.15000
+7.78000
+7.48000
+6.45000
+5.96000
+6.07000
+6.05000
+6.54000
+6.95000

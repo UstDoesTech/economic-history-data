@@ -1,0 +1,123 @@
+"c           VAR 0014      03068 LE CARS 2S 920-943               MD= 1E-37   "
+"c           REF 0014         LOC   87 WIDTH  9             DK   2 COL 26-34  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              RAILROAD FREIGHT TONS ORIGINATED, CARLOAD, SEASONALLY         "
+"c              ADJUSTED                                                      "
+"c              -----------------------------------------------------         "
+"c                                                                            "
+"c              NBER SERIES:  03068                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF TONS                                      "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST,1920 - FIRST,1943                  "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY NBER             "
+"c              SOURCE:  DATA COMPUTED BY NBER FROM SEASONALLY ADJUSTED DATA  "
+"c              FOR SERIES 03069 (RAILROAD FREIGHT TONS ORIGINATED, LESS      "
+"c              THAN CARLOAD) SUBTRACTED FROM SEASONALLY ADJUSTED DATA FOR    "
+"c              SERIES 03062 (REVENUE TONS ORIGINATED,CLASS I STEAM           "
+"c              RAILWAYS)                                                     "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1920.1
+1943.4
+295.900
+298.500
+307.500
+299.500
+234.700
+222.200
+220.000
+223.000
+240.000
+216.500
+235.300
+285.000
+308.600
+328.400
+306.700
+291.300
+300.400
+278.500
+275.900
+293.000
+297.400
+306.200
+306.100
+296.200
+305.000
+326.700
+330.100
+331.400
+327.700
+322.200
+311.300
+286.300
+299.200
+311.800
+313.800
+318.600
+314.000
+339.500
+339.500
+309.000
+291.500
+301.900
+283.800
+249.900
+234.400
+232.700
+216.700
+191.600
+177.500
+147.200
+141.700
+167.400
+153.000
+161.100
+189.500
+176.400
+206.400
+197.100
+175.800
+176.000
+200.200
+193.300
+182.200
+201.200
+224.500
+230.000
+234.400
+251.300
+258.500
+269.400
+253.300
+220.400
+188.100
+174.500
+185.700
+208.400
+207.900
+195.800
+225.800
+252.700
+236.300
+245.000
+255.900
+254.800
+277.700
+299.900
+318.400
+308.900
+322.500
+373.200
+357.700
+347.500
+367.800
+NA
+NA
+NA

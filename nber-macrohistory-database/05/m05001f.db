@@ -1,0 +1,81 @@
+"c           VAR 0046      05001 OFWHEAT 3R 953-965               MD= 1E-37   "
+"c           REF 0046         LOC  375 WIDTH  9             DK   6 COL 62-70  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              COMMERCIAL STOCKS OF WHEAT, END OF THE MONTH                  "
+"c              --------------------------------------------                  "
+"c                                                                            "
+"c              NBER SERIES:  05001                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF BUSHELS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  05/1953-05/1956                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. DEPARTMENT OF COMMERCE:  SURVEY OF CURRENT      "
+"c              BUSINESS, MONTHLY                                             "
+"c                                                                            "
+"c              NOTES:  SERIES 05001 IS PRESENTED HERE AS SIX                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1873-1885 (2)--ORIGINAL DATA,  "
+"c              1884-1889 (3)--ORIGINAL, 1888-1905 (4)--ORIGINAL, 1904-1928   "
+"c              (5)--ORIGINAL, 1927-1954 (6)--ORIGINAL, 1953-1956.            "
+"c                  DATA WERE REVISED BEGINNING IN MAY 1953 TO EXCLUDE        "
+"c              CCC-OWNED WHEAT IN THE MOTHBALL FLEET (SEE SCB, JULY 1954,    "
+"c              PP. 5-29; DO NOT USE THE 1955 SUPPLEMENT OF SCB WHICH SHOWS   "
+"c              ERRORS IN 1953, GETTING THE TWO DIFFERENT COVERAGES           "
+"c              CONFUSED.)                                                    "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1953.01
+1956.12
+NA
+NA
+NA
+NA
+201.200
+229.600
+328.400
+334.600
+342.200
+335.900
+327.200
+316.800
+311.600
+303.700
+316.000
+295.100
+291.200
+296.700
+394.600
+414.600
+422.800
+413.500
+387.200
+374.400
+366.900
+356.200
+351.900
+351.700
+364.500
+380.400
+427.400
+446.100
+448.700
+44.0000
+421.200
+403.200
+390.700
+381.700
+366.400
+357.300
+341.300
+NA
+NA
+NA
+NA
+NA
+NA
+NA

@@ -1,0 +1,71 @@
+"c           VAR 0055      12018D DEFCLR 1A 875-936               MD= 1E-37   "
+"c           REF 0055         LOC  456 WIDTH  9             DK   8 COL 17-25  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              DEFLATED BANK CLEARINGS, OUTSIDE NEW YORK                     "
+"c              -----------------------------------------                     "
+"c                                                                            "
+"c              NBER SERIES:  12018D                                          "
+"c              AREA COVERED:  U.S.--EXCLUDING NEW YORK                       "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1875-1921                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  F.R. MACAULAY,"THE MOVEMENTS OF INTEREST RATES,      "
+"c              BOND YIELDS AND STOCK PRICES IN THE U.S. SINCE 1856," NBER    "
+"c              PUBLICATION #33, 1938, APPENDIX--TABLE 27, P A255-A269.       "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 10/4/93.                          " 
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1875.
+1921.
+398.730
+399.450
+395.170
+390.760
+458.310
+534.430
+633.930
+626.320
+648.760
+617.490
+632.610
+727.430
+827.610
+835.220
+909.420
+1034.18
+1028.82
+1118.86
+1034.08
+982.880
+1082.42
+1036.14
+1100.70
+1225.30
+1441.87
+1401.37
+1597.17
+1664.42
+1692.58
+1710.25
+1897.07
+2040.47
+2080.22
+1930.46
+2201.65
+2289.89
+2310.33
+2444.78
+2503.26
+2402.20
+2490.76
+2862.74
+3084.13
+3275.28
+3500.25
+3571.09
+3339.51

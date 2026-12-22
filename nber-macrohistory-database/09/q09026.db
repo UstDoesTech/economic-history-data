@@ -1,0 +1,36 @@
+"c           VAR 0051      09026 REVENUE 3R 907-963               MD= 1E-37   "
+"c           REF 0051         LOC  420 WIDTH  9             DK   7 COL 44-52  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              NET REVENUE FROM RAILWAY OPERATIONS, CLASS I RAILROADS,       "
+"c              INTERSTATE COMMERCE COMMISSION.                               "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES:  09026                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1962 - FOURTH, 1963               "
+"c              MONTHLY COVERAGE:  07/1907-12/1961                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  COMPUTED BY NBER FROM ORIGINAL DATA OF TOTAL         "
+"c              OPERATING REVENUES SERIES (03016) MINUS TOTAL OPERATING       "
+"c              EXPENSES OF RAILROADS SERIES (03040), CLASS I RAILROADS       "
+"c                                                                            "
+"c              NOTES:  AFTER 1961, MONTHLY DATA NO LONGER PUBLISHED, ONLY    "
+"c              QUARTERLY DATA AVAILABLE.                                     "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c                                                                            "
+-4
+1962.1
+1963.4
+463.600
+525.300
+500.100
+531.900
+440.000
+590.500
+523.900
+553.100

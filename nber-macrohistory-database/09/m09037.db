@@ -1,0 +1,193 @@
+"c           VAR 0195      09037 DE BANK 3R 921-933               MD= 1E-37   "
+"c           REF 0195         LOC 1716 WIDTH  9             DK  28 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              NUMBER OF SUSPENDED BANKS, MEMBER BANKS OF THE FEDERAL        "
+"c              RESERVE SYSTEM, STATE AND NATIONAL                            "
+"c              ------------------------------------------------------        "
+"c                                                                            "
+"c              NBER SERIES:  09037                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  NUMBER                                                "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1921-02/1933                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FEDERAL RESERVE BOARD, ANNUAL REPORTS, 1932, PP.     "
+"c              152-154, AND 1933, P. 223.                                    "
+"c                                                                            "
+"c              NOTES:  DATA REFLECT BANKS CLOSED ON ACCOUNT OF FINANCIAL     "
+"c              DIFFICULTIES BY ORDER OF SUPERVISORY AUTHORITIES OR BY        "
+"c              DIRECTORS OF THE BANK.  DATA INCLUDE BANKS SUBSEQUENTLY       "
+"c              REOPENED, BUT DO NOT INCLUDE VOLUNTARY LIQUIDATIONS.  THE     "
+"c              COVERAGE ENDS IN FEBRUARY 1933, DUE TO BANKING LEGISLATION    "
+"c              ENACTED IN MARCH WHICH RENDERS FURTHER DATA INCOMPARABLE      "
+"c              (THE EMERGENCY BANKING ACT).                                  "
+"c                   IN THE AUTUMN OF 1931, THE NATIONAL CREDIT CORPORATION   "
+"c              WAS FORMED UNDER THE SPONSORSHIP OF BANKS, TO MAKE LOANS TO   "
+"c              BANKS IN DIFFICULTY.  IN FEBRUARY 1932, THE RECONSTRUCTION    "
+"c              FINANCE CORPORATION WAS FORMED, LEADING TO A REDUCTION IN     "
+"c              THE RATE OF SUSPENSIONS (SEE 1932 REPORT).                    "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1921.01
+1933.12
+9.00000
+3.00000
+5.00000
+5.00000
+5.00000
+2.00000
+4.00000
+5.00000
+3.00000
+11.0000
+9.00000
+10.0000
+7.00000
+10.0000
+4.00000
+3.00000
+3.00000
+3.00000
+3.00000
+3.00000
+2.00000
+9.00000
+5.00000
+10.0000
+7.00000
+7.00000
+10.0000
+5.00000
+7.00000
+7.00000
+7.00000
+8.00000
+6.00000
+10.0000
+26.0000
+22.0000
+39.0000
+26.0000
+17.0000
+11.0000
+8.00000
+8.00000
+7.00000
+6.00000
+2.00000
+9.00000
+14.0000
+13.0000
+32.0000
+17.0000
+7.00000
+14.0000
+14.0000
+5.00000
+3.00000
+4.00000
+5.00000
+13.0000
+11.0000
+21.0000
+11.0000
+10.0000
+6.00000
+6.00000
+10.0000
+16.0000
+5.00000
+8.00000
+7.00000
+20.0000
+31.0000
+28.0000
+26.0000
+16.0000
+16.0000
+9.00000
+13.0000
+8.00000
+2.00000
+5.00000
+6.00000
+9.00000
+6.00000
+6.00000
+8.00000
+10.0000
+10.0000
+6.00000
+5.00000
+2.00000
+2.00000
+4.00000
+4.00000
+3.00000
+9.00000
+10.0000
+6.00000
+15.0000
+7.00000
+4.00000
+7.00000
+10.0000
+9.00000
+3.00000
+3.00000
+5.00000
+5.00000
+7.00000
+13.0000
+19.0000
+9.00000
+7.00000
+2.00000
+11.0000
+9.00000
+9.00000
+9.00000
+10.0000
+33.0000
+57.0000
+25.0000
+20.0000
+19.0000
+20.0000
+26.0000
+36.0000
+18.0000
+41.0000
+62.0000
+125.000
+43.0000
+81.0000
+87.0000
+30.0000
+7.00000
+11.0000
+20.0000
+48.0000
+24.0000
+19.0000
+16.0000
+20.0000
+25.0000
+24.0000
+59.0000
+27.0000
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

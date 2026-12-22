@@ -1,0 +1,240 @@
+"c           VAR 0429      08136 EMP CONS R 924-939               MD= 1E-37   "
+"c           REF 0429         LOC 1095 WIDTH  9             DK  18 COL 44-52  "
+"c                                                                            "
+"c                                                                            "
+"c              EMPLOYMENT IN CONSUMERS' DURABLE GOODS TRADES                 "
+"c              ---------------------------------------------                 "
+"c                                                                            "
+"c              NBER SERIES:  08136                                           "
+"c              AREA COVERED:  UNITED KINGDOM --GREAT BRITAIN                 "
+"c              UNITS:  THOUSANDS                                             "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1924-07/1939                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  E.H. PHELPS BROWN AND G.L.S. SHACKLE,"BRITISH        "
+"c              ECONOMIC FLUCTUATIONS, 1924-1938," OXFORD ECONOMIC PAPERS     "
+"c              NO.2, MAY 1939, PP.100 AND FOLLOWING.                         "
+"c                                                                            "
+"c              NOTES: NOTE THAT EMPLOYMENT IN BUILDING AND THE MAKING OF     "
+"c              BUILDING MATERIALS HAS BEEN INCLUDED AS A WHOLE, WITHOUT      "
+"c              ALLOWANCE FOR BUILDING OF BUSINESS PREMISES; AND THAT         "
+"c              AIRCRAFT EMPLOYMENT CANNOT BE SEPARATED FROM THE MOTOR        "
+"c              TRADE.                                                        "
+"c                   THESE DATA ARE BASED ON THE ESTIMATED TOTAL INSURED      "
+"c              PERSONS EMPLOYED IN THE FOLLOWING TRADES: (I) MINERAL         "
+"c              MATERIALS.   STONE QUARRYING AND MINING; SLATE QUARRYING AND  "
+"c              MINING; CLAY, SAND, GRAVEL, AND CHALK PITS; ARTIFICIAL STONE  "
+"c              AND CONCRETE, ETC.; CEMENT, LIMEKILNS AND WHITING; BRICK,     "
+"c              TILE, PIPE, ETC. MAKING. (II) MANUFACTURED MATERIALS.         "
+"c              GLASS (EXCLUDING BOTTLES AND SCIENTIFIC GLASS); PAINT,        "
+"c              VARNISH; READ LEAD, ETC.; STOVE, GRATE, PIPE, ETC.,AND        "
+"c              GENERAL IRON FOUNDING; HEATING, AND VENTILATING APPARATUS.    "
+"c              (III) BUILDING. (IV) MOTOR VEHICLES, CYCLES, AND AIRCRAFT.    "
+"c              (V) TIMBER AND FURNISHINGS.   SAWMILLING AND MACHINED         "
+"c              WOODWORK; FURNITURE MAKING, UPHOLSTERING, ETC., OTHER         "
+"c              WOODWORKING; WALLPAPER MAKING; CARPETS; OILCLOTH, LINOLEUM,   "
+"c              ETC.                                                          "
+"c                   THESE FIGURES WERE COMPUTED BY THE AUTHORS USING THEIR   "
+"c              OWN METHOD. SEE P.134 OF THE  SOURCE FOR THE DESCRIPTION.     "
+"c                  "THE FIGURES FOR 1937 ONWARDS ARE BASED ON A NEW METHOD   "
+"c              OF COUNTING UNEMPLOYED WHICH RAISES THEM SLIGHTLY RELATIVELY  "
+"c              TO PREVIOUS FIGURES" (SOURCE P.105).                          "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+-12
+1924.01
+1939.12
+1194.00
+1222.00
+1249.00
+1262.00
+1271.00
+1275.00
+1262.00
+1254.00
+1265.00
+1267.00
+1259.00
+1273.00
+1266.00
+1284.00
+1307.00
+1322.00
+1336.00
+1342.00
+1338.00
+1341.00
+1343.00
+1343.00
+1340.00
+1329.00
+1323.00
+1352.00
+1386.00
+1404.00
+1343.00
+1347.00
+1351.00
+1359.00
+1363.00
+1361.00
+1357.00
+1378.00
+1374.00
+1406.00
+1443.00
+1465.00
+1483.00
+1486.00
+1481.00
+1476.00
+1462.00
+1447.00
+1431.00
+1410.00
+1391.00
+1412.00
+1452.00
+1462.00
+1473.00
+1463.00
+1459.00
+1459.00
+1460.00
+1454.00
+1442.00
+1443.00
+1394.00
+1347.00
+1469.00
+1498.00
+1513.00
+1518.00
+1519.00
+1510.00
+1499.00
+1481.00
+1456.00
+1448.00
+1422.00
+1420.00
+1437.00
+1455.00
+1466.00
+1458.00
+1438.00
+1431.00
+1422.00
+1405.00
+1375.00
+1360.00
+1306.00
+1314.00
+1349.00
+1385.00
+1401.00
+1394.00
+1387.00
+1372.00
+1357.00
+1333.00
+1312.00
+1297.00
+1244.00
+1248.00
+1290.00
+1308.00
+1306.00
+1308.00
+1292.00
+1293.00
+1292.00
+1292.00
+1284.00
+1281.00
+1221.00
+1249.00
+1328.00
+1381.00
+1421.00
+1430.00
+1430.00
+1447.00
+1458.00
+1472.00
+1470.00
+1435.00
+1429.00
+1465.00
+1504.00
+1547.00
+1573.00
+1583.00
+1572.00
+1577.00
+1577.00
+1578.00
+1566.00
+1561.00
+1514.00
+1550.00
+1607.00
+1635.00
+1650.00
+1661.00
+1666.00
+1674.00
+1674.00
+1682.00
+1674.00
+1671.00
+1560.00
+1653.00
+1727.00
+1766.00
+1800.00
+1805.00
+1806.00
+1816.00
+1818.00
+1817.00
+1804.00
+1778.00
+1777.00
+1802.00
+1808.00
+1871.00
+1883.00
+1903.00
+1900.00
+1903.00
+1908.00
+1904.00
+1879.00
+1798.00
+1804.00
+1827.00
+1870.00
+1891.00
+1903.00
+1898.00
+1890.00
+1903.00
+1894.00
+1881.00
+1874.00
+1865.00
+1791.00
+1843.00
+1902.00
+1934.00
+1969.00
+1991.00
+2004.00
+NA
+NA
+NA
+NA
+NA

@@ -1,0 +1,119 @@
+"c           VAR 0165      10026 PRI VAT 2R 946-967               MD= 1E-37   "
+"c           REF 0165         LOC 1446 WIDTH  9             DK  23 COL 62-70  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              GROSS PRIVATE DOMESTIC INVESTMENT, TOTAL                      "
+"c              ----------------------------------------                      "
+"c                                                                            "
+"c              NBER SERIES:  10026                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS AT ANNUAL RATES                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1946 - FOURTH, 1967               "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. DEPARTMENT OF COMMERCE, DATA FOR 1946-1963:     "
+"c             "NATIONAL INCOME AND PRODUCT ACCOUNTS OF THE U.S.,             "
+"c              1929-1965," A SUPPLEMENT TO THE SURVEY OF CURRENT BUSINESS,   "
+"c              AUGUST 1966; DATA FOR 1964-1967:  SCB, MONTHLY ISSUES         "
+"c                                                                            "
+"c              NOTES:  SERIES 10026 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1939-1946 (2)--ORIGINAL DATA,  "         "
+"c              1946-1967.                                                    "
+"c                   UNADJUSTED FIGURES WERE MULTIPLIED BY FOUR TO DERIVE     "
+"c              TOTALS AT ANNUAL RATES.                                       "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1946.1
+1967.4
+26.4000
+27.2000
+37.2000
+32.0000
+34.0000
+27.6000
+34.8000
+39.2000
+44.4000
+41.6000
+52.0000
+46.4000
+41.2000
+28.4000
+40.4000
+32.8000
+46.0000
+45.6000
+60.0000
+64.8000
+63.2000
+60.4000
+62.0000
+51.6000
+57.6000
+44.0000
+53.2000
+52.8000
+56.4000
+54.0000
+55.2000
+45.2000
+51.6000
+47.6000
+54.0000
+53.6000
+64.4000
+64.8000
+72.0000
+68.8000
+70.8000
+66.8000
+72.8000
+69.6000
+68.8000
+66.4000
+71.2000
+64.8000
+57.2000
+56.0000
+63.2000
+67.6000
+70.8000
+82.0000
+72.8000
+75.6000
+82.8000
+77.6000
+72.8000
+66.0000
+64.0000
+72.4000
+74.8000
+75.2000
+79.6000
+85.6000
+85.2000
+81.6000
+81.2000
+88.8000
+89.2000
+89.2000
+89.6000
+96.0000
+94.0000
+96.4000
+104.400
+108.400
+107.600
+112.000
+117.200
+125.200
+115.600
+126.000
+113.600
+111.200
+112.000
+120.400

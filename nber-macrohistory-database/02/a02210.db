@@ -1,0 +1,103 @@
+"c           VAR 0303      02210 RES CNST   889-955               MD= 1E-37   "
+"c           REF 0303         LOC  583 WIDTH  9             DK  10 COL 26-34  "
+"c                                                                            "
+"c                                                                            "
+"c              NET NONFARM RESIDENTIAL CONSTRUCTION, KUZNETS  (CONSTANT      "
+"c              DOLLARS)                                                      "
+"c              --------------------------------------------------------      "
+"c                                                                            "
+"c              NBER SERIES:  02210                                           "
+"c              AREA COVERED:  U.S. (SEE NOTE)                                "
+"c              UNITS:  MILLION 1929 DOLLARS                                  "
+"c              ANNUAL COVERAGE:  1889-1955                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  SIMON KUZNETS,"CAPITAL IN THE AMERICAN ECONOMY:      "
+"c              ITS FORMATION AND FINANCING," (PRINCETON UNIVERSITY PRESS     "
+"c              FOR NBER, 1961)                                               "
+"c                                                                            "
+"c              NOTES:  NET NONFARM RESIDENTIAL CONSTRUCTION IS OBTAINED BY   "
+"c              SUBTRACTING CAPITAL CONSUMPTION, INCLUDING DEPRECIATION AND   "
+"c              DEMOLITION, FROM GROSS CONSTRUCTION (SERIES 02144).  THE      "
+"c              DEPRECIATION AND DEMOLITION FIGURES FOR 1889- 1953,           "
+"c              PUBLISHED IN GREBLER, BLANK, AND WINNICK,"CAPITAL FORMATION   "
+"c              AND REAL ESTATE," TABLE E-2, PP. 384-385, AND EXPLAINED IN    "
+"c              APPENDIX E OF THAT BOOK, WERE EXTENDED TO 1955 BY KUZNETS     "
+"c              FOLLOWING THE SAME METHODS.                                   "
+"c                  FOR FURTHER INFORMATION SEE THE SOURCE WORKS CITED        "
+"c              ABOVE, INTRODUCTORY NOTES ON KUZNETS DATA, AND LIPSEY AND     "
+"c              PRESTON, P. 254.                                              "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-1
+1889.
+1955.
+1826.00
+1736.00
+1301.00
+1727.00
+1210.00
+1277.00
+1515.00
+1264.00
+1379.00
+1063.00
+1003.00
+459.000
+909.000
+748.000
+778.000
+1007.00
+1960.00
+1700.00
+1293.00
+1337.00
+1691.00
+1093.00
+1039.00
+1172.00
+1216.00
+1124.00
+1255.00
+1203.00
+102.000
+-605.000
+309.000
+-195.000
+853.000
+2340.00
+2928.00
+3572.00
+3896.00
+3803.00
+3419.00
+2999.00
+1623.00
+212.000
+-50.0000
+-928.000
+-1111.00
+-960.000
+-451.000
+147.000
+272.000
+336.000
+979.000
+1146.00
+1389.00
+-302.000
+-1008.00
+-1105.00
+-930.000
+799.000
+1565.00
+2258.00
+2161.00
+3904.00
+2720.00
+2597.00
+2772.00
+3382.00
+4367.00

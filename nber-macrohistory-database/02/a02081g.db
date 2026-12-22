@@ -1,0 +1,74 @@
+"c           VAR 0415      02081GRES BLD    867-913               MD= 1E-37   "
+"c           REF 0415         LOC 1591 WIDTH  9             DK  26 COL 26-34  "
+"c                                                                            "
+"c                                                                            "
+"c              GERMANY: NUMBER OF RESIDENTIAL BUILDINGS CONSTRUCTED,         "
+"c              SPIETHOFF                                                     "
+"c              -----------------------------------------------------         "
+"c                                                                            "
+"c              NBER SERIES: 02081G                                           "
+"c              AREA COVERED: GERMANY (SEE NOTES BELOW)                       "
+"c              UNITS: NUMBER OF UNITS                                        "
+"c              ANNUAL COVERAGE: 1867-1913                                    "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE:"BODEN UND WOHNUNG," ARTHUR SPIETHOFF                  "
+"c                                                                            "
+"c              NOTES: COVERAGE: 1867-73, BREMEN, KOLN, BRESLAU DUISBURG;     "
+"c              1874-79, AACHEN AND KIEL ADDED; 1880-1895, GLADBACH,          "
+"c              DORTMUND, AND FREIBURG ADDED.                                 "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 1/10/94.                          "
+"c                                                                            "
+"c                                                                            "
+-1
+1867.
+1913.
+671.000
+782.000
+1027.00
+749.000
+736.000
+1044.00
+1208.00
+2039.00
+1550.00
+1309.00
+997.000
+668.000
+580.000
+466.000
+516.000
+516.000
+533.000
+685.000
+792.000
+1044.00
+1155.00
+1415.00
+1825.00
+1670.00
+1700.00
+1523.00
+1522.00
+1660.00
+1847.00
+2209.00
+2521.00
+2633.00
+2680.00
+2405.00
+2352.00
+2731.00
+3450.00
+3695.00
+3645.00
+4210.00
+3631.00
+2887.00
+2665.00
+2758.00
+3212.00
+2869.00
+2318.00

@@ -1,0 +1,103 @@
+"c           VAR 0094      09025A NETMIN 2S 920-938               MD= 1E-37   "
+"c           REF 0094         LOC  807 WIDTH  9             DK  13 COL 53-61  "
+"c                                                                            "
+"c                                                                            "
+"c              NET PROFIT OF MINING CORPORATIONS, SEASONALLY ADJUSTED        "
+"c              ------------------------------------------------------        "
+"c                                                                            "
+"c              NBER SERIES:  09025A                                          "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1920-FOURTH, 1938                 "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED                     "
+"c              SOURCE:  HAROLD BARGER, OUTLAY AND INCOME IN THE UNITED       "
+"c              STATES:  1921-1938, TABLE 28.                                 "
+"c                                                                            "
+"c              NOTES:  THESE DATA WERE INTERPOLATED BY DISCOUNTINUOUS        "
+"c              SAMPLE (FIRST AND FOURTH QUARTERS).  SEE THE SOURCE FOR A     "
+"c              MORE COMPLETE DESCRIPTION.                                    "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1920.1
+1938.4
+93.0000
+115.000
+101.000
+42.0000
+-20.0000
+-70.0000
+-93.0000
+-78.0000
+-90.0000
+2.00000
+17.0000
+37.0000
+26.0000
+11.0000
+-40.0000
+-63.0000
+26.0000
+-31.0000
+-70.0000
+-15.0000
+33.0000
+45.0000
+51.0000
+46.0000
+47.0000
+56.0000
+56.0000
+56.0000
+30.0000
+-11.0000
+-8.00000
+-16.0000
+-11.0000
+19.0000
+32.0000
+49.0000
+41.0000
+47.0000
+63.0000
+37.0000
+-2.00000
+-4.00000
+-20.0000
+-40.0000
+-45.0000
+-72.0000
+-68.0000
+-77.0000
+-55.0000
+-38.0000
+-64.0000
+-75.0000
+-114.000
+-93.0000
+-6.00000
+27.0000
+21.0000
+-7.00000
+-26.0000
+-19.0000
+-9.00000
+-4.00000
+-19.0000
+-2.00000
+14.0000
+9.00000
+13.0000
+31.0000
+45.0000
+52.0000
+38.0000
+16.0000
+0.000000
+-11.0000
+-15.0000
+-3.00000

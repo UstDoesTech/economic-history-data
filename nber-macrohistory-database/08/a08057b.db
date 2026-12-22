@@ -1,0 +1,44 @@
+"c           VAR 0274      08057 CLER EMP A 922-938               MD= 1E-37   "
+"c           REF 0274         LOC 2427 WIDTH  9             DK  39 COL 35-43  "
+"c                                                                            "
+"c                                                                            "
+"c              ANNUAL SALARIES OF CLERICAL EMPLOYEES, PENNSYLVANIA           "
+"c              ---------------------------------------------------           "
+"c                                                                            "
+"c              NBER SERIES:  08057                                           "
+"c              AREA COVERED:  U.S.--PENNSYLVANIA                             "
+"c              UNITS:  DOLLARS                                               "
+"c              ANNUAL COVERAGE:  1922-1938                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  PENNSYLVANIA DEPARTMENT OF INTERNAL AFFAIRS, ANNUAL  "
+"c              REPORT OF THE BUREAU OF STATISTICS FOR THE YEARS COVERED.     "
+"c                                                                            "
+"c              NOTES:  SERIES 08057 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1909-1926  (2)--ORIGINAL       "
+"c              DATA, 1922-1938.                                              "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1922.
+1938.
+2104.00
+2242.00
+2284.00
+2307.00
+2399.00
+2486.00
+2549.00
+2577.00
+2569.00
+2414.00
+2121.00
+1983.00
+2095.00
+2156.00
+2226.00
+2328.00
+2264.00

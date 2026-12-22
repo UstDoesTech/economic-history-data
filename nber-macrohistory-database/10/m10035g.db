@@ -1,0 +1,104 @@
+"c           VAR 0262      10035 RATCORP 3R 931-936               MD= 1E-37   "
+"c           REF 0262         LOC 2319 WIDTH  9             DK  37 COL 53-61  "
+"c                                                                            "
+"c                                                                            "
+"c              NUMBER OF INCORPORATIONS                                      "
+"c              ------------------------                                      "
+"c                                                                            "
+"c              NBER SERIES:  10035                                           "
+"c              AREA COVERED:  U.S.-- SEVEN STATES                            "
+"c              UNITS:  NUMBER OF INCORPORATIONS                              "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  O1/1931-12/1936                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  EVANS,"BUSINESS INCORPORATIONS IN THE UNITED         "
+"c              STATES, 1800-1943," (NBER).                                   "
+"c                                                                            "
+"c              NOTES:  SERIES 10035 IS PRESENTED HERE AS EIGHT               "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1860-1888  (2)--ORIGINAL DATA, "
+"c              1888-1897  (3)--ORIGINAL DATA, 1897-1904  (4)--ORIGINAL DATA, "
+"c              1904-1919  (5)--ORIGINAL DATA, 1918-1924  (6)--ORIGINAL DATA, "
+"c              1924-1931  (7)--ORIGINAL DATA, 1931-1936  (8)--ORIGINAL DATA, "
+"c              1936-1949.                                                    "
+"c                   COVERAGE INCLUDES ONLY THE STATES OF MAINE, NEW YORK,    "
+"c              MARYLAND, DELAWARE, VIRGINIA, OHIO, AND ILLINOIS.             "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1931.01
+1936.12
+3623.00
+3359.00
+3930.00
+3780.00
+3564.00
+3613.00
+3307.00
+3127.00
+2880.00
+3290.00
+3149.00
+3420.00
+3790.00
+3383.00
+3700.00
+3552.00
+3303.00
+3592.00
+2950.00
+3357.00
+3054.00
+3007.00
+2802.00
+3011.00
+3830.00
+3255.00
+3053.00
+3117.00
+3847.00
+3392.00
+2820.00
+2814.00
+2472.00
+2636.00
+2694.00
+2861.00
+3258.00
+2445.00
+2956.00
+2769.00
+2707.00
+2505.00
+2357.00
+2330.00
+2078.00
+2475.00
+2368.00
+2362.00
+2965.00
+2528.00
+2713.00
+2702.00
+2679.00
+2495.00
+2481.00
+2388.00
+2319.00
+2645.00
+2375.00
+2661.00
+3116.00
+2596.00
+2891.00
+2656.00
+2624.00
+2675.00
+2523.00
+2243.00
+2307.00
+2479.00
+2375.00
+2856.00

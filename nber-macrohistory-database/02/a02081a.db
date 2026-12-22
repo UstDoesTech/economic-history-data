@@ -1,0 +1,64 @@
+"c           VAR 0233      02081ABLD INSD   892-924               MD= 1E-37   "
+"c           REF 0233         LOC 2077 WIDTH  9             DK  33 COL 71-79  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              GERMANY:  INCREASES IN THE NUMBER OF BUILDINGS INSURED,       "
+"c              BAVARIA, STATISTICHES LANDESAMT                               "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES:  02081A                                          "
+"c              AREA COVERED:  GERMANY, BAVARIA                               "
+"c              UNITS:  THOUSAND BUILDINGS                                    "
+"c              ANNUAL COVERAGE:  1892-1924, YEAR ENDING SEPT. 30             "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BAVARIA STATISTICHES LANDESAMT,"STATISTICHES         "
+"c              JAHRBUCH"                                                     "
+"c                                                                            "
+"c              NOTES:  AREA COVERED INCLUDES GERMAN PALATINATE.              "
+"c                  FIGURES FOR THIS SERIES ARE BASED ON INCREASES IN THE     "
+"c              NUMBER OF BUILDINGS INSURED WITH THE STATE INSURANCE          "
+"c              SOCIETY.  COMPULSORY INSURANCE WENT INTO EFFECT AFTER 1883.   "
+"c                  THE SOURCE CHANGED ITS METHOD OF TABULATON SEVERAL        "
+"c              TIMES. FOR DETAILS, SEE SOURCE.                               "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "                    "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1892.
+1924.
+17.4000
+19.5000
+20.8000
+19.8000
+20.5000
+24.6000
+26.2000
+30.3000
+33.0000
+30.2000
+28.9000
+28.9000
+29.8000
+30.8000
+34.4000
+32.5000
+33.2000
+36.4000
+36.1000
+37.0000
+39.2000
+41.5000
+40.7000
+42.6000
+20.4000
+12.0000
+12.4000
+16.0000
+16.5000
+18.3000
+34.2000
+43.2000
+33.6000

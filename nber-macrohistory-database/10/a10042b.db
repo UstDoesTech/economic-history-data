@@ -1,0 +1,58 @@
+"c           VAR 0093      10042 EAR END 1R 920-945               MD= 1E-37   "
+"c           REF 0093         LOC  798 WIDTH  9             DK  13 COL 44-52  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              MARKETABLE SECURITIES HELD, YEAR END, LARGE MANUFACTURING     "
+"c              CORPORATIONS INCLUDING RUBBER COMPANIES                       "
+"c              ---------------------------------------------------------     "
+"c                                                                            "
+"c              NBER SERIES:  10042                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1920-1945                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE: "CORPORATE FINANCIAL DATA FOR STUDIES IN BUSINESS     "
+"c              FINANCE," SECTION A--LARGE CORPORATIONS, TABLE A2, A          "
+"c              CONFIDENTIAL REPORT COMPILED BY NBER FROM SOURCE MATERIAL     "
+"c              SUCH AS MOODY'S"INDUSTRIALS", POOR'S "INDUSTRIAL MANUALS",    "
+"c              THE COMMERCIAL AND FINANCIAL CHRONICLE, ANNUAL REPORTS OF     "
+"c              CORPORATIONS, ETC.                                            "
+"c                                                                            "
+"c              NOTES:  SERIES 10042 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1914-1943 (2)--ORIGINAL DATA,  "
+"c              1920-1945                                                     "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1920.
+1945.
+406.800
+526.100
+583.900
+620.000
+665.000
+694.400
+877.900
+928.500
+1079.60
+1059.10
+910.000
+1030.30
+782.200
+899.200
+705.800
+613.800
+522.600
+493.900
+451.900
+576.000
+602.500
+1280.60
+1751.20
+2666.10
+3283.40
+2826.10

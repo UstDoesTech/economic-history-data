@@ -1,0 +1,58 @@
+"c           VAR 0120      01018 RYE GER 1A 893-917               MD= 1E-37   "
+"c           REF 0120         LOC 1041 WIDTH  9             DK  17 COL 35-43  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              RYE CROP                                                      "
+"c              --------                                                      "
+"c                                                                            "
+"c              NBER SERIES:  01018                                           "
+"c              AREA COVERED:  GERMANY                                        "
+"c              UNITS:  MILLIONS OF BUSHELS (FIFTY-SIX POUNDS)                "
+"c              ANNUAL COVERAGE:  1893-1917                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DATA FOR 1886-1910:  STATISTICHES JAHRBUCH, 1890     "
+"c              AND FOLLOWING ISSUES.  DATA FOR 1911-1917:                    "
+"c              VIERTELJAHRSHEFTE, 1926, I, P. 51.                            "
+"c                                                                            "
+"c              NOTES:  SERIES 01018 IS PRESENTED HERE AS FOUR                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1878-1898  (2)--ORIGINAL       "
+"c              DATA, 1893-1917  (3)--ORIGINAL DATA, 1911-1937                "
+"c              (4)--ORIGINAL DATA, 1933-1944.                                "
+"c                   DATA ARE CONVERTED BY NBER TO BUSHELS FOM ORIGINAL       "
+"c              UNITS OF METRIC TONS BY DIVIDING NUMBER OF METRIC TONS BY     "
+"c              39.368.                                                       "
+"c                   DATA ARE FOR ESTIMATES FROM YIELDS REPORTED BY FEDERAL   "
+"c              CROP REPORTERS.                                               "
+"c                                                                            "
+"c              NOT CHECKED AGAINST ORIGINALS.                                "
+"c                                                                            "
+-1
+1893.
+1917.
+352.000
+328.400
+304.100
+336.000
+321.700
+355.600
+341.500
+336.600
+321.300
+373.800
+389.900
+396.100
+378.200
+378.900
+384.100
+422.700
+446.800
+413.800
+427.800
+456.600
+481.200
+410.500
+360.300
+351.800
+275.700

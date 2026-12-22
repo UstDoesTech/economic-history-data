@@ -1,0 +1,127 @@
+"c           VAR 0057      06021 PIG CIA 3R 919-926               MD= 1E-37   "
+"c           REF 0057         LOC  474 WIDTH  9             DK   8 COL 35-43  "
+"c                                                                            "
+"c                                                                            "
+"c              NEW ORDERS OF MERCHANT PIG IRON                               "
+"c              -------------------------------                               "
+"c                                                                            "
+"c              NBER SERIES:  06021                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  THOUSANDS OF LONG TONS                                "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1919-12/1926                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  RECORD BOOK OF BUSINESS STATISTICS, PART II, P. 18.  "
+"c                                                                            "
+"c              NOTES:  DATA ARE COMPILED FROM REPORTS OF FROM 94 TO 131      "
+"c              STACKS EACH MONTH REPORTING THE FOLLOWING PERCENTAGES OF      "
+"c              TOTAL MERCHANT PIG IRON PRODUCTION:  1919-77%; 1920-71%;      "
+"c              1921-68%; 1922-57%; 1923-51%; 1924-58%; 1925-55%. NO          "
+"c              PERCENTAGE FIGURE IS GIVEN FOR 1926. IT IS STATED, HOWEVER,   "
+"c              THAT THESE DATA REPRESENT ABOUT 90 % OF PRODUCTION INSTINCT   "
+"c              BY MERCHANT FURNACES, THAT THOSE MADE OF IRON FOR SALE        "
+"c              INSTEAD OF FOR FURTHER USE IN THEIR OWN PLACES.               "                                       "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1919.01
+1926.12
+100.000
+50.0000
+77.0000
+120.000
+244.000
+816.000
+666.000
+604.000
+496.000
+841.000
+578.000
+513.000
+1494.00
+1037.00
+465.000
+374.000
+247.000
+342.000
+314.000
+335.000
+165.000
+59.0000
+63.0000
+58.0000
+92.0000
+75.0000
+97.0000
+102.000
+114.000
+80.0000
+133.000
+208.000
+280.000
+202.000
+157.000
+210.000
+228.000
+260.000
+505.000
+792.000
+387.000
+273.000
+245.000
+223.000
+182.000
+187.000
+236.000
+807.000
+503.000
+689.000
+920.000
+220.000
+129.000
+170.000
+219.000
+303.000
+301.000
+252.000
+981.000
+199.000
+613.000
+355.000
+173.000
+99.0000
+165.000
+391.000
+274.000
+370.000
+321.000
+334.000
+874.000
+351.000
+285.000
+125.000
+202.000
+220.000
+478.000
+460.000
+324.000
+368.000
+479.000
+589.000
+314.000
+173.000
+208.000
+179.000
+296.000
+191.000
+227.000
+769.000
+390.000
+248.000
+445.000
+391.000
+387.000
+167.000

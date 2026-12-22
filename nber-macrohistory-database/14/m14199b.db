@@ -1,0 +1,135 @@
+"c           VAR 0363      14199 COM IND 3R 946-953               MD= 1E-37   "
+"c           REF 0363         LOC 3228 WIDTH  9             DK  52 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              COMMERCIAL AND INDUSTRIAL LOANS, WEEKLY REPORTING MEMBER      "
+"c              BANKS, FEDERAL RESERVE SYSTEM                                 "
+"c              --------------------------------------------------------      "
+"c                                                                            "
+"c              NBER SERIES:  14199                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  07/1946-02/1953                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FEDERAL RESERVE BOARD, FEDERAL RESERVE BULLETIN,     "
+"c              SUCCESSIVE ISSUES.                                            "
+"c                                                                            "
+"c              NOTES:  SERIES 14199 IS PRESENTED HERE AS TWELVE              "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1937-1947  (2)--SEASONALLY     "
+"c              ADJUSTED DATA, 1937-1947  (3)--ORIGINAL DATA, 1946-1953       "
+"c              (4)--SEASONALLY ADJUSTED, 1946-1952  (5)--ORIGINAL DATA,      "
+"c              1952-1956  (6)--SEASONALLY ADJUSTED, 1952-1956                "
+"c              (7)--ORIGINAL DATA, 1955-1959  (8)--SEASONALLY ADJUSTED,      "
+"c              1955-1959  (9)--ORIGINAL DATA, 1959-1966  (10)--SEASONALLY    "
+"c              ADJUSTED, 1959-1966  (11)--ORIGINAL DATA, 1965-1969           "
+"c              (12)--SEASONALLY ADJUSTED, 1965-1969.                         "
+"c                   DATA ARE REVISED TO INCREASE AND IMPROVE COVERAGE,       "
+"c              PARTICULARLY THROUGH THE INCLUSION OF CONSOLIDATED FIGURES    "
+"c              FOR ALL BRANCHES OF ALL REPORTING MEMBER BANKS, REGARDLESS    "
+"c              OF LOCATION.                                                  "
+"c                   DATA ARE FOR THE LAST WEDNESDAY OF THE MONTH.            "
+"c                   COVERAGE INCLUDES AGRICULTURAL LOANS.                    "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 2/8/94.                           "
+"c                                                                            "
+-12
+1946.01
+1953.12
+NA
+NA
+NA
+NA
+NA
+NA
+8916.00
+9444.00
+10068.0
+10825.0
+11234.0
+11346.0
+11599.0
+11820.0
+12192.0
+12043.0
+11792.0
+11757.0
+11967.0
+12406.0
+12935.0
+13817.0
+14277.0
+14650.0
+14727.0
+14591.0
+14417.0
+14159.0
+14206.0
+14345.0
+14490.0
+14847.0
+15239.0
+15410.0
+15559.0
+15577.0
+15381.0
+15222.0
+14904.0
+14162.0
+13628.0
+13170.0
+12886.0
+12965.0
+13384.0
+13680.0
+13775.0
+13904.0
+13871.0
+13834.0
+13790.0
+13475.0
+13359.0
+13602.0
+13911.0
+14739.0
+15725.0
+16269.0
+17084.0
+17839.0
+18131.0
+18743.0
+19202.0
+19127.0
+19048.0
+19220.0
+18958.0
+19502.0
+20078.0
+20571.0
+20865.0
+21592.0
+21160.0
+21157.0
+21364.0
+20796.0
+20530.0
+20784.0
+20581.0
+20926.0
+21606.0
+22274.0
+22876.0
+23206.0
+22837.0
+22697.0
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

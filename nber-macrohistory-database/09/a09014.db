@@ -1,0 +1,61 @@
+"c           VAR 0099      09014 CORPNET 1A 916-940               MD= 1E-37   "
+"c           REF 0099         LOC  852 WIDTH  9             DK  14 COL 35-43  "
+"c                                                                            "
+"c                                                                            "
+"c              CORPORATE NET INCOME, MANUFACTURERS, TOTAL                    "
+"c              ------------------------------------------                    "
+"c                                                                            "
+"c              NBER SERIES:  09014                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1916-1940                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUREAU OF INTERNAL REVENUE, STATISTICS OF INCOME,    "
+"c              1916 AND SUCCEEDING ISSUES.                                   "
+"c                                                                            "
+"c              NOTES:  1936-1940 DATA WERE COMPUTED FROM DATA IN STATISTICS  "
+"c              OF INCOME.  THE FIGURE FOR 1938 GIVEN HERE IS ADJUSTED TO     "
+"c              CONFORM TO THE 1937 INDUSTRIAL CLASSIFICATION.  THE FIGURES   "
+"c              FOR 1939 AND 1940 HAVE BEEN ADJUSTED TO CONFORM TO THE 1938   "
+"c              STANDARD INDUSTRIAL CLASSIFICATION.  THE FIGURE FOR 1938, IF  "
+"c              ADJUSTED TO THE 1938 STANDARD, WOULD BE 2158.                 "
+"c                   THESE DATA HAVE BEEN COMPUTED BY NBER FROM THE 1916      "
+"c              REPORT.  THE TOTAL GIVEN IN THE SOURCE IS 4158 BUT 65 IS      "
+"c              DEDUCTED FOR BUILDING CONSTRUCTION, SHIPBUILDING,             "
+"c              CONSTRUCTION AND ENGINEERING (WHICH WERE INCLUDED             "
+"c              ELSEWHERE).  SEE CRUM, CORPORATE EARNING POWER, P. 327, FOR   "
+"c              CHECK.                                                        "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 11/24/93.                         " 
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1916.
+1940.
+4093.00
+5736.00
+4691.00
+5219.00
+4116.00
+1778.00
+3454.00
+4272.00
+3596.00
+4383.00
+4495.00
+3939.00
+4744.00
+5216.00
+2758.00
+1465.00
+758.000
+1461.00
+1906.00
+2483.00
+3540.00
+3622.00
+2163.00
+3599.00
+5278.00

@@ -1,0 +1,56 @@
+"c           VAR 0145      05100 EAR END 1R 920-945               MD= 1E-37   "
+"c           REF 0145         LOC 1266 WIDTH  9             DK  20 COL 71-79  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              INVENTORY, HOLDINGS, YEAR END, LARGE MANUFACTURING            "
+"c              CORPORATIONS, INCLUDING RUBBER COMPANIES                      "
+"c              --------------------------------------------------            "
+"c                                                                            "
+"c              NBER SERIES:  05100                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1920-1945                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  NBER, CONFIDENTIAL REPORT OF MAY 1945,"CORPORATE     "
+"c              FINANCIAL DATA FOR STUDIES IN BUSINESS FINANCE," SECTION 1 -  "
+"c              LARGE CORPORATIONS                                            "
+"c                                                                            "
+"c              NOTES:  DATA COMPILED BY NBER FROM SOURCE MATERIAL SUCH AS    "
+"c              MOODY'S INDUSTRIAL, POOR'S INDUSTRIAL MANUALS, THE            "
+"c              COMMERCIAL AND FINANCIAL CHRONICLE, ANNUAL REPORTS OF         "
+"c              CORPORATIONS, ETC.                                            "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1920.
+1945.
+3087.50
+2472.80
+2488.10
+2762.70
+2772.50
+3017.60
+3178.30
+3108.60
+3202.80
+3535.00
+3272.10
+2739.80
+2371.40
+2545.20
+2790.40
+2926.90
+3221.40
+3781.80
+3371.50
+3387.90
+3560.50
+4205.70
+4624.60
+4741.50
+4668.40
+4561.60

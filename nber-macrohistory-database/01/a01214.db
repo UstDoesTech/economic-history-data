@@ -1,0 +1,78 @@
+"c           VAR 0235      01214 COAL    1A 870-918               MD= 1E-37   "
+"c           REF 0235         LOC 2076 WIDTH  9             DK  33 COL 62-70  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              COAL PRODUCTION                                               "
+"c              ---------------                                               "
+"c                                                                            "
+"c              NBER SERIES:  01214                                           "
+"c              AREA COVERED:  FRANCE                                         "
+"c              UNITS:  MILLIONS OF METRIC TONS                               "
+"c              ANNUAL COVERAGE:  1870-1918                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DIRECTION DES MINES, STATISTIQUE DE L'INDUSTRIE      "
+"c              MINERALE, 1870-1872 AND LATER ISSUES.                         "
+"c                                                                            "
+"c              NOTES:  DATA FOR 1870-1871 WERE AFFECTED BY THE               "
+"c              FRANCO-PRUSSIAN WAR; DATA FOR 1871 ALSO AFFECTED BY THE       "
+"c              CESSION OF ALSACE-LORRAINE TO GERMANY.                        "
+"c                   DATA EXCLUDE LIGNITE PRODUCTION, BUT INCLUDE             "
+"c              ANTHRACITE.                                                   "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1870.
+1918.
+13.0000
+12.9000
+15.4000
+17.0000
+16.4000
+16.5000
+16.6000
+16.3000
+16.4000
+16.6000
+18.8000
+19.2000
+20.0000
+20.8000
+19.5000
+19.1000
+19.5000
+20.8000
+22.2000
+23.9000
+25.6000
+25.5000
+25.7000
+25.2000
+27.0000
+27.6000
+28.8000
+30.3000
+31.8000
+32.3000
+32.7000
+31.6000
+29.4000
+34.2000
+33.5000
+35.2000
+33.5000
+36.0000
+36.6000
+37.1000
+37.6000
+38.5000
+40.4000
+40.1000
+26.8000
+18.9000
+20.5000
+27.8000
+24.9000

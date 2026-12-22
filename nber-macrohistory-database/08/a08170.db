@@ -1,0 +1,74 @@
+"c           VAR 0409      08170 NOAGR EP A 900-943               MD= 1E-37   "
+"c           REF 0409         LOC  915 WIDTH  9             DK  15 COL 53-61  "
+"c                                                                            "
+"c                                                                            "
+"c              NONAGRICULTURAL EMPLOYMENT                                    "
+"c              --------------------------                                    "
+"c                                                                            "
+"c              NBER SERIES:  08170                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  THOUSANDS OF PERSONS                                  "
+"c              ANNUAL COVERAGE:  1900-1943                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  NATIONAL INDUSTRIAL CONFERENCE BOARD, ECONOMIC       "
+"c              ALMANAC, 1944-1945, PP. 44-45.                                "
+"c                                                                            "
+"c              NOTES:  DATA COVER THE FOLLOWING INDUSTRIES INCLUDING FIRM    "
+"c              MEMBERS AND THOSE SELF-EMPLOYED: FORESTRY AND FISHING;        "
+"c              INDUSTRY -- EXTRACTION OF MINERALS, MANUFACTURING,            "
+"c              CONSTRUCTION, TRANSPORTATION, PUBLIC UTILITIES; TRADE --      "
+"c              DISTRIBUTION AND FINANCE; SERVICE INDUSTRIES -- EXCLUDING     "
+"c              ARMED FORCES; MISCELLANEOUS INDUSTRIES AND SERVICES.          "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1900.
+1943.
+17710.0
+18639.0
+20141.0
+20088.0
+20477.0
+22123.0
+23431.0
+23691.0
+22741.0
+24996.0
+25824.0
+25455.0
+26542.0
+26870.0
+26003.0
+26179.0
+28563.0
+30714.0
+30714.0
+30270.0
+30260.0
+26610.0
+28984.0
+32055.0
+31598.0
+33210.0
+34442.0
+34544.0
+35246.0
+37125.0
+34646.0
+31113.0
+27405.0
+27548.0
+30361.0
+31254.0
+33492.0
+35073.0
+32287.0
+33885.0
+35530.0
+39365.0
+41640.0
+42833.0

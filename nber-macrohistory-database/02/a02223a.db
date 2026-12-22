@@ -1,0 +1,44 @@
+"c           VAR 0726      02223 PUB WRKS   920-939               MD= 1E-37   "
+"c           REF 0726         LOC 1456 WIDTH  9             DK  24 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              FEDERAL CONSTRUCTION EXPENDITURES FOR PUBLIC WORKS, FEDERAL   "
+"c              WORKS AGENCY- DEPARTMENT OF THE TREASURY                      "
+"c              -----------------------------------------------------------   "
+"c                                                                            "
+"c              NBER SERIES: 02223                                            "
+"c              AREA COVERED: U.S.                                            "
+"c              UNITS: THOUSAND CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE: 1920-39, FISCAL YEARS                        "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: SEE V223.                                             "
+"c                                                                            "
+"c              NOTES: SEE V223.                                              "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c                                                                            "
+-1
+1920.
+1939.
+204356.
+233971.
+205473.
+185029.
+216879.
+260949.
+235567.
+237418.
+257591.
+294788.
+329119.
+459447.
+539445.
+528306.
+687038.
+750369.
+787546.
+886884.
+733578.
+0.105662E+07

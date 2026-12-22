@@ -1,0 +1,151 @@
+"c           VAR 0272      01051 IN MANU 3S 919-928               MD= 1E-37   "
+"c           REF 0272         LOC 2409 WIDTH  9             DK  39 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              INDEX OF MANUFACTURE OF COMSUMPTION GOODS, SEASONALLY         "
+"c              ADJUSTED                                                      "
+"c              -----------------------------------------------------         "
+"c                                                                            "
+"c              NBER SERIES:  01051                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  NORMAL=100                                            "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1919-06/1928                            "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY SOURCE           "
+"c              SOURCE:  HARVARD ECONOMIC SERVICE, WEEKLY LETTER.             "
+"c                                                                            "
+"c              NOTES:  INDEX INCLUDE FOODS (CATTLE SLAUGHTERING, HOG         "
+"c              SLAUGHTERING, WHEAT FLOUR, AND SUGAR MELTINGS), NEWSPRINT     "
+"c              CONSUMED, TOBACCO PRODUCTS, AUTOMOBILES, GASOLINE, BOOTS AND  "
+"c              SHOES, CARPETS AND RUGS.                                      "
+"c                   PRIOR TO MAY 1924, TOBACCO INDEX IS BASED ON CIGARS AND  "
+"c              TOBACCO AND SNUFF PRODUCED; BEGINNING MAY 1924, THE INDEX     "
+"c              INCLUDES ALSO SMALL CIGARETTES AND GASOLINE PRODUCED.         "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1919.01
+1928.12
+103.000
+96.0000
+103.000
+108.000
+110.000
+100.000
+100.000
+107.000
+111.000
+115.000
+109.000
+113.000
+113.000
+105.000
+107.000
+101.000
+104.000
+103.000
+101.000
+96.0000
+92.0000
+88.0000
+89.0000
+85.0000
+83.0000
+87.0000
+93.0000
+96.0000
+92.0000
+94.0000
+100.000
+106.000
+104.000
+102.000
+92.0000
+90.0000
+93.0000
+101.000
+105.000
+102.000
+105.000
+106.000
+110.000
+111.000
+109.000
+108.000
+111.000
+106.000
+104.000
+108.000
+112.000
+109.000
+106.000
+101.000
+101.000
+102.000
+102.000
+106.000
+105.000
+102.000
+103.000
+108.000
+103.000
+102.000
+104.000
+102.000
+105.000
+101.000
+108.000
+107.000
+102.000
+106.000
+106.000
+107.000
+100.000
+103.000
+99.0000
+102.000
+106.000
+101.000
+106.000
+109.000
+101.000
+106.000
+103.000
+102.000
+104.000
+103.000
+99.0000
+106.000
+107.000
+106.000
+111.000
+109.000
+106.000
+106.000
+100.000
+101.000
+105.000
+107.000
+104.000
+107.000
+104.000
+104.000
+107.000
+105.000
+102.000
+102.000
+103.000
+106.000
+106.000
+101.000
+102.000
+100.000
+NA
+NA
+NA
+NA
+NA
+NA

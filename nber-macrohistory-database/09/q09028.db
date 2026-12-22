@@ -1,0 +1,74 @@
+"c           VAR 0128      09028 NO FAIL 3R 882-933               MD= 1E-37   "
+"c           REF 0128         LOC 1113 WIDTH  9             DK  18 COL 44-52  "
+"c                                                                            "
+"c                                                                            "
+"c              NUMBER OF BUSINESS FAILURES, BRADSTREET'S                     "
+"c              -----------------------------------------                     "
+"c                                                                            "
+"c              NBER SERIES:  09028                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  NUMBER OF CONCERNS                                    "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1882-FOURTH, 1892                 "
+"c              MONTHLY COVERAGE:  01/1893-01/1933                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BRADSTREET'S, A JOURNAL OF TRADE, FINANCE, AND       "
+"c              PUBLIC ECONOMY                                                "
+"c                                                                            "
+"c              NOTES:  QUARTERLY DATA WERE COMPUTED FROM GIVEN CUMULATIVE    "
+"c              QUARTERLY TOTALS.                                             "
+"c                   BEGINNING IN 1893 MONTHLY DATA ARE GIVEN EXCEPT THAT     "
+"c              THROUGH 1908, THE MONTHS OF MARCH, JUNE, AND SEPTEMBER ARE    "
+"c              HERE COMPUTED FROM QUARTERLY TOTALS, SUBTRACTING THE          "
+"c              PRECEDING TWO MONTHS.                                         "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1882.1
+1892.4
+2146.00
+1503.00
+1658.00
+2328.00
+3189.00
+2107.00
+2062.00
+2941.00
+3320.00
+2124.00
+2858.00
+3318.00
+4050.00
+2056.00
+2327.00
+2683.00
+3302.00
+2159.00
+2057.00
+3050.00
+3128.00
+1944.00
+1886.00
+2782.00
+3053.00
+2201.00
+2076.00
+3257.00
+3569.00
+2349.00
+2416.00
+3385.00
+3326.00
+2140.00
+2072.00
+3135.00
+3401.00
+2636.00
+2829.00
+3528.00
+3207.00
+2144.00
+2027.00
+2892.00

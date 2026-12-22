@@ -1,0 +1,110 @@
+"c           VAR 0762      02094BPVMTS,CH   855-936               MD= 1E-37   "
+"c           REF 0762         LOC 1780 WIDTH  9             DK  29 COL 26-34  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              LENGTH OF PAVEMENTS LAID, CHICAGO                             "
+"c              ---------------------------------                             "
+"c                                                                            "
+"c              NBER SERIES: 02094B                                           "
+"c              AREA COVERED: U.S., CHICAGO                                   "
+"c              UNITS: MILES                                                  "
+"c              ANNUAL COVERAGE: 1855-1936                                    "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: CITY OF CHICAGO, BOARD OF LOCAL IMPROVEMENTS,         "
+"c             "QUADRENNIAL REPORT 1915-18," P. 40, "SIXTEEN YEAR RECORD OF   "
+"c              ACHIEVEMENT, 1916-31," P.101;"ANNUAL REPORTS OF THE CHICAGO   "
+"c              PUBLIC WORKS DEPT.," 1931-36.                                 "
+"c                                                                            "
+"c              NOTES:  DATA INCLUDE ALLEYS AND STREETS UNDER SPECIAL         "
+"c              ASSESSMENTS AND PRIVATE CONTRACTS.                            "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1855.
+1936.
+1.72000
+0.260000
+2.62000
+7.20000
+5.70000
+0.000000
+0.690000
+2.57000
+2.00000
+2.40000
+2.03000
+8.87000
+11.3700
+5.46000
+18.3200
+19.9600
+25.6300
+1.82000
+10.1900
+9.07000
+11.4900
+10.5000
+12.2900
+11.0100
+6.83000
+16.8400
+24.5200
+24.9500
+22.4900
+34.5200
+38.0600
+43.6600
+36.7500
+54.3300
+107.680
+99.7200
+117.590
+107.970
+137.460
+91.9500
+47.7500
+82.6500
+56.0400
+36.1800
+49.2400
+71.4700
+38.8200
+66.8000
+82.0500
+84.4500
+99.5300
+106.100
+85.7600
+83.9500
+124.830
+117.290
+132.050
+98.5300
+109.930
+159.410
+149.670
+163.460
+166.560
+76.7700
+54.0300
+56.1800
+70.3700
+111.240
+132.060
+197.630
+232.860
+232.240
+279.560
+180.920
+173.350
+107.070
+50.6500
+6.13000
+1.99000
+122.030
+64.8900
+269.930

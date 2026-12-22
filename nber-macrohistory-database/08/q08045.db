@@ -1,0 +1,80 @@
+"c           VAR 0383      08045 RR EMPLY R 921-943               MD= 1E-37   "
+"c           REF 0383         LOC  681 WIDTH  9             DK  11 COL 71-79  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              AVERAGE WEEKLY EARNINGS, FIRST CLASS RAILROAD EMPLOYEES,      "
+"c              UNSKILLED LABOR                                               "
+"c              --------------------------------------------------------      "
+"c                                                                            "
+"c              NBER SERIES:  08045                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  DOLLARS                                               "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1921 - FOURTH, 1922; FIRST, 1924  "
+"c              - FOURTH, 1932                                                "
+"c              MONTHLY COVERAGE:  07/1921-06/1943                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  COMPUTED BY THE NATIONAL INDUSTRIAL CONFERENCE       "
+"c              BOARD FROM DATA IN"WAGE STATISTICS", INTERSTATE COMMERCE      "
+"c              COMMISSION.                                                   "
+"c                                                                            "
+"c              NOTES:  FOR METHOD OF COMPUTATION SEE DESCRIPTION OF SERIES.  "
+"c              JULY 1930-1932 DATA WERE COMPUTED BY NBER BY THE SAME         "
+"c              METHOD.                                                       "
+"c                   A 10% PAY CUT OCCURED FEBRUARY 1, 1932. FOR CUTS BEFORE  "
+"c              AND AFTER SEE STATISTICS OF RAILWAYS, ICC, 1932, P. 5-26.     "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1921.1
+1932.4
+21.8100
+22.0500
+18.3400
+17.8500
+17.9300
+18.2100
+17.1100
+17.3300
+17.8300
+18.5800
+18.6200
+17.9300
+17.8500
+17.9000
+17.8200
+17.6400
+18.0600
+18.0700
+18.0400
+17.7200
+17.8300
+18.2400
+18.1800
+17.9600
+17.9800
+18.3300
+18.0300
+17.6700
+17.8900
+18.0800
+17.9200
+17.7200
+17.9700
+18.3000
+18.3000
+17.9200
+17.8400
+17.8700
+17.2800
+16.8100
+16.6900
+16.8500
+16.1800
+15.0700
+14.0600
+13.5200
+12.6800
+12.5100

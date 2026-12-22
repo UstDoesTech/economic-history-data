@@ -1,0 +1,82 @@
+"c           VAR 0420      02081 RES APTS   841-894               MD= 1E-37   "
+"c           REF 0420         LOC 1636 WIDTH  9             DK  26 COL 71-79  "
+"c                                                                            "
+"c                                                                            "
+"c              GERMANY: NET CONSTRUCTION OF RESIDENTIAL APARTMENTS, BERLIN,  "
+"c              EMMY REICH- STATISTICHES LANDESAMT                            "
+"c              ------------------------------------------------------------  "
+"c                                                                            "
+"c              NBER SERIES: 02081                                            "
+"c              AREA COVERED: GERMANY, BERLIN                                 "
+"c              UNITS: NUMBER OF APARTMENTS                                   "
+"c              ANNUAL COVERAGE: 1841-1994                                    "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: EMMY REICH,"DER WAHNUNGSMARKT IN BERLIN VON           "
+"c              1840-1919," STAATS UND SOZIALWISSENSCHAFTLICHE                "
+"c              FORSCHUNGEN, HEFT 164, PP. 134-35                             "
+"c                                                                            "
+"c              NOTES: CONTENT IS NEW APARTMENTS MINUS DEMOLITIONS OF OLD     "
+"c              APARTMENTS.                                                   "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c              ----                                                          "
+"c           ...............................................................  "
+-1
+1841.
+1894.
+2837.00
+2388.00
+2403.00
+2231.00
+1905.00
+1809.00
+1951.00
+2211.00
+1461.00
+910.000
+519.000
+631.000
+1250.00
+1689.00
+565.000
+1553.00
+2196.00
+2011.00
+4642.00
+3852.00
+8697.00
+7551.00
+8594.00
+9163.00
+7725.00
+7352.00
+5313.00
+4317.00
+3087.00
+2397.00
+4462.00
+3273.00
+8307.00
+15319.0
+20008.0
+17646.0
+15839.0
+12329.0
+8263.00
+5200.00
+7443.00
+7705.00
+8358.00
+7980.00
+11499.0
+9867.00
+12902.0
+16893.0
+19132.0
+21464.0
+18810.0
+16408.0
+12225.0
+7912.00

@@ -1,0 +1,82 @@
+"c           VAR 0029      01008A ITRIAL 1R 860-913               MD= 1E-37   "
+"c           REF 0029         LOC  222 WIDTH  9             DK   4 COL 35-43  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              INDEX OF INDUSTRIAL PRODUCTION                                "
+"c              ------------------------------                                "
+"c                                                                            "
+"c              NBER SERIES:  01008A                                          "
+"c              AREA COVERED:  GERMANY                                        "
+"c              UNITS:  1913=100                                              "
+"c              ANNUAL COVERAGE:  1860-1913                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  VIERTELJAHRSHEFTE ZUR KONJUNKTURFORSCHUNG,           "
+"c              SONDERHEFT 31, P. 58.                                         "
+"c                                                                            "
+"c              NOTES:  SERIES 01008A IS PRESENTED HERE AS FIVE               "
+"c              VARIBLES--(1)--ORIGINAL DATA, 1860-1913  (2)--ORIGINAL DATA,  "
+"c              1913-1931  (3)--ORIGINAL DATA, 1925-1937  (4)--ORIGINAL       "
+"c              DATA, 1919-1931  (5)--ORIGINAL DATA, 1925-1937.               "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c                                                                            "
+-1
+1860.
+1913.
+13.8000
+14.1000
+13.6000
+14.0000
+14.7000
+15.9000
+16.0000
+18.6000
+18.0000
+17.7000
+17.5000
+20.8000
+22.9000
+22.5000
+21.5000
+21.8000
+23.5000
+22.2000
+24.5000
+25.7000
+24.6000
+26.8000
+28.4000
+30.4000
+31.4000
+32.2000
+32.7000
+35.0000
+36.0000
+38.6000
+40.3000
+41.4000
+40.0000
+42.4000
+44.9000
+47.6000
+52.9000
+55.9000
+60.4000
+63.7000
+64.7000
+64.9000
+68.7000
+72.9000
+77.7000
+79.4000
+84.3000
+82.9000
+78.8000
+81.3000
+88.6000
+96.0000
+98.9000
+100.000

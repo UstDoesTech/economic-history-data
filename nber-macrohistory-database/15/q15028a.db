@@ -1,0 +1,64 @@
+"c           VAR 0076      15028 GO VICE 2R 939-946               MD= 1E-37   "
+"c           REF 0076         LOC  645 WIDTH  9             DK  11 COL 17-25  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              GOVERNMENT PURCHASES OF GOODS AND SERVICES, STATE AND LOCAL   "
+"c              GOVERNMENT                                                    "
+"c              -----------------------------------------------------------   "
+"c                                                                            "
+"c              NBER SERIES:  15028                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS AT ANNUAL RATE                    "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1939 - FOURTH, 1946               "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. DEPARTMENT OF COMMERCE, FOR 1939-1945 DATA:     "
+"c              NATIONAL INCOME, 1954 EDITION, A SUPPLEMENT TO THE SURVEY OF  "
+"c              CURRENT BUSINESS; FOR 1946: AUGUST 1966 SUPPLEMENT TO SURVEY  "
+"c              OF CURRENT BUSINESS AND SUBSEQUENT MONTHLY ISSUES             "
+"c                                                                            "
+"c              NOTES:  SERIES 15028 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1939-1946  (2)--ORIGINAL DATA, "
+"c              1946-1967.                                                    "
+"c                   UNADJUSTED FIGURES HAVE BEEN MULTIPLIED BY 4 TO DERIVE   "
+"c              TOTALS AT ANNUAL RATE.                                        "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1939.1
+1946.4
+8.00000
+8.40000
+8.00000
+8.40000
+7.60000
+8.00000
+7.60000
+8.40000
+7.60000
+8.00000
+7.60000
+8.40000
+7.60000
+8.00000
+7.20000
+8.00000
+7.60000
+7.60000
+6.80000
+7.60000
+7.60000
+7.60000
+6.80000
+8.00000
+8.00000
+8.00000
+7.60000
+8.80000
+8.80000
+9.60000
+10.0000
+11.2000

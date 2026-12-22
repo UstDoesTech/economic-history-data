@@ -1,0 +1,157 @@
+"c           VAR 0171      09034 OF LURE 3R 939-948               MD= 1E-37   "
+"c           REF 0171         LOC 1500 WIDTH  9             DK  24 COL 53-61  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              LIABILITIES OF BUSINESS FAILURES, MANUFACTURING COMPANIES     "
+"c              ---------------------------------------------------------     "
+"c                                                                            "
+"c              NBER SERIES:  09034                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1939-02/1948                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DUN AND BRADSTREET, INC., DUN'S STATISTICAL REVIEW.  "
+"c                                                                            "
+"c              NOTES:  SERIES 09034 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1984-1938  (2)--ORIGINAL DATA, "
+"c              1934-1939  (3)--ORIGINAL DATA, 1939-1948.                     "
+"c                   THIS VARIABLE REPRESENTS A MORE COMPLETE COVERAGE OF     "
+"c              VOLUNTARY DISCONTINUANCES WITH LOSSES TO CREDITORS AND OF     "
+"c              SMALL FAILURES NOT PREVIOUSLY COVERED BY DUN AND BRADSTREET   "
+"c              BRANCH OFFICES (SEE SOURCE, MARCH, 1940).                     "
+"c                   BEGINNING IN 1940, THERE WAS A RECLASSIFICATION OF       "
+"c              SUBGROUPS TO CONFORM TO THE STANDARD INDUSTRIAL               "
+"c              CLASSIFICATION USED IN GOVERNMENT STATISTICS. BAKERIES WITH   "
+"c              RETAIL OUTLETS WERE TRANSFERRED FROM MANUFACTURING TO RETAIL  "
+"c              TRADE. LIABILITIES OF THAT GROUP WERE APPROXIMATELY $786,000  "
+"c              IN 1940 (SEE SOURCE, MARCH, 1941).  CONTINUITY OF FIGURES     "
+"c              NOT AFFECTED BY 1939 AND 1940 CHANGES.                        "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c                                                                            "
+-12
+1939.01
+1948.12
+8.09000
+6.23000
+9.49000
+9.40000
+6.40000
+5.95000
+7.29000
+5.24000
+4.41000
+8.09000
+5.37000
+6.22000
+6.41000
+6.54000
+4.94000
+8.40000
+5.71000
+5.93000
+7.90000
+5.66000
+5.63000
+6.10000
+9.93000
+6.97000
+4.82000
+6.82000
+4.41000
+5.54000
+3.69000
+3.84000
+7.77000
+5.53000
+4.78000
+3.46000
+4.45000
+6.81000
+4.40000
+3.44000
+4.64000
+3.98000
+4.10000
+4.27000
+2.66000
+2.77000
+2.31000
+3.13000
+2.54000
+3.19000
+2.95000
+1.72000
+5.04000
+1.70000
+1.10000
+2.02000
+2.67000
+1.39000
+0.660000
+2.77000
+1.42000
+1.09000
+1.07000
+2.24000
+0.920000
+3.00000
+1.54000
+1.23000
+2.59000
+0.680000
+3.56000
+3.60000
+0.990000
+1.12000
+2.99000
+0.540000
+3.25000
+0.600000
+1.87000
+2.50000
+2.80000
+0.790000
+0.870000
+2.41000
+0.940000
+1.25000
+1.84000
+1.09000
+2.72000
+2.86000
+2.26000
+2.26000
+2.11000
+2.63000
+3.88000
+5.48000
+8.63000
+7.49000
+11.6000
+8.42000
+11.6800
+12.0700
+11.2900
+14.8800
+12.8500
+10.6000
+6.41000
+15.6400
+13.1100
+21.3900
+7.71000
+19.8800
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

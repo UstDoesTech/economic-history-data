@@ -1,0 +1,74 @@
+"c           VAR 0355      02269 RES HSKP   889-921               MD= 1E-37   "
+"c           REF 0355         LOC 1051 WIDTH  9             DK  17 COL 53-61  "
+"c                                                                            "
+"c                                                                            "
+"c              EXPENDITURES FOR NEW PRIVATE NONFARM HOUSEKEEPING UNITS,      "
+"c              CURRENT DOLLARS, BLANK                                        "
+"c              --------------------------------------------------------      "
+"c                                                                            "
+"c              NBER SERIES:  02269                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLION CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE:  1889 - 1921                                 "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DAVID M. BLANK,"THE VOLUME OF RESIDENTIAL            "
+"c              CONSTRUCTION, 1889-1950," TECHNICAL PAPER 9, NEW YORK, NBER,  "
+"c              1954, TABLE 18                                                "
+"c                                                                            "
+"c              NOTES:  FOR THIS SERIES, AND ITS CONSTANT DOLLAR COUNTERPART  "
+"c              (02270), THE CONCEPT OF EXPENDITURES, AND THE TYPE OF         "
+"c              CONSTRUCTION COVERED, ARE THE SAME AS THOSE DEFINED IN THE    "
+"c              COMMERCE DEPARTMENT SERIES ON"VALUE OF NEW CONSTRUCTION PUT   "
+"c              IN PLACE, PRIVATE NONFARM RESIDENTIAL NEW HOUSING UNITS."     "
+"c              (SEE SERIES 02181 AND 02257.)                                 "
+"c                  THE TWO SERIES AS PRESENTED IN THE SOURCE COVER THE       "
+"c              PERIOD 1889-1950.  THE CURRENT DOLLAR ESTIMATES ARE SHOWN     "
+"c              HERE ONLY THROUGH 1921, SINCE FOR THAT YEAR AND SUBSEQUENT    "
+"c              YEARS THE OFFICIAL ESTIMATES OF THE BUREAU OF LABOR           "
+"c              STATISTICS AND THE DEPARTMENT OF COMMERCE WERE INCORPORATED   "
+"c              IN THE BLANK SERIES.  THESE OFFICIAL ESTIMATES, INCLUDING     "
+"c              SUBSEQUENT REVISONS FOR 1946 AND FOLLOWING, ARE SHOWN IN      "
+"c              THE DATASET AS SERIES 02181.                                  "
+"c                  FOR FURTHER INFORMATON CONSULT THE SOURCE WORK CITED      "
+"c              ABOVE AND LIPSEY & PRESTON, PP. 269-270.                      "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-1
+1889.
+1921.
+806.000
+790.000
+612.000
+763.000
+583.000
+594.000
+679.000
+606.000
+643.000
+574.000
+608.000
+433.000
+610.000
+572.000
+607.000
+690.000
+1154.00
+1170.00
+1037.00
+1034.00
+1272.00
+1028.00
+1000.00
+1113.00
+1108.00
+1081.00
+1192.00
+1255.00
+769.000
+391.000
+1258.00
+1072.00
+1795.00

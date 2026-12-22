@@ -1,0 +1,115 @@
+"c           VAR 0573      02032 PUB&INST R 919-925               MD= 1E-37   "
+"c           REF 0573         LOC   79 WIDTH  9             DK   2 COL 26-34  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              TOTAL CONTRACTS FOR PUBLIC AND INSTITUTIONAL BUILDINGS,       "
+"c              VALUE, F. W. DODGE CORP.                                      "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES: 02032                                            "
+"c              AREA COVERED: U.S., 27 STATES                                 "
+"c              UNITS: MILLION CURRENT DOLLARS                                "
+"c              ANNUAL COVERAGE: NONE                                         "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: 01/1919-12/1925                             "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: F. W. DODGE CORP. FILES                               "
+"c                                                                            "
+"c              NOTES: SERIES 02032 IS PRESENTED HERE AS 4 VARIABLES: (1)     "
+"c              ORIGINAL DATA, 27 STATES, 1919-25; (2) ORIGINAL DATA, 36      "
+"c              STATES, 1923-28; (3) ORIGINAL DATA, 37 STATES, 1925-56; (4)   "
+"c              ORIGINAL DATA, 48 STATES, 1956-63.                            "
+"c                  CONTENT IS THE SUM OF PUBLIC BUILDINGS (SERIES 02034)     "
+"c              AND INSTITUTIONAL BUILDINGS (SERIES 02036).                   "
+"c                  FOR FURTHER INFORMATION SEE INTRODUCTORY NOTES ON F. W.   "
+"c              DODGE CORP. DATA AND LIPSEY AND PRESTON, P.235.               "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c                                                                            "
+-12
+1919.01
+1925.12
+7.10000
+7.30000
+9.90000
+13.9000
+20.4000
+32.1000
+43.0000
+31.5000
+30.9000
+29.7000
+17.4000
+22.7000
+19.7000
+17.8000
+28.8000
+35.1000
+35.5000
+40.9000
+41.2000
+35.0000
+27.3000
+29.4000
+16.5000
+18.0000
+18.2000
+15.5000
+31.1000
+48.5000
+37.2000
+50.7000
+54.5000
+45.6000
+59.4000
+39.7000
+30.0000
+30.7000
+27.1000
+30.0000
+44.4000
+60.7000
+71.9000
+76.5000
+84.6000
+62.5000
+42.8000
+39.5000
+34.6000
+24.5000
+26.0000
+38.3000
+44.8000
+61.8000
+45.6000
+49.7000
+49.7000
+41.5000
+33.0000
+44.0000
+36.6000
+37.8000
+29.9000
+45.3000
+63.5000
+54.3000
+64.9000
+58.1000
+65.4000
+58.5000
+57.1000
+45.7000
+30.3000
+43.6000
+38.8000
+42.9000
+66.7000
+63.9000
+64.5000
+101.200
+80.7000
+79.6000
+71.9000
+49.9000
+38.8000
+57.7000

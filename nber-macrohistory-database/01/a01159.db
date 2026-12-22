@@ -1,0 +1,88 @@
+"c           VAR 0691      01159 COTTON  1A 906-961               MD= 1E-37   "
+"c           REF 0691         LOC 2391 WIDTH  9             DK  38 COL 62-70  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              COTTON SPINDLES IN PLACE AT END OF CROP YEAR, TOTAL           "
+"c              ---------------------------------------------------           "
+"c                                                                            "
+"c              NBER SERIES:  01159                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS                                              "
+"c              ANNUAL COVERAGE:  1906-1961                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUREAU OF THE CENSUS BULLETIN #170, 175, 179, 198,   "
+"c              COTTON PRODUCTION AND DISTRIBUTION.                           "
+"c                                                                            "
+"c              NOTES:  DATA FOR 1906-1914 COVER CROP YEAR ENDING AUGUST 31.  "
+"c              BEGINNING 1915 THE CROP YEAR ENDED JULY 31.                   "
+"c                   DATA FOR 1906-1944 INCLUDE COTTON SPINDLES CONSUMING     "
+"c              COTTON ONLY; DATA FOR 1045-1961 INCLUDE SPINDLES USES ON      "
+"c              SYNTHETICS AND OTHER FIBERS AND BLENDS.                       "
+"c                   DATA INCLUDE BOTH COTTON STATES AND NON-COTTON STATES.   "
+"c                   DATA FOR 1906-1930 HAVE BEEN CHECKED WITH NOURSE,        "
+"c              AMERICA'S CAPACITY TO PRODUCE, P. 575.                        "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1906.
+1961.
+25.8000
+26.9000
+28.0000
+28.6000
+28.9000
+30.8000
+31.6000
+32.1000
+32.7000
+32.8000
+33.3000
+34.2000
+34.9000
+35.4000
+35.8000
+36.6000
+36.9000
+37.4000
+37.8000
+37.9000
+37.6000
+36.7000
+35.5000
+34.8000
+34.0000
+32.7000
+31.7000
+30.9000
+30.9000
+30.1000
+28.1000
+27.0000
+26.4000
+25.3000
+24.7000
+24.3000
+24.0000
+23.4000
+23.3000
+23.1000
+23.9000
+23.8000
+23.8000
+23.5000
+23.0000
+23.2000
+23.2000
+22.9000
+22.7000
+22.3000
+21.9000
+21.2000
+20.8000
+20.3000
+20.0000
+19.6000

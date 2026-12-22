@@ -1,0 +1,277 @@
+"c           VAR 0117      04117 WP OXEN  R 879-897               MD= 1E-37   "
+"c           REF 0117         LOC 1014 WIDTH  9             DK  16 COL 71-79  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              WHOLESALE PRICE OF OXEN FOR SLAUGHTER                         "
+"c              -------------------------------------                         "
+"c                                                                            "
+"c              NBER SERIES:  04117                                           "
+"c              AREA COVERED:  GERMANY --BERLIN                               "
+"c              UNITS:  MARKS PER 100 KILOGRAMS                               "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1879-06/1897                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  STATISTICHES JAHRBUCH DER STADT BERLIN, 1879, P.127  "
+"c              AND FOLLOWING YEARS FOR 1879-1886 DATA; MONATSHEFTE ZUR       "
+"c              STATISTIK DES DEUTSCHEN REICHS, DECEMBER, 1877, P.103 AND     "
+"c              FOLLOWING DECEMBER ISSUES FOR 1887-1891 DATA;                 "
+"c              VIERTELJAHRSHEFTE ZUR STATISTIK DES DEUTSCHEN REICHS, 1893    "
+"c              I, P. 38 AND LATER ISSUES FOR 1892-1899 DATA.                 "
+"c                                                                            "
+"c              NOTES:  SERIES 04117 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)-- ORIGINAL DATA, 1876-1897 (2)--ORIGINAL DATA, "
+"c              1897-1916 (3)--ORIGINAL DATA, 1910-1915, 1921-1922, 1924-1936."
+"c                   1879-1887 PRICES ARE GIVEN BY STATISTISCHES JAHRBUCH     "
+"c              DER STADT BERLIN AS"NACH SCHLACHTGEWICHT," IN ALL ISSUES      "
+"c              THROUGH 1887. IN THE 1888 JAHRBUCH, WITH REVIEW AVERAGES      "
+"c              BACK TO 1881 WHICH CHECK WITH EARLIER BOOKS, THE TABLE IS     "
+"c              GIVEN AS"NACH FLEISCHGEWICHT."  KONJUNKTURFORSCHUNG           "
+"c              SONDERHEFTE ALSO CONSIDERS THIS AS FLEISCHGEWICHT             "
+"c              (CONVERTING DATA TO SCHLACHTGEWICHT) AS DOES                  "
+"c              VIERTELJAHRSHEFTE ZUR STATISTIK, 1896, IN AN ANNUAL REVIEW    "
+"c              BACK TO 1881.  AVERAGES IN VIERTELJAHRSHEFTE DIFFER VERY      "
+"c              SLIGHTLY FROM JAHRBUCH FIGURES.                               "
+"c                   PRICES FOR 1879-JUNE, 1897 ARE FOR MEAT WEIGHT.          "
+"c                   BEGINNING IN 1887, THE AVERAGE PRICES FOR BERLIN ARE     "
+"c              COMPUTED FROM THE OFFICIAL MONDAY  BERICHKE DER DIRECTION     "
+"c              DES STADISCHEN CENTRAL-VIEHTOTS (AFTER 1893, CALLED MONATS    "
+"c              DER DIRECTION DES STADISCHEN CENTRAL-VIEHTOTS).  THIS         "
+"c              REFERENCE TO THE ORIGINAL SOURCE APPEARS IN THE STATITISCHES  "
+"c              JAHRBUCH THROUGH 1899 AFTER WHICH NO FURTHER REFERENCE IS     "
+"c              MADE.                                                         "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1879.01
+1897.12
+109.100
+100.900
+101.500
+98.5000
+100.800
+109.200
+112.000
+114.400
+106.000
+105.000
+108.800
+108.000
+104.800
+104.500
+105.200
+107.000
+107.000
+104.000
+109.500
+111.600
+108.000
+106.000
+102.800
+104.500
+102.800
+104.500
+104.000
+107.000
+106.600
+104.700
+102.000
+102.800
+108.800
+101.600
+96.5000
+97.0000
+97.2000
+94.5000
+94.5000
+95.8000
+94.6000
+94.5000
+99.7000
+101.200
+100.000
+99.4000
+103.000
+100.800
+101.200
+101.000
+97.5000
+100.600
+101.000
+102.300
+105.200
+106.100
+103.800
+100.400
+101.000
+99.3000
+97.3000
+96.0000
+96.2000
+96.4000
+94.0000
+98.2000
+100.800
+103.200
+108.600
+101.000
+98.6000
+97.2000
+98.0000
+99.0000
+97.8000
+95.0000
+94.0000
+92.0000
+98.0000
+100.200
+99.2000
+98.6000
+99.4000
+92.8000
+87.5000
+86.8000
+90.0000
+91.5000
+89.6000
+94.5000
+98.0000
+101.800
+100.800
+96.0000
+93.2000
+93.0000
+92.4000
+92.5000
+92.2000
+88.2000
+90.0000
+90.0000
+94.0000
+94.0000
+94.0000
+91.6000
+94.8000
+89.5000
+87.2000
+86.0000
+85.8000
+85.2000
+92.0000
+87.5000
+93.6000
+90.5000
+96.0000
+93.4000
+91.8000
+91.8000
+86.5000
+88.2000
+89.0000
+92.0000
+92.5000
+95.5000
+101.400
+103.000
+103.400
+99.5000
+100.000
+100.200
+96.2000
+95.2000
+98.0000
+105.000
+107.500
+108.800
+117.200
+120.500
+119.800
+117.000
+117.000
+116.800
+116.500
+112.000
+110.000
+106.200
+105.500
+106.600
+113.000
+116.400
+112.000
+108.800
+109.600
+114.500
+111.200
+104.200
+108.000
+111.200
+108.600
+111.000
+113.500
+111.200
+105.200
+102.600
+104.500
+103.800
+99.2000
+97.8000
+97.5000
+95.6000
+97.2000
+97.5000
+100.200
+103.000
+100.200
+99.5000
+103.800
+102.400
+103.000
+96.0000
+100.000
+102.800
+102.800
+112.200
+115.000
+118.200
+119.600
+113.500
+117.500
+114.400
+112.000
+108.800
+109.200
+106.500
+106.800
+106.000
+113.500
+116.000
+113.500
+108.800
+108.200
+106.800
+105.500
+103.400
+100.500
+105.200
+101.800
+100.000
+103.800
+106.000
+103.200
+101.600
+105.000
+105.000
+108.900
+106.300
+107.100
+109.300
+108.100
+110.100
+NA
+NA
+NA
+NA
+NA
+NA

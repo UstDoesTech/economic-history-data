@@ -1,0 +1,54 @@
+"c           VAR 0084      08181 WAGE TOT A 919-939               MD= 1E-37   "
+"c           REF 0084         LOC  717 WIDTH  9             DK  12 COL 26-34  "
+"c                                                                            "
+"c                                                                            "
+"c              WAGES AND SALARIES, TOTAL                                     "
+"c              -------------------------                                     "
+"c                                                                            "
+"c              NBER SERIES:  08181                                           "
+"c              AREA COVERED:  U.S                                            "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1919-1939                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FOR 1919-1938:  SIMON KUZNETS, NATIONAL INCOME AND   "
+"c              ITS COMPOSITION (1941) VOLUME I, TABLE 62, PP.332-323; FOR    "
+"c              1939:  THE DATA WERE EXTRAPOLATED WITH THE AID OF THE         "
+"c              DEPARTMENT OF COMMERCE DATA FROM TABLE 15 OF"NATIONAL         "
+"c              INCOME AND NATIONAL PRODUCT IN 1943" BY MILTON GILBERT AND    "
+"c              GEORGE JASZI; AND SURVEY OF CURRENT BUSINESS, APRIL 1944,     "
+"c              P.15.                                                         "
+"c                                                                            "
+"c              NOTES:  SOCIAL SECURITIES PAID BY EMPLOYERS ARE NOT           "
+"c              INCLUDED; PENSIONS, COMPENSATION FOR INJURY AND RELIEF        "
+"c              PAYMENTS ARE LIKEWISE EXCLUDED FROM THIS SERIES (SEE SERIES   "
+"c              08181A).                                                      "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1919.
+1939.
+36706.0
+43319.0
+34932.0
+36403.0
+42724.0
+42708.0
+44413.0
+47399.0
+47787.0
+48703.0
+51521.0
+47040.0
+39587.0
+30721.0
+28194.0
+32124.0
+34998.0
+38863.0
+43503.0
+39693.0
+42639.0

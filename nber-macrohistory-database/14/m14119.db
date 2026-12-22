@@ -1,0 +1,101 @@
+"c           VAR 0331      14119 BO WING 3R 944-949               MD= 1E-37   "
+"c           REF 0331         LOC 2940 WIDTH  9             DK  47 COL 44-52  "
+"c                                                                            "
+"c                                                                            "
+"c              RESERVES HELD MINUS BORROWINGS AT FEDERAL RESERVE BANKS,      "
+"c              MEMBER BANKS OUTSIDE NEW YORK CITY                            "
+"c              --------------------------------------------------------      "
+"c                                                                            "
+"c              NBER SERIES:  14119                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1944-04/1949                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  COMPUTED BY NBER FROM FEDERAL RESERVE BOARD DATA.    "
+"c                                                                            "
+"c              NOTES:  SERIES 14119 IS PRESENTED HERE AS FIVE                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1918-1934  (2)--SEASONALLY     "
+"c              ADJUSTED DATA, 1918-1934  (3)--ORIGINAL DATA, 1929-1941       "
+"c              (4)--SEASONALLY ADJUSTED, 1929-1941  (5)--ORIGINAL DATA,      "
+"c              1944-1949.                                                    "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1944.01
+1949.12
+9248.00
+8936.00
+8912.00
+8955.00
+9149.00
+9564.00
+9347.00
+9389.00
+9695.00
+9921.00
+10288.0
+10333.0
+10258.0
+10097.0
+10383.0
+10365.0
+10639.0
+11013.0
+10737.0
+10785.0
+11043.0
+11227.0
+11405.0
+11767.0
+11776.0
+11458.0
+11337.0
+11262.0
+11507.0
+11676.0
+11723.0
+11799.0
+11857.0
+11888.0
+11920.0
+12096.0
+12088.0
+11720.0
+11725.0
+11684.0
+11738.0
+11833.0
+12018.0
+12177.0
+12507.0
+12648.0
+12499.0
+12671.0
+12848.0
+12336.0
+12277.0
+12270.0
+12328.0
+12511.0
+12608.0
+12711.0
+13399.0
+14406.0
+14450.0
+14498.0
+14562.0
+14253.0
+14117.0
+13937.0
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

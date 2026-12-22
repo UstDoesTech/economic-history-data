@@ -1,0 +1,49 @@
+"c           VAR 0077      01033 HEAT OP 1R 919-938               MD= 1E-37   "
+"c           REF 0077         LOC  654 WIDTH  9             DK  11 COL 26-34  "
+"c                                                                            "
+"c                                                                            "
+"c              WHEAT CROP ACREAGE                                            "
+"c              ------------------                                            "
+"c                                                                            "
+"c              NBER SERIES:  01033                                           "
+"c              AREA COVERED:  FRANCE                                         "
+"c              UNITS:  THOUSANDS OF HECTARES                                 "
+"c              ANNUAL COVERAGE:  1919-1938                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  STATISTIQUE AGRICOLE ANNUELLE, 1932, PP. 55-56;      "
+"c              1937, P. 63.                                                  "
+"c                                                                            "
+"c              NOTES:  SERIES 01033 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1815-1919  (2)--ORIGINAL       "
+"c              DATA, 1919-1938.                                              "
+"c                   DATA ARE FOR 1919 BOUNDARIES WHICH INCLUDE ALSACE        "
+"c              LORRAINE.                                                     "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1919.
+1938.
+4708.00
+5094.00
+5382.00
+5290.00
+5533.00
+5512.00
+5614.00
+5249.00
+5287.00
+5243.00
+5397.00
+5374.00
+5196.00
+5434.00
+5464.00
+5404.00
+5363.00
+5206.00
+5095.00
+5059.00

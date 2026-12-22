@@ -1,0 +1,274 @@
+"c           VAR 0040      05001 OFWHEAT 3R 888-905               MD= 1E-37   "
+"c           REF 0040         LOC  321 WIDTH  9             DK   5 COL 71-79  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              VISIBLE SUPPLY OF WHEAT, SATURDAY NEAREST MONTH'S END         "
+"c              -----------------------------------------------------         "
+"c                                                                            "
+"c              NBER SERIES:  05001                                           "
+"c              AREA COVERED:  U.S.-- INCLUDING SAN FRANCISCO                 "
+"c              UNITS:  MILLIONS OF BUSHELS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1888-12/1905                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BRADSTREET'S                                         "
+"c                                                                            "
+"c              NOTES:  SERIES 05001 IS PRESENTED HERE AS SIX                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1873-1885 (2)--ORIGINAL DATA,  "
+"c              1884-1889 (3)--ORIGINAL, 1888-1905 (4)--ORIGINAL, 1904-1928   "
+"c              (5)--ORIGINAL, 1927-1954 (6)--ORIGINAL, 1953-1956.            "
+"c                  "IN TRANSIT BY RAIL" IS EXCLUDED FROM 1888 ON, DEDUCTED   "
+"c              BY COMPUTATION, FOR 1888-MAY 1891.  FOR 1888-SEPTEMBER,1906,  "
+"c              FIGURES WERE COMPUTED BY DEDUCTING STOCKS AT CANADIAN POINTS  "
+"c              FROM, AND ADDING PACIFIC COAST FIGURES TO"U.S. AND CANADA     "
+"c              AND EAST OF THE ROCKIES."                                     "
+"c                   FOR 1888-1889, THE LAST DAY OF THE MONTH WAS SOMETIMES   "
+"c              GIVEN, INSTEAD OF THE SATURDAY NEAREST THE END OF THE MONTH.  "
+"c                   DATA FOR JULY 1888 EXCLUDE THE PACIFIC COAST             "
+"c              (APPROXIMATELY 10% OF THE TOTAL IN OTHER MONTHS OF 1888).     "
+"c                   THE FIGURE FOR MARCH 1890 REFLECTS ONLY DATA FOR MARCH   "
+"c              22, AS DATA FOR MARCH 29 AND APRIL 5 WERE NOT AVAILABLE.      "
+"c                   FOR JANUARY THROUGH AUGUST 1893, CERTAIN NORTHWESTERN    "
+"c              POINTS, GIVEN IN FOOTNOTES, WERE ADDED IN ORDER TO PRESERVE   "
+"c              COMPARABILITY.                                                "
+"c                   FOR MAY 1891, IDAHO PRESUMABLY WAS INCLUDED BUT NOT      "
+"c              GIVEN SEPARATELY.  THIS IS PROBABLY A NEGLIGIBLE AMOUNT IF    "
+"c              JUDGED BY APRIL AND JUNE IDAHO AMOUNTS.                       "
+"c                   IN 1887, JULY 3,"EAST OF THE ROCKIES" WAS ADDED TO       "
+"c              JUNE 26"PACIFIC COAST," THE LATTER NOT BEING AVAILABLE FOR    "
+"c              JULY 3.                                                       "
+"c                   IN 1899, THE SAN FRANCISCO FIGURE IS FOR A WEEK LATER,   "
+"c              MARCH 4, NOT BEING AVAILABLE FOR FEBRUARY 25.  ALSO IN THE    "
+"c              SAME YEAR, THE SAN FRANCISCO FIGURE IS FOR A WEEK LATER,      "
+"c              NOVEMBER 4, NOT BEING AVAILABLE FOR OCTOBER, 28.  THIS IS     "
+"c              ALSO THE CASE WITH THE SAN FRANCISCO  FIGURES FOR FEBRUARY,   "
+"c              MAY AND OCTOBER OF 1904, AND FOR FEBRUARY, AND OCTOBER OF     "
+"c              1905:  THE SAN FRANCISCO FIGURE IS OF A WEEK LATER THAN       "
+"c              OTHER POINTS, BECAUSE IT WAS NOT AVAILABLE THE PREVIOUS       "
+"c              WEEK.  ALSO IN 1905, THE DECEMBER FIGURE INCLUDES THE ENTIRE  "
+"c              PACIFIC COAST FOR A WEEK LATER, THE CURRENT WEEK NOT BEING    "
+"c              AVAILABLE.                                                    "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1888.01
+1905.12
+66.2000
+61.4000
+67.9000
+52.9000
+44.0000
+33.8000
+27.0000
+37.4000
+42.4000
+48.8000
+56.1000
+55.7000
+49.4000
+45.2000
+39.3000
+33.7000
+25.8000
+18.8000
+19.9000
+25.4000
+34.1000
+53.1000
+56.6000
+59.6000
+53.4000
+47.5000
+44.4000
+35.0000
+32.1000
+27.8000
+25.1000
+26.3000
+31.8000
+43.9000
+54.0000
+55.8000
+50.9000
+47.1000
+43.8000
+33.9000
+27.1000
+21.5000
+24.0000
+28.0000
+45.3000
+61.1000
+71.6000
+74.8000
+68.9000
+63.8000
+58.1000
+47.4000
+37.6000
+32.7000
+31.5000
+48.4000
+65.3000
+82.9000
+100.000
+110.200
+111.300
+108.300
+106.000
+96.8000
+87.7000
+73.1000
+69.8000
+68.3000
+74.6000
+85.8000
+102.500
+105.000
+102.700
+97.2000
+92.2000
+85.4000
+75.8000
+69.1000
+71.3000
+85.4000
+96.2000
+115.000
+122.700
+122.800
+115.800
+106.600
+98.2000
+87.4000
+70.7000
+58.3000
+52.2000
+52.4000
+62.6000
+80.1000
+91.3000
+99.4000
+96.4000
+90.8000
+85.5000
+75.8000
+65.9000
+59.2000
+56.1000
+57.7000
+65.5000
+78.0000
+77.2000
+71.7000
+64.9000
+57.2000
+50.7000
+44.8000
+34.7000
+22.9000
+23.8000
+23.8000
+32.6000
+42.8000
+51.0000
+56.0000
+51.4000
+46.7000
+41.0000
+30.8000
+30.3000
+19.6000
+14.1000
+14.0000
+25.0000
+34.5000
+45.3000
+47.9000
+48.2000
+48.4000
+45.7000
+41.7000
+38.7000
+44.3000
+48.3000
+51.8000
+63.5000
+78.2000
+86.8000
+89.7000
+86.9000
+84.0000
+72.9000
+68.5000
+58.9000
+59.3000
+60.4000
+70.5000
+82.4000
+88.5000
+91.1000
+90.6000
+89.1000
+82.1000
+76.6000
+64.2000
+47.8000
+39.6000
+42.7000
+42.2000
+54.0000
+63.7000
+81.0000
+89.1000
+78.8000
+70.5000
+62.1000
+47.2000
+35.0000
+26.5000
+31.5000
+34.0000
+42.5000
+55.5000
+69.6000
+70.9000
+66.1000
+61.8000
+54.5000
+42.2000
+30.2000
+21.8000
+20.4000
+22.6000
+33.7000
+39.4000
+50.5000
+55.8000
+54.2000
+48.0000
+39.9000
+34.6000
+25.5000
+17.9000
+17.5000
+21.6000
+30.7000
+41.3000
+49.7000
+52.3000
+48.6000
+44.1000
+36.1000
+30.2000
+21.2000
+15.0000
+15.1000
+17.9000
+26.0000
+38.4000
+50.3000
+56.2000

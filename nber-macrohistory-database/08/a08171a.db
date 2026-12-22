@@ -1,0 +1,63 @@
+"c           VAR 0399      08171 TOT EMPY A 900-929               MD= 1E-37   "
+"c           REF 0399         LOC  825 WIDTH  9             DK  14 COL 26-34  "
+"c                                                                            "
+"c                                                                            "
+"c              TOTAL EMPLOYMENT                                              "
+"c              ----------------                                              "
+"c                                                                            "
+"c              NBER SERIES:  08171                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  THOUSANDS OF PERSONS                                  "
+"c              ANNUAL COVERAGE:  1900-1929                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  NATIONAL INDUSTRIAL CONFERENCE BOARD, THE ECONOMIC   "
+"c              ALMANAC FOR 1944-1945, PP. 44-45.                             "
+"c                                                                            "
+"c              NOTES:  SERIES 08171 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1900-1929  (2)--ORIGINAL       "
+"c              DATA, 1927-1943.                                              "
+"c                   DATA COVER EMPLOYMENT IN AGRICULTURE; FORESTRY AND       "
+"c              FISHING; INDUSTRY -- EXTRACTION OF MINERALS, MANUFACTURING,   "
+"c              CONSTRUCTION, TRANSPORTATION, PUBLIC UTILITIES;               "
+"c              TRANSPORTATION -- DISTRIBUTION AND FINANCING; SERVICE         "
+"c              INDUSTRIES EXCLUDING MILITARY FORCES; MISCELLANEOUS           "
+"c              INDUSTRIES AND SERVICES.                                      "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1900.
+1929.
+27262.0
+28120.0
+30286.0
+30205.0
+31064.0
+32918.0
+34677.0
+34755.0
+34154.0
+36595.0
+37434.0
+36948.0
+38015.0
+38321.0
+37407.0
+37550.0
+39945.0
+41875.0
+41445.0
+40759.0
+40978.0
+37361.0
+39750.0
+42752.0
+42260.0
+43935.0
+45243.0
+45063.0
+45798.0
+47664.0

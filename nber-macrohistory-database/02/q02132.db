@@ -1,0 +1,132 @@
+"c           VAR 0861      02132 LNSD OIL R 918-962               MD= 1E-37   "
+"c           REF 0861         LOC 2671 WIDTH  9             DK  43 COL 35-43  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              LINSEED OIL PRODUCTION, ORIGINAL DATA                         "
+"c              -------------------------------------                         "
+"c                                                                            "
+"c              NBER SERIES: 02132                                            "
+"c              AREA COVERED: UNITED STATES                                   "
+"c              UNITS: MILLION POUNDS                                         "
+"c              ANNUAL COVERAGE: NONE                                         "
+"c              QUARTERLY COVERAGE: 1918 - 1942                               "
+"c              MONTHLY COVERAGE: 7/1942 - 7/1962                             "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: 1918: U.S. DEPARTMENT OF AGRICULTURE BULLETIN 769     "
+"c              SUPPLEMENT, P. 4; 1919-42: BUREAU OF THE CENSUS BULLETINS,    "
+"c             "ANIMAL AND VEGETABLE FATS AND OILS;" 1942-62: "SURVEY OF      "
+"c              CURRENT BUSINESS, 1947 SUPPLEMENT" AND LATER MONTHLY ISSUES   "
+"c              (FACTS FOR INDUSTRY, SERIES M-17-1, FATS AND OILS) AND        "
+"c              ANNUAL ISSUES (ANIMAL AND VEGETABLE FATS AND OILS).           "
+"c                                                                            "
+"c              NOTES: DATA COVER ENTIRE OUTPUT. FOR 1918, MONTHLY FIGURES    "
+"c              ALSO AVAILABLE: JAN. 29.1, FEB. 26.7, MAR. 33.6, APR. 34.0,   "
+"c              MAY 36.1, JUNE 36.5, JULY 28.8, AUG. 28.0, SEP. 27.2, OCT.    "
+"c              33.2, NOV. 31.0, DEC. 31.2                                    "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1918.1
+1942.4
+89.4000
+106.600
+84.0000
+95.4000
+88.7000
+95.0000
+129.200
+140.000
+117.200
+121.400
+126.100
+120.500
+118.800
+118.900
+107.700
+137.500
+124.900
+70.2000
+102.600
+158.800
+155.100
+178.300
+154.600
+165.600
+177.600
+176.200
+139.900
+212.000
+229.500
+170.000
+146.300
+218.000
+194.600
+145.000
+174.100
+206.500
+202.200
+167.200
+169.300
+238.000
+223.800
+179.500
+141.900
+206.300
+202.400
+187.000
+192.000
+182.200
+146.000
+130.900
+108.200
+131.300
+118.400
+130.600
+141.200
+130.500
+99.8000
+67.3000
+68.5000
+91.0000
+79.6000
+79.0000
+113.400
+133.900
+97.5000
+98.0000
+85.0000
+90.3000
+111.800
+116.900
+116.700
+156.600
+132.100
+100.100
+91.8000
+131.900
+156.900
+206.500
+151.300
+150.400
+125.600
+77.5000
+98.4000
+139.100
+139.200
+124.800
+134.300
+166.200
+150.200
+128.400
+135.500
+192.200
+196.300
+183.300
+236.700
+251.800
+258.700
+241.000
+225.100
+235.400

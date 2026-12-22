@@ -1,0 +1,47 @@
+"c           VAR 0255      06080 CON LAY 1R 919-943               MD= 1E-37   "
+"c           REF 0255         LOC 2256 WIDTH  9             DK  36 COL 53-61  "
+"c                                                                            "
+"c                                                                            "
+"c              CONSUMER OUTLAY, PERISHABLE GOODS, IN CURRENT PRICES          "
+"c              ----------------------------------------------------          "
+"c                                                                            "
+"c              NBER SERIES:  06080                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1919-1943                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  SIMON KUZNETS, NATIONAL PRODUCT SINCE 1869           "
+"c              (NBER),1946, TABLE I-5, P. 35.                                "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+-1
+1919.
+1943.
+24438.0
+26931.0
+21751.0
+21059.0
+22676.0
+23442.0
+25004.0
+26608.0
+26276.0
+26869.0
+28025.0
+25938.0
+21162.0
+17778.0
+17828.0
+20700.0
+22800.0
+25300.0
+27200.0
+25700.0
+26600.0
+28200.0
+32600.0
+38900.0
+44300.0

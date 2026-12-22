@@ -1,0 +1,75 @@
+"c           VAR 0036      15005 FED PEN 3R 937-940               MD= 1E-37   "
+"c           REF 0036         LOC  285 WIDTH  9             DK   5 COL 35-43  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              FEDERAL BUDGET EXPENDITURES, TOTAL                            "
+"c              ----------------------------------                            "
+"c                                                                            "
+"c              NBER SERIES:  15005                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  07/1937-06/1940                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. TREASURY DEPARTMENT, DAILY TREASURY STATEMENT   "
+"c                                                                            "
+"c              NOTES:  SERIES 15005 IS PRESENTED HERE AS SIX                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1879-1915  (2)--ORIGINAL DATA, "
+"c              1914-1933  (3)--ORIGINAL, 1932-1938  (4)--ORIGINAL, 1937-1940 " 
+"c              (5)--ORIGINAL, 1939-1947  (6)--ORIGINAL, 1945-1962.           "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1937.01
+1940.12
+NA
+NA
+NA
+NA
+NA
+NA
+677.200
+557.900
+673.400
+605.800
+498.100
+678.000
+532.500
+515.100
+748.100
+641.500
+568.100
+930.100
+762.600
+682.800
+750.900
+768.500
+677.800
+861.600
+692.800
+662.300
+869.700
+785.300
+744.400
+951.300
+807.200
+822.000
+784.200
+763.700
+690.600
+880.300
+712.200
+668.000
+956.400
+783.000
+646.800
+1022.40
+NA
+NA
+NA
+NA
+NA
+NA

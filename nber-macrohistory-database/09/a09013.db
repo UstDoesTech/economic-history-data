@@ -1,0 +1,55 @@
+"c           VAR 0096      09013 DEFMIN  1A 916-940               MD= 1E-37   "
+"c           REF 0096         LOC  825 WIDTH  9             DK  13 COL 71-79  "
+"c                                                                            "
+"c                                                                            "
+"c              DEFICITS OF MINING AND QUARRYING CORPORATIONS                 "
+"c              ---------------------------------------------                 "
+"c                                                                            "
+"c              NBER SERIES:  09013                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  THOUSANDS OF DOLLARS                                  "
+"c              ANNUAL COVERAGE:  1916-1940                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUREAU OF INTERNAL REVENUE, STATISTICS OF INCOME,    "
+"c              1916 AND SUCCEEDING ISSUES.                                   "
+"c                                                                            "
+"c              NOTES:  1936-1940 DATA WERE COMPUTED FROM DATA IN STATISTICS  "
+"c              OF INCOME.  THE FIGURE FOR 1938 GIVEN HERE IS ADJUSTED TO     "
+"c              CONFORM TO THE 1937 INDUSTRIAL CLASSIFICATION.  THE FIGURES   "
+"c              FOR 1939 AND 1940 HAVE BEEN ADJUSTED TO CONFORM TO THE 1938   "
+"c              STANDARD INDUSTRIAL CLASSIFICATION.  THE FIGURE FOR 1938, IF  "
+"c              ADJUSTED TO THE 1938 STANDARD, WOULD BE 158200.               "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1916.
+1940.
+70773.0
+63903.0
+71473.0
+180954.
+176505.
+414489.
+280456.
+334254.
+307091.
+209957.
+183474.
+246924.
+207416.
+198440.
+238459.
+325963.
+287042.
+248127.
+165373.
+173879.
+130925.
+133296.
+167122.
+124706.
+112632.

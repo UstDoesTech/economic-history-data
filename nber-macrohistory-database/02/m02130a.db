@@ -1,0 +1,199 @@
+"c           VAR 0851      02130 ASPHALT  R 917-950               MD= 1E-37   "
+"c           REF 0851         LOC 2581 WIDTH  9             DK  41 COL 71-79  "
+"c                                                                            "
+"c                                                                            "
+"c              ASPHALT PRODUCTION, ORIGINAL DATA                             "
+"c              ---------------------------------                             "
+"c                                                                            "
+"c              NBER SERIES: 02130                                            "
+"c              AREA COVERED: UNITED STATES                                   "
+"c              UNITS: THOUSAND BARRELS                                       "
+"c              ANNUAL COVERAGE: NONE                                         "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: 1/1917 - 12/1950                            "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: 1917-1930:"PETROLEUM REFINERY STATISTICS", U.S.       "
+"c              BUREAU OF MINES, BULLETINS 280, 289, 297, 318, 339, 367.      "
+"c              1931-1940:"MINERALS YEAR BOOK", U.S. BUREAU OF MINES,         "
+"c              1931-1940. 1941-1962:"SURVEY OF CURRENT BUSINESS", BIENNIAL   "
+"c              SUPPLEMENTS, 1947-1963. 1963:"SURVEY OF CURRENT BUSINESS",    "
+"c              MONTHLY ISSUES, FEBRUARY 1964 TO FEBRUARY 1965 (SEE LIPSEY    "
+"c              AND PRESTON, PP. 288-89).                                     "
+"c                                                                            "
+"c              NOTES: SERIES 12130 HAS BEEN SUBDIVIDED INTO TWO  VARIABLES:  "
+"c              (1) V851 -- ORIGINAL DATA, 1917-1950; (2) V852 -- ORIGINAL    "
+"c              DATA, 1951-1963.                                              "
+"c                  THE BUREAU OF MINES IS THE OFFICIAL SOURCE FOR THESE      "
+"c              DATA. FIGURES THROUGH 1958 ARE FOR THE U.S., EXCLUDING        "
+"c              ALASKA, HAWAII, AND PUERTO RICO. ALASKA AND HAWAII WERE       "
+"c              INCLUDED BEGINNING JANUARY 1959. THE DATA COVER ONLY ASPHALT  "
+"c              MADE FROM PETROLEUM, DOMESTIC AND IMPORTED.                   "
+"c                  MONTHLY DATA FOR YEARS THROUGH 1950 WERE REPORTED IN      "
+"c              THOUSANDS OF SHORT TONS; BEGINNING IN 1951, DATA WERE         "
+"c              REPORTED IN THOUSANDS OF BARRELS. THE EARLIER ANNUAL FIGURES  "
+"c              HAVE BEEN CONVERTED TO BARRELS ON THE BASIS OF 5.5 BARRELS    "
+"c              TO A SHORT TON.                                               "
+"c                  SEASONAL ADJUSTMENT IS BY NBER (LIPSEY AND PRESTON, PP.   "
+"c              289).                                                         "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-12
+1951.01
+1963.12
+3748.00
+3538.00
+4436.00
+5036.00
+6180.00
+6631.00
+7077.00
+7500.00
+6859.00
+6739.00
+4866.00
+3692.00
+3331.00
+3956.00
+4066.00
+5076.00
+5552.00
+7044.00
+7610.00
+8214.00
+8113.00
+7739.00
+5493.00
+4118.00
+3890.00
+3921.00
+4689.00
+5330.00
+6451.00
+7680.00
+8243.00
+8366.00
+7689.00
+7081.00
+5181.00
+3888.00
+3447.00
+3956.00
+4895.00
+5392.00
+6888.00
+7775.00
+8850.00
+8726.00
+7999.00
+7413.00
+5371.00
+4200.00
+4246.00
+4230.00
+5067.00
+6278.00
+7827.00
+8799.00
+9506.00
+9462.00
+9047.00
+8082.00
+6017.00
+4560.00
+4433.00
+4733.00
+5948.00
+6636.00
+8072.00
+9434.00
+10025.0
+10571.0
+9805.00
+9502.00
+6572.00
+4905.00
+3918.00
+3909.00
+5496.00
+6538.00
+8303.00
+9012.00
+9789.00
+10505.0
+9318.00
+8085.00
+6107.00
+4703.00
+4047.00
+3703.00
+4498.00
+6603.00
+8451.00
+9895.00
+10189.0
+10785.0
+10352.0
+9384.00
+6949.00
+4524.00
+4510.00
+4379.00
+6769.00
+7674.00
+9281.00
+10582.0
+11515.0
+11406.0
+10655.0
+9424.00
+6626.00
+4822.00
+4546.00
+4363.00
+4769.00
+7719.00
+9449.00
+11042.0
+11776.0
+12114.0
+11147.0
+9741.00
+6814.00
+5191.00
+4979.00
+4529.00
+5925.00
+7691.00
+9395.00
+10878.0
+11798.0
+11899.0
+10865.0
+10518.0
+7551.00
+5791.00
+4779.00
+5079.00
+6955.00
+8493.00
+11277.0
+11668.0
+12683.0
+12731.0
+11826.0
+10393.0
+7580.00
+6112.00
+5000.00
+4600.00
+6500.00
+8600.00
+11100.0
+12100.0
+12900.0
+13200.0
+12400.0
+11300.0
+8200.00
+6200.00

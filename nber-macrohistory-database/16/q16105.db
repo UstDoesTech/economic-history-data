@@ -1,0 +1,79 @@
+"c           VAR 0136      16105 DIF IND 2R 948-958               MD= 1E-37   "
+"c           REF 0136         LOC 1185 WIDTH  9             DK  19 COL 53-61  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              DIFFUSION INDEX, PLANT AND EQUIPMENT EXPENDITURES, ACTUAL     "
+"c              AND EXPECTED, 19-22 INDUSTRIES, FOUR QUARTER SPAN             "
+"c              ---------------------------------------------------------     "
+"c                                                                            "
+"c              NBER SERIES:  16105                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  PER CENT EXPANDING                                    "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  THIRD,1947 - FOURTH,1958                 "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  G.H. MOORE, BUSINESS CYCLE INDICATORS, VOL. 2,       "
+"c              NBER, P. 170                                                  "
+"c                                                                            "
+"c              NOTES:  THIS INDEX IS BASED ON INDUSTRY COMPONENTS LISTED IN  "
+"c             "PLANT AND EQUIPMENT EXPENDITURES OF BUSINESS," OFFICE OF      "
+"c              BUSINESS ECONOMICS BUSINESS NEWS REPORT.  COVERAGE FOR        "
+"c              1947-FEBRUARY 1951 IS TWENTY-TWO COMPANIES; FOR MARCH         "
+"c              1951-FEBRUARY 1954 IS NINETEEN COMPANIES; FOR 1954-1958 IS    "
+"c              TWENTY COMPANIES.                                             "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c                                                                            "
+-4
+1947.1
+1958.4
+NA
+NA
+68.2000
+50.0000
+63.6000
+50.0000
+31.8000
+9.10000
+4.50000
+4.50000
+25.0000
+31.8000
+72.7000
+97.7000
+100.000
+100.000
+95.5000
+72.7000
+78.9000
+44.7000
+31.6000
+39.5000
+47.4000
+50.0000
+84.2000
+63.2000
+50.0000
+34.2000
+26.3000
+21.1000
+15.0000
+55.0000
+80.0000
+100.000
+100.000
+100.000
+100.000
+100.000
+85.0000
+80.0000
+60.0000
+45.0000
+15.0000
+5.00000
+0.000000
+5.00000
+35.0000
+65.0000

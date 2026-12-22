@@ -1,0 +1,105 @@
+"c           VAR 0013      08296 GRS CNST S 921-939               MD= 1E-37   "
+"c           REF 0013         LOC   78 WIDTH  9             DK   2 COL 17-25  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              GROSS NATIONAL PRODUCT IN CONSTANT DOLLARS, SEASONALLY        "
+"c              ADJUSTED                                                      "
+"c              ------------------------------------------------------        "
+"c                                                                            "
+"c              NBER SERIES:  08296                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF 1939 DOLLARS AT ANNUAL RATE               "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1921 - FOURTH, 1939               "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY OFFICE OF        "
+"c              BUSINESS ECONOMICS                                            "
+"c              SOURCE:  BARGER AND KLEIN FROM DATA DEVELOPPED BY BARGER IN   "
+"c             "OUTLAY AND INCOME IN THE UNITED STATES, 1921-1938," (NBER,    "
+"c              1942).                                                        "
+"c                                                                            "
+"c              NOTES:  SERIES 08296 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--SEASONALLY ADJUSTED DATA, 1921-1939           "
+"c              (2)--SEASONALLY ADJUSTED DATA, 1947-1965                      "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "                                                                           
+"c                                                                            "
+-4
+1921.1
+1939.4
+53.6000
+52.8000
+53.1000
+48.7000
+56.8000
+55.3000
+57.7000
+62.0000
+62.2000
+66.5000
+66.8000
+65.9000
+67.8000
+69.1000
+66.3000
+66.9000
+70.9000
+69.0000
+70.1000
+74.2000
+75.3000
+73.8000
+74.5000
+77.0000
+75.5000
+75.8000
+77.2000
+76.2000
+80.9000
+75.3000
+79.4000
+83.6000
+85.1000
+83.8000
+85.8000
+84.3000
+82.1000
+82.3000
+80.0000
+73.5000
+73.7000
+75.0000
+73.5000
+70.3000
+67.5000
+65.2000
+57.8000
+59.3000
+61.8000
+64.9000
+63.6000
+58.8000
+64.8000
+67.5000
+68.5000
+68.3000
+68.6000
+70.0000
+73.2000
+75.8000
+79.0000
+84.2000
+84.9000
+86.6000
+85.3000
+87.8000
+91.4000
+81.9000
+79.3000
+80.0000
+83.3000
+88.6000
+87.5000
+89.3000
+91.4000
+93.5000

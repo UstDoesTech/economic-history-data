@@ -1,0 +1,128 @@
+"c           VAR 0241      08077 IP EQUIP R 947-954               MD= 1E-37   "
+"c           REF 0241         LOC 2130 WIDTH  9             DK  34 COL 53-61  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              FACTORY PAYROLLS, TRANSPORTATION EQUIPMENT                    "
+"c              ------------------------------------------                    "
+"c                                                                            "
+"c              NBER SERIES:  08077                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1947-03/1954                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUREAU OF LABOR STATISTICS; 1947-1952 DATA ARE FROM  "
+"c              EMPLOYMENT, HOURS, AND EARNINGS, MANUFACTURING DIVISION,      "
+"c              DURABLE GOODS SUBDIVISION, TRANSPORTATION EQUIPMENT,          "
+"c              RELEASES LS 53-2672, FEBRUARY 1953 AND APRIL 1953; 1953-1954  "
+"c              DATA ARE FROM THE MONTHLY LABOR REVIEW.                       "
+"c                                                                            "
+"c              NOTES:   SERIES 08077 IS PRESENTED HERE AS TWO                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1923-1942  (2)--ORIGINAL DATA, "
+"c              1947-1954.                                                    "
+"c                   DATA WERE DERIVED BY MULTIPLYING EMPLOYMENT (SEE SERIES  "
+"c              08019) BY AVERAGE WEEKLY EARNINGS.                            "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1947.01
+1954.12
+58.0600
+58.8800
+59.1800
+59.6400
+57.7100
+60.5500
+56.2500
+55.2600
+59.2300
+60.7500
+62.1400
+67.5900
+65.1000
+59.7500
+63.7900
+62.5300
+57.7400
+60.8600
+63.9000
+63.1100
+63.7700
+67.9600
+67.3500
+69.4500
+68.7500
+67.1100
+64.2000
+64.2200
+60.0700
+64.9000
+67.0700
+65.5000
+67.9400
+63.4600
+55.2900
+58.1300
+66.0800
+57.6600
+58.8300
+62.8500
+72.1300
+77.4600
+76.0800
+80.8900
+81.5100
+83.9000
+81.2500
+86.8300
+84.5200
+90.5400
+94.1700
+92.5100
+92.0600
+92.8800
+89.5000
+91.4400
+93.7300
+93.1100
+95.2300
+98.7700
+98.8000
+99.4700
+102.490
+101.580
+105.670
+106.060
+90.0200
+95.4600
+114.930
+122.020
+123.950
+129.270
+128.360
+132.220
+134.560
+135.060
+131.750
+132.660
+130.090
+130.350
+125.760
+127.030
+120.730
+125.380
+123.720
+118.720
+115.470
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

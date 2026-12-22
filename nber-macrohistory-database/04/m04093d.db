@@ -1,0 +1,185 @@
+"c           VAR 0329      04093 WP NEWSP R 947-958               MD= 1E-37   "
+"c           REF 0329         LOC 1095 WIDTH  9             DK  18 COL 26-34  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              WHOLESALE PRICE OF NEWSPRINT PAPER                            "
+"c              ----------------------------------                            "
+"c                                                                            "
+"c              NBER SERIES:  04093                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  CENTS PER POUND                                       "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1947-02/1958                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BLS, PRICES AN PRICE RELATIVES FOR INDIVIDUAL        "
+"c              COMMODITIES IN THE REVISIED INDEX, 1947-1950, GROUP 9:        "
+"c              PULP, PAPER, AND ALLIED PRODUCTS (NOVEMBER, 1952) FOR         "
+"c              1947-1950; MONTHLY"WHOLESALE PRICES AND PRICE INDEXES", AND   "
+"c              SURVEY OF CURRENT BUSINESS, 1955 AND 1957 STATISTICAL         "
+"c              SUPPLEMENTS, THEREAFTER; SEE ALSO BLS, BULLETIN NO. 1214 FOR  "
+"c              1954-1956.                                                    "
+"c                                                                            "
+"c              NOTES:  SERIES 04093 IS PRESENTED HERE AS FOUR VARIABLES--    "
+"c              (1)--ORIGINAL DATA, 1890-1918 (2)--ORIGINAL DATA, 1914-1928   "
+"c              (3)-- ORIGINAL DATA, 1926-1951 (4)--ORIGINAL DATA,            "
+"c              1947-1958.                                                    "
+"c                   SPECIFICATIONS FROM 1947 ON CHANGED TO PRICE QUOTED FOR  "
+"c             "STANDARD NEWSPRINT, ROLLS, CONTRACT, DELIVERED TO PRINCIPAL   "
+"c              POINTS." PRICE QUOTED PER TON, HERE CONVERTED TO PRICE PER    "
+"c              POUND.  AVERAGE OF WEEKLY  QUOTATIONS PRIOR TO 1952,          "
+"c              MID-MONTH QUOTATION THEREAFTER.                               "
+"c                   IN FEBRUARY, 1956, THERE WAS A SLIGHT CHANGE IN THE      "
+"c              SERIES, CODE # 09-32-01.01; SEE BLS BULLETIN NO. 1214, P.     "
+"c              280, FOOTNOTE 5.                                              "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1947.01
+1958.12
+4.25000
+4.25000
+4.25000
+4.45000
+4.45000
+4.45000
+4.47000
+4.52000
+4.52000
+4.52000
+4.52000
+4.52000
+4.67000
+4.74000
+4.81000
+4.81000
+4.81000
+4.81000
+4.81000
+4.95000
+5.00000
+5.00000
+5.05000
+5.05000
+5.05000
+5.05000
+5.05000
+5.05000
+5.05000
+5.05000
+5.05000
+5.05000
+5.05000
+5.05000
+5.05000
+5.05000
+5.05000
+5.05000
+5.05000
+5.05000
+5.05000
+5.05000
+5.05000
+5.05000
+5.05000
+5.05000
+5.20000
+5.28000
+5.34000
+5.34000
+5.34000
+5.34000
+5.34000
+5.34000
+5.46000
+5.59000
+5.71000
+5.84000
+5.84000
+5.84000
+5.84000
+5.84000
+5.84000
+5.85000
+5.85000
+5.98000
+5.98000
+6.10000
+6.10000
+6.26000
+6.26000
+6.26000
+6.26000
+6.26000
+6.26000
+6.26000
+6.26000
+6.26000
+6.29000
+6.29000
+6.29000
+6.29000
+6.29000
+6.29000
+6.29000
+6.29000
+6.29000
+6.29000
+6.29000
+6.29000
+6.29000
+6.29000
+6.29000
+6.29000
+6.29000
+6.29000
+6.29000
+6.29000
+6.29000
+6.29000
+6.29000
+6.29000
+6.29000
+6.29000
+6.29000
+6.29000
+6.34000
+6.35000
+6.45000
+6.50000
+6.50000
+6.50000
+6.50000
+6.50000
+6.50000
+6.50000
+6.50000
+6.50000
+6.50000
+6.50000
+6.50000
+6.50000
+6.66000
+6.72000
+6.72000
+6.72000
+6.72000
+6.72000
+6.72000
+6.72000
+6.72000
+6.72000
+6.72000
+6.72000
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

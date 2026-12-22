@@ -1,0 +1,59 @@
+"c           VAR 0118      01020A BARLEY 1A 911-936               MD= 1E-37   "
+"c           REF 0118         LOC 1023 WIDTH  9             DK  17 COL 17-25  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              BARLEY CROP, SPRING BARLEY ONLY                               "
+"c              -------------------------------                               "
+"c                                                                            "
+"c              NBER SERIES:  01020A                                          "
+"c              AREA COVERED:  GERMANY                                        "
+"c              UNITS:  MILLIONS OF BUSHELS                                   "
+"c              ANNUAL COVERAGE:  1911-1915, 1917-1936                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  STATISTICHES JAHRBUCH, SUCCESSIVE ISSUES,            "
+"c              WIRTSCHAFT UND STATISTIK (OR STATISTIK FUR DAS DEUTSCHE       "
+"c              REICHES, VOLUMES FOR CROP STATISTICS); VIERTELJAHRSHEFTE ZUR  "
+"c              STATISTIK, 1926, I, P. 51.                                    "
+"c                                                                            "
+"c              NOTES:  SERIES 01020A IS PRESENTED HERE AS THREE              "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1878-1898  (2)--ORIGINAL       "
+"c              DATA, 1893-1917  (3)--ORIGINAL DATA, 1911-1936.               "
+"c                   STATISTICHES JAHRBUCH DOES NOT SHOW SPRING BARLEY CROP   "
+"c              SEPARATELY BEGINNING 1923.                                    "
+"c                   DATA FOR 1916 WERE OMITTED BECAUSE THEY WERE NOT         "
+"c              COMPARABLE WITH THE REST OF THE DATA.                         "
+"c                                                                            "
+"c              NOT CHECKED AGAINST ORIGINALS.                                " 
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1911.
+1936.
+122.800
+133.300
+139.400
+120.900
+96.1000
+NA
+74.6000
+84.0000
+75.2000
+82.4000
+89.1000
+73.8000
+97.7000
+100.400
+104.800
+97.9000
+107.400
+132.600
+128.600
+109.500
+115.300
+119.000
+126.500
+115.400
+109.600
+104.000

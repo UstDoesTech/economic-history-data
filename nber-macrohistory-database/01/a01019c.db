@@ -1,0 +1,52 @@
+"c           VAR 0125      01019 RYE FRA 1A 917-938               MD= 1E-37   "
+"c           REF 0125         LOC 1086 WIDTH  9             DK  18 COL 17-25  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              RYE CROP                                                      "
+"c              --------                                                      "
+"c                                                                            "
+"c              NBER SERIES:  01019                                           "
+"c              AREA COVERED:  FRANCE                                         "
+"c              UNITS:  MILLIONS OF HECTOLITRE                                "
+"c              ANNUAL COVERAGE:  1917-1938                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  ANNUAIRE STATISTIQUE, 1932, P. 57; 1937;             "
+"c              STATISTIQUE AGRICOLE ANNUELLE; BULLETIN DE STATISTIQUE        "
+"c              GENERALE.                                                     "
+"c                                                                            "
+"c              NOTES:  SERIES 01019 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1815-1881  (2)--ORIGINAL       "
+"c              DATA, 1882-1919  (3)--ORIGINAL DATA, 1917-1938.               "
+"c                   AVERAGE WEIGHT OF HECTOLITRE FOR RYE IS ABOUT 70 TO 73   "
+"c              KILOGRAMS.                                                    "
+"c                                                                            "
+"c              NOT CHECKED AGAINST ORIGINALS.                                "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1917.
+1938.
+6.70000
+7.80000
+7.80000
+8.76000
+11.2800
+9.76000
+9.28000
+10.2200
+11.0900
+7.64000
+8.63000
+8.66000
+9.26000
+7.21000
+7.50000
+8.60000
+8.98000
+8.38000
+7.46000
+7.15000
+7.40000
+8.04000

@@ -1,0 +1,110 @@
+"c           VAR 0014      08296 GRS CNST S 947-965               MD= 1E-37   "
+"c           REF 0014         LOC   87 WIDTH  9             DK   2 COL 26-34  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              GROSS NATIONAL PRODUCT IN CONSTANT DOLLARS, SEASONALLY        "
+"c              ADJUSTED                                                      "
+"c              ------------------------------------------------------        "
+"c                                                                            "
+"c              NBER SERIES:  08296                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF 1958 DOLLARS AT ANNUAL RATE               "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1947 - FOURTH, 1965               "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY NBER             "
+"c              SOURCE:  SURVEY OF CURRENT BUSINESS, FOR 1947-1962: AUGUST    "
+"c              1965 ISSUE; FOR 1963-1965: JULY 1968 AND SUBSEQUENT ISSUES.   "
+"c              ALTERNATE SOURCES: FOR 1947-1963, THE NATIONAL INCOME AND     "
+"c              PRODUCT ACCOUNTS OF THE UNITED STATES; FOR 1929-1965,         "
+"c              SUPPLEMENT TO SURVEY OF CURRENT BUSINESS, AUGUST 1966.        "
+"c                                                                            "
+"c              NOTES:  SERIES 08296 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--SEASONALLY ADJUSTED DATA, 1921-1939           "
+"c              (2)--SEASONALLY ADJUSTED DATA, 1947-1965                      "
+"c                   FOR ANNUAL REVISIONS, SEE SURVEY OF CURRENT BUSINESS,    "
+"c              JULY, 1968 AND SUBSEQUENT JULY ISSUES.  FOR QUARTERLY DATA,   "
+"c              ALSO SEE SURVEY OF CURRENT BUSINESS MONTHLY ISSUES.           "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1947.1
+1965.4
+306.400
+309.000
+309.600
+314.500
+317.100
+322.900
+325.800
+328.700
+324.500
+322.500
+326.100
+323.300
+339.600
+348.500
+362.800
+370.100
+374.800
+381.500
+388.700
+388.700
+391.400
+389.600
+393.900
+405.300
+412.100
+416.400
+413.700
+408.800
+402.900
+402.100
+407.200
+415.700
+428.000
+435.400
+442.100
+446.400
+443.600
+445.600
+444.500
+450.300
+453.400
+453.200
+455.200
+448.200
+437.500
+439.500
+450.700
+461.600
+468.600
+479.900
+475.000
+480.400
+490.200
+489.800
+487.400
+483.800
+482.700
+492.900
+501.600
+511.900
+519.500
+527.700
+533.400
+538.300
+541.200
+546.000
+554.700
+562.100
+571.100
+578.600
+585.800
+588.500
+601.600
+610.400
+622.500
+636.600

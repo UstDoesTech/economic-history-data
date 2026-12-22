@@ -1,0 +1,102 @@
+"c           VAR 0162      08124 IP KNITS R 919-924               MD= 1E-37   "
+"c           REF 0162         LOC 1419 WIDTH  9             DK  23 COL 35-43  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              INDEX OF FACTORY PAYROLLS, KNIT GOODS                         "
+"c              -------------------------------------                         "
+"c                                                                            "
+"c              NBER SERIES:  08124                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  1923-1925=100                                         "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1919-12/1924                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUREAU OF LABOR STATISTICS, BULLETIN 610 FOR         "
+"c              1919-1924, AND MIMEOGRAPHED REPORT, SEPTEMBER, 1938 FOR       "
+"c              1923.                                                         "
+"c                                                                            "
+"c              NOTES:  SERIES 08124 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1919-1924, (2)--ORIGINAL DATA, "
+"c              1923-1939.                                                    "
+"c                   DATA FOR 1919 IS BASED ON AN UNWEIGHTED INDEX.           "
+"c                   DATA FOR 1923-1939 IS BASED ON A WEIGHTED INDEX.         "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1919.01
+1924.12
+63.4000
+55.4000
+55.9000
+57.1000
+65.3000
+76.3000
+83.5000
+88.9000
+88.3000
+93.0000
+94.4000
+104.400
+109.300
+105.200
+116.300
+120.900
+117.600
+116.600
+105.200
+101.200
+94.0000
+77.3000
+63.6000
+55.9000
+47.6000
+61.3000
+70.1000
+76.6000
+81.6000
+84.6000
+78.4000
+85.1000
+91.4000
+99.0000
+99.5000
+101.700
+92.6000
+99.0000
+100.300
+96.1000
+95.6000
+94.9000
+86.0000
+89.7000
+87.3000
+92.8000
+96.8000
+97.8000
+95.5000
+101.700
+106.800
+109.500
+111.800
+107.900
+97.5000
+98.6000
+99.2000
+103.900
+105.100
+106.800
+101.000
+106.300
+106.600
+103.900
+96.9000
+88.7000
+69.0000
+75.5000
+80.4000
+88.7000
+92.1000
+97.9000

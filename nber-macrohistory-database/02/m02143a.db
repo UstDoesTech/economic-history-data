@@ -1,0 +1,115 @@
+"c           VAR 0557      02143 CHM PLNT R 919-925               MD= 1E-37   "
+"c           REF 0557         LOC 2869 WIDTH  9             DK  46 COL 44-52  "
+"c                                                                            "
+"c                                                                            "
+"c              CONTRACTS FOR CHEMICAL PLANTS, FLOOR SPACE, F. W. DODGE       "
+"c              CORP.                                                         "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES: 02143                                            "
+"c              AREA COVERED: U.S., 27 STATES                                 "
+"c              UNITS: THOUSAND SQUARE FEET                                   "
+"c              ANNUAL COVERAGE: NONE                                         "
+"c              QUARTERLY COVERAGE: 03/1919-12/1925                           "
+"c              MONTHLY COVERAGE: 01/1919-12/1925                             "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: F. W. DODGE CORP. FILES                               "
+"c                                                                            "
+"c              NOTES: SERIES 02143 IS PRESENTED HERE AS 3 VARIABLES: (1)     "
+"c              ORIGINAL DATA, 27 STATES, 1919-25; (2) ORIGINAL DATA, 36      "
+"c              STATES, 1923-28; (3) ORIGINAL DATA, 37 STATES, 1925-44.       "
+"c                  DATA WERE GIVEN BY SOURCE MONTHLY, CONVERTED BY NBER TO   "
+"c              QUARTERLY SERIES BECAUSE OF LARGE FLUCTUATIONS.               "
+"c                  FOR FURTHER INFORMATION SEE INTRODUCTORY NOTES ON F. W.   "
+"c              DODGE CORP. DATA.                                             "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1919.01
+1925.12
+167.000
+562.000
+73.0000
+383.000
+128.000
+381.000
+250.000
+671.000
+467.000
+793.000
+733.000
+986.000
+368.000
+233.000
+836.000
+515.000
+281.000
+263.000
+198.000
+168.000
+76.0000
+203.000
+158.000
+163.000
+70.0000
+22.0000
+46.0000
+28.0000
+68.0000
+83.0000
+121.000
+62.0000
+169.000
+118.000
+102.000
+77.0000
+149.000
+174.000
+164.000
+92.0000
+87.0000
+124.000
+305.000
+143.000
+52.0000
+197.000
+106.000
+103.000
+50.0000
+227.000
+34.0000
+188.000
+52.0000
+138.000
+178.000
+66.0000
+61.0000
+124.000
+94.0000
+473.000
+54.0000
+134.000
+182.000
+142.000
+129.000
+76.0000
+42.0000
+184.000
+218.000
+47.0000
+161.000
+79.0000
+277.000
+111.000
+155.000
+127.000
+58.0000
+199.000
+274.000
+158.000
+86.0000
+147.000
+165.000
+201.000

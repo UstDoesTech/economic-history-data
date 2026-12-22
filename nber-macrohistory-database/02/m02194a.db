@@ -1,0 +1,140 @@
+"c           VAR 0110      02194 PUB CNST R 915-946               MD= 1E-37   "
+"c           REF 0110         LOC  970 WIDTH  9             DK  16 COL 35-43  "
+"c                                                                            "
+"c                                                                            "
+"c              PUBLIC CONSTRUCTION BLS-DEPT. OF COMMERCE (CONSTANT DOLLARS)  "
+"c              ------------------------------------------------------------  "
+"c                                                                            "
+"c              NBER SERIES:  02194                                           "
+"c              AREA COVERED:  U.S. (SEE NOTE)                                "
+"c              UNITS:  MILLION 1947-49 DOLLARS                               "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1939-12/1946                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUSINESS AND DEFENSE SERVICES ADMINISTRATION AND     "
+"c              BUREAU OF LABOR STATISTICS (SEE NOTE)                         "
+"c                                                                            "
+"c              NOTES: SERIES 02194 IS PRESENTED AS 3 VARIABLES: (1) ORIGINAL "
+"c              DATA, 1939-46; (2) SEASONALLY ADJUSTED DATA, 1946-63; (3)     " 
+"c              ORIGINAL DATA, ANNUAL ONLY, 1946-63.                          "
+"c                      INCLUDED IN THIS SERIES ARE ALL NEW CONSTRUCTION      "
+"c              PROJECTS OWNED BY FEDERAL, STATE, OR LOCAL GOVERNMENT.        "
+"c              PRIVATELY OWNED PROJECTS FINANCED OR SUBSIDIZED BY            "
+"c              GOVERNMENT FUNDS ARE EXCLUDED.  THESE SERIES ARE AGGREGATES   "
+"c              OF THE FOLLOWING CATEGORIES, FOR WHICH SEPARATE DATA ARE      "
+"c              PRESENTED IN THE SOURCE:  RESIDENTIAL BUILDING;               "
+"c              NONRESIDENTIAL BUILDING (INCLUDING SUBCATEGORIES OF           "
+"c              INDUSTRIAL, EDUCATIONAL, HOSPITAL AND INSTITUTIONAL,          "
+"c              ADMINISTRATIVE AND SERVICE, AND OTHER NONRESIDENTIAL);        "
+"c              MILITARY FACILITIES, HIGHWAYS; SEWER AND WATER SYSTEMS        "
+"c              (SHOWN SEPARATELY AND COMBINED); PUBLIC SERVICE ENTERPRISES;  "
+"c              CONSERVATION AND DEVELOPMENT; AND"ALL OTHER PUBLIC." FOR A    "
+"c              DESCRIPTION OF THE CLASSIFICATION SCHEME AND A LIST OF TYPES  "
+"c              OF PROJECTS INCLUDED, SEE CONSTRUCTION REPORTS, CONSTRUCTION  "
+"c              ACTIVITY, C30-61 SUPPLEMENT, U.S. BUREAU OF THE CENSUS,       "
+"c              OCTOBER 1964, PP. 79-80.                                      "
+"c                  SEE ALSO THE INTRODUCTORY NOTES ON BLS-DEPT. OF COMMERCE  "
+"c              DATA, AND LIPSEY & PRESTON PP. 266-67.                        "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c                                                                            "
+-12
+1939.01
+1946.12
+477.000
+440.000
+485.000
+533.000
+600.000
+673.000
+703.000
+699.000
+687.000
+645.000
+590.000
+500.000
+379.000
+351.000
+404.000
+462.000
+523.000
+560.000
+618.000
+639.000
+652.000
+656.000
+721.000
+678.000
+701.000
+705.000
+783.000
+764.000
+758.000
+804.000
+844.000
+952.000
+991.000
+1049.00
+981.000
+859.000
+817.000
+835.000
+1172.00
+1234.00
+1357.00
+1558.00
+2008.00
+1897.00
+1819.00
+1682.00
+1457.00
+1157.00
+1037.00
+950.000
+980.000
+931.000
+929.000
+881.000
+875.000
+805.000
+693.000
+614.000
+504.000
+431.000
+447.000
+417.000
+402.000
+406.000
+421.000
+412.000
+425.000
+428.000
+405.000
+391.000
+351.000
+310.000
+317.000
+314.000
+339.000
+354.000
+375.000
+364.000
+346.000
+334.000
+272.000
+261.000
+214.000
+157.000
+138.000
+116.000
+131.000
+162.000
+199.000
+236.000
+271.000
+328.000
+341.000
+351.000
+316.000
+230.000

@@ -1,0 +1,67 @@
+"c           VAR 0695      08034 HOURWRK 3R 921-942               MD= 1E-37   "
+"c           REF 0695         LOC  816 WIDTH  9             DK  13 COL 62-70  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              AVERAGE HOURS OF WORK PER WEEK, CLASS I RAILROAD EMPLOYEES,   "
+"c              SKILLED AND SEMI-SKILLED SHOP WORKERS.                        "
+"c              -----------------------------------------------------------   "
+"c                                                                            "
+"c              NBER SERIES:  08035                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  HOURS                                                 "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  THIRD, 1924 - FOURTH, 1933               "
+"c              MONTHLY COVERAGE:  07/1921-06/1943                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  COMPUTED BY THE NATIONAL INDUSTRIAL CONFERENCE       "
+"c              BOARD FROM DATA IN ICC"WAGE STATISTICS."                      "
+"c                                                                            "
+"c              NOTES:  DATA FROM JULY 1930-1932 WERE COMPUTED BY NBER FROM   "
+"c              THE SOURCE.                                                   "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1924.1
+1933.4
+NA
+NA
+45.9000
+47.0000
+47.4000
+47.1000
+46.6000
+47.0000
+47.5000
+47.8000
+47.4000
+47.4000
+47.6000
+47.6000
+46.6000
+46.4000
+47.1000
+46.9000
+46.5000
+47.3000
+47.8000
+48.1000
+47.4000
+47.1000
+46.8000
+45.6000
+43.3000
+42.7000
+42.3000
+42.2000
+41.2000
+38.8000
+39.0000
+38.4000
+36.5000
+36.8000
+37.1000
+38.0000
+39.9000
+39.6000

@@ -1,0 +1,69 @@
+"c           VAR 0636      02084DRR MLG     822-852               MD= 1E-37   "
+"c           REF 0636         LOC  646 WIDTH  9             DK  11 COL 26-34  "
+"c                                                                            "
+"c                                                                            "
+"c              GREAT BRITAIN-U.K.: MILEAGE OF NEW RAILWAY LINES AUTHORIZED   "
+"c              BY PARLIAMENT, COMMERCE AND LABOUR DEPT.                      "
+"c              -----------------------------------------------------------   "
+"c                                                                            "
+"c              NBER SERIES: 02084D                                           "
+"c              AREA COVERED: GREAT BRITAIN-U.K.                              "
+"c              UNITS: MILES                                                  "
+"c              ANNUAL COVERAGE: 1822-1852                                    "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: 1822-52: H. G. LEWIN,"EARLY BRITISH RAILWAYS,         "
+"c              P.186, AND H. G. LEWIN,"THE RAILWAY MANIA AND ITS             "
+"c              AFTERMATH", LONDON, 1936, P.473; 1847-79: PARLIAMENTARY       "
+"c              PAPERS, VOL. XXVII (1859), P. V, CAPT. GALTON,"REPORT....OF   "
+"c              THE PROCEEDINGS OF THE DEPT. OF RAILWAYS" AND LATER VOLUMES   "
+"c             "MISCELLANEOUS STATISTICS OF THE UNITED KINGDOM"               "
+"c                                                                            "
+"c              NOTES: CONTENT: THE NEGATIVE FIGURE IN 1840 RESULTS FROM AN   "
+"c              EXCESS OF ABANDONMENTS. ADVISABLE TO CHECK WHETHER IRELAND    "
+"c              IS INCLUDED, POSSIBLY IN 1847-79.                             "
+"c                  THIS SERIES IS PRESENTED HERE AS 2 VARIABLES: (1) ANNUAL  "
+"c              DATA, 1822-52; (2) ANNUAL DATA, 1847-79.                      "
+"c                  THE BREAK RESULTS FROM USE OF A DIFFERENT SOURCE (CITED   "
+"c              ABOVE).                                                       "
+"c                  TOTAL MILEAGE AUTHORIZED IN 1821 AND PRIOR YEARS WAS 37   "
+"c              MILES.                                                        "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1822.
+1852.
+0.000000
+0.000000
+11.0000
+14.0000
+65.0000
+22.0000
+34.0000
+105.000
+61.0000
+30.0000
+40.0000
+218.000
+132.000
+201.000
+956.000
+544.000
+49.0000
+54.0000
+-19.0000
+14.0000
+55.0000
+90.0000
+810.000
+2816.00
+4540.00
+1295.00
+373.000
+16.0000
+7.00000
+126.000
+231.000

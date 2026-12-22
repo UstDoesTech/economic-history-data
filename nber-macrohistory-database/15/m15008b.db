@@ -1,0 +1,89 @@
+"c           VAR 0082      15008 PO RCPT 3R 919-923               MD= 1E-37   "
+"c           REF 0082         LOC  699 WIDTH  9             DK  11 COL 71-79  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              POSTAL RECEIPTS                                               "
+"c              ---------------                                               "
+"c                                                                            "
+"c              NBER SERIES:  15008                                           "
+"c              AREA COVERED:  GERMANY                                        "
+"c              UNITS:  MILLIONS OF PAPER DEUTSCHE MARKS                      "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  04/1919-09/1923                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  REICHSMINISTERIUM DES INNERN, MONTHLY ISSUES OF      "
+"c              ZENTRALBLATT FUR DAS DEUTSCHE REICH                           "
+"c                                                                            "
+"c              NOTES:  SERIES 15008 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1875-1914  (2)--ORIGINAL DATA, "
+"c              1919-1923.                                                    "
+"c                   FIGURES FOR APRIL-MAY, 1919 AND APRIL, 1920 DO NOT       "
+"c              INCLUDE WURTENBURG AND BAVARIA.                               "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 11/11/93.                         "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1919.01
+1923.12
+NA
+NA
+NA
+106.600
+91.3000
+111.700
+151.900
+114.300
+125.400
+230.900
+178.100
+202.100
+265.600
+183.800
+355.800
+198.700
+238.300
+258.700
+423.200
+292.200
+316.800
+509.500
+363.500
+541.700
+497.300
+339.200
+485.600
+352.400
+437.500
+457.300
+696.700
+496.400
+649.700
+773.200
+701.200
+893.700
+1402.60
+1101.50
+2186.30
+1327.20
+1428.00
+1627.80
+2494.30
+2822.00
+3663.00
+8077.70
+12420.2
+20730.1
+3996.50
+5727.70
+10341.6
+6698.80
+9733.40
+17035.2
+38547.2
+561136.
+0.138693E+08
+0.626755E+10
+NA
+NA

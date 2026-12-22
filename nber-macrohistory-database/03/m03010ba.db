@@ -1,0 +1,310 @@
+"c           VAR 0234      03010B SUBWAY 3R 907-927               MD= 1E-37   "
+"c           REF 0234         LOC 2067 WIDTH  9             DK  33 COL 53-61  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              REVENUE TRANSIT RIDES, SUBWAY AND STREET RAILWAYS, NEW YORK   "
+"c              CITY                                                          "
+"c              -----------------------------------------------------------   "
+"c                                                                            "
+"c              NBER SERIES:  03010B                                          "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF PASSENGERS                                "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  07/1907-12/1927                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DATA FOR 1907-1919: "REPORT OF THE PUBLIC SERVICE    "
+"c              COMMISION FOR THE FIRST DISTRICT OF THE STATE OF NEW YORK     "
+"c              FOR THE YEAR ENDING DECEMBER 31, 1908", VOL. III, PP.350-353  "
+"c              AND YEARLY THEREAFTER.  DATA FOR 1920: "REPORT OF THE STATE   "
+"c              OF NEW YORK PUBLIC SERVICE COMMISSION FOR THE FIRST           "
+"c              DISTRICT", FOURTEENTH ANNUAL REPORT.  DATA FOR 1921-1926:     "
+"c              STATE OF NEW YORK TRANSIT COMMISSION, FIRST ANNUAL REPORT.    "
+"c              DATA FOR 1927:  STATE OF NEW YORK, DEPARTMENT OF PUBLIC       "
+"c              SERVICE, METROPOLITAN DIVISION, TRANSIT COMMISSION, SEVENTH   "
+"c              ANNUAL REPORT.                                                "
+"c                                                                            "
+"c              NOTES:  SERIES 03010B IS PRESENTED HERE AS TWO                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1907-1927  (2)--ORIGINAL DATA, "
+"c              1927-1942.                                                    "
+"c                   DATA FOR 1907-1909 WERE COMPUTED BY NBER BY SUMMING THE  "
+"c              DATA FOR THE VARIOUS TRANSIT COMPANIES.                       "
+"c                   DATA FOR 1907-JUNE 1922 EXCLUDE THE HUDSON AND           "
+"c              MANHATTAN COMPANIES FROM TRAFFIC TOTALS. HUDSON AND           "
+"c              MANHATTAN COMPANIES WERE DEDUCTED BY NBER WHEN GIVEN.         "
+"c                   SURFACE LINE DATA FOR FEBRUARY 1920 WERE AFFECTED BY     "
+"c              UNUSUALLY HEAVY SNOWFALL.                                     "
+"c                   DATA FOR AUGUST AND SEPTEMBER 1920 WERE AFFECTED BY      "
+"c              EMPLOYEE STRIKES, THE FIRST ON THE BROOKLYN TRANSIT LINES     "
+"c              FROM AUGUST 29 TO MID-SEPTEMBER, THE SECOND ON MANHATTAN AND  "
+"c              QUEENS LINES FROM AUGUST 15 TO SEPTEMBER 18.                  "
+"c                   THE CITY OF NEW YORK DEPARTMENT OF PLANT AND STRUCTURE   "
+"c              BEGAN OPERATIONS OF LOCAL TROLLEY CARS OVER WILLIAMSBURG      "
+"c              BRIDGE DECEMBER 1, 1923.  THE BMT COMPANIES DISCONTINUED      "
+"c              THEIR SERVICE AT THE SAME TIME.  FIGURES COVERING OPERATIONS  "
+"c              BY THE CITY ARE NOT AVAILABLE THROUGH JUNE 1926.  FIGURES     "
+"c              COVERING OPERATIONS BY THE CITY FOR THE YEAR ENDING JUNE      "
+"c              1926 WERE SUBMITTED TOO LATE TO BE INCORPORATED INTO THE      "
+"c              DATA.                                                         "
+"c                   DATA FOR JULY 1926 WERE AFFECTED BY A STRIKE ON THE      "
+"c              SUBWAY DIVISION OF THE IRT FROM JULY 6 TO JULY 29.            "
+"c                   DATA FOR 1927 INCLUDE BUS COMPANIES.                     "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 1/16/94.                          "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1907.01
+1927.12
+NA
+NA
+NA
+NA
+NA
+NA
+118.400
+114.000
+110.900
+117.700
+110.000
+111.100
+106.300
+100.100
+110.600
+113.300
+118.100
+119.400
+114.500
+111.200
+112.000
+117.700
+111.800
+117.800
+112.100
+104.400
+117.400
+118.900
+126.200
+124.400
+124.700
+122.000
+126.100
+128.300
+121.200
+124.800
+119.700
+109.800
+127.400
+125.200
+131.500
+127.800
+132.300
+126.700
+127.900
+131.400
+126.500
+129.700
+126.600
+114.300
+130.400
+130.600
+140.900
+134.200
+135.500
+129.800
+133.500
+137.500
+132.800
+137.300
+132.100
+124.300
+136.300
+137.800
+144.000
+142.200
+139.600
+139.600
+135.500
+147.400
+139.800
+144.500
+143.000
+126.700
+146.600
+145.000
+153.000
+150.200
+147.700
+145.900
+144.500
+149.800
+143.200
+151.500
+145.100
+127.400
+143.600
+148.400
+156.600
+149.600
+149.200
+147.200
+142.800
+151.300
+141.000
+147.400
+142.800
+130.600
+148.000
+146.700
+152.700
+148.900
+150.500
+145.700
+146.300
+156.300
+150.100
+154.900
+152.200
+142.300
+157.100
+156.900
+165.100
+157.800
+155.300
+149.300
+133.200
+147.500
+149.500
+159.300
+160.700
+143.700
+164.300
+161.100
+164.600
+161.800
+163.800
+163.100
+154.300
+164.000
+155.700
+158.000
+151.000
+140.500
+162.100
+160.300
+166.500
+159.900
+163.400
+158.600
+153.800
+151.800
+153.500
+165.800
+165.500
+153.100
+176.400
+179.800
+188.300
+183.900
+183.100
+170.300
+182.900
+191.800
+18.7000
+198.900
+190.200
+166.000
+198.900
+198.800
+205.900
+199.800
+201.200
+190.600
+167.400
+204.100
+196.600
+206.600
+202.200
+181.000
+212.900
+208.200
+216.400
+209.300
+205.600
+200.200
+202.800
+209.500
+202.900
+214.700
+205.600
+185.600
+216.600
+212.100
+223.700
+211.800
+208.200
+205.600
+206.200
+218.600
+213.000
+218.800
+217.600
+191.500
+225.800
+220.800
+231.300
+220.400
+212.800
+211.600
+208.400
+232.100
+221.600
+229.900
+227.500
+210.300
+232.600
+229.900
+236.400
+225.800
+222.400
+212.800
+219.600
+234.600
+221.100
+236.700
+228.700
+209.600
+235.800
+232.900
+235.200
+227.300
+223.200
+219.800
+219.200
+239.300
+228.700
+243.000
+232.900
+210.200
+238.900
+237.400
+240.700
+236.100
+223.000
+220.700
+224.000
+244.300
+259.700
+250.800
+242.800
+221.800
+253.400
+247.100
+252.500
+243.400
+229.500
+228.800
+236.700
+250.700
+246.800
+257.700

@@ -1,0 +1,72 @@
+"c           VAR 0209      09084 GAG RAT 2R 953-963               MD= 1E-37   "
+"c           REF 0209         LOC 1842 WIDTH  9             DK  30 COL 17-25  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              MORTGAGE DELINQUENCY RATES, MORTGAGE BANKERS ASSOCIATION,     "
+"c              (END OF QUARTER)                                              "
+"c              ---------------------------------------------------------     "
+"c                                                                            "
+"c              NBER SERIES:  09084                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  PERCENT DELINQUENT ONE OR MORE MONTHS                 "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  THIRD, 1953 - SECOND, 1963               "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  MORTGAGE BANKERS ASSOCIATION OF AMERICA,"NATIONAL    "
+"c              DELINQUENCY SURVEY"                                           "
+"c                                                                            "
+"c              NOTES:  THE SERIES IS BASED ON THE NUMBER OF 1-4 FAMILY       "
+"c              MORTGAGE LOANS OUTSTANDING AND INCLUDES LOANS IN              "
+"c              FORECLOSURE.                                                  "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1953.1
+1963.4
+NA
+NA
+0.500000
+0.520000
+0.560000
+0.540000
+0.560000
+0.550000
+0.490000
+0.430000
+0.460000
+0.460000
+0.520000
+0.470000
+0.500000
+0.500000
+0.480000
+0.420000
+0.480000
+0.520000
+0.590000
+0.560000
+0.590000
+0.620000
+0.630000
+0.510000
+0.590000
+0.610000
+0.650000
+0.600000
+0.680000
+0.790000
+0.910000
+0.840000
+0.940000
+1.12000
+1.11000
+1.00000
+1.04000
+1.09000
+1.23000
+1.15000
+NA
+NA

@@ -1,0 +1,45 @@
+"c           VAR 0273      08057 CLER EMP A 909-926               MD= 1E-37   "
+"c           REF 0273         LOC 2418 WIDTH  9             DK  39 COL 26-34  "
+"c                                                                            "
+"c                                                                            "
+"c              ANNUAL SALARIES OF CLERICAL EMPLOYEES, PENNSYLVANIA           "
+"c              ---------------------------------------------------           "
+"c                                                                            "
+"c              NBER SERIES:  08057                                           "
+"c              AREA COVERED:  U.S.--PENNSYLVANIA                             "
+"c              UNITS:  DOLLARS                                               "
+"c              ANNUAL COVERAGE:  1909-1926                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  P.H. DOUGLAS, REAL WAGES IN THE UNITED STATES,       "
+"c              1890-1926, P.362.                                             "
+"c                                                                            "
+"c              NOTES:  SERIES 08057 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1909-1926  (2)--ORIGINAL       "
+"c              DATA, 1922-1938.                                              "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1909.
+1926.
+1179.00
+1219.00
+1263.00
+1280.00
+NA
+1209.00
+1193.00
+1316.00
+1490.00
+1746.00
+1908.00
+2170.00
+2158.00
+2087.00
+2233.00
+2276.00
+2301.00
+2381.00

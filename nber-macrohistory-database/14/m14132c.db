@@ -1,0 +1,141 @@
+"c           VAR 0388      14132 MAN SIT 3R 939-947               MD= 1E-37   "
+"c           REF 0388         LOC 3453 WIDTH  9             DK  55 COL 53-61  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              DEMAND DEPOSITS, INDIVIDUALS, CORPOARTIONS, AND OTHERS,       "
+"c              WEEKLY REPORTING MEMBER BANKS, FEDERAL RESERVE SYSTEM, NEW    "
+"c              YORK CITY                                                     "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  14132                                           "
+"c              AREA COVERED:  U.S.-- NEW YORK CITY                           "
+"c              UNITS:  BILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  03/1939-06/1947                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FEDERAL RESERVE BOARD, DATA FOR 1939-1941:  BANKING  "
+"c              AND MONETARY STATISTICS, 1943.  DATA FOR 1942-1947:  FEDERAL  "
+"c              RESERVE BULLETIN, MONTHLY.                                    "
+"c                                                                            "
+"c              NOTES:  SERIES 14132 IS PRESENTED HERE AS FOUR                "
+"c              VARIABLES--(1)--ORIGNAL DATA, 1919-1934  (2)--ORIGINAL DATA,  "
+"c              1934-1939  (3)--ORIGINAL DATA, 1939-1947  (4)--ORIGINAL       "
+"c              DATA, 1946-1949.                                              "
+"c                   DATA EXCLUDE DEMAND DEPOSITS OF STATES AND POLITICAL     "
+"c              SUBDIVISIONS.                                                 "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1939.01
+1947.12
+NA
+NA
+7.08000
+7.35000
+7.50000
+7.64000
+7.77000
+7.91000
+8.27000
+8.39000
+8.41000
+8.56000
+8.66000
+8.89000
+9.11000
+9.15000
+9.31000
+9.65000
+9.77000
+9.69000
+9.74000
+9.86000
+10.1000
+10.4900
+10.6000
+10.7600
+11.0500
+11.0600
+11.1100
+11.0900
+11.1800
+11.0000
+10.9800
+10.7800
+10.4900
+10.4600
+10.4300
+10.6300
+10.7300
+10.6900
+10.4600
+10.8000
+10.8000
+10.7800
+11.1600
+11.2800
+11.7300
+11.2800
+11.3700
+11.8500
+12.7500
+12.5600
+11.6700
+12.4300
+12.7700
+13.3800
+12.9000
+11.7900
+12.2600
+12.9700
+13.1200
+11.9700
+12.5600
+12.9600
+13.4800
+13.8100
+12.3400
+12.7800
+13.4000
+13.6300
+14.6700
+13.2400
+13.2200
+13.6300
+14.0300
+14.4800
+15.2700
+14.8000
+13.7400
+14.0500
+14.5400
+14.9400
+15.1300
+14.0000
+13.9300
+13.9500
+13.7900
+13.9000
+14.2900
+14.8200
+14.7500
+14.5200
+14.7500
+14.7400
+14.9200
+15.2300
+14.8800
+14.4900
+14.5800
+14.6800
+14.6200
+15.0100
+NA
+NA
+NA
+NA
+NA
+NA

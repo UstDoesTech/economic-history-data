@@ -1,0 +1,50 @@
+"c           VAR 0875      02133 RR MLG     916-942               MD= 1E-37   "
+"c           REF 0875         LOC 2797 WIDTH  9             DK  45 COL 35-43  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              TOTAL TRACK MILEAGE OF RAILROADS, ANNUAL DATA ONLY            "
+"c              --------------------------------------------------            "
+"c                                                                            "
+"c              NBER SERIES: 02133                                            "
+"c              AREA COVERED: UNITED STATES                                   "
+"c              UNITS: THOUSAND MILES                                         "
+"c              ANNUAL COVERAGE: 1916 - 1942                                  "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: SEE V133                                              "
+"c                                                                            "
+"c              NOTES: SEE V133                                               "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+-1
+1916.
+1942.
+397.000
+400.400
+402.300
+403.900
+406.600
+407.500
+409.400
+413.000
+415.000
+418.000
+421.300
+424.700
+427.800
+429.100
+429.900
+429.800
+428.400
+425.700
+422.400
+419.200
+416.400
+414.600
+411.300
+408.400
+406.000
+403.600
+399.600

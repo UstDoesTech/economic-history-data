@@ -1,0 +1,48 @@
+"c           VAR 0013      05064C NE PRI 1R 919-939               MD= 1E-37   "
+"c           REF 0013         LOC   78 WIDTH  9             DK   2 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              NET CHANGES IN INVENTORIES, IN 1929 PRICES                    "
+"c              ------------------------------------------                    "
+"c                                                                            "
+"c              NBER SERIES:  05064C                                          "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLLARS                                  "
+"c              ANNUAL COVERAGE:  1919-1939                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  COMPUTED BY NBER FROM SIMON KUZNETS, NATIONAL        "
+"c              PRODUCT SINCE 1869, WORKSHEET TO TABLE I-11, P. 46            "
+"c                                                                            "
+"c              NOTES:  SERIES 05064C IS PRESENTED HERE AS TWO                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1919-1939  (2)--ORIGINAL       "
+"c              DATA, 1929-1958.                                              "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1919.
+1939.
+2815.00
+4213.00
+-42.0000
+313.000
+2825.00
+-934.000
+1602.00
+1177.00
+418.000
+-377.000
+1699.00
+-523.000
+-673.000
+-3225.00
+-3236.00
+-2598.00
+2884.00
+1036.00
+4698.00
+-627.000
+885.000

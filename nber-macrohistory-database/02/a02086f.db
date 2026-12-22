@@ -1,0 +1,63 @@
+"c           VAR 0648      02086FRAILS      874-903               MD= 1E-37   "
+"c           REF 0648         LOC  754 WIDTH  9             DK  12 COL 71-79  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              FRANCE: RAIL CONSUMPTION, NATIONAL BUREAU OF ECONOMIC         "
+"c              RESEARCH                                                      "
+"c              -----------------------------------------------------         "
+"c                                                                            "
+"c              NBER SERIES: 02086F                                           "
+"c              AREA COVERED: FRANCE                                          "
+"c              UNITS: THOUSAND METRIC TONS                                   "
+"c              ANNUAL COVERAGE: 1874-1903                                    "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: STATISTIQUE GENERALE DE LA FRANCE,"ANNUAIRE           "
+"c              STATISTIQUE" AND"STATISTIQUE DE L'INDUSTRIE MINERALE;"        "
+"c              COMITE DES FORGES DE FRANCE; MINISTERE DES FINANCES,          "
+"c              DIRECTION GENERALE DES DOUANES,"TABLEAU GENERAL DU COMMERCE   "
+"c              ET DE LA NAVIGATION."                                         "
+"c                                                                            "
+"c              NOTES: SERIES 02086F IS PRESENTED HERE AS 2 VARIABLES: (1)    "
+"c              ANNUAL DATA, IRON AND STEEL RAILS, 1874-1903; (2) ANNUAL      "
+"c              DATA, STEEL RAILS ONLY, 1919-33.                              "
+"c                  COMPUTED BY NBER BY SUMMING PRODUCTION AND IMPORTS, AND   "
+"c              SUBTRACTING EXPORTS.                                          "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c                                                                            "
+-1
+1874.
+1903.
+313.000
+290.500
+257.300
+242.000
+282.600
+293.800
+319.000
+341.900
+393.200
+434.700
+386.500
+349.900
+234.900
+153.700
+157.300
+135.600
+134.300
+194.600
+216.000
+197.800
+167.000
+140.200
+158.000
+180.300
+231.700
+241.600
+276.200
+255.600
+211.400
+180.500

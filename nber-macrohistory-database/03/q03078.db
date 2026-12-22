@@ -1,0 +1,113 @@
+"c           VAR 0089      03078 TRAMMIL 3R 920-952               MD= 1E-37   "
+"c           REF 0089         LOC  762 WIDTH  9             DK  12 COL 71-79  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              FREIGHT TRAIN-MILES                                           "
+"c              -------------------                                           "
+"c                                                                            "
+"c              NBER SERIES:  03078                                           "
+"c              AREA COVERED:  GREAT BRITAIN                                  "
+"c              UNITS:  MILLIONS OF TRAIN-MILES                               "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST,1931 - FIRST,1939; FIRST,1944 -    "
+"c              FOURTH,1952                                                   "
+"c              MONTHLY COVERAGE:  01/1920-12/1931                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DATA FOR 1920-1939:  MINISTRY OF TRANSPORT,          "
+"c             "RAILWAY STATISTICS," SUCCESSIVE COPIES, JANUARY 1921-MAY      "
+"c              1939; DATA FOR 1944-1952:  NBER                               "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1931.1
+1952.4
+34.0600
+32.0400
+32.4600
+32.4700
+32.1100
+30.6400
+29.9700
+30.9000
+31.2100
+29.4000
+30.7200
+32.2700
+33.4400
+31.3700
+32.0700
+32.9800
+33.4500
+31.2700
+32.1700
+33.6900
+34.6000
+32.7200
+33.6100
+35.0300
+35.5300
+34.3100
+34.8400
+36.0600
+35.9500
+32.8000
+32.0800
+33.9400
+34.2100
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+32.4100
+33.6700
+34.0000
+33.5800
+31.2800
+31.8800
+30.5800
+29.7600
+29.9300
+29.7600
+29.9300
+28.9700
+25.5000
+28.8900
+29.0100
+29.5000
+29.9300
+28.8400
+29.1100
+30.6300
+30.9300
+29.6300
+29.3100
+30.3200
+30.9400
+30.6300
+30.8300
+31.6400
+31.5800
+31.4700
+30.5500
+31.6900
+32.0200
+30.6800
+30.0300
+30.9200

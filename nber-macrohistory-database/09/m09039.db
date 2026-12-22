@@ -1,0 +1,195 @@
+"c           VAR 0201      09039 DEPO BK 3R 921-933               MD= 1E-37   "
+"c           REF 0201         LOC 1770 WIDTH  9             DK  28 COL 71-79  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              DEPOSITS OF SUSPENDED BANKS, ALL BANKS--MEMBERS AND           "
+"c              NON-MEMBERS OF THE FEDERAL RESERVE SYSTEM                     "
+"c              ---------------------------------------------------           "
+"c                                                                            "
+"c              NBER SERIES:  09039                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1921-02/1933                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FEDERAL RESERVE BOARD, ANNUAL REPORT, 1932, PP.      "
+"c              152-154, AND 1933, P. 223.                                    "
+"c                                                                            "
+"c              NOTES:  DATA COVER BANKS CLOSED ON ACCOUNT OF FINANCIAL       "
+"c              DIFFICULTIES BY ORDER OF SUPERVISORY AUTHORITIES OR BY        "
+"c              DIRECTION OF BANK.  FIGURES INCLUDE BANKS SUBSEQUENTLY        "
+"c              REOPENED.  VOLUNTARY LIQUIDATIONS ARE EXCLUDED.               "
+"c                   DEPOSITS INCLUDE ALL FUNDS OWED DEPOSITORS BUT DO NOT    "
+"c              INCLUDE AMOUNTS BORROWED FROM OTHER BANKS.                    "
+"c                   IN THE AUTUMN OF 1931, THE NATIONAL CREDIT CORPORATION   "
+"c              WAS FORMED UNDER THE SPONSORSHIP OF BANKS, TO MAKE LOANS TO   "
+"c              BANKS IN DIFFICULTY.  IN FEBRUARY 1932, THE RECONSTRUCTION    "
+"c              FINANCE CORPORATION WAS FORMED, LEADING TO A REDUCTION IN     "
+"c              THE RATE OF SUSPENSIONS (SEE 1932 REPORT).                    "
+"c                   COVERAGE ENDS IN FEBRUARY 1933, DUE TO BANKING           "
+"c              LEGISLATION ENACTED IN MARCH (EMERGENCY BANKING ACT) WHICH    "
+"c              RENDER LATER DATA INCOMPARABLE.                               "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 11/24/93.                         "
+"c                                                                            "
+"c                                                                            "
+-12
+1921.01
+1933.12
+22.5600
+22.2500
+15.0800
+7.25000
+11.2100
+16.8100
+10.3300
+7.51000
+4.55000
+13.6800
+15.9500
+25.0100
+12.8400
+17.0800
+11.8300
+6.92000
+7.87000
+2.92000
+2.45000
+4.85000
+2.85000
+4.46000
+7.27000
+9.85000
+5.64000
+6.50000
+13.6700
+8.51000
+7.12000
+11.0800
+12.6100
+15.6800
+8.74000
+14.6800
+21.4300
+23.9600
+47.9500
+23.8300
+14.2400
+16.8400
+28.6800
+8.34000
+16.3200
+7.09000
+5.98000
+9.97000
+11.4400
+19.4900
+26.6800
+15.9400
+9.97000
+14.8500
+16.2600
+10.0600
+6.16000
+2.29000
+9.34000
+14.1700
+20.2400
+21.6100
+14.0000
+11.6800
+9.64000
+13.5300
+14.4200
+29.5000
+44.8400
+9.89000
+12.9200
+16.8000
+41.5000
+41.6800
+30.6700
+26.1000
+32.8000
+12.7200
+13.2700
+10.3800
+12.2700
+17.7200
+9.28000
+13.8800
+10.2500
+9.99000
+12.0200
+18.0200
+16.8800
+9.11000
+6.78000
+10.9600
+8.07000
+5.55000
+8.50000
+8.08000
+27.7000
+10.7200
+18.4900
+24.1100
+9.22000
+10.4300
+15.5700
+25.4100
+60.8000
+6.72000
+9.67000
+12.5000
+22.2600
+15.4700
+26.5200
+32.4300
+23.1700
+31.8800
+19.3800
+57.8500
+29.7600
+22.7900
+21.5700
+19.6800
+179.930
+372.140
+75.7100
+34.1800
+34.3200
+41.6800
+43.2100
+190.480
+40.7400
+180.030
+233.500
+471.380
+67.9400
+277.050
+218.870
+51.7100
+10.8700
+31.6100
+34.3700
+132.660
+48.7400
+29.5100
+13.5100
+20.0900
+43.3200
+70.9100
+133.060
+62.1800
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

@@ -1,0 +1,190 @@
+"c           VAR 0256      08326 PAY GOVT R 915-963               MD= 1E-37   "
+"c           REF 0256         LOC 2265 WIDTH  9             DK  36 COL 62-70  "
+"c                                                                            "
+"c                                                                            "
+"c              PAYROLLS OF STATE AND LOCAL GOVERNMENTS                       "
+"c              ---------------------------------------                       "
+"c                                                                            "
+"c              NBER SERIES:  08326                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  04/1951-12/1963                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  1951-1954: BUREAU OF THE CENSUS, PUBLIC EMPLOYMENT,  "
+"c              QUARTERLY PUBLI- CATION, APRIL 1952 THROUGH JANUARY 1955;     "
+"c              1955-1963: BUREAU OF LABOR STATISTICS, STATE AND LOCAL        "
+"c              GOVERNMENT EMPLOYMENT AND PAYROLLS, DECEMBER 1961, JULY       "
+"c              1962, MONTHLY TABLES THEREAFTER.                              "
+"c                                                                            "
+"c              NOTES:  THE BUREAU OF LABOR STATISTICS BEGAN COMPILING THIS   "
+"c              DATA IN JANUARY 1955. COMPARABILITY WITH THE ESTIMATES MADE   "
+"c              BY THE CENSUS BUREAU HAS BEEN MAINTAINED AND THE SERIES IS    "
+"c              CONTINUOUS (SEE EXPLANATORY NOTE IN THE DECEMBER, 1961        "
+"c              SUMMARY TABLE).                                               "
+"c                   BEGINNING IN JANUARY 1959 DATA INCLUDE ALASKA AND        "
+"c              HAWAII. THIS INCREASED PAYROLLS BY 0.6% OR $12 MILLION        "
+"c              IN THE SURVEY MONTH OF OCTOBER.                               "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+-12
+1951.01
+1963.12
+NA
+NA
+NA
+950.000
+952.000
+903.000
+789.000
+789.000
+978.000
+1008.00
+1018.00
+1018.00
+1030.00
+1041.00
+1045.00
+1052.00
+1050.00
+986.000
+874.000
+875.000
+1083.00
+1124.00
+1118.00
+1132.00
+1130.00
+1129.00
+1138.00
+1142.00
+1146.00
+1086.00
+944.000
+942.000
+1180.00
+1220.00
+1212.00
+1220.00
+1226.00
+1228.00
+1244.00
+1245.00
+1251.00
+1208.00
+1044.00
+1032.00
+1273.00
+1318.00
+1327.00
+1335.00
+1331.00
+1341.00
+1355.00
+1345.00
+1353.00
+1332.00
+1073.00
+1070.00
+1373.00
+1419.00
+1417.00
+1423.00
+1435.00
+1446.00
+1456.00
+1454.00
+1460.00
+1398.00
+1235.00
+1259.00
+1522.00
+1566.00
+1578.00
+1578.00
+1596.00
+1604.00
+1613.00
+1626.00
+1634.00
+1584.00
+1403.00
+1409.00
+1710.00
+1762.00
+1768.00
+1766.00
+1773.00
+1796.00
+1799.00
+1808.00
+1825.00
+1782.00
+1570.00
+1561.00
+1860.00
+1899.00
+1900.00
+1900.00
+1921.00
+1932.00
+1938.00
+1945.00
+1952.00
+1896.00
+1691.00
+1669.00
+2029.00
+2056.00
+2064.00
+2071.00
+2074.00
+2088.00
+2102.00
+2101.00
+2104.00
+2082.00
+1878.00
+1866.00
+2192.00
+2227.00
+2236.00
+2244.00
+2238.00
+2273.00
+2268.00
+2277.00
+2296.00
+2263.00
+2058.00
+2060.00
+2410.00
+2436.00
+2456.00
+2452.00
+2461.00
+2485.00
+2498.00
+2488.00
+2498.00
+2485.00
+2251.00
+2250.00
+2676.00
+2727.00
+2750.00
+2751.00
+2758.00
+2781.00
+2788.00
+2790.00
+2808.00
+2787.00
+2537.00
+2509.00
+3019.00
+3090.00
+3103.00
+3102.00

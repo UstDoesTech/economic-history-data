@@ -1,0 +1,161 @@
+"c           VAR 0660      08230 WOO MAN 3R 947-956               MD= 1E-37   "
+"c           REF 0660         LOC  501 WIDTH  9             DK   8 COL 62-70  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              AVERAGE ACTUAL HOURS OF WORK PER WEEK, WOOL MANUFACTURING,    "
+"c              BLS                                                           "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  08230                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  HOURS                                                 "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1947-10/1956                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUREAU OF LABOR STATISTICS, EMPLOYMENT, HOURS, AND   "
+"c              EARNINGS, MANUFACTURING DIVISION, TEXTILE MILL PRODUCTS       "
+"c              GROUP, WOOLEN AND WORSTED, RELEASES LS53-1609, FEBRUARY,      "
+"c              1953, MAY, 1955, JUNE, 1956; MONTHLY LABOR REVIEW             "
+"c              THEREAFTER.                                                   "
+"c                                                                            "
+"c              NOTES:  SERIES 08230 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1920-1942  (2)--ORIGINAL DATA, "
+"c              1947-1956.                                                    "
+"c                   THIS SEGMENT IS NOT COMPARABLE WITH THE PRECEEDING       "
+"c              NATIONAL INDUSTRIAL CONFERENCE BOARD SEGMENT BECAUSE IT       "
+"c              COVERS THE WEAVING OF WOOLEN AND WORSTED FABRICS OVER 12      "
+"c              INCHES WIDE, WHILE THE NICB DATA COVERS THE SPINNING OF       "
+"c              WOOLEN AND WORSTED YARNS AS WELL AS FABRICS. IN THE BLS       "
+"c              CLASSIFICATION, WOOLEN YARN MILLS ARE NOT SEGREGATED FROM     "
+"c              THOSE SPINNING YARN FROM COTTON, SILK, RAYON, OR OTHER        "
+"c              FIBERS; AND THE WEAVING OF WOOLEN AND WORSTED FABRICS OF      "
+"c              NARROWER THAN 12 INCH WIDTHS IS NOT TREATED SEPERATELY BUT    "
+"c              COMBINED WITH THAT OF OTHER MATERIALS.                        "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1947.01
+1956.12
+41.3000
+41.0000
+40.1000
+39.3000
+39.4000
+39.5000
+39.2000
+37.9000
+40.3000
+40.0000
+39.9000
+41.3000
+41.0000
+40.8000
+40.9000
+40.1000
+40.2000
+40.5000
+40.0000
+40.1000
+39.3000
+38.3000
+39.1000
+39.7000
+39.3000
+39.2000
+37.1000
+36.0000
+36.8000
+39.3000
+39.7000
+39.2000
+39.5000
+39.8000
+39.6000
+40.1000
+39.7000
+39.6000
+38.9000
+38.8000
+39.5000
+40.3000
+40.2000
+40.7000
+40.9000
+39.1000
+40.0000
+40.1000
+40.3000
+39.3000
+40.0000
+40.2000
+39.2000
+39.7000
+39.2000
+38.3000
+38.1000
+36.8000
+37.6000
+40.2000
+39.6000
+39.1000
+38.6000
+38.7000
+39.9000
+40.8000
+40.4000
+40.6000
+41.3000
+40.9000
+39.9000
+41.4000
+41.1000
+40.4000
+39.7000
+40.1000
+40.6000
+40.7000
+40.8000
+39.5000
+38.3000
+37.8000
+37.1000
+39.0000
+38.4000
+38.8000
+38.7000
+39.0000
+40.1000
+40.7000
+39.9000
+40.1000
+40.4000
+40.0000
+40.7000
+41.5000
+40.6000
+41.1000
+41.2000
+40.9000
+42.2000
+42.7000
+41.3000
+41.9000
+42.1000
+41.8000
+41.9000
+42.5000
+41.8000
+42.3000
+42.6000
+42.1000
+42.3000
+42.0000
+41.1000
+41.0000
+41.3000
+41.2000
+NA
+NA

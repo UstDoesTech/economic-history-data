@@ -1,0 +1,97 @@
+"c           VAR 0224      01211 COAL    1A 854-921               MD= 1E-37   "
+"c           REF 0224         LOC 1977 WIDTH  9             DK  32 COL 26-34  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              COAL PRODUCTION                                               "
+"c              ---------------                                               "
+"c                                                                            "
+"c              NBER SERIES:  01211                                           "
+"c              AREA COVERED:  UNITED KINGDOM                                 "
+"c              UNITS:  MILLIONS OF LONG TONS                                 "
+"c              ANNUAL COVERAGE:  1854-1921                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DATA FOR 1854-1872:  COAL AND IRON INDUSTRIES OF     "
+"c              THE UNITED KINGDOM, P. 296.  DATA FOR 1873-1921:  ANNUAL      "
+"c              REPORTS OF THE SECRETARY OF MINES.                            "
+"c                                                                            "
+"c              NOTES:  DATA INCLUDE IRELAND.                                 "
+"c                   DATA FOR 1893 WERE AFFECTED BY VARIOUS LABOR DISPUTES    "
+"c              BEGINNING ON JULY 8 AND ENDING DECEMBER 9.  DATA FOR 1912     "
+"c              WERE AFFECTED BY STIKE LASTING FROM FEBRUARY 26 TO APRIL 15.  "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1854.
+1921.
+64.7000
+64.5000
+66.6000
+65.4000
+65.0000
+72.0000
+84.0000
+86.0000
+81.6000
+86.3000
+92.8000
+98.2000
+101.600
+104.500
+103.100
+107.400
+110.400
+117.400
+123.500
+128.700
+126.600
+133.300
+134.100
+134.200
+132.600
+133.700
+147.000
+154.200
+156.500
+163.700
+160.800
+159.400
+157.500
+162.100
+169.900
+176.900
+181.600
+185.500
+181.800
+164.300
+188.300
+189.700
+195.400
+202.100
+202.100
+220.100
+225.200
+219.000
+227.100
+230.300
+232.400
+236.100
+251.100
+267.800
+261.500
+263.800
+264.400
+271.900
+260.400
+287.400
+265.700
+253.200
+256.400
+248.500
+227.700
+229.800
+229.500
+163.300

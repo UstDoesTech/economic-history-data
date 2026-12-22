@@ -1,0 +1,131 @@
+"c           VAR 0064      02116 PVT CNST R 919-925               MD= 1E-37   "
+"c           REF 0064         LOC  556 WIDTH  9             DK   9 COL 62-70  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              TOTAL PRIVATE CONSTRUCTION, VALUE, F. W. DODGE CORP.  (NBER   "
+"c              DEFINITION)                                                   "
+"c              -----------------------------------------------------------   "
+"c                                                                            "
+"c              NBER SERIES:  02116                                           "
+"c              AREA COVERED:  U.S. (27 STATES)                               "
+"c              UNITS:  MILLION CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1919-12/1925                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  F. W. DODGE CORP. FILES                              "
+"c                                                                            "
+"c              NOTES: THIS SERIES HAS BEEN DECOMPOSED INTO 6 VARIABLES: (1)  "
+"c              ORIGINAL DATA, 27 STATES, NBER DEFINITION, 1919-25; (2)       "
+"c              ORIGINAL DATA, 36 STATES, NBER DEFINITION, 1923-28; (3)       "
+"c              ORIGINAL DATA, 37 STATES, NBER DEFINITION, 1925-56; (4)       "
+"c              ORIGINAL DATA, 37 STATES, DODGE DEFINITION, 1932-1956; (5)    "
+"c              ORIGINAL DATA, DODGE DEFINITION, 48 STATES, 1956-63; (6)      "
+"c              SEASONALLY ADJUSTED DATA, DODGE DEFINITION WITH               "
+"c              EXTRAPOLATION TO 1919, RAISED TO 48 STATE LEVEL, 1919-63.     "
+"c                      THIS SERIES WAS COMPILED ACCORDING TO TWO DIFFERENT   "
+"c              CONCEPTS, HERE DESIGNATED AS"NBER DEFINITION" AND "DODGE      "
+"c              DEFINITION."                                                  "
+"c                  THE NBER DEFINITION OF PRIVATE OWNERSHIP WAS BASED ON     "
+"c              PROJECT TYPE.  THE DODGE DEFINITION, ON THE OTHER HAND, WAS   "
+"c              BASED ON OWNERSHIP. BEGINNING IN 1932, INFORMATION ON         "
+"c              OWNERSHIP BECAME AVAILABLE, AND SERIES ON PRIVATELY OWNED     "
+"c              AND PUBLICLY  OWNED CONSTRUCTION WERE COMPILED.               "
+"c                  FOR INFORMATION ON COLLECTION PROCEDURES, COVERAGE, AND   "
+"c              DEFINITIONS, SEE INTRODUCTORY NOTES ON DODGE CORP. DATA, AND  "
+"c              LIPSEY & PRESTON, P. 232.                                     "
+"c                 "NBER DEFINITION" VARIABLES ARE THE SUM OF THESE NBER      "
+"c              SERIES:  RESIDENTIAL BUILDINGS (02011); COMMERCIAL AND        "
+"c              INDUSTRIAL BUILDING (02017); AND PUBLIC UTILITIES (02114).    "
+"c                 "DODGE DEFINITION" VARIABLES APPLY TO BUILDING AND         "
+"c              NONBUILDING PROJECTS UNDER PRIVATE OWNERSHIP.                 "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-12
+1919.01
+1925.12
+42.3000
+80.2000
+83.4000
+122.000
+167.200
+203.300
+215.600
+217.100
+160.300
+243.000
+184.700
+182.900
+188.100
+157.400
+225.900
+219.600
+177.200
+181.000
+127.000
+130.300
+121.400
+121.300
+96.6000
+63.5000
+71.2000
+70.6000
+101.700
+125.900
+140.200
+125.300
+112.100
+133.300
+151.400
+148.700
+137.100
+143.100
+122.000
+123.900
+206.000
+246.700
+233.200
+212.100
+192.100
+216.000
+181.900
+175.800
+189.700
+169.500
+166.800
+166.100
+254.300
+247.400
+273.000
+224.000
+178.500
+169.100
+183.600
+230.300
+225.800
+205.700
+214.400
+190.000
+290.200
+297.500
+238.100
+214.800
+171.400
+196.100
+202.600
+257.500
+294.200
+220.400
+201.100
+184.300
+318.100
+366.400
+307.600
+309.600
+311.700
+379.600
+332.300
+353.500
+326.200
+367.400

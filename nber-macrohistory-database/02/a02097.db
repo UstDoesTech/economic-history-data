@@ -1,0 +1,128 @@
+"c           VAR 0776      02097 TLGRPH     867-962               MD= 1E-37   "
+"c           REF 0776         LOC 1906 WIDTH  9             DK  31 COL 26-34  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              INCREASES IN WIRE MILEAGE OF WESTERN UNION TELEGRAPH COMPANY  "
+"c              ------------------------------------------------------------  "
+"c                                                                            "
+"c              NBER SERIES: 02097                                            "
+"c              AREA COVERED: U.S.                                            "
+"c              UNITS: THOUSAND MILES                                         "
+"c              ANNUAL COVERAGE: 1867-1962 (SEE NOTE)                         "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE:"STATISTICAL ABSTRACT OF THE UNITED STATES," BUREAU    "
+"c              OF CENSUS, ISSUES OF 1913, 1920, 1935, 1943, 1947, 1952,      "
+"c              1957, 1963.                                                   "
+"c                                                                            "
+"c              NOTES: DATA ON WIRE MILEAGE, PUBLISHED IN THE ABOVE SOURCE,   "
+"c              ARE BASED ON ANNUAL REPORTS OF THE WESTERN UNION TELEGRAPH    "
+"c              COMPANY. INCREASES WERE COMPUTED BY SUBTRACTING THE PREVIOUS  "
+"c              YEAR'S MILEAGE FROM THE MILEAGE IN THE YEAR REPORTED.         "
+"c              INCREASES FOR 1867-1913 ARE FOR YEARS ENDING JUNE 30; DATA    "
+"c              FOR 1914-1962 ARE  FOR CALENDAR YEARS. ALASKA AND HAWAII ARE  "
+"c              EXCLUDED. THE LARGE INCREASE IN MILEAGE IN 1943 REFLECTS THE  "
+"c              ACQUISITION OF POSTAL TELEGRAPH COMPANIES.                    "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-1
+1867.
+1962.
+9.60000
+12.3000
+6.99000
+7.61000
+8.96000
+16.0400
+17.2800
+21.2600
+3.76000
+4.34000
+10.4900
+11.8800
+5.36000
+21.9700
+93.6400
+47.2000
+58.3600
+17.8400
+11.7100
+27.3200
+35.0300
+91.6100
+31.4500
+31.3000
+36.5900
+23.5100
+30.1000
+21.5900
+11.8600
+24.2800
+14.0700
+33.4200
+30.2100
+28.5200
+39.6100
+57.2200
+59.2300
+66.1900
+29.1500
+71.5900
+65.0500
+38.2300
+23.0700
+46.5500
+58.3000
+44.8200
+26.0200
+47.1800
+1.36000
+16.6300
+-0.380000
+-244.420
+51.4300
+15.7300
+71.3800
+12.9200
+23.3900
+36.5600
+41.2700
+33.0600
+114.850
+106.490
+44.3900
+14.9200
+-35.4500
+-14.3100
+3.15000
+0.470000
+3.06000
+3.06000
+4.54000
+1.05000
+-1.20000
+1.32000
+14.1500
+12.6400
+403.970
+-29.0900
+-25.1300
+-203.480
+-301.400
+-110.730
+-197.630
+-140.160
+-73.4800
+-30.8200
+-42.9400
+-23.8800
+-29.7200
+-12.0700
+-9.00000
+-2.00000
+-17.0000
+5.00000
+-20.0000
+0.000000

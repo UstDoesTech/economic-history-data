@@ -1,0 +1,46 @@
+"c           VAR 0190      02196 BLD CNST   946-963               MD= 1E-37   "
+"c           REF 0190         LOC 1690 WIDTH  9             DK  27 COL 62-70  "
+"c                                                                            "
+"c                                                                            "
+"c              NONFARM BUILDING CONSTRUCTION, BLS-DEPARTMENT OF COMMERCE     "
+"c              (CONSTANT DOLLARS)                                            "
+"c              ---------------------------------------------------------     "
+"c                                                                            "
+"c              NBER SERIES:  02196                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLION 1957-59 DOLLARS                               "
+"c              ANNUAL COVERAGE:  1946-63                                     "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:   BUREAU OF THE CENSUS PUBLICATIONS (SEE V187)        "
+"c                                                                            "
+"c              NOTES:  SERIES 02196 IS PRESENTED HERE AS 4 VARIABLES:  (1)   "
+"c              ORIGINAL DATA, 1915-46; (2) ORIGINAL DATA,                    "
+"c              1939-46; (3) SEASONALLY ADJUSTED DATA, 1946-63; (4) ORIGINAL  "
+"c              DATA, ANNUAL ONLY, 1946-63.                                   "
+"c                  SEE V187                                                  "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-1
+1946.
+1963.
+18634.0
+20261.0
+23954.0
+24435.0
+31450.0
+30095.0
+29618.0
+30765.0
+33283.0
+37356.0
+35074.0
+34239.0
+34117.0
+37583.0
+35751.0
+36322.0
+38864.0
+39846.0

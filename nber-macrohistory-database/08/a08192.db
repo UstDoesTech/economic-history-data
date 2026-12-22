@@ -1,0 +1,44 @@
+"c           VAR 0247      08192 SALARYRR A 919-938               MD= 1E-37   "
+"c           REF 0247         LOC 2184 WIDTH  9             DK  35 COL 44-52  "
+"c                                                                            "
+"c                                                                            "
+"c              SALARIES IN STEAM RAILROADS, PULLMAN COMPANY                  "
+"c              --------------------------------------------                  "
+"c                                                                            "
+"c              NBER SERIES:  08192                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1919-1938                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DATA FOR THIS SERIES ARE FROM SIMON KUZNETS,         "
+"c              NATIONAL INCOME AND ITS COMPOSITION, 1919-1938, VOL. II, P.   "
+"c              663.                                                          "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1919.
+1938.
+675.000
+865.000
+819.000
+837.000
+870.000
+871.000
+877.000
+893.000
+900.000
+892.000
+895.000
+852.000
+749.000
+564.000
+501.000
+525.000
+562.000
+587.000
+629.000
+607.000

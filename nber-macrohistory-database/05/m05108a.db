@@ -1,0 +1,138 @@
+"c           VAR 0327      05108 AIL ADE 3R 938-946               MD= 1E-37   "
+"c           REF 0327         LOC 2904 WIDTH  9             DK  46 COL 71-79  "
+"c                                                                            "
+"c                                                                            "
+"c              RETAIL TRADE INVENTORIES, ALL STORES, END OF MONTH            "
+"c              --------------------------------------------------            "
+"c                                                                            "
+"c              NBER SERIES:  05108                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  12/1938-12/1946                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. DEPARTMENT OF COMMERCE, OFFICE OF BUSINESS      "
+"c              ECONOMICS, UNPUBLISHED TABLES,"RETAIL INVENTORIES, MONTHLY,   "
+"c              1939-1948," COMM-DC-17372; AND"INVENTORIES OF RETAIL STORES   "
+"c              BY KIND OF BUSINESS, 12/49-50-OLD METHOD REVISED,"            "
+"c              UNNUMBERED TABLE DATED MARCH 10, 1954                         "
+"c                                                                            "
+"c              NOTES:  SERIES 05108 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1938-1946  (2)--ORIGINAL DATA, "
+"c              1946-1969.                                                    "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1938.01
+1946.12
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+5039.00
+5067.00
+5260.00
+5520.00
+5534.00
+5407.00
+5185.00
+5056.00
+5130.00
+5331.00
+5730.00
+5915.00
+5285.00
+5384.00
+5697.00
+5922.00
+5979.00
+5880.00
+5607.00
+5376.00
+5361.00
+5702.00
+6081.00
+6358.00
+5819.00
+5907.00
+6204.00
+6561.00
+6787.00
+6524.00
+6612.00
+6657.00
+6687.00
+7109.00
+7887.00
+8104.00
+7371.00
+7408.00
+8128.00
+8623.00
+8864.00
+8856.00
+8833.00
+8579.00
+8611.00
+8629.00
+8451.00
+8337.00
+7438.00
+7356.00
+7297.00
+7525.00
+7423.00
+7290.00
+7261.00
+7346.00
+7687.00
+7795.00
+7861.00
+7810.00
+7065.00
+7144.00
+7487.00
+7764.00
+7752.00
+7684.00
+7559.00
+7436.00
+7860.00
+7994.00
+8308.00
+8282.00
+7105.00
+7236.00
+7554.00
+7691.00
+7866.00
+8086.00
+7799.00
+7683.00
+7998.00
+8085.00
+8378.00
+8566.00
+7442.00
+7682.00
+8205.00
+8626.00
+8879.00
+9151.00
+9167.00
+9598.00
+10284.0
+10732.0
+11661.0
+12268.0
+11231.0

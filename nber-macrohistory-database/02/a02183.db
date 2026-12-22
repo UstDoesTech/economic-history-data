@@ -1,0 +1,87 @@
+"c           VAR 0082      02183 NON-RES  R 915-963               MD= 1E-37   "
+"c           REF 0082         LOC  718 WIDTH  9             DK  12 COL 35-43  "
+"c                                                                            "
+"c                                                                            "
+"c              PRIVATE NONFARM NONRESIDENTIAL BUILDING, BLS-DEPARTMENT       "
+"c              OF COMMERCE (CURRENT DOLLARS) ORIGINAL DATA                   "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES:  02183                                           "
+"c              AREA COVERED:  U.S. (SEE NOTE)                                "
+"c              UNITS:  MILLION CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE:  1915-63                                     "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1939-12/1963                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUSINESS & DEFENSE SERVICES ADMINISTRATION & BUREAU  "
+"c              OF LABOR STATISTICS (SEE NOTE)                                "
+"c                                                                            "
+"c              NOTES:  THIS SERIES INCLUDES PRIVATE INDUSTRIAL BUILDINGS     "
+"c              (NBER 02185); COMMERCIAL BUILDINGS (NBER 02187); AND OTHER    "
+"c              PRIVATE NONRESIDENTIAL BUILDINGS (NBER 02189).                "
+"c                  BUILDINGS ARE CLASSIFIED ACCORDING TO THEIR SPECIFIC      "
+"c              FUNCTION, RATHER THAN THE FUNCTION OF ANY BROADER FACILITY    "
+"c              OF WHICH THEY ARE A PART. HOWEVER, IN THE CASE OF MOST        "
+"c              COMPLEX INDUSTRIAL PROJECTS, IT IS NOT POSSIBLE TO SEPARATE   "
+"c              DATA FOR THE VARIOUS COMPONENTS.  THE ENTIRE PROJECT IN       "
+"c              THESE CASES IS CLASSIFIED BY ITS MAJOR FUNCTION.              "
+"c                  FOR FURTHER INFORMATION ON DEFINITIONS, SOURCES, AND      "
+"c              ESTIMATION PROCEDURES, SEE INTRODUCTORY NOTES ON              "
+"c              BLS-COMMERCE DEPT. SERIES, AND LIPSEY & PRESTON, PP. 261-262  "
+"c              1939-63.                                                      "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1915.
+1963.
+478.000
+716.000
+800.000
+731.000
+1082.00
+1964.00
+1434.00
+1457.00
+1697.00
+1675.00
+2060.00
+2513.00
+2534.00
+2573.00
+2694.00
+2003.00
+1099.00
+502.000
+406.000
+456.000
+472.000
+713.000
+1085.00
+764.000
+786.000
+1025.00
+1482.00
+635.000
+233.000
+351.000
+1020.00
+3362.00
+3243.00
+3765.00
+3383.00
+3904.00
+5279.00
+5014.00
+5680.00
+6250.00
+7611.00
+8818.00
+9556.00
+8675.00
+8859.00
+10149.0
+10734.0
+11526.0
+11859.0

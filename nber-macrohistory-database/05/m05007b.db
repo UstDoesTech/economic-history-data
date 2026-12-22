@@ -1,0 +1,177 @@
+"c           VAR 0156      05007 OLD EAT 3R 946-956               MD= 1E-37   "
+"c           REF 0156         LOC 1365 WIDTH  9             DK  22 COL 44-52  "
+"c                                                                            "
+"c                                                                            "
+"c              COLD-STORAGE HOLDINGS OF TOTAL MEATS, END OF MONTH            "
+"c              --------------------------------------------------            "
+"c                                                                            "
+"c              NBER SERIES:  05007                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF POUNDS OF MEAT                            "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1946-12/1956                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. DEPARTMENT OF AGRICULTURE, BUREAU OF            "
+"c              AGRICULTURAL ECONOMICS, THE PRODUCTION AND MARKETING          "
+"c              ADMINISTRATION, AND THE AGRICULTURAL MARKETING SERVICE, AND   "
+"c              THE SURVEY OF CURRENT BUSINESS (FOR COLD-STORAGE HOLDINGS OF  "
+"c              MEATS EXCLUDING LARD); U.S. BUREAU OF THE CENSUS, FACTS FOR   "
+"c              INDUSTRY, SERIES M-17-1, ANIMAL AND VEGETABLE FATS AND OILS,  "
+"c              VARIOUS ANNUAL ISSUES; FATS AND OILS, MONTHLY ISSUES (FOR     "
+"c              DATA ON LARD)                                                 "
+"c                                                                            "
+"c              NOTES:  SERIES 05007 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1917-1946 (2)--ORIGINAL DATA,  "
+"c              1946-1956.                                                    "
+"c                   LARD STOCKS ARE INCLUDED AND COVER TOTAL STORAGE OF      "
+"c              LARD AT FACTORIES AND WAREHOUSES (EXCLUDING LARD HELD BY      "
+"c              RETAILERS); REFRIGERATED STORAGE HOLDINGS ARE INCLUDED, BUT   "
+"c              CANNOT BE SEGREGATED.  BEGINNING IN 1949, REFINED LARD WAS    "
+"c              ADDED TO STOCKS OF LARD.  PRIOR TO 1949, ONLY STOCKS OF       "
+"c              RENDERED LARD (INCLUDING NEUTRAL LARD AND RENDERED PORK FAT)  "
+"c              HAD BEEN REPORTED, BUT SINCE THERE WAS NO DISTINCTION         "
+"c              BETWEEN"RENDERED" AND "REFINED" IT IS ASSUMED, ACCORDING TO   "
+"c              THE SOURCE, THAT FIGURES PRIOR TO 1949 MAY HAVE INCLUDED      "
+"c              CERTAIN QUANTITIES OF"REFINED" LARD STOCKS.                   "
+"c                   THIS VARIABLE ENDS IN 1956, AS COVERAGE CHANGED IN       "
+"c              JANUARY 1957.                                                 "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1946.01
+1956.12
+792.000
+807.000
+759.000
+702.000
+626.000
+501.000
+494.000
+386.000
+256.000
+302.000
+461.000
+664.000
+911.000
+909.000
+902.000
+912.000
+860.000
+831.000
+785.000
+675.000
+522.000
+488.000
+671.000
+1023.00
+1187.00
+1228.00
+1151.00
+1039.00
+994.000
+1003.00
+903.000
+693.000
+512.000
+471.000
+641.000
+936.000
+1143.00
+1155.00
+1085.00
+991.000
+848.000
+746.000
+668.000
+546.000
+428.000
+431.000
+565.000
+855.000
+1015.00
+956.000
+926.000
+921.000
+856.000
+819.000
+678.000
+566.000
+492.000
+484.000
+644.000
+897.000
+960.000
+918.000
+906.000
+892.000
+839.000
+778.000
+701.000
+605.000
+522.000
+499.000
+688.000
+912.000
+1216.00
+1348.00
+1397.00
+1408.00
+1280.00
+1244.00
+1058.00
+869.000
+730.000
+669.000
+829.000
+1133.00
+1280.00
+1285.00
+1229.00
+1155.00
+1019.00
+918.000
+747.000
+588.000
+503.000
+505.000
+644.000
+791.000
+837.000
+828.000
+809.000
+780.000
+722.000
+671.000
+588.000
+515.000
+494.000
+528.000
+713.000
+904.000
+963.000
+978.000
+972.000
+962.000
+884.000
+748.000
+647.000
+545.000
+480.000
+519.000
+699.000
+924.000
+1041.00
+1094.00
+1112.00
+1087.00
+992.000
+897.000
+772.000
+603.000
+535.000
+556.000
+695.000
+789.000

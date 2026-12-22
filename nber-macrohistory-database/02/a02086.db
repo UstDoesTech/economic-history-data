@@ -1,0 +1,129 @@
+"c           VAR 0646      02086 RR MLG     840-934               MD= 1E-37   "
+"c           REF 0646         LOC  736 WIDTH  9             DK  12 COL 53-61  "
+"c                                                                            "
+"c                                                                            "
+"c              FRANCE: INCREASES IN RAILROAD MILEAGE OPERATED, MAIN          "
+"c              SYSTEMS, MINISTERE DES TRAVAUX PUBLICS                        "
+"c              ----------------------------------------------------          "
+"c                                                                            "
+"c              NBER SERIES: 02086                                            "
+"c              AREA COVERED: FRANCE                                          "
+"c              UNITS: KILOMETERS                                             "
+"c              ANNUAL COVERAGE: 1840-1934                                    "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: 1840-1913: MINISTERE DES TRAVAUX PUBLICS,             "
+"c             "STATISTIQUE DES CHEMINS DE FER," 1913 ISSUE, PP.3-6;          "
+"c              1921-34: OP.CIT., ANNUAL ISSUES, SECTION HEADING: INTERET     "
+"c              GENERAL, OUVERTES A L'EXPLOITATION; 1914-20: STATISTIQUE      "
+"c              GENERALE DE LA FRANCE,"ANNUAIRE STATISTIQUE," 1932, PP.79F.   "
+"c                                                                            "
+"c              NOTES: CONTENT: DATA COMPILED BY NBER BY SUCCESSIVE           "
+"c              SUBTRACTION OF TOTAL MILEAGE. INDUSTRIAL AND LOCAL RAILROADS  "
+"c              (INCLUDING PARISIAN UNDERGROUND RAILWAYS) ARE EXCLUDED, ALSO  "
+"c              TERRITORY OCCUPIED BY FOREIGN COUNTRIES IN 1914-18.           "
+"c              ADJUSTMENT MADE FOR TRANSFER OF ALSACE-LORRAINE TO GERMANY    "
+"c              IN 1870 AND BACK TO OPERATION BY FRANCE IN 1921.              "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 2/21/94.                          " 
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1840.
+1934.
+187.000
+138.000
+27.0000
+229.000
+2.00000
+52.0000
+439.000
+510.000
+388.000
+639.000
+151.000
+544.000
+316.000
+190.000
+589.000
+886.000
+664.000
+1261.00
+1221.00
+393.000
+365.000
+671.000
+981.000
+946.000
+1010.00
+515.000
+950.000
+1178.00
+535.000
+713.000
+502.000
+-219.000
+565.000
+732.000
+550.000
+678.000
+554.000
+679.000
+1160.00
+617.000
+982.000
+1528.00
+1061.00
+1720.00
+1351.00
+1093.00
+749.000
+530.000
+882.000
+549.000
+349.000
+887.000
+716.000
+633.000
+463.000
+88.0000
+554.000
+249.000
+283.000
+353.000
+268.000
+227.000
+623.000
+204.000
+257.000
+230.000
+176.000
+251.000
+110.000
+108.000
+208.000
+177.000
+116.000
+52.0000
+-2035.00
+-1040.00
+177.000
+142.000
+-321.000
+1384.00
+430.000
+3460.00
+8.00000
+109.000
+48.0000
+61.0000
+42.0000
+5.00000
+138.000
+43.0000
+138.000
+145.000
+71.0000
+90.0000
+-23.0000

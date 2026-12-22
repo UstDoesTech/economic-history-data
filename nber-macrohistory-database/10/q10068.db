@@ -1,0 +1,68 @@
+"c           VAR 0084      10068 FOR GOV 2R 920-930               MD= 1E-37   "
+"c           REF 0084         LOC  717 WIDTH  9             DK  12 COL 26-34  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              DEFAULT INDEX OF FOREIGN GOVERNMENT BONDS PUBLICLY OFFERED    "
+"c              IN UNITED STATES                                              "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  10068                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  PER CENT                                              "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST,1920 - FOURTH,1930                 "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  ILSE MINTZ,"DETERIORATION IN THE QUALITY OF          "
+"c              FOREIGN BONDS ISSUED IN THE UNITED STATES, 1920-1930" (NBER)  "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 11/9/93.                          "
+"c                                                                            "
+"c                                                                            "
+-4
+1920.1
+1930.4
+0.160000
+23.0800
+1.16000
+0.870000
+34.5500
+19.7400
+21.9400
+34.3200
+5.85000
+36.7900
+22.6600
+28.4000
+3.94000
+9.32000
+0.000000
+21.8800
+0.710000
+4.61000
+6.66000
+34.9000
+48.3300
+19.3200
+32.0600
+39.0900
+42.7600
+65.0100
+65.5300
+64.9700
+38.1500
+29.7000
+43.7400
+73.7700
+66.2800
+57.1600
+96.4100
+46.6800
+80.8900
+26.0100
+95.7900
+5.02000
+49.1700
+55.9100
+22.4700
+0.000000

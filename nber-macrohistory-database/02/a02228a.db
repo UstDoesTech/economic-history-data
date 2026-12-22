@@ -1,0 +1,83 @@
+"c           VAR 0126      02228 MIL FCL    915-946               MD= 1E-37   "
+"c           REF 0126         LOC 1114 WIDTH  9             DK  18 COL 53-61  "
+"c                                                                            "
+"c                                                                            "
+"c              MILITARY FACILITIES, BLS-DEPT. OF COMMERCE (CONSTANT DOLLARS) "
+"c              ------------------------------------------------------------  "
+"c                                                                            "
+"c              NBER SERIES:  02228                                           "
+"c              AREA COVERED:  U.S. (SEE NOTE)                                "
+"c              UNITS:  MILLION 1947-49 DOLLARS                               "
+"c              ANNUAL COVERAGE:  1915-46                                     "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUREAU OF LABOR STATISTICS; BUSINESS AND DEFENSE     "
+"c              SERVICES ADMINISTRATION, DEPT. OF COMMERCE; BUREAU OF THE     "
+"c              CENSUS (SEE NOTE)                                             "
+"c                                                                            "
+"c              NOTES:  THIS SERIES REPRESENTS ONE COMPONENT OF THE OFFICIAL  "
+"c              SERIES ON NEW PUBLIC CONSTRUCTION (02194).  MONTHLY DATA ARE  "
+"c              AVAILABLE IN THE SOURCE FOR 1939-62. THE DATA INCLUDE ALL     "
+"c              FEDERALLY OWNED CONSTRUCTION PROJECTS AT MILITARY             "
+"c              ESTABLISHMENTS EXCEPT FOR:  (1) CAPEHART HOUSING, AND         "
+"c              REHABILITATION OF WHERRY HOUSING FOR THE ARMED SERVICES (2)   "
+"c              INDUSTRIAL FACILITIES, AND (3) THE CORPS OF ENGINEERS-CIVIL   "
+"c              WORKS PROGRAM.  MILITARY CONSTRUCTION BY STATES SUCH AS       "
+"c              ARMORIES AND RIFLE RANGES, IS EXCLUDED.  TYPES OF PROJECTS    "
+"c              COVERED INCLUDE TROOP HOUSING, ADMINISTRATION AND TRAINING    "
+"c              BUILDINGS, WAREHOUSES, MESS HALLS, RECREATION CENTERS,        "
+"c              EDUCATIONAL FACILITIES, HOSPITALS, AIRFIELDS, MISSILE SITES,  "
+"c              FLEET FACILITIES, COMMUNICATION NETWORKS, ETC.                "
+"c                  ESTIMATES OF VALUE OF CONSTRUCTION PUT IN PLACE ARE       "
+"c              BASED ON MONTHLY REPORTS FROM THE AGENCIES SUPERVISING        "
+"c              CONSTRUCTION; OR, FOR PROGRAMS CONSISTING OF A NUMBER OF      "
+"c              SMALL PROJECTS, ON ANNUAL DATA FROM THE FEDERAL BUDGET.       "
+"c                  SEE INTRODUCTORY NOTES ON BLS-DEPT. OF COMMERCE DATA      "
+"c              FOR MORE INFORMATION.  FOR DETAILS ON THE DEFLATING INDEX     "
+"c              USED TO DERIVE THE CONSTANT DOLLAR ESTIMATES OF THIS SER-     "
+"c              IES, SEE LIPSEY & PRESTON, PP. 266-67.                        "
+"c                  IN THIS SERIES, THE 1915-46 FIGURES ARE SHOWN IN 1947-49  "
+"c              DOLLARS; AND THE 1946-62 FIGURES IN 1957-59 DOLLARS.  THE     "
+"c              SERIES IS CONTINUOUS IN THE SOURCE EXCEPT FOR THE CHANGE IN   "
+"c              THE BASE.  THE VALUES IN 1947-49 DOLLARS CAN BE CONVERTED TO  "
+"c              APPROXIMATE ESTIMATES IN 1957-59 DOLLARS BY MULTIPLYING BY A  "
+"c              CONVERSION FACTOR OF 1.353.                                   "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "        
+"c           ...............................................................  "
+-1
+1915.
+1946.
+54.0000
+60.0000
+1498.00
+3337.00
+2036.00
+237.000
+90.0000
+49.0000
+28.0000
+16.0000
+15.0000
+20.0000
+22.0000
+29.0000
+37.0000
+60.0000
+92.0000
+91.0000
+90.0000
+107.000
+85.0000
+65.0000
+77.0000
+131.000
+262.000
+780.000
+3063.00
+7979.00
+3802.00
+1299.00
+1060.00
+245.000

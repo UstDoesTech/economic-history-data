@@ -1,0 +1,188 @@
+"c           VAR 0193      05038 AW SILK 3R 930-941               MD= 1E-37   "
+"c           REF 0193         LOC 1698 WIDTH  9             DK  27 COL 62-70  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              RAW SILK, TOTAL VISIBLE STOCKS, END OF MONTH                  "
+"c              --------------------------------------------                  "
+"c                                                                            "
+"c              NBER SERIES:  05038                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  THOUSANDS OF BALES (OF 132.25 LBS. APPROXIMATELY)     "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  07/1930-06/1941                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. DEPARTMENT OF COMMERCE, SURVEY OF CURRENT       "
+"c              BUSINESS, JULY 1936, P. 20; DECEMBER 1936, P. 57; FEBRUARY    "
+"c              1937, P. 20, NOVEMBER 1936, P. 54; 1938 SUPPLEMENT, P. 156    "
+"c                                                                            "
+"c              NOTES:  SERIES 05038 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1923-1931 (2)--ORIGINAL,       " 
+"c              1930-1941.                                                    "
+"c                   DATA WERE COMPILED BY THE COMMODITY EXCHANGE, INC., AND  "
+"c              REPRESENT THE TOTAL STOCKS OF RAW SILK HELD IN NEW YORK       "
+"c              WAREHOUSES, IN JAPANESE PORTS, AND THE ESTIMATED AMOUNT IN    "
+"c              TRANSIT BETWEEN JAPAN AND THE U.S. AT THE END OF THE MONTH.   "
+"c                   ALTHOUGH THIS SERIES HAS BEEN SUBDIVIDED INTO TWO TIME   "
+"c              SEGMENTS, BOTH RAW VARIABLES AND BOTH SEASONALLY ADJUSTED     "
+"c              VARIABLES MAY BE CONSIDERED COMPARABLE AND RUN AS ONE         "
+"c              VARIABLE.                                                     "
+"c                   DATA HAVE BEEN CHECKED WITH THE FILES OF COMMODITY       "
+"c              EXCHANGE AND THEIR FIGURES AGREE EXACTLY WITH THE SCB.  DATA  "
+"c              BEGINNING JULY 1933 ARE AVAILABLE IN THE COMMODITY EXCHANGE,  "
+"c              INC. MONTHLY STATISTICAL SUPPLEMENT TO THE DAILY MARKET       "
+"c              REPORT ON RAW SILK.                                           "
+"c                   DATA REFLECT A REVISION OF DATA, OCCASIONED BY THE       "
+"c              INCLUSION IN TOTAL STOCKS OF RAW SILK WEIGHED AND AWAITING    "
+"c              SHIPMENT IN THE PORTS OF YOKOHAMA AND KOBE, JAPAN (SEE SCB,   "
+"c              FEBRUARY 1937).                                               "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+-12
+1930.01
+1941.12
+NA
+NA
+NA
+NA
+NA
+NA
+218.800
+236.200
+250.200
+244.700
+244.700
+243.000
+235.500
+233.100
+202.700
+204.700
+207.900
+203.100
+221.800
+236.200
+247.100
+268.400
+273.900
+285.200
+256.200
+235.400
+231.300
+226.600
+208.000
+192.400
+211.200
+214.900
+218.000
+223.000
+236.400
+248.500
+225.700
+212.900
+207.200
+206.500
+199.700
+187.700
+213.600
+234.600
+254.400
+272.000
+284.600
+282.300
+279.300
+268.500
+251.100
+241.000
+229.000
+223.400
+236.000
+247.700
+250.400
+244.800
+241.300
+235.900
+223.600
+206.300
+201.000
+194.900
+180.500
+168.900
+172.800
+180.400
+185.200
+187.100
+193.700
+209.900
+190.900
+179.400
+167.700
+161.500
+150.300
+135.600
+145.400
+156.100
+155.300
+157.500
+165.700
+180.100
+160.900
+152.800
+146.300
+142.400
+140.800
+130.300
+141.100
+152.100
+152.900
+151.800
+156.700
+161.400
+143.700
+136.900
+134.400
+131.000
+135.600
+133.200
+138.100
+135.300
+142.500
+151.300
+150.700
+149.800
+124.400
+98.1000
+86.8000
+77.2000
+61.6000
+60.7000
+73.3000
+81.1000
+89.2000
+89.1000
+92.5000
+109.100
+87.0000
+83.3000
+87.1000
+85.8000
+92.5000
+90.1000
+115.100
+151.700
+172.300
+184.800
+195.300
+225.200
+224.400
+214.800
+211.200
+210.700
+214.700
+204.600
+NA
+NA
+NA
+NA
+NA
+NA

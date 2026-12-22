@@ -1,0 +1,49 @@
+"c           VAR 0322      08050 MONY PAY A 920-933               MD= 1E-37   "
+"c           REF 0322         LOC  132 WIDTH  9             DK   3 COL 26-34  "
+"c                                                 EXP DEC=  3                "
+"c                                                                            "
+"c              AVERAGE HOURLY MONEY EARNINGS IN PAYROLL MANUFACTURING        "
+"c              INDUSTRIES                                                    "
+"c              ------------------------------------------------------        "
+"c                                                                            "
+"c              NBER SERIES:  08050                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  DOLLARS                                               "
+"c              ANNUAL COVERAGE:  1920-1933                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  LEO WOLMAN SERIES:  PER CAPITA MAXIMUM WEEKLY        "
+"c              EARNINGS.                                                     "
+"c                                                                            "
+"c              NOTES:  SERIES 08050 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1890-1926 (2)--ORIGINAL DATA,  "
+"c              1920-1933.                                                    "
+"c                   THE PRESIDENTS REEMPLOYMENT AGREEMENT ACT BECAME         "
+"c              EFFECTIVE ON AUGUST 1, 1933 AND ESTABLISHED A 40 HOUR WEEK.   "
+"c              THE MEN'S CLOTHING CODE, EFFECTIVE SEPTEMBER, 1933 CARRIED    "
+"c              PROVISIONS FOR A 36 HOUR WEEK.  THE ACTUAL WEIGHTED AVERAGE   "
+"c              HOURLY EARNINGS FOR 10 OF THE 12 INDUSTRIES IN 1933 WERE      "
+"c              .457.  HOURLY EARNINGS WERE ONLY PUBLISHED BY THE BUREAU OF   "
+"c              LABOR STATISTICS SINCE 1932.                                  "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1920.
+1933.
+0.615000
+0.521000
+0.473000
+0.541000
+0.540000
+0.540000
+0.530000
+0.531000
+0.536000
+0.562000
+0.524000
+0.475000
+0.369000
+0.413000

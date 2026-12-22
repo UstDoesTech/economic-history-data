@@ -1,0 +1,60 @@
+"c           VAR 0007      08260 GROSS PD R 939-946               MD= 1E-37   "
+"c           REF 0007         LOC   24 WIDTH  9             DK   1 COL 26-34  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              GROSS NATIONAL PRODUCT                                        "
+"c              ----------------------                                        "
+"c                                                                            "
+"c              NBER SERIES:  08260                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS AT ANNUAL RATE                    "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1939 - FOURTH, 1946               "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  SUPPLEMENT TO THE SURVEY OF CURRENT BUSINESS, 1954,  "
+"c              NATIONAL INCOME.                                              "
+"c                                                                            "
+"c              NOTES:  SERIES 08260 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--SEASONALLY ADJUSTED DATA, 1921-1941           "
+"c              (2)--ORIGINAL DATA, 1939-1946 (3)--SEASONALLY ADJUSTED DATA,  "
+"c              1946-1969.                                                    "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1939.1
+1946.4
+86.0000
+87.2000
+91.2000
+100.000
+95.2000
+96.4000
+99.6000
+111.200
+110.000
+121.200
+127.600
+144.400
+138.400
+151.600
+163.600
+182.400
+179.200
+188.400
+194.800
+207.200
+202.400
+206.800
+213.200
+223.200
+217.600
+219.200
+210.400
+206.800
+192.000
+202.000
+216.000
+232.800

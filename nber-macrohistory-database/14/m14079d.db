@@ -1,0 +1,92 @@
+"c           VAR 0395      14079 TIME IT 3R 952-956               MD= 1E-37   "
+"c           REF 0395         LOC 3516 WIDTH  9             DK  56 COL 53-61  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              TIME DEPOSITS, REPORTING MEMBER BANKS, FEDERAL RESERVE        "
+"c              SYSTEM                                                        "
+"c              ------------------------------------------------------        "
+"c                                                                            "
+"c              NBER SERIES:  14079                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1952-06/1956                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FEDERAL RESERVE BOARD, FEDERAL RESERVE BULLETIN,     "
+"c              APRIL 1953 AND FOLLOWING ISSUES.  DATA FOR JANUARY AND        "
+"c              FEBRUARY 1952 DERIVED BY NBER FROM WEEKLY FIGURES IN FEDERAL  "
+"c              RESERVE BULLETIN, MAY 1953, P. 551.                           "
+"c                                                                            "
+"c              NOTES:  SERIES 14079 IS PRESENTED HERE AS FOUR                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1919-1934  (2)--ORIGINAL       "
+"c              DATA, 1934-1947  (3)--ORIGINAL DATA, 1946-1953                "
+"c              (4)--ORIGINAL DATA, 1952-1956.                                "
+"c                   DATA ARE FOR 109 CITIES.                                 "
+"c                   COVERAGE EXPANDED IN 1952 BY THE ADDITION OF 8 BANKS.    "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+-12
+1952.01
+1956.12
+16.3100
+16.4100
+16.5700
+16.6100
+16.7100
+16.8300
+16.9000
+16.9400
+17.0200
+17.1600
+17.2500
+17.3600
+17.4800
+17.5700
+17.7100
+17.7600
+17.8600
+17.9800
+18.0800
+18.0900
+18.1700
+18.3700
+18.4000
+18.5500
+18.7000
+18.8000
+18.9900
+19.1200
+19.2700
+19.4900
+19.7400
+19.8700
+19.9100
+20.0600
+20.0300
+20.0600
+20.2100
+20.2100
+20.3200
+20.3400
+20.3300
+20.4000
+20.3600
+20.3500
+20.3900
+20.4600
+20.4100
+20.4600
+20.4900
+20.4600
+20.6000
+20.6000
+20.5800
+20.7800
+NA
+NA
+NA
+NA
+NA
+NA

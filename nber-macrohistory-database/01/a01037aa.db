@@ -1,0 +1,52 @@
+"c           VAR 0092      01037 ACREAGE 1R 914-938               MD= 1E-37   "
+"c           REF 0092         LOC  789 WIDTH  9             DK  13 COL 35-43  "
+"c                                                                            "
+"c                                                                            "
+"c              POTATO CROP ACREAGE                                           "
+"c              -------------------                                           "
+"c                                                                            "
+"c              NBER SERIES:  01037                                           "
+"c              AREA COVERED:  FRANCE                                         "
+"c              UNITS:  THOUSANDS OF HECTARES                                 "
+"c              ANNUAL COVERAGE:  1914-1938                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  STATISTIQUE AGRICOLE ANNUELLE.                       "
+"c                                                                            "
+"c              NOTES:  SERIES 01037 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1829-1919  (2)--ORIGINAL       "
+"c              DATA, 1914-1938  (3)--ORIGINAL DATA, 1929-1944.               "
+"c              INCLUDE ALSACE-LORRAINE.                                      "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1914.
+1938.
+1580.00
+1434.00
+1333.00
+1413.00
+1234.00
+1335.00
+1441.00
+1455.00
+1464.00
+1451.00
+1463.00
+1465.00
+1461.00
+1497.00
+1473.00
+1401.00
+1429.00
+1430.00
+1413.00
+1391.00
+1410.00
+1412.00
+1421.00
+1436.00
+1425.00

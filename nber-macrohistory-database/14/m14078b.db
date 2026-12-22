@@ -1,0 +1,206 @@
+"c           VAR 0383      14078 DE BANK 3R 934-947               MD= 1E-37   "
+"c           REF 0383         LOC 3408 WIDTH  9             DK  54 COL 71-79  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              DEMAND DEPOSITS ADJUSTED, REPORTING MEMBER BANKS, FEDERAL     "
+"c              RESERVE SYSTEM                                                "
+"c              ---------------------------------------------------------     "
+"c                                                                            "
+"c              NBER SERIES:  14078                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  09/1934-06/1947                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DATA FOR 1934-1942:  FEDERAL RESERVE BOARD, BANKING  "
+"c              AND MONETARY STATISTICS, 1943;  DATA FOR 1943-1947:           "
+"c              SUCCESSIVE ISSUES OF FEDERAL RESERVE BULLETINS.               "
+"c                                                                            "
+"c              NOTES:  SERIES 14078 IS PRESENTED HERE AS FOUR                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1919-1934  (2)--ORIGINAL DATA, "
+"c              1934-1947  (3)--ORIGINAL DATA, 1946-1953  (4)--ORIGINAL DATA, "
+"c              1952-1956.                                                    "
+"c                   BEGINNING 1934 THE SERIES CHANGED TO"DEMAND DEPOSITS     "
+"c              ADJUSTED".  THE ITEM"NET DEMAND DEPOSITS" WHICH REPRESENTS    "
+"c              EXCESS OF GROSS DEMAND DEPOSITS OVER ALLOWABLE DEDUCTIONS IN  "
+"c              COMPUTING RESERVES REQUIRED, WAS REPLACED BY"DEMAND           "
+"c              DEPOSITS ADJUSTED" WHICH ARE"ALL DEMAND DEPOSITS OTHER THAN   "
+"c              THOSE OF OTHER BANKS AND THE U.S. GOVERNMENT, LESS CASH       "
+"c              ITEMS REPORTED IN THE PROCESS OF COLLECTION" (SEE BANKING     "
+"c              AND MONETARY STATISTICS, 1943, P. 129.                        "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1934.01
+1947.12
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+10.9200
+11.1500
+11.3600
+11.4700
+11.5400
+11.6700
+11.8000
+11.9200
+12.3700
+12.8100
+13.0400
+13.1300
+13.2800
+13.3600
+13.7800
+13.9000
+13.8200
+14.0600
+13.8800
+13.9800
+14.3700
+14.5600
+14.7500
+14.7800
+14.9600
+15.1500
+15.3600
+15.5400
+15.5200
+15.5700
+15.4300
+15.2800
+15.4200
+15.3000
+14.9800
+14.9200
+14.8400
+14.7600
+14.6400
+14.5700
+14.4400
+14.5100
+14.3600
+14.4400
+14.5800
+14.9300
+15.0200
+15.1200
+15.3800
+15.6900
+15.8200
+16.0900
+16.0500
+16.0400
+16.0300
+16.4600
+16.8000
+17.1800
+17.3700
+17.7200
+18.2100
+18.5100
+18.7400
+18.8600
+18.9500
+19.2100
+19.3400
+19.5200
+19.9700
+20.5200
+20.8500
+20.8800
+21.0100
+21.4400
+21.8900
+22.3000
+22.7600
+23.0900
+23.3200
+23.5200
+24.0100
+23.9700
+24.2100
+24.3400
+24.4000
+24.3900
+24.1700
+24.1400
+24.3100
+24.7100
+24.8800
+24.8400
+25.2500
+25.8800
+25.9900
+26.6400
+27.6400
+28.2700
+29.3600
+28.7500
+29.2200
+30.4100
+31.9600
+31.5900
+30.3500
+32.2000
+33.1100
+34.2500
+33.4200
+31.0600
+32.4200
+34.1100
+34.4300
+31.7500
+32.8100
+33.8500
+35.4200
+35.8900
+32.8700
+34.1100
+35.5800
+36.3300
+38.2700
+35.4600
+35.5100
+36.4900
+37.4300
+38.2300
+39.8900
+38.8500
+36.6200
+37.5500
+38.7500
+39.3300
+39.7500
+37.5900
+37.6500
+37.6600
+37.3900
+37.4100
+38.5000
+39.5900
+39.2800
+39.1600
+39.5800
+39.4200
+39.7500
+40.3700
+39.9800
+38.9900
+38.8000
+38.9900
+39.5200
+40.3800
+NA
+NA
+NA
+NA
+NA
+NA

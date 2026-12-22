@@ -1,0 +1,102 @@
+"c           VAR 0688      02111 WRKS&UTL R 923-928               MD= 1E-37   "
+"c           REF 0688         LOC 1114 WIDTH  9             DK  18 COL 53-61  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              CONTRACTS FOR PUBLIC WORKS AND UTILITIES, VALUE, F. W. DODGE  "
+"c              CORP.                                                         "
+"c              ------------------------------------------------------------  "
+"c                                                                            "
+"c              NBER SERIES: 02111                                            "
+"c              AREA COVERED: U.S., 36 STATES                                 "
+"c              UNITS: MILLION CURRENT DOLLARS                                "
+"c              ANNUAL COVERAGE: NONE                                         "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: 01/1923-12/1928                             "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: F. W. DODGE CORP. FILES                               "
+"c                                                                            "
+"c              NOTES: SERIES 02111 IS PRESENTED HERE AS 5 VARIABLES: (1)     "
+"c              ORIGINAL DATA, 27 STATES, 1919-25; (2) ORIGINAL DATA, 36      "
+"c              STATES, 1923-28; (3) ORIGINAL DATA, 37 STATES, 1925-56; (4)   "
+"c              ORIGINAL DATA, 48 STATES, 1956-63; (5) SEASONALLY ADJUSTED    "
+"c              DATA, RAISED TO 48 STATE LEVEL (SEE INTRODUCTORY NOTES ON F.  "
+"c              W. DODGE CORP. DATA FOR DETAILS), 1919-63.                    "
+"c                  SEE V111                                                  "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-12
+1923.01
+1928.12
+36.7000
+46.7000
+57.9000
+69.8000
+94.2000
+104.900
+71.9000
+67.7000
+74.7000
+75.3000
+57.0000
+43.9000
+37.2000
+40.7000
+46.7000
+127.600
+78.0000
+76.7000
+75.9000
+79.1000
+66.0000
+108.500
+70.0000
+37.8000
+36.7000
+55.6000
+101.100
+108.300
+80.9000
+99.0000
+106.300
+96.4000
+83.4000
+98.1000
+70.7000
+93.8000
+112.900
+68.1000
+126.700
+95.1000
+102.500
+96.9000
+117.200
+144.800
+104.500
+108.700
+71.6000
+137.900
+63.8000
+60.6000
+112.800
+117.100
+121.100
+149.900
+137.000
+119.800
+147.600
+120.600
+80.2000
+92.3000
+78.4000
+59.1000
+116.800
+142.000
+147.300
+130.600
+135.000
+121.100
+157.200
+154.900
+89.6000
+76.9000

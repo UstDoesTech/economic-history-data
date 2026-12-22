@@ -1,0 +1,309 @@
+"c           VAR 0412      08336 SELF EMP R 945-965               MD= 1E-37   "
+"c           REF 0412         LOC  942 WIDTH  9             DK  16 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              SELF-EMPLOYED WORKERS, NONAGRICULTURAL INDUSTRIES, BUREAU OF  "
+"c              THE CENSUS, BUREAU OF LABOR STATISTICS.                       "
+"c              ------------------------------------------------------------  "
+"c                                                                            "
+"c              NBER SERIES:  08336                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  THOUSANDS OF PERSONS                                  "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FOURTH, 1945                             "
+"c              MONTHLY COVERAGE:  07/1945-04/1965                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE: "THE LABOR FORCE BULLETIN," NO.7, APRIL 1947 FOR      "
+"c              1945-46 DATA;"ANNUAL REPORT ON THE LABOR FORCE" FOR 1947-58   "
+"c              (UNITED STATES BUREAU OF THE CENSUS, CURRENT POPULATION       "
+"c              REPORTS: LABOR FORCE, SERIES P.50, NOS.13, 19, 31, 40, 45,    "
+"c              59, 67, 72, 85, AND 89) AND"SPECIAL LABOR FORCE REPORT" FOR   "
+"c              1959-63 (UNITED STATES DEPARTMENT OF LABOR, BES, NOS.4, 14,   "
+"c              23, 31, 43). BES AND MONTHLY REPORT ON THE LABOR FORCE FOR    "
+"c              1964 AND 1965 DATA.                                           "
+"c                                                                            "
+"c              NOTES:  DATA REFER TO PERSONS 14 YEARS OF AGE AND OVER.       "
+"c                   BEGINNING WITH DATA FOR JULY 1955, THE ESTIMATES RELATE  "
+"c              TO THE CALENDAR WEEK (SUNDAY THROUGH SATURDAY) WHICH          "
+"c              CONTAINS THE 12TH OF THE MONTH. FOR PRIOR MONTHS, DATA        "
+"c              RELATE TO THE CALENDAR WEEK CONTAINING THE 8TH OF THE MONTH.  "
+"c              (SURVEY WEEK)                                                 "
+"c                   IN 1954, A CHANGE WAS MADE FROM THE 68-AREA SAMPLE THAT  "
+"c              SERVED AS BASIS FOR THE ESTIMATES TO A 230-AREA SAMPLE. THE   "
+"c              DATA SHOWN FOR 1953 HERE REPRESENT ESTIMATES THAT WERE        "
+"c              REVISED ON THE BASIS OF NEW ESTIMATION PROCEDURES APPLIED TO  "
+"c              THE 230-AREA SAMPLE FROM 1954 ON (SEE THE ANNUAL REPORT ON    "
+"c              THE LABOR FORCE; 1954, P.50, NO.59, P.10). THE NUMBER OF      "
+"c              SELF-EMPLOYED WORKERS PRIOR TO REVISION WAS 68,969 IN 1953.   "
+"c                   ANOTHER SAMPLE CHANGE TO 330 AREAS WAS MADE IN MAY       "
+"c              1956; THE NUMBER OF HOUSEHOLDS SURVEYED INCREASED FROM AN     "
+"c              AVERAGE OF 21,000 TO AN AVERAGE OF 35,000. THE ESTIMATES ARE  "
+"c              CONSIDERED CONTINUOUS AND NO OVERLAPPING FIGURES ARE SHOWN    "
+"c              FOR THE DETAILED LABOR FORCE COMPONENTS (SEE SOURCE CITED     "
+"c              ABOVE. P.50, NO.72, P.12.  THE INCREASE IN TOTAL EMPLOYMENT   "
+"c              IN NONAGRICULTURAL INDUSTRIES IN MAY 1956 WAS 0.16% (FROM     "
+"c              57,999 TO 58,092).                                            "
+"c                   FROM 1957 ON, THE DATA ARE BASED ON NEW DEFINITIONS OF   "
+"c              LABOR FORCE, EMPLOYMENT, AND UNEMPLOYMENT. WHILE THE MAJOR    "
+"c              AGGREGATES WERE REVISED FROM 1947 ON, NO CHANGES WERE MADE    "
+"c              FOR SMALL COMPONENTS AND THE FIGURES ARE CONSIDERED AS BEING  "
+"c              CONTINUOUS (P.50, NO.85).                                     "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 2/20/94.                          " 
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1945.01
+1965.12
+NA
+NA
+NA
+NA
+NA
+NA
+4820.00
+4830.00
+4980.00
+4990.00
+4970.00
+4980.00
+4950.00
+5000.00
+5100.00
+5130.00
+5280.00
+5440.00
+5760.00
+5890.00
+6050.00
+6040.00
+6060.00
+5990.00
+5950.00
+5940.00
+6010.00
+5940.00
+6080.00
+6149.00
+6048.00
+5991.00
+6111.00
+6089.00
+6015.00
+6211.00
+6030.00
+6036.00
+5993.00
+6239.00
+6111.00
+6127.00
+6266.00
+6222.00
+6212.00
+6164.00
+6099.00
+6169.00
+6059.00
+6089.00
+6066.00
+6137.00
+6006.00
+6169.00
+6180.00
+6230.00
+6271.00
+6350.00
+6398.00
+6538.00
+6183.00
+6210.00
+6017.00
+6050.00
+6130.00
+6137.00
+6441.00
+5953.00
+5913.00
+5975.00
+5984.00
+5837.00
+5721.00
+5842.00
+6038.00
+5958.00
+5966.00
+5939.00
+5928.00
+5732.00
+5790.00
+5906.00
+5826.00
+5776.00
+5590.00
+5448.00
+5638.00
+5608.00
+5572.00
+5610.00
+5522.00
+5638.00
+5772.00
+5778.00
+5978.00
+5885.00
+5876.00
+5858.00
+5824.00
+5705.00
+5738.00
+5921.00
+5798.00
+5869.00
+5730.00
+5735.00
+5751.00
+5717.00
+5804.00
+5730.00
+5832.00
+5702.00
+5831.00
+5729.00
+5919.00
+5953.00
+5973.00
+5986.00
+6077.00
+6029.00
+6094.00
+5995.00
+5877.00
+5781.00
+5837.00
+5827.00
+5857.00
+5877.00
+5823.00
+5921.00
+5852.00
+5892.00
+5985.00
+5774.00
+5927.00
+6005.00
+6035.00
+5883.00
+6130.00
+5955.00
+5931.00
+5863.00
+5826.00
+5918.00
+5764.00
+5919.00
+6010.00
+6017.00
+6159.00
+6182.00
+6334.00
+6108.00
+6115.00
+6260.00
+6126.00
+6081.00
+6051.00
+6143.00
+6093.00
+6140.00
+6136.00
+6124.00
+6301.00
+6230.00
+6261.00
+6354.00
+6236.00
+6150.00
+5972.00
+6142.00
+6204.00
+6268.00
+6312.00
+6244.00
+6336.00
+6283.00
+6454.00
+6529.00
+6285.00
+6548.00
+6327.00
+6347.00
+6194.00
+6313.00
+6430.00
+6430.00
+6264.00
+6370.00
+6343.00
+6363.00
+6447.00
+6576.00
+6462.00
+6472.00
+6583.00
+6441.00
+6417.00
+6371.00
+6291.00
+6192.00
+6251.00
+6394.00
+6430.00
+6358.00
+6236.00
+6546.00
+6359.00
+6464.00
+6510.00
+6367.00
+6241.00
+6226.00
+6176.00
+6034.00
+6034.00
+6063.00
+6006.00
+6254.00
+6211.00
+6127.00
+6216.00
+6178.00
+6127.00
+6134.00
+6288.00
+6265.00
+6289.00
+6245.00
+6180.00
+6312.00
+6289.00
+6289.00
+6426.00
+6110.00
+6185.00
+6127.00
+6245.00
+6360.00
+6360.00
+6307.00
+6140.00
+6193.00
+6193.00
+6407.00
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

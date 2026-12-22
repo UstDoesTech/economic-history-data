@@ -1,0 +1,97 @@
+"c           VAR 0653      01167 COPPER  1A 906-959               MD= 1E-37   "
+"c           REF 0653         LOC 2049 WIDTH  9             DK  33 COL 35-43  "
+"c                                                                            "
+"c                                                                            "
+"c              PUBLISHED CAPACITY OF ELECTROLYTIC COPPER REFINERIES AT END   "
+"c              OF YEAR                                                       "
+"c              -----------------------------------------------------------   "
+"c                                                                            "
+"c              NBER SERIES:  01167                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  THOUSANDS OF SHORT TONS                               "
+"c              ANNUAL COVERAGE:  1906-1959                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. BUREAU OF THE CENSUS,"HISTORICAL STATISTICS     "
+"c              OF THE UNITED STATES, TO 1970", PP. 697-698 (ALSO SEE         "
+"c             "AMERICA'S CAPACITY TO PRODUCE (BROOKINGS), P. 557; YEARBOOK   "
+"c              OF THE AMERICAN BUREAU OF METAL STATISTICS).                  "
+"c                                                                            "
+"c                                                                            "
+"c              NOTES:  PRIMARY DATA (FROM THE YEARBOOK OF THE AMERICAN       "
+"c              BUREAU OF METAL STATISTICS) EXCLUDE CANADIAN PLANTS; ADD      "
+"c              ALLOWANCES FOR TWO PLANTS AT AJO AND INSPIRATION, ARIZONA     "
+"c              FOR YEARS PRIOR TO 1928; DEDUCT THE NEW EL PASO PLANT FROM    "
+"c              THE PUBLISHED TOTAL FOR 1929 AS IT DID NOT BEGIN OPERATION    "
+"c              UNTIL MAY 1930.  FOR THE YEAR 1906-1911 THE DATA WERE         "
+"c              COMPILED FROM"ENGINEERING AND MINING JOURNAL."                "
+"c                   THE CHANGES IN REPORTED PLANT CAPACITIES AS OF THE END   "
+"c              OF 1940 REFLECT RECALCULATIONS RATHER THAN ANY CHANGES IN     "
+"c              PHYSICAL PLANT. THIS MAY ALSO HOLD TRUE IN RESPECT TO PRIOR   "
+"c              YEARS (SEE YEARBOOK OF THE AMERICAN BUREAU OF BUSINESS        "
+"c              STATISTICS, 1941-1944 ISSUES).                                "
+"c                   DATA FOR 1943-1946 INCLUDE ELECTROLYC REFINING CAPACITY  "
+"c              PLUS LAKE SUPERIOR AND FIRE-REFINED.                          "
+"c                   THE YEAR ENDS ON DECEMBER 31.                            "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1906.
+1959.
+568.000
+581.000
+587.000
+644.000
+724.000
+747.000
+824.000
+884.000
+889.000
+946.000
+1244.00
+1408.00
+1408.00
+1384.00
+1348.00
+1348.00
+1348.00
+1318.00
+1335.00
+1375.00
+1490.00
+1520.00
+1520.00
+1528.00
+1630.00
+1612.00
+1612.00
+1624.00
+1624.00
+1613.00
+1642.00
+1642.00
+1642.00
+1572.00
+1549.00
+1561.00
+1563.00
+1595.00
+1720.00
+1720.00
+1585.00
+1557.00
+1547.00
+1557.00
+1599.00
+1599.00
+1647.00
+1896.00
+1862.00
+2064.00
+2064.00
+2109.00
+2309.00
+2322.00

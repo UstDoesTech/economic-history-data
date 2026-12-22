@@ -1,0 +1,83 @@
+"c           VAR 0621      01208 STEEL   1A 863-919               MD= 1E-37   "
+"c           REF 0621         LOC 1761 WIDTH  9             DK  28 COL 62-70  "
+"c                                                                            "
+"c                                                                            "
+"c              STEEL INGOTS AND CASTINGS PRODUCTION                          "
+"c              ------------------------------------                          "
+"c                                                                            "
+"c              NBER SERIES:  01208                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  THOUSANDS OF LONG TONS                                "
+"c              ANNUAL COVERAGE:  1863-1919                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  AMERICAN IRON AND STEEL INSTITUTE, ANNUAL            "
+"c              STATISTICAL REPORT, 1894; 1911, PART II, P. 61; 1929, P. 25.  "
+"c                                                                            "
+"c              NOTES:  THE FIGURES FOR 1863-1866 ARE ESTIMATES; SEE THE      "
+"c              1894 REPORT, P. 10.                                           "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "        
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1863.
+1919.
+8.00000
+9.00000
+14.0000
+17.0000
+20.0000
+27.0000
+31.0000
+69.0000
+73.0000
+143.000
+199.000
+216.000
+390.000
+533.000
+570.000
+732.000
+935.000
+1247.00
+1588.00
+1737.00
+1674.00
+1551.00
+1712.00
+2563.00
+3339.00
+2899.00
+3386.00
+4277.00
+3904.00
+4928.00
+4020.00
+4412.00
+6115.00
+5282.00
+7157.00
+8933.00
+10640.0
+10188.0
+13474.0
+14947.0
+14535.0
+13860.0
+20024.0
+23398.0
+23363.0
+14023.0
+23955.0
+26095.0
+23676.0
+31251.0
+31301.0
+23513.0
+32151.0
+42774.0
+45061.0
+44462.0
+34671.0

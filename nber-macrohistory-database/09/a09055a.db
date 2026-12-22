@@ -1,0 +1,35 @@
+"c           VAR 0016      09055 CHANGES 1A 915-921               MD= 1E-37   "
+"c           REF 0016         LOC  105 WIDTH  9             DK   2 COL 44-52  "
+"c                                                                            "
+"c                                                                            "
+"c              CHANGES IN ACCOUNTS RECEIVEABLE, LARGE MANUFACTURING          "
+"c              CORPORATIONS, NBER                                            "
+"c              ----------------------------------------------------          "
+"c                                                                            "
+"c              NBER SERIES:  09055                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1915-1921                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FRIEDRICH A. LUTZ, CORPORATE CASH BALANCES           "
+"c              1914-1943, MANUFACTURING AND TRADE (1945), PP.117-118.        "
+"c                                                                            "
+"c              NOTES:  SERIES 09055 IS PRESENTED  HERE AS TWO                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1915-1921  (2)--ORIGINAL       "
+"c              DATA, 1921-1943                                               "
+"c                                                                            "
+"c              CHECKED MANUALLY;  NO CORRECTIONS NECESSARY.                  " 
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1915.
+1921.
+79.0000
+63.0000
+105.000
+158.000
+30.0000
+88.0000
+-168.000

@@ -1,0 +1,127 @@
+"c           VAR 0217      14156 ME BANK 3S 914-923               MD= 1E-37   "
+"c           REF 0217         LOC 1914 WIDTH  9             DK  31 COL 26-34  "
+"c                                                                            "
+"c                                                                            "
+"c              TIME DEPOSITS, NATIONAL BANKS OUTSIDE NEW YORK STATE,         "
+"c              SEASONALLY ADJUSTED                                           "
+"c              -----------------------------------------------------         "
+"c                                                                            "
+"c              NBER SERIES:  14156                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  SCATTERED COVERAGE FOR 1914-1923; SEE      "
+"c              NOTE                                                          "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY SOURCE           "
+"c              SOURCE:  FRIEDMAN AND SCHWARTZ, MONETARY STATISTICS OF THE    "
+"c              UNITED STATES (NBER, 1970), TABLE 32, PART IV, PP. 440-443.   "
+"c                                                                            "
+"c              NOTES:  DATA REPRESENT ADJUSTED TIME DEPOSITS, NATIONAL       "
+"c              BANKS, TOTAL U.S. (COLUMN 10) MINUS ADJUSTED TIME DEPOSITS,   "
+"c              NATIONAL BANKS IN NEW YORK STATE (COLUMN 1).                  "
+"c                   COVERAGE IS FOR FOUR MONTHS IN 1914; SIX MONTHS FOR      "
+"c              1915-1920; FIVE MONTHS FOR 1921-1922; TWO MONTHS FOR 1923.    "
+"c                                                                            "
+"c              ORIGINALS MISSING - NOT PROOFREAD                             " 
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1916.01
+1923.12
+1296.00
+NA
+1371.00
+NA
+1445.00
+NA
+1510.00
+NA
+1572.00
+NA
+NA
+1648.00
+1681.00
+NA
+1798.00
+NA
+1873.00
+NA
+1893.00
+NA
+1982.00
+NA
+NA
+1962.00
+1978.00
+NA
+2034.00
+NA
+2018.00
+NA
+2027.00
+NA
+2059.00
+NA
+2044.00
+NA
+2136.00
+NA
+2294.00
+NA
+2317.00
+NA
+2426.00
+NA
+2522.00
+NA
+NA
+2634.00
+2712.00
+NA
+2824.00
+NA
+2959.00
+NA
+3031.00
+NA
+3083.00
+NA
+NA
+3149.00
+3175.00
+NA
+3252.00
+NA
+3231.00
+NA
+3247.00
+NA
+3239.00
+NA
+NA
+NA
+3274.00
+NA
+3336.00
+NA
+3395.00
+NA
+3483.00
+NA
+NA
+3552.00
+NA
+NA
+3667.00
+NA
+NA
+3896.00
+NA
+NA
+4065.00
+NA
+NA
+NA
+NA
+NA

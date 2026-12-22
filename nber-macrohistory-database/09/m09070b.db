@@ -1,0 +1,108 @@
+"c           VAR 0174      09070 IT FAIL 3R 934-939               MD= 1E-37   "
+"c           REF 0174         LOC 1527 WIDTH  9             DK  25 COL 17-25  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              LIABILITIES OF BUSINESS FAILURES, MANUFACTURING COMPANIES     "
+"c              WITH LIABILITIES UNDER ONE HUNDRED THOUSAND DOLLARS           "
+"c              ---------------------------------------------------------     "
+"c                                                                            "
+"c              NBER SERIES:  09070                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  THREE                                       "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  06/1934-12/1939                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DUN AND BRADSTREET, INC., DATA FOR 1934-AUGUST,      "
+"c              1937: UNPUBLISHED DATA OBTAINED DIRECTLY FROM DUN AND         "
+"c              BRADSTREET; DATA FOR SEPTEMBER, 1937-1939:  DUN'S             "
+"c              STATISTICAL REVIEW.                                           "
+"c                                                                            "
+"c              NOTES:  SERIES 09070 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1894-1938  (2)--ORIGINAL DATA, "
+"c              1934-1939  (3)--ORIGINAL DATA, 1939-1961.                     "
+"c                   IN SEPTEMBER, 1938, THE SEPARATE CLASSIFICATIONS OF      "
+"c              REORGANIZATION CASES WAS DISCONTINUED SUBSEQUENT TO           "
+"c              ELIMINATION OF PARAGRAPH 77-B FROM THE NATIONAL BANKRUPTCY    "
+"c              ACT.  THESE DATA WERE REVISED ACCORDINGLY, BEGINNING IN       "
+"c              JUNE, 1934. THE COVERAGE ENDS IN 1939 DUE TO A REVISION       "
+"c              WHICH OCCURRED IN MARCH, 1940.                                "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1934.01
+1939.12
+NA
+NA
+NA
+NA
+NA
+4.60000
+3.51000
+3.67000
+3.56000
+3.44000
+3.49000
+4.37000
+4.51000
+4.83000
+4.33000
+4.53000
+4.79000
+3.34000
+3.97000
+3.74000
+2.33000
+4.67000
+3.51000
+3.57000
+3.96000
+2.75000
+3.41000
+3.03000
+3.48000
+2.87000
+2.71000
+2.39000
+3.04000
+2.10000
+2.86000
+2.83000
+3.25000
+2.71000
+3.39000
+3.40000
+2.69000
+2.66000
+2.30000
+3.05000
+2.54000
+2.94000
+4.12000
+4.56000
+4.54000
+4.19000
+5.34000
+3.91000
+4.13000
+4.49000
+4.14000
+3.29000
+3.43000
+3.13000
+3.74000
+3.46000
+3.95000
+3.79000
+4.01000
+3.93000
+3.56000
+3.76000
+3.56000
+2.62000
+2.29000
+3.58000
+3.28000
+2.49000

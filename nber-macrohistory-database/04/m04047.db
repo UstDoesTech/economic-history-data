@@ -1,0 +1,350 @@
+"c           VAR 0195      04047 RP COAL  R 920-944               MD= 1E-37   "
+"c           REF 0195         LOC 1716 WIDTH  9             DK  28 COL 17-25  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              RETAIL PRICE OF BITUMINOUS COAL                               "
+"c              -------------------------------                               "
+"c                                                                            "
+"c              NBER SERIES:  04047                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  AVERAGE PRICE PER SHORT TON IN DOLLARS                "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1920, 06/1920-07/1922,                  "
+"c              09/1922-06/1935, 09/1935, 12/1935, THE MONTHS OF MARCH,       "
+"c              JUNE, SEPTEMBER AND DECEMBER FOR THE YEARS 1936-1939,         "
+"c              03/1940, 06/1940, 09/1940-07/1944                             "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BLS BULLETIN NOS. 334, 396, 418, 445, 464, 495, AND  "
+"c              MONTHLY ISSUES OF"RETAIL PRICES" THROUGH 1941.                "
+"c                                                                            "
+"c              NOTES:  NO SATISFACTORY PRICES OBTAINED FOR AUGUST, 1922 ON   "
+"c              ACCOUNT OF STRIKE.                                            "
+"c                   THE NUMBER OF CITIES VARIES.  IT IS 45 FOR THE PERIOD    "
+"c              1920- 1922; IT IS 38 FOR 1923 TO JUNE, 1940; 37 CITIES FOR    "
+"c              SEPTEMBER AND OCTOBER 1940; 36 CITIES FOR NOVEMBER, 1940; 35  "
+"c              CITIES FROM DECEMBER, 1940 ON.                                "
+"c                   THE DATA FOR THE YEARS 1942-1944 WERE COLLECTED BY THE   "
+"c              BLS THROUGH THE SURVEY OF CURRENT BUSINESS AND WERE CROSS     "
+"c              CHECKED WITH BLS"RETAIL PRICES BY CITIES" (MIMEOGRAPHED       "
+"c              RELEASE, MONTHLY).                                            "
+"c                   THIS SERIES CONSISTS OF RETAIL PRICES OF BITUMINOUS      "
+"c              COAL USED FOR HOUSEHOLD PURPOSES.                             "
+"c                  "SINCE JULY, 1935, RETAIL PRICES OF COAL HAVE BEEN        "
+"c              COLLECTED QUARTERLY AND WILL BE SHOWN FOR JANUARY, APRIL,     "
+"c              JULY, AND OCTOBER. THIS SERIES WILL CONTINUE THE MONTHLY      "
+"c              REPORTS SHOWN FOR JUNE, 1920- JULY, 1935 INCL."  BLS"RETAIL   "
+"c              PRICES" OCTOBER, 1935, P. 15.  (1936 ON BLS SHOWS SEPTEMBER   "
+"c              PRICE.)                                                       "
+"c                   IN COMPUTING MONTHLY MEANS INDEX FOR MARCH, JUNE,        "
+"c              SEPTEMBER, AND DECEMBER:  FOR SEPTEMBER, 1935, OCTOBER WAS    "
+"c              USED, FOR DECEMBER, 1935, JANUARY, 1936 WAS USED, FOR MARCH,  "
+"c              1936, APRIL, 1936 WAS USED, FOR JUNE, 1936, JULY, 1936 WAS    "
+"c              USED.                                                         "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1920.01
+1944.12
+8.81000
+NA
+NA
+NA
+NA
+10.1900
+10.5500
+11.0400
+12.1200
+12.5000
+12.5300
+12.3000
+11.8200
+11.4100
+11.1500
+10.5800
+10.4000
+10.3900
+10.4700
+10.4700
+10.4700
+10.4100
+10.3400
+10.2800
+9.89000
+9.71000
+9.72000
+9.62000
+9.50000
+9.48000
+9.49000
+NA
+11.0800
+11.2600
+11.3100
+11.2300
+11.1800
+11.1400
+11.0300
+10.4600
+10.0800
+10.0400
+10.0400
+9.95000
+9.99000
+10.1100
+10.0500
+9.93000
+9.75000
+9.80000
+9.53000
+9.11000
+8.88000
+8.84000
+8.94000
+8.63000
+8.88000
+9.20000
+9.30000
+9.28000
+9.24000
+9.36000
+9.16000
+8.75000
+8.63000
+8.61000
+8.61000
+8.69000
+9.11000
+9.24000
+9.71000
+9.74000
+9.74000
+9.72000
+9.25000
+9.11000
+8.76000
+8.67000
+8.70000
+8.81000
+9.25000
+9.59000
+10.2400
+10.1500
+9.96000
+9.86000
+9.74000
+8.95000
+8.88000
+8.89000
+8.91000
+8.99000
+9.20000
+9.33000
+9.32000
+9.31000
+9.30000
+9.28000
+9.26000
+8.94000
+8.69000
+8.72000
+8.69000
+8.74000
+8.84000
+8.96000
+9.07000
+9.11000
+9.09000
+9.07000
+9.06000
+8.76000
+8.52000
+8.50000
+8.62000
+8.69000
+8.87000
+8.98000
+9.00000
+9.05000
+9.11000
+9.04000
+9.02000
+8.84000
+8.53000
+8.54000
+8.65000
+8.70000
+8.79000
+8.88000
+8.94000
+8.94000
+8.87000
+8.83000
+8.71000
+8.46000
+8.04000
+8.00000
+8.09000
+8.11000
+8.17000
+8.22000
+8.23000
+8.19000
+8.17000
+8.14000
+8.01000
+7.85000
+7.60000
+7.53000
+7.50000
+7.52000
+7.54000
+7.60000
+7.59000
+7.51000
+7.46000
+7.45000
+7.43000
+7.37000
+7.17000
+7.18000
+7.64000
+7.77000
+7.94000
+8.08000
+8.18000
+8.18000
+8.24000
+8.22000
+8.23000
+8.18000
+8.13000
+8.18000
+8.23000
+8.30000
+8.31000
+8.35000
+8.35000
+8.36000
+8.37000
+8.39000
+8.39000
+8.24000
+8.11000
+8.05000
+NA
+NA
+8.41000
+NA
+NA
+8.58000
+NA
+NA
+8.57000
+NA
+NA
+8.13000
+NA
+NA
+8.35000
+NA
+NA
+8.53000
+NA
+NA
+8.61000
+NA
+NA
+8.39000
+NA
+NA
+8.60000
+NA
+NA
+8.72000
+NA
+NA
+8.83000
+NA
+NA
+8.38000
+NA
+NA
+8.54000
+NA
+NA
+8.68000
+NA
+NA
+8.68000
+NA
+NA
+8.29000
+NA
+NA
+8.45000
+NA
+NA
+8.68000
+NA
+NA
+8.65000
+NA
+NA
+8.36000
+NA
+NA
+8.54000
+8.75000
+8.84000
+8.86000
+8.87000
+8.87000
+8.88000
+8.86000
+8.85000
+8.89000
+9.06000
+9.24000
+9.34000
+9.42000
+9.47000
+9.50000
+9.52000
+9.51000
+9.52000
+9.43000
+9.46000
+9.49000
+9.52000
+9.52000
+9.54000
+9.54000
+9.55000
+9.56000
+9.63000
+9.68000
+9.82000
+9.86000
+9.99000
+9.98000
+10.0100
+10.0200
+10.0200
+10.0300
+10.0300
+10.1700
+10.1900
+10.2200
+10.2200
+10.2400
+10.2700
+10.2800
+10.2900
+NA
+NA
+NA
+NA
+NA

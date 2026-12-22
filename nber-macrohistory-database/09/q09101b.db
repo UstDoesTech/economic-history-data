@@ -1,0 +1,105 @@
+"c           VAR 0110      09101 ALL PRO 2R 951-968               MD= 1E-37   "
+"c           REF 0110         LOC  951 WIDTH  9             DK  15 COL 71-79  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              PROFITS (AFTER TAXES) PER DOLLAR OF SALES, ALL MANUFACTURING  "
+"c              CORPORATIONS, FTC-SEC                                         "
+"c              ------------------------------------------------------------  "
+"c                                                                            "
+"c              NBER SERIES:  09101                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  CENTS                                                 "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1951 - FOURTH, 1968               "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FEDERAL TRADE, AND SECURITIES AND EXCHANGE           "
+"c              COMMISSIONS:  QUARTERLY FINANCIAL REPORT FOR MANUFACTURING    "
+"c              CORPORATIONS.                                                 "
+"c                                                                            "
+"c              NOTES:  SERIES 09101 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1947-1951 (2)--ORIGINAL DATA,  "
+"c              1951-1968.                                                    "
+"c                  "PROFIT RATES OF MANUFACTURING CORPORATION 1947-1962,"    "
+"c              FTC (1963) MAY ALSO BE USED FOR SUMMARY TABULATION.           "
+"c                   THE FIRST AND SECOND QUARTERS ARE ADJUSTED TO NEW        "
+"c              SAMPLE ON THE BASIS OF ESTIMATES OF THE OLD SAMPLE.           "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1951.1
+1968.4
+5.60000
+5.20000
+4.20000
+4.40000
+4.20000
+4.20000
+4.30000
+4.40000
+4.30000
+4.40000
+4.30000
+4.00000
+4.30000
+4.70000
+4.40000
+4.70000
+5.10000
+5.50000
+5.40000
+5.60000
+5.30000
+5.50000
+4.90000
+5.20000
+5.10000
+5.00000
+4.70000
+4.40000
+3.40000
+3.80000
+4.40000
+4.90000
+4.70000
+5.50000
+4.60000
+4.50000
+4.70000
+4.60000
+4.30000
+4.00000
+3.50000
+4.40000
+4.30000
+4.80000
+4.30000
+4.70000
+4.40000
+4.80000
+4.20000
+5.00000
+4.60000
+5.10000
+4.90000
+5.50000
+5.10000
+5.40000
+5.40000
+5.80000
+5.40000
+5.70000
+5.60000
+5.90000
+5.40000
+5.50000
+4.90000
+5.20000
+4.70000
+5.20000
+5.00000
+5.20000
+4.90000
+5.20000

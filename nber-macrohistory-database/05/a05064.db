@@ -1,0 +1,48 @@
+"c           VAR 0007      05064 HOLD ON 1R 918-937               MD= 1E-37   "
+"c           REF 0007         LOC   24 WIDTH  9             DK   1 COL 26-34  "
+"c                                                                            "
+"c                                                                            "
+"c              INVENTORY HOLDINGS ON DECEMBER 31 IN CURRENT VALUATION,       "
+"c              TOTAL MANUFACTURERS, TRADERS, TRANSPORTATION, PUBLIC          "
+"c              UTILITIES, MINING AND QUARRYING COMPANIES, AND FARMERS        "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES:  05064                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1918-1937                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  MOSES ABRAMOVITZ, SEE INVENTORIES AND BUSINESS       "
+"c              CYCLES, WITH SPECIAL REFERENCE TO MANUFACTURERS'              "
+"c              INVENTORIES.                                                  "
+"c                                                                            "
+"c              NOTES:  DATA WERE REVISED IN 1934, BUT ARE PRESENTED HERE AS  "
+"c              ONE SERIES.  THE UNREVISED FIGURE FOR 1934 IS 20,702.         "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+-1
+1918.
+1937.
+29289.0
+34851.0
+34312.0
+26535.0
+28863.0
+31849.0
+31497.0
+32868.0
+32159.0
+31846.0
+32339.0
+33369.0
+27851.0
+22434.0
+17844.0
+19582.0
+20259.0
+21826.0
+24091.0
+26313.0

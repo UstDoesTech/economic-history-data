@@ -1,0 +1,100 @@
+"c           VAR 0058      03011A EX DON 3R 947-952               MD= 1E-37   "
+"c           REF 0058         LOC  483 WIDTH  9             DK   8 COL 44-52  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              PASSENGER JOURNEYS ORIGINATING, BRITISH RAILWAYS              "
+"c              ------------------------------------------------              "
+"c                                                                            "
+"c              NBER SERIES:  03011A                                          "
+"c              AREA COVERED:  GREAT BRITAIN                                  "
+"c              UNITS:  MILLIONS OF PASSENGER JOURNEYS                        "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1947-12/1952                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  CENTRAL STATISTICS OFFICE, MONTHLY DIGEST OF         "
+"c              STATISTICS                                                    "
+"c                                                                            "
+"c              NOTES:  SERIES 03011A IS PRESENTED HERE AS TWO                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1921-1948  (2)--ORIGINAL DATA, "
+"c              1947-1952.                                                    "
+"c                   DATA COVER ALL RAILWAY LINES.                            "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c                                                                            "
+-12
+1947.01
+1952.12
+97.7000
+71.5000
+83.7000
+93.1000
+90.3000
+89.0000
+97.3000
+100.800
+126.700
+76.8000
+73.3000
+82.5000
+89.1000
+68.6000
+84.6000
+86.6000
+82.0000
+78.3000
+86.8000
+89.3000
+101.100
+78.2000
+72.5000
+75.2000
+88.6000
+64.7000
+74.1000
+85.3000
+79.4000
+83.4000
+90.8000
+95.3000
+101.500
+80.8000
+71.3000
+76.3000
+88.7000
+65.3000
+75.8000
+83.3000
+80.8000
+79.6000
+89.1000
+93.9000
+98.2000
+81.2000
+71.2000
+74.5000
+87.6000
+65.0000
+76.1000
+85.3000
+80.0000
+82.3000
+94.5000
+95.9000
+99.0000
+82.6000
+73.1000
+79.8000
+89.4000
+70.5000
+78.7000
+86.8000
+76.6000
+79.3000
+89.9000
+92.7000
+98.0000
+77.7000
+70.9000
+78.5000

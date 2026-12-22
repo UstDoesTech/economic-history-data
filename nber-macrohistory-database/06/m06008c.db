@@ -1,0 +1,104 @@
+"c           VAR 0260      06008 GRO ORE 3R 951-956               MD= 1E-37   "
+"c           REF 0260         LOC 2301 WIDTH  9             DK  37 COL 35-43  "
+"c                                                                            "
+"c                                                                            "
+"c              SALES OF GROCERY CHAIN STORES                                 "
+"c              -----------------------------                                 "
+"c                                                                            "
+"c              NBER SERIES:  06008                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1951-05/1956                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  SURVEY OF CURRENT BUSINESS, STATISTICAL SUPPLEMENT   "
+"c              FOR 1955 AND MONTHLY ISSUES THEREAFTER.                       "
+"c                                                                            "
+"c              NOTES:  SERIES 06008 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--SEASONALLY ADJUSTED, 1919-1943 (2)--ORIGINAL  "
+"c              DATA, 1935-1951 (3)--ORIGINAL DATA, 1951-1956.                "
+"c                   BEGINNING IN JANUARY 1951, THE BUREAU OF CENSUS ADOPTED  "
+"c              A BASIC CHANGE IN METHODOLOGY, COVERAGE, AND CLARIFICATION    "
+"c              AND DISCONTINUED LINKING OF ESTIMATES TO CENSUS OF RETAIL     "
+"c              TRADE AS WAS DONE IN PREVIOUS SERIES (SEE SCB, SEPTEMBER      "
+"c              1952 ISSUE).                                                  "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1951.01
+1956.12
+835.000
+810.000
+944.000
+853.000
+876.000
+940.000
+839.000
+886.000
+888.000
+910.000
+919.000
+1018.00
+905.000
+897.000
+970.000
+930.000
+1023.00
+908.000
+953.000
+999.000
+930.000
+1015.00
+1020.00
+1056.00
+1039.00
+939.000
+999.000
+1013.00
+1050.00
+1015.00
+1038.00
+1035.00
+1014.00
+1132.00
+1001.00
+1129.00
+1097.00
+1000.00
+1086.00
+1128.00
+1114.00
+1069.00
+1206.00
+1029.00
+1077.00
+1183.00
+1081.00
+1288.00
+1083.00
+1071.00
+1166.00
+1253.00
+1135.00
+1164.00
+1212.00
+1121.00
+1225.00
+1200.00
+1175.00
+1417.00
+1145.00
+1166.00
+1389.00
+1174.00
+1280.00
+NA
+NA
+NA
+NA
+NA
+NA
+NA

@@ -1,0 +1,59 @@
+"c           VAR 0083      03074 WGNTRAN 3R 920-939               MD= 1E-37   "
+"c           REF 0083         LOC  708 WIDTH  9             DK  12 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              WAGON-MILES, TOTAL, LOADED AND EMPTY                          "
+"c              ------------------------------------                          "
+"c                                                                            "
+"c              NBER SERIES:  03074                                           "
+"c              AREA COVERED:  GREAT BRITAIN                                  "
+"c              UNITS:  MILLIONS OF WAGON-MILES                               "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST,1931 - FIRST,1939                  "
+"c              MONTHLY COVERAGE:  01/1920-12/1931                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  MINISTRY OF TRANSPORT, SUCCESSIVE ISSUES OF          "
+"c             "RAILWAY STATISTICS"                                           "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1931.1
+1939.4
+1159.00
+1097.00
+1106.00
+1107.00
+1088.00
+1020.00
+989.000
+1056.00
+1058.00
+986.000
+1042.00
+1120.00
+1169.00
+1073.00
+1089.00
+1129.00
+1145.00
+1077.00
+1101.00
+1180.00
+1208.00
+1141.00
+1161.00
+1212.00
+1228.00
+1208.00
+1195.00
+1232.00
+1225.00
+1095.00
+1065.00
+1156.00
+1179.00
+NA
+NA
+NA

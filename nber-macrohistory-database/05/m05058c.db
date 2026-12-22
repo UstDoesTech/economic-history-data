@@ -1,0 +1,223 @@
+"c           VAR 0307      05058 SLA ZIN 3R 942-956               MD= 1E-37   "
+"c           REF 0307         LOC 2724 WIDTH  9             DK  44 COL 17-25  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              SLAB ZINC STOCKS AT REFINERIES, END OF MONTH                  "
+"c              --------------------------------------------                  "
+"c                                                                            "
+"c              NBER SERIES:  05058                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  THOUSANDS OF SHORT TONS                               "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  12/1942-08/1956                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  AMERICAN ZINC INSTITUTE, DATA FURNISHED DIRECT FROM  "
+"c              FILES; U.S. DEPARTMENT OF COMMERCE, SURVEY OF CURRENT         "
+"c              BUSINESS, 1942 SUPPLEMENT AND FOLLOWING ISSUES; AMERICAN      "
+"c              BUREAU OF METAL STATISTICS YEARBOOKS THROUGH 1953, P. 155     "
+"c                                                                            "
+"c              NOTES:  SERIES 05058 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1919-1929 (2)--ORIGINAL DATA,  "
+"c              1929-1942 (3)--ORIGINAL, 1942-1956.                           "
+"c                   BEGINNING IN 1940, STOCKS PRODUCED FROM FOREIGN ORE ARE  "
+"c              INCLUDED (SEE THE SCB, OCTOBER 1941 AND EARLIER 1941          "
+"c              ISSUES.)  AT THE END OF 1942, PREVIOUSLY UNREPORTED STOCKS    "
+"c              WERE ADDED, AND THE FIGURES BEGINNING IN 1943 ARE NOT         "
+"c              CONSIDERED COMPARABLE WITH THOSE FOR PRECEDING YEARS (SEE     "
+"c              SCB, 1947 SUPPLEMENT, P. 258, AND OTHERS).  ASIDE FROM THE    "
+"c              DIFFERENCE IN COVERAGE, THE DATA FOR 1943 AND THE FOLLOWING   "
+"c              YEARS ARE CONSIDERABLY AFFECTED BY GOVERNMENT CONTROLS,       "
+"c              SUBSIDY PAYMENTS, AND STOCKPILING PROGRAMS DURING AND         "
+"c              IMMEDIATELY FOLLOWING THE THE WAR YEARS, AND DURING THE       "
+"c              KOREAN WAR (SEE ALSO VARIOUS ISSUES OF THE YEARBOOK OF THE    "
+"c              AMERICAN BUREAU OF METAL STATISTICS, BEGINNING WITH THE       "
+"c              1942-1943 YEARBOOK).  GOVERNMENT HELD STOCKS ARE EXCLUDED     "
+"c              HERE.                                                         "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 2/27/94.                          "                      
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1942.01
+1956.12
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+89.3000
+96.1000
+98.0000
+105.700
+107.900
+110.900
+115.500
+125.000
+133.000
+143.200
+154.300
+158.700
+173.500
+194.000
+211.200
+212.800
+218.000
+217.700
+225.000
+234.700
+241.700
+243.400
+244.300
+246.200
+237.500
+215.600
+197.400
+174.700
+168.500
+171.000
+183.100
+197.100
+213.600
+233.300
+245.700
+255.600
+259.400
+266.700
+273.100
+261.000
+248.700
+241.600
+240.000
+229.700
+237.600
+230.200
+220.400
+195.800
+175.800
+173.300
+162.500
+162.000
+163.700
+166.900
+174.300
+183.700
+161.300
+136.600
+79.3000
+69.2000
+68.0000
+55.4000
+48.6000
+45.6000
+43.2000
+44.3000
+43.2000
+45.7000
+45.2000
+41.1000
+44.4000
+19.5000
+20.8000
+20.4000
+21.1000
+28.2000
+51.0000
+75.8000
+82.9000
+85.4000
+84.9000
+85.0000
+97.7000
+89.0000
+94.2000
+82.0000
+67.4000
+59.8000
+52.5000
+41.8000
+26.7000
+20.4000
+14.5000
+10.3000
+9.10000
+9.30000
+8.90000
+10.2000
+11.1000
+11.1000
+14.5000
+17.4000
+15.8000
+11.4000
+11.2000
+17.2000
+23.1000
+25.0000
+21.9000
+26.7000
+26.6000
+26.0000
+23.4000
+33.1000
+63.3000
+96.9000
+96.7000
+94.5000
+95.3000
+83.1000
+87.2000
+88.5000
+93.9000
+99.9000
+94.3000
+92.5000
+97.3000
+103.900
+117.900
+141.600
+158.400
+165.600
+180.800
+198.700
+200.000
+201.100
+200.700
+209.800
+201.100
+198.000
+193.300
+175.500
+152.100
+134.600
+124.300
+117.200
+96.2000
+90.8000
+74.6000
+63.2000
+48.6000
+51.3000
+46.1000
+42.2000
+43.9000
+38.1000
+41.0000
+41.3000
+39.8000
+40.0000
+47.9000
+59.6000
+69.3000
+102.800
+104.300
+NA
+NA
+NA
+NA

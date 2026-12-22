@@ -1,0 +1,72 @@
+"c           VAR 0074      02182 PVT FM   R 915-946               MD= 1E-37   "
+"c           REF 0074         LOC  646 WIDTH  9             DK  11 COL 26-34  "
+"c                                                                            "
+"c                                                                            "
+"c              PRIVATE FARM CONSTRUCTION, BLS-DEPARTMENT OF COMMERCE         "
+"c              (CURRENT DOLLARS)                                             "
+"c              -----------------------------------------------------         "
+"c                                                                            "
+"c              NBER SERIES:  02182                                           "
+"c              AREA COVERED:  U.S. (SEE NOTE)                                "
+"c              UNITS:  MILLION CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE:  1915-46                                     "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1939-12/1946                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUSINESS & DEFENSE SERVICES ADMINISTRATION AND       "
+"c              BUREAU OF LABOR STATISTICS PUBLICATIONS (SEE NOTE).           "
+"c                                                                            "
+"c              NOTES: SERIES 02182 IS PRESENTED HERE AS 3 VARIABLES: (1)     "
+"c              ORIGINAL DATA, 1915-46; (2) ORIGINAL DATA 1946-63; (3)        "
+"c              SEASONALLY ADJUSTED DATA, 1939-46.                            "
+"c                   INCLUDED IN THIS SERIES ARE:  (1) NEW HOUSING UNITS      "
+"c              AND ADDITIONS AND ALTERATIONS TO EXISTING UNITS ON PLACES     "
+"c              CLASSIFIED AS FARMS, ACCORDING TO THE 1960 CENSUS             "
+"c              DEFINITION; AND (2) OTHER BUILDINGS AND STRUCTURES USED IN    "
+"c              FARM PRODUCTION, SUCH AS BARNS, STORAGE HOUSES, SMOKE         "
+"c              HOUSES, FENCES, WELLS, ETC. EXCLUDED ARE OPERATIONS WHICH     "
+"c              ARE AN INTEGRAL PART OF FARMING, SUCH AS PLOWING, TERRACING,  "
+"c              AND DIGGING OF DRAINAGE DITCHES.                              "
+"c                  FOR FURTHER INFORMATION ON SOURCES, COLLECTION            "
+"c              PROCEDURES, AND COVERAGE, SEE INTRODUCTORY NOTES ON           "
+"c              BLS-DEPT. OF COMMERCE SERIES, AND LIPSEY & PRESTON, PP.       "
+"c              263-264.                                                      "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1915.
+1946.
+229.000
+324.000
+449.000
+478.000
+653.000
+566.000
+223.000
+269.000
+317.000
+298.000
+311.000
+297.000
+355.000
+331.000
+307.000
+193.000
+97.0000
+37.0000
+49.0000
+66.0000
+126.000
+161.000
+207.000
+171.000
+212.000
+240.000
+310.000
+260.000
+284.000
+283.000
+267.000
+856.000

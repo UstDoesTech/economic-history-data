@@ -1,0 +1,84 @@
+"c           VAR 0105      01013 WEATCRP 1R 885-938               MD= 1E-37   "
+"c           REF 0105         LOC  906 WIDTH  9             DK  15 COL 26-34  "
+"c                                                                            "
+"c                                                                            "
+"c              WHEAT CROP                                                    "
+"c              ----------                                                    "
+"c                                                                            "
+"c              NBER SERIES:  01013                                           "
+"c              AREA COVERED:  WORLD                                          "
+"c              UNITS:  MILLIONS OF BUSHELS OF SIXTY POUNDS                   "
+"c              ANNUAL COVERAGE:  1885-1938                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FOOD RESEARCH INSITUTE, WHEAT STUDIES, VOLUME IX,    "
+"c              NO. 7, APRIL 1933, P. 264; VOL. X, NO. 3, DECEMBER 1933, P.   "
+"c              120; DECEMBER 1940; DECEMBER 1941; NOVEMBER 1943.             "
+"c                                                                            "
+"c              NOTES:  DATA EXCLUDE LARGE WHEAT PRODUCING AREAS IN CHINA     "
+"c              AND SOUTHWESTERN ASIA, AND ALSO NUMEROUS INSIGNIFICANT        "
+"c              PRODUCING AREAS.  DATA INCLUDE RUSSIA.                        "
+"c                   DATA FOR 1933-1938 ARE NOT STRICTLY COMPARABLE WITH      "
+"c              EARLIER FIGURES.                                              "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1885.
+1938.
+2260.00
+2274.00
+2558.00
+2468.00
+2366.00
+2404.00
+2515.00
+2688.00
+2747.00
+2831.00
+2731.00
+2639.00
+2389.00
+3177.00
+2929.00
+2730.00
+3003.00
+3221.00
+3364.00
+3215.00
+3378.00
+3488.00
+3178.00
+3171.00
+3628.00
+3585.00
+3558.00
+3836.00
+4070.00
+3618.00
+4279.00
+3294.00
+3254.00
+3581.00
+3407.00
+3364.00
+3385.00
+3523.00
+3858.00
+3935.00
+4179.00
+4421.00
+4497.00
+4844.00
+4301.00
+4873.00
+4630.00
+4621.00
+4830.00
+4605.00
+4691.00
+4640.00
+5522.00
+6066.00

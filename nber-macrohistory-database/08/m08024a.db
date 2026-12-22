@@ -1,0 +1,62 @@
+"c           VAR 0762      08204 AGE ING 3R 897-914               MD= 1E-37   "
+"c           REF 0762         LOC 1419 WIDTH  9             DK  23 COL 35-43  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              PERCENTAGE UNEMPLOYED AMONG TRADE UNION MEMBERS               "
+"c              -----------------------------------------------               "
+"c                                                                            "
+"c              NBER SERIES:  08024                                           "
+"c              AREA COVERED:  FRANCE                                         "
+"c              UNITS:  PER CENT                                              "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  THIRD, 1897 - FOURTH, 1899               "
+"c              MONTHLY COVERAGE:  06/1897-12/1899                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  1897-1901 DATA ARE FROM BULLETIN DU MINISTERE DU     "
+"c              TRAVAIL, 1902 P. 450; 1900-1914 DATA ARE FROM JOURNAL DE LA   "
+"c              SOCIETE DE STATISTIQUE DE PARIS, FEBRUARY, 1929, PP. 80-83.   "
+"c                                                                            "
+"c              NOTES:  THESE SERIES EXCLUDES THE MINERS OF PAS DE CALAIS     "
+"c              AND NORD WHO DID NOT REPORT REGULARLY.                        "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+-12
+1897.01
+1899.12
+NA
+NA
+NA
+NA
+NA
+6.50000
+8.60000
+9.00000
+10.0000
+10.2000
+10.5000
+12.5000
+12.0000
+11.5000
+10.5000
+8.50000
+8.50000
+8.70000
+8.00000
+8.40000
+9.00000
+10.0000
+13.0000
+11.0000
+13.0000
+11.5000
+8.50000
+10.5000
+6.80000
+6.50000
+8.20000
+5.90000
+6.30000
+6.20000
+6.80000
+10.1000

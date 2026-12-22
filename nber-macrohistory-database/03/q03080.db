@@ -1,0 +1,64 @@
+"c           VAR 0093      03080 AIN OUR 3R 920-939               MD= 1E-37   "
+"c           REF 0093         LOC  798 WIDTH  9             DK  13 COL 44-52  "
+"c                                                                            "
+"c                                                                            "
+"c              FREIGHT TRAIN-HOURS                                           "
+"c              -------------------                                           "
+"c                                                                            "
+"c              NBER SERIES:  03080                                           "
+"c              AREA COVERED:  GREAT BRITAIN                                  "
+"c              UNITS:  THOUSANDS OF HOURS                                    "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST,1931 - FIRST,1939                  "
+"c              MONTHLY COVERAGE:  01/1920-12/1931                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  MINISTRY OF TRANSPORT, SUCCESSIVE ISSUES OF          "
+"c             "RAILWAY STATISTICS"                                           "
+"c                                                                            "
+"c              NOTES:  DURING PROCESSING IT WAS DISCOVERED THAT MONTHLY AND  "
+"c              QUARTERLY FIGURES FOR 1931 AS PROVIDED BY NBER DO NOT AGREE,  "
+"c              BUT DATA HAVE NOT BEEN CHANGED.  THE ANNUAL FIGURE PROVIDED   "
+"c              HERE WAS COMPUTED FROM MONTHLY DATA.                          "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1931.1
+1939.4
+3910.00
+3442.00
+3460.00
+3619.00
+3475.00
+3124.00
+3060.00
+3288.00
+3358.00
+2951.00
+3144.00
+3620.00
+3779.00
+3240.00
+3337.00
+3625.00
+3606.00
+3213.00
+3340.00
+3904.00
+4149.00
+3458.00
+3584.00
+4226.00
+4220.00
+3880.00
+3866.00
+4454.00
+4214.00
+3476.00
+3376.00
+3754.00
+3847.00
+NA
+NA
+NA

@@ -1,0 +1,46 @@
+"c           VAR 0103      09050 MANUINC 1A 921-943               MD= 1E-37   "
+"c           REF 0103         LOC  888 WIDTH  9             DK  14 COL 71-79  "
+"c                                                                            "
+"c                                                                            "
+"c              NET INCOME, LARGE MANUFACTURING CORPORATIONS                  "
+"c              --------------------------------------------                  "
+"c                                                                            "
+"c              NBER SERIES:  09050                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1921-1943                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FRIEDRICH A. LUTZ, CORPORATE CASH BALANCES           "
+"c              1914-1943, MANUFACTURING AND TRADE (1945) PP. 116 AND 118.    "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 11/24/93.                         " 
+"c                                                                            "
+"c                                                                            "
+-1
+1921.
+1943.
+159.000
+334.000
+558.000
+539.000
+728.000
+885.000
+769.000
+1036.00
+1266.00
+774.000
+300.000
+-77.0000
+219.000
+335.000
+530.000
+877.000
+1014.00
+382.000
+728.000
+958.000
+1172.00
+938.000
+966.000

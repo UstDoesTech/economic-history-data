@@ -1,0 +1,101 @@
+"c           VAR 0055      05021 UP CORN 3R 884-889               MD= 1E-37   "
+"c           REF 0055         LOC  456 WIDTH  9             DK   8 COL 17-25  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              VISIBLE SUPPLY OF CORN, SATURDAY NEAREST MONTH'S END          "
+"c              ----------------------------------------------------          "
+"c                                                                            "
+"c              NBER SERIES:  05021                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF BUSHELS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1884-12/1889                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  CHICAGO BOARD OF TRADE, ANNUAL REPORT.               "
+"c                                                                            "
+"c              NOTES:  SERIES 05021 IS PRESENTED HERE AS FOUR                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1873-1889 (2)--ORIGINAL DATA,  "
+"c              1884-1889 (3)--ORIGINAL, 1888-1927 (4)--ORIGINAL, 1926-1940.  "
+"c                   CANADA IS INCLUDED IN THE DATA.                          "
+"c                   BEGINNING IN JULY 1885, IN TRANSIT RAIL IS EXCLUDED AND  "
+"c              IT IS ALSO UNAVAILABLE SEPARATELY.                            "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1884.01
+1889.12
+NA
+14.5100
+16.9500
+11.7900
+7.58000
+6.50000
+3.95000
+4.13000
+7.08000
+5.18000
+5.22000
+4.02000
+4.97000
+5.77000
+8.89000
+7.74000
+4.69000
+5.29000
+4.49000
+5.50000
+4.62000
+4.66000
+3.57000
+7.95000
+7.20000
+11.4000
+16.0900
+11.8000
+8.07000
+9.13000
+9.25000
+13.1900
+13.4000
+13.1000
+11.7400
+13.7800
+16.2500
+16.1300
+18.8000
+18.6500
+12.7100
+10.1800
+7.54000
+6.84000
+7.08000
+8.28000
+5.37000
+6.23000
+8.03000
+9.35000
+9.19000
+8.48000
+9.21000
+11.3200
+9.00000
+8.50000
+10.2500
+10.7600
+7.06000
+8.50000
+13.3800
+15.8300
+16.8400
+12.1100
+11.6100
+9.49000
+6.99000
+11.7600
+12.9300
+7.79000
+6.20000
+9.29000

@@ -1,0 +1,136 @@
+"c           VAR 0803      02233 CNST MTR   869-919               MD= 1E-37   "
+"c           REF 0803         LOC 2149 WIDTH  9             DK  35 COL 17-25  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              OUTPUT OF CONSTRUCTION MATERIALS FOR DOMESTIC CONSUMPTION     "
+"c              VALUE IN CONSTANT PRICES, ANNUAL DATA ONLY                    "
+"c              ---------------------------------------------------------     "
+"c                                                                            "
+"c              NBER SERIES: 02233                                            "
+"c              AREA COVERED: UNITED STATES                                   "
+"c              UNITS: 1913 DOLLARS                                           "
+"c              ANNUAL COVERAGE: 1869-1919                                    "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: WILLIAM HOWARD SHAW,"VALUE OF COMMODITY OUTPUT SINCE  "
+"c              1869", PP. 64-65, 69, 76-77. IN ADDITION TO THE ANNUAL DATA   "
+"c              BEGINNING IN 1889, ESTIMATES ARE GIVEN IN THE SOURCE FOR      "
+"c              1889 AND 1879 AS FOLLOWS: 1869 ($ MILLION), CURRENT DOLLARS,  "
+"c              377.4; 1913 DOLLARS, 351.4; 1879 ($ MILLION), CURRENT         "
+"c              DOLLARS, 444.2; 1913 DOLLARS, 545.7. SEE LIPSEY AND PRESTON,  "
+"c              P. 284.                                                       "
+"c                                                                            "
+"c              NOTES: DATA REPRESENT TOTAL OUTPUT OF CONSTRUCTION            "
+"c              MATERIALS, LESS EXPORTS AND PLUS IMPORTS. CONSTRUCTION        "
+"c              MATERIALS INCLUDE (1) NONMANUFACTURED COMMODITIES, SUCH AS    "
+"c              LUMBER (DESTINED FOR DIRECT USE IN CONSTRUCTION), CROSS       "
+"c              TIES, SAND AND GRAVEL, AND CRUSHED STONE; AND (2)             "
+"c              MANUFACTURED PRODUCTS, SUCH AS LUMBER PRODUCTS, CEMENT,       "
+"c              BRICK, RAILS, STRUCTURAL IRONWORK, ETC. (FOR COMPLETE LIST    "
+"c              OF MANUFACTURED PRODUCTS, SEE SOURCE, PP. 133-135) THESE      "
+"c              COVERED COMMODITIES INCLUDE SOME WHICH WERE CLASSIFIED        "
+"c              DIRECTLY AS CONSTRUCTION MATERIALS, AND ANOTHER GROUP OF      "
+"c             "MIXED COMMODITIES," SUCH AS LUMBER, WROUGHT PIPE, AND         "
+"c              STATUARY AND ART GOODS, FOR WHICH THE PROPORTION ALLOTABLE    "
+"c              TO CONSTRUCTION MATERIALS WAS ESTIMATED. VALUE ESTIMATES      "
+"c              EXCLUDE COSTS AFTER PRODUCTION, SUCH AS TRANSPORTATION AND    "
+"c              DISTRIBUTION COSTS.                                           "
+"c                  FOR THE PERIOD 1869-1919, OUTPUT, EXPORTS, AND IMPORTS    "
+"c              WERE ESTIMATED AS FOLLOWS. ESTIMATES OF THE VALUE OF OUTPUT   "
+"c              ARE BASED PRIMARILY ON THE"CENSUS OF MANUFACTURES",           "
+"c              DECENNIALLY, 1869-1899, AND QUINQUENNIALLY, 1899- 1919.       "
+"c              INTERCENSAL ESTIMATES WERE DEVELOPED FROM STATE STATISTICAL   "
+"c              REPORTS FOR SEVEN STATES (SEE SOURCE, PP. 232-233), FIGURES   "
+"c              FROM GOVERNMENTAL AGENCIES SUCH AS THE BUREAU OF MINES, AND   "
+"c              THE DEPARTMENT OF AGRICULTURE, AND FROM TRADE ASSOCIATIONS    "
+"c              SUCH AS THE AMERICAN IRON AND STEEL INSTITUTE (SEE SOURCE,    "
+"c              PP. 241-242). EXPORTS WERE COMPILED FROM DETAILED STATISTICS  "
+"c              IN THE DECEMBER ISSUES OF THE"MONTHLY SUMMARY OF FOREIGN      "
+"c              COMMERCE" FOR 1893-1919. FOR 1869, AND 1889-1893,             "
+"c              CALENDAR-YEAR TOTALS WERE DERIVED FROM THE"QUARTERLY REPORT   "
+"c              OF THE CHIEF OF THE BUREAU OF STATISTICS", U.S.TREASURY       "
+"c              DEPARTMENT. THESE BASIC EXPORT STATISTICS WERE MODIFIED AS    "
+"c              TO CLASSIFICATION OF COMMODITIES, AND WERE ADJUSTED TO PRICE  "
+"c              LEVELS COMPARABLE WITH THE OUTPUT DATA (MANUFACTURERS' OR     "
+"c              PRODUCERS' PRICES). IMPORTS FOR CONSUMPTION, INCLUDING        "
+"c              DUTIES, WERE OBTAINED FROM FISCAL- YEAR DATA IN"FOREIGN       "
+"c              COMMERCE AND NAVIGATION", AND WERE ADJUSTED TO A CALENDAR-    "
+"c              YEAR BASIS.                                                   "
+"c                  FOR THE PERIOD 1919-33, THE DATA ARE BASED ON KUZNETS'    "
+"c              ESTIMATES ("COMMODITY FLOW AND CAPITAL FORMATION", I, NEW     "
+"c              YORK, NBER, 1938), ADJUSTED TO IMPROVE COMPARABILITY WITH     "
+"c              EARLIER YEARS. RATIOS OF KUZNETS' UNADJUSTED VALUE OF         "
+"c              DOMESTIC CONSUMPTION TO HIS UNADJUSTED VALUE OF DOMESTIC      "
+"c              OUTPUT WERE COMPUTED FOR 1919 AND 1929 AND INTERPOLATED FOR   "
+"c              INTERVENING YEARS. THESE RATIOS WERE APPLIED TO KUZNETS'      "
+"c              ADJUSTED OUTPUT VALUES. AFTER 1933 THE ESTIMATES ARE ROUGH    "
+"c              EXTRAPOLATIONS.                                               "
+"c                  VALUES IN 1913 PRICES WERE DERIVED BY APPLYING PRICE      "
+"c              INDEXES TO THE CURRENT PRICE SERIES. FOR 1914-39, BUREAU OF   "
+"c              LABOR STATISTICS INDEXES FOR LUMBER AND BUILDING MATERIALS    "
+"c              AND FOR STEEL RAILS WERE COMBINED, USING 1926 WEIGHTS. FOR    "
+"c              1890-1913, A SIMILAR COMPOSITE, USING 1909 WEIGHTS, WAS       "
+"c              COMBINED WITH AN INDEX OF STRUCTURAL STEEL PRICES, COMPUTED   "
+"c              FROM"METAL STATISTICS", 1938. FOR YEARS BEFORE 1890, SERIES   "
+"c              ON ELEVEN COMMODITIES WERE COMBINED, USING 1909 BLS WEIGHTS,  "
+"c              AND THE RESULTING INDEX WAS LINKED TO THE SERIES FOR LATER    "
+"c              YEARS.                                                        "
+"c                    SEE LIPSEY AND PRESTON, PP. 284-285.                    "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-1
+1869.
+1919.
+351.400
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+545.700
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+986.900
+1443.10
+1341.60
+1759.60
+1424.90
+1402.40
+1461.30
+1226.00
+1435.80
+1341.60
+1247.00
+1425.00
+1618.70
+1810.40
+1712.90
+1706.60
+1813.90
+1978.40
+2090.60
+1950.80
+2101.80
+2100.10
+2002.90
+2200.30
+2384.40
+2195.30
+2125.50
+2208.20
+1974.50
+1843.80
+1826.90

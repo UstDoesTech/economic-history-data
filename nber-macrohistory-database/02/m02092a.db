@@ -1,0 +1,119 @@
+"c           VAR 0783      02092 SWG SYST R 919-925               MD= 1E-37   "
+"c           REF 0783         LOC 1969 WIDTH  9             DK  32 COL 26-34  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              CONTRACTS AWARDED FOR SEWERAGE SYSTEMS, VALUE, F. W. DODGE    "
+"c              CORP.                                                         "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES: 02092                                            "
+"c              AREA COVERED: U.S., 27 STATES                                 "
+"c              UNITS: MILLION CURRENT DOLLARS                                "
+"c              ANNUAL COVERAGE: NONE                                         "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: 01/1919-12/1925                             "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: F. W. DODGE CORP. FILES                               "
+"c                                                                            "
+"c              NOTES: SERIES 02092 IS PRESENTED HERE AS 3 VARIABLES: (1)     "
+"c              ORIGINAL DATA, 27 STATES, 1919-25; (2) ORIGINAL DATA, 36      "
+"c              STATES, 1923-28; (3) ORIGINAL DATA, 37 STATES, 1925-43.       "
+"c                  COMPUTED BY NBER BY SUMMING: 1919-37: INCINERATORS        "
+"c              (DESTRUCTOR PLANTS) AND SEWERAGE SYSTEMS; 1938 ON:            "
+"c              INCINERATORS  EXCLUDED (INCLUDED IN DODGE MISCELLANEOUS       "
+"c              PUBLIC WORKS). ANNUAL FIGURES FOR INCINERATORS WERE 1936:     "
+"c              1.09 OUT OF 104.89 TOTAL INCINERATORS AND SEWERAGE SYSTEMS;   "
+"c              AND 1937: 3.06 OUT OF 76.59.                                  "
+"c                  FOR FURTHER INFORMATION SEE INTRODUCTORY NOTES ON F. W.   "
+"c              DODGE CORP. DATA.                                             "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1919.01
+1925.12
+0.710000
+0.630000
+2.78000
+7.86000
+5.05000
+7.01000
+8.58000
+6.04000
+6.14000
+4.47000
+6.54000
+2.46000
+2.51000
+0.900000
+4.43000
+3.47000
+3.74000
+3.93000
+3.08000
+6.20000
+3.38000
+5.40000
+2.13000
+3.27000
+5.29000
+3.56000
+3.02000
+4.34000
+4.10000
+3.86000
+3.94000
+4.92000
+3.74000
+4.87000
+3.59000
+4.00000
+1.93000
+1.98000
+2.73000
+2.37000
+6.42000
+6.85000
+5.35000
+4.60000
+7.38000
+6.71000
+2.89000
+2.31000
+1.75000
+3.23000
+4.11000
+7.16000
+4.68000
+6.50000
+4.23000
+7.86000
+3.52000
+5.00000
+2.53000
+3.13000
+3.26000
+3.40000
+3.20000
+5.49000
+7.44000
+6.37000
+3.90000
+6.90000
+3.34000
+4.61000
+2.77000
+2.92000
+1.96000
+1.25000
+3.99000
+6.02000
+4.53000
+9.59000
+5.56000
+9.00000
+24.4300
+5.24000
+12.9100
+6.36000

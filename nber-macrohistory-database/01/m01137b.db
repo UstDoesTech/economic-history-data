@@ -1,0 +1,115 @@
+"c           VAR 0638      01137B STEEL  3R 914-920               MD= 1E-37   "
+"c           REF 0638         LOC 1914 WIDTH  9             DK  31 COL 26-34  "
+"c                                                                            "
+"c                                                                            "
+"c              RAW STEEL PRODUCTION                                          "
+"c              --------------------                                          "
+"c                                                                            "
+"c              NBER SERIES:  01137B                                          "
+"c              AREA COVERED:  GERMANY                                        "
+"c              UNITS:  THOUSANDS OF METRIC TONS                              "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1914-12/1920                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  WIRTSCHAFTSGRUPPE EISEN SCHAFFENDE INDUSTRIE         "
+"c              (FORMERLY VEREIN DEUTSCHER EISEN UND STAHL INDUSTRIELLER),    "
+"c             "DIE ROHSTAHL - GERWINNUNG IM DEUTSCHER ZOLLGEBIET, 1910 BIS   "
+"c              1924", FEBRUARY 1925, PP. 9-12.                               "
+"c                                                                            "
+"c              NOTES:  SERIES 01137A IS PRESENTED HERE AS THREE              "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1914-1918  (2)--ORIGINAL       "
+"c              DATA, 1914-1920  (3)--ORIGINAL DATA, 1914-1935                "
+"c                   DATA WERE COMPUTED BY SUBTRACTING FIGURES FOR            "
+"c              ALSACE-LORRAINE AND LUXEMBOURG, WHICH ARE NOT COVERED.        "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1914.01
+1920.12
+1275.00
+1199.00
+1288.00
+1166.00
+1247.00
+1231.00
+1292.00
+553.000
+650.000
+823.000
+786.000
+790.000
+817.000
+807.000
+931.000
+851.000
+880.000
+910.000
+961.000
+974.000
+986.000
+1013.00
+999.000
+969.000
+1033.00
+1042.00
+1142.00
+1004.00
+1177.00
+1095.00
+1131.00
+1186.00
+1166.00
+1198.00
+1143.00
+1099.00
+1166.00
+1008.00
+1232.00
+1129.00
+1212.00
+1189.00
+1193.00
+1234.00
+1148.00
+1216.00
+1162.00
+1067.00
+1096.00
+1087.00
+1149.00
+1192.00
+1216.00
+1203.00
+1185.00
+1223.00
+1162.00
+1172.00
+718.000
+494.000
+574.000
+530.000
+655.000
+429.000
+615.000
+639.000
+821.000
+743.000
+751.000
+773.000
+688.000
+628.000
+593.000
+719.000
+668.000
+678.000
+734.000
+829.000
+805.000
+784.000
+847.000
+878.000
+876.000
+866.000

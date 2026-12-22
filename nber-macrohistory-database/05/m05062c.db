@@ -1,0 +1,169 @@
+"c           VAR 0304      05062 SMELTER 3R 945-955               MD= 1E-37   "
+"c           REF 0304         LOC 2697 WIDTH  9             DK  43 COL 53-61  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              LEAD STOCKS AT SMELTERIES AND REFINERIES, END OF THE MONTH    "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  05062                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  THOUSANDS OF SHORT TONS                               "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  12/1945; 12/1946-09/1955                   "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  AMERICAN BUREAU OF METAL STATISTICS YEARBOOK, 1947   "
+"c              AND FOLLOWING ISSUES; AMERICAN METAL MARKET, INC.,"METAL      "
+"c              STATISTICS," 1951                                             "
+"c                                                                            "
+"c              NOTES:  SERIES 05062 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1923-1930 (2)--ORIGINAL DATA,  "
+"c              1929-1949 (3)--ORIGINAL, 1945-1955.                           "
+"c                   COVERAGE EXCLUDES SECONDARY PLANTS; DERIVED THROUGH      "
+"c              1949 BY DEDUCTING FROM PUBLISHED TOTALS ON THE OLD BASIS THE  "
+"c              STOCKS OF"REFINED" LEAD ON THE OLD BASIS, AND ADDING TO THE   "
+"c              RESIDUAL FIGURES THE STOCKS OF"REFINED" LEAD ON THE NEW       "
+"c              BASIS.                                                        "
+"c                   BEGINNING IN 1949, STOCKS FROM SEVERAL SMALL PLANTS      "
+"c              TREATING ONLY SCRAP HAVE BEEN ELIMINATED; ONLY SUCH           "
+"c              SECONDARY MATERIAL AS IS TREATED IN PRIMARY PLANTS IS         "
+"c              INCLUDED.                                                     "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1945.01
+1955.12
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+162.900
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+188.800
+192.700
+180.400
+174.400
+173.600
+167.500
+158.700
+150.100
+147.800
+154.400
+144.800
+136.600
+128.000
+119.600
+119.600
+122.400
+119.500
+121.700
+122.300
+116.700
+117.100
+113.700
+125.100
+129.700
+146.800
+143.000
+144.400
+175.000
+192.200
+216.400
+224.300
+218.500
+205.600
+201.600
+203.700
+201.900
+200.500
+205.700
+212.600
+220.800
+211.100
+201.500
+196.300
+194.900
+188.100
+174.200
+158.100
+141.500
+137.700
+134.700
+126.100
+115.400
+116.900
+122.000
+121.000
+116.300
+113.200
+112.800
+125.900
+129.800
+124.100
+124.400
+132.300
+147.100
+156.800
+175.800
+173.100
+160.400
+161.500
+151.100
+149.300
+143.500
+149.800
+154.400
+159.100
+161.000
+162.900
+157.400
+159.600
+171.700
+183.000
+185.100
+186.400
+187.900
+196.300
+199.800
+206.000
+214.300
+213.300
+212.800
+208.200
+206.200
+198.700
+209.000
+203.900
+199.100
+201.800
+192.200
+179.400
+168.400
+161.000
+158.200
+151.100
+143.500
+159.800
+153.100
+NA
+NA
+NA

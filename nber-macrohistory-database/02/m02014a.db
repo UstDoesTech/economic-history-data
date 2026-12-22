@@ -1,0 +1,115 @@
+"c           VAR 0347      02014 FAM DWLG R 919-925               MD= 1E-37   "
+"c           REF 0347         LOC  979 WIDTH  9             DK  16 COL 44-52  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              VALUE OF CONTRACTS FOR ONE AND TWO-FAMILY DWELLINGS, F. W.    "
+"c              DODGE CORP.                                                   "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  02014                                           "
+"c              AREA COVERED:  U.S., 27 STATES                                "
+"c              UNITS:  MILLION CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1919-12/1925                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  F. W. DODGE CORP. FILES                              "
+"c                                                                            "
+"c              NOTES:  SERIES 02014 IS GIVEN HERE AS 4 VARIABLES:  (1)       "
+"c              ORIGINAL DATA, 27 STATES, 1919-25; (2) ORIGINAL DATA, 36      "
+"c              STATES, 1923-28; (3) ORIGINAL DATA, 37 STATES, 1925-56; (4)   "
+"c              ORIGINAL DATA, 48 STATES, 1956-63.                            "
+"c                  COVERED BY THIS SERIES ARE HOUSES CONTAINING ONE OR       "
+"c              TWO DWELLING UNITS BUILT FOR OWNER OCCUPANCY, SALE, OR RENT.  "
+"c                  FOR FURTHER INFORMATION SEE INTRODUCTORY NOTES ON F. W.   "
+"c              DODGE CORP. DATA.                                             "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-12
+1919.01
+1925.12
+9.00000
+13.0000
+25.8000
+44.5000
+60.7000
+59.5000
+64.0000
+68.2000
+54.4000
+72.1000
+44.5000
+39.4000
+28.2000
+23.1000
+43.4000
+65.7000
+48.3000
+35.0000
+27.2000
+33.0000
+25.3000
+30.8000
+21.6000
+16.4000
+18.3000
+20.4000
+34.3000
+43.0000
+45.8000
+40.2000
+33.1000
+42.7000
+48.9000
+49.7000
+43.2000
+42.8000
+38.2000
+32.2000
+59.7000
+69.3000
+73.8000
+70.3000
+56.5000
+58.6000
+55.4000
+60.5000
+64.6000
+55.1000
+46.9000
+46.5000
+78.4000
+84.5000
+84.9000
+62.4000
+56.5000
+59.0000
+55.4000
+81.2000
+70.5000
+67.2000
+69.0000
+67.4000
+113.900
+104.300
+80.9000
+67.7000
+55.2000
+62.4000
+63.0000
+73.2000
+75.0000
+66.7000
+54.4000
+61.8000
+106.100
+117.400
+103.800
+96.2000
+103.300
+100.700
+87.3000
+95.1000
+85.9000
+76.3000

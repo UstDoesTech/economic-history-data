@@ -1,0 +1,63 @@
+"c           VAR 0110      01011 WHEAT   1A 911-937               MD= 1E-37   "
+"c           REF 0110         LOC  951 WIDTH  9             DK  15 COL 71-79  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              WHEAT CROP                                                    "
+"c              ----------                                                    "
+"c                                                                            "
+"c              NBER SERIES:  01011                                           "
+"c              AREA COVERED:  GERMANY                                        "
+"c              UNITS:  MILLIONS OF BUSHELS (SIXTY POUNDS)                    "
+"c              ANNUAL COVERAGE:  1911-1937                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DATA FOR 1911-1919 AND 1934-1937:                    "
+"c              VIERTELJAHRSHEFTE ZUR STATISTIK, 1926, I, P. 51; 135, I, P.   "
+"c              50; AND SUCCESSIVE ANNUAL ISSUES.  DATA FOR 1920-1933:        "
+"c              STATISTICHES JAHRBUCH, SUCCESSIVE ISSUES.                     "
+"c                                                                            "
+"c              NOTES:  SERIES 01011 IS PRESENTED HERE AS FOUR                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1878-1898  (2)--ORIGINAL       "
+"c              DATA, 1893-1917  (3)--ORIGINAL DATA, 1911-1937                "
+"c              (4)--ORIGINAL DATA, 1933-1944.                                "
+"c                   BUSHELS ARE CALCULATED FROM ORIGINAL UNITS OF METRIC     "
+"c              TONS.                                                         "
+"c                   DATA ARE FOR MODERN GERMANY, EXCLUDING CEDED             "
+"c              TERRITORIES.                                                  "
+"c                   DATA FOR 1916-1919 ARE ESTIMATES BASED ON INFORMATION    "
+"c              FROM INDIVIDUAL FARMERS.                                      "
+"c                                                                            "       
+"c              NOT CHECKED AGAINST ORIGINALS.                                "        
+"c                                                                            "                                                                          
+"c           ...............................................................  "
+-1
+1911.
+1937.
+128.000
+138.700
+148.300
+127.800
+125.800
+102.200
+77.4000
+85.1000
+79.0000
+82.6000
+107.800
+71.9000
+106.400
+89.2000
+118.200
+95.4000
+120.500
+141.600
+123.100
+139.200
+155.500
+183.800
+205.900
+166.600
+171.500
+162.100
+163.600

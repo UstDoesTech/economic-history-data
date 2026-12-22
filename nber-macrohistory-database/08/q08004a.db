@@ -1,0 +1,50 @@
+"c           VAR 0758      08004 UN DING 3R 888-921               MD= 1E-37   "
+"c           REF 0758         LOC 1383 WIDTH  9             DK  22 COL 62-70  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              TRADE UNION MEMBERS UNEMPLOYED, BUILDING TRADES               "
+"c              -----------------------------------------------               "
+"c                                                                            "
+"c              NBER SERIES:  08004                                           "
+"c              AREA COVERED:  GREAT BRITAIN                                  "
+"c              UNITS:  PER CENT OF TOTAL MEMBERSHIP                          "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1922-FOURTH, 1926                 "
+"c              MONTHLY COVERAGE:  01/1888-12/1921                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  ABSTACT OF LABOR STATISTICS, PARTICULARLY 10TH,      "
+"c              16TH, AND 19TH ABSTRACTS.                                     "
+"c                                                                            "
+"c              NOTES:  SERIES 08004 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1888-1926 (2)--ORIGINAL DATA,  "
+"c              1921-1939.                                                    "
+"c                   DATA ARE END OF MONTH.                                   "
+"c                   MINISTRY OF LABOUR GAZETTE CONTAINS DATA FOR MANUAL      "
+"c              WORKERS.                                                      "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1922.1
+1926.4
+7.40000
+6.90000
+7.40000
+8.80000
+7.90000
+5.30000
+4.30000
+4.20000
+3.40000
+1.90000
+1.80000
+1.80000
+1.70000
+1.80000
+2.00000
+4.60000
+4.00000
+5.70000
+5.50000
+6.60000

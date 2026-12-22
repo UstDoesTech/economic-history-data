@@ -1,0 +1,158 @@
+"c           VAR 0283      04100 WP CYARN R 947-956               MD= 1E-37   "
+"c           REF 0283         LOC  681 WIDTH  9             DK  11 COL 53-61  "
+"c                                                                            "
+"c                                                                            "
+"c              WHOLESALE PRICE OF COTTON YARN, MILLS, BUREAU OF LABOR        "
+"c              STATISTICS                                                    "
+"c              ------------------------------------------------------        "
+"c                                                                            "
+"c              NBER SERIES:  04100                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  CENTS PER POUND                                       "
+"c              ANNUAL COVERAGE:  1947-1955                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1947-08/1956                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BLS, 1947-1950:"PRICES AND PRICE RELATIVES FOR       "
+"c              INDUSTRIAL COMMODITIES IN THE REVISED INDEX: 1947-50", GROUP  "
+"c              3:"TEXTILE PRODUCTS AND APPAREL: 1947-50"; 1951-1956:         "
+"c              PRICES AND PRICE RELATIVES", JANUARY - NOVEMBER 1951 AND      "
+"c              MONTHLY ISSUES THEREAFTER                                     "
+"c                                                                            "
+"c              NOTES:  SERIES 04100 HAS BEEN SUBDIVIDED INTO THREE           "
+"c              VARIABLES: (1)-- ORIGINAL DATA, 1890-1942; (2)-- ORIGINAL     "
+"c              DATA, 1941-1951; (3)-- ORIGINAL DATA, 1947-1954.              "
+"c                                                                            "
+"c                   DATA REFERS TO CARDED, KNITTING, NATURAL STOCK, 20-1     "
+"c              CONES OR TUBES OF MILL COTTON.                                "
+"c                   PRICES ARE NOT SHOWN IN NOTES PRIOR TO APRIL 1952.       "
+"c              SINCE THE RELATIVES ON THE BASE 1947-49=100 ARE COMPARABLE    "
+"c              THROUGHOUT THE PERIOD THAT BEGINS IN JANUARY 1947. THEY HAVE  "
+"c              HERE BEEN CONVERTED INTO CENTS ON THE BASE 68.45=100.         "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 2/6/94.                           " 
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1947.01
+1956.12
+71.3000
+72.3000
+72.3000
+72.3000
+69.3000
+69.3000
+69.8000
+71.9000
+69.5000
+67.8000
+70.2000
+73.9000
+75.4000
+76.4000
+76.8000
+77.1000
+76.8000
+76.9000
+75.1000
+75.2000
+69.0000
+65.9000
+65.4000
+65.4000
+64.3000
+63.9000
+61.4000
+60.1000
+59.8000
+59.6000
+59.8000
+59.4000
+60.4000
+61.8000
+64.2000
+64.7000
+64.8000
+64.8000
+63.9000
+62.7000
+61.3000
+60.2000
+62.6000
+72.8000
+76.9000
+83.5000
+86.0000
+88.1000
+89.7000
+89.5000
+90.8000
+90.9000
+89.5000
+87.0000
+83.4000
+77.7000
+74.4000
+72.5000
+77.1000
+77.4000
+77.4000
+74.5000
+72.7000
+71.2000
+69.6000
+70.2000
+71.3000
+72.2000
+74.7000
+74.4000
+72.2000
+70.1000
+68.5000
+67.9000
+66.5000
+65.8000
+64.7000
+63.9000
+63.2000
+63.0000
+62.5000
+61.5000
+60.9000
+60.2000
+59.7000
+60.2000
+60.2000
+60.2000
+59.8000
+60.8000
+61.3000
+61.3000
+61.3000
+61.5000
+61.3000
+61.7000
+62.5000
+63.3000
+63.3000
+63.3000
+63.1000
+63.2000
+64.2000
+65.5000
+66.9000
+67.1000
+67.1000
+67.4000
+67.7000
+67.7000
+67.6000
+113.200
+65.9000
+65.7000
+64.7000
+64.4000
+NA
+NA
+NA
+NA

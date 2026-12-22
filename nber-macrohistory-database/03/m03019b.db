@@ -1,0 +1,219 @@
+"c           VAR 0292      03019 RAT RAP 3R 942-956               MD= 1E-37   "
+"c           REF 0292         LOC 2589 WIDTH  9             DK  41 COL 71-79  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              TOTAL OPERATING REVENUES, WESTERN UNION AND POSTAL TELEGRAPH  "
+"c              COMPANIES                                                     "
+"c              ------------------------------------------------------------  "
+"c                                                                            "
+"c              NBER SERIES:  03019                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1942-06/1956                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FEDERAL COMMUNICATIONS COMMISSION, OPERATING DATA    "
+"c              FROM MONTHLY REPORTS OF LARGE TELEGRAPH, CABLE AND            "
+"c              RADIOTELEGRAPH CARRIERS, EACH HAVING ANNUAL OPERATING         "
+"c              REVENUES IN EXCESS OF $250,000.                               "
+"c                                                                            "
+"c              NOTES:  SERIES 03019 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1920-1942  (2)--ORIGINAL DATA, "
+"c              1942-1956.                                                    "
+"c                   BEGINNING IN 1943, A NEW ACCOUNTING CLASSIFICATION WAS   "
+"c              INTRODUCED MAKING PREVIOUS DATA NOT COMPARABLE WITH THIS      "
+"c              VARIABLE.  HOWEVER, BACK DATA FOR 1942 ARE GIVEN MONTHLY IN   "
+"c              1943 ISSUES OF THE SOURCE.  IT CANNOT BE ESTABLISHED FROM     "
+"c              INFORMATION GIVEN IF THESE BACK DATA REPRESENT A NEW SET OF   "
+"c              FIGURES OR IF THEY ARE REVISED OLD FIGURES.                   "
+"c                   AS OF OCTOBER 7, 1943, WESTERN UNION TELEGRAPH CO. AND   "
+"c              POSTAL TELEGRAPH INC. WERE MERGED INTO THE WESTERN UNION      "
+"c              TELEGRAPH COMPANY SYSTEM.  REVENUE FIGURES FOR 1943, SHOWN    "
+"c              IN 1944 MONTHLY ISSUES FOR THE TWO COMPANIES, WERE COMBINED   "
+"c              FOR THE ENTIRE YEAR; THERE ARE NO DIFFERENCES BETWEEN THESE   "
+"c              FIGURES AND THE SUM OF FIGURES FOR THE SEPARATE COMPANIES AS  "
+"c              SHOWN THROUGH OCTOBER 1943 IN MONTHLY SOURCE ISSUES FOR THE   "
+"c              YEAR.                                                         "
+"c                   BEGINNING IN 1946, REVENUES FROM WIRE TRANSMISSIONS AND  "
+"c              REVENUES FROM CABLE TRANSMISSIONS ARE SHOWN SEPARATELY; THEY  "
+"c              HAVE BEEN ADDED BY NBER.  BACK DATA IN 1947, SHOWN FOR THE    "
+"c              FIRST TIME IN 1946, WERE COMPARED WITH ORIGINAL TOTALS IN     "
+"c              1946 ISSUES AND THERE WERE NO CHANGES.                        "
+"c                   DATA FOR APRIL AND MAY, 1952 REFLECT A STRIKE LASTING    "
+"c              APRIL 3 - MAY 25.                                             "
+"c                   DATA FOR 1955-1956 ARE SUBJECT TO REVISION.              "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+-12
+1942.01
+1955.12
+11.9100
+10.9700
+12.1800
+12.8000
+13.0900
+13.4000
+13.5900
+13.5600
+13.8900
+14.1700
+13.3800
+14.9900
+13.1300
+12.7200
+14.6700
+14.7600
+14.9900
+15.2500
+15.5600
+15.5400
+15.4100
+15.2200
+14.7600
+16.8900
+15.3300
+14.7300
+16.1000
+15.3400
+16.0100
+15.6500
+15.0800
+15.8000
+15.1600
+15.6600
+14.8700
+16.1800
+15.6400
+13.8900
+16.0100
+14.8300
+16.3100
+16.0300
+15.4100
+17.9400
+15.8900
+17.0900
+16.1900
+17.6600
+13.5800
+12.7700
+14.4900
+14.8000
+15.5400
+15.5100
+16.6700
+16.4300
+15.3600
+16.2700
+15.3700
+16.5400
+16.3300
+14.9800
+16.1400
+21.8900
+19.4000
+17.6600
+17.0200
+16.7900
+17.0300
+17.3700
+15.2700
+17.1900
+15.8100
+14.6900
+16.7200
+15.6600
+16.1700
+17.2300
+15.7800
+16.0900
+16.0100
+15.5400
+15.1800
+16.7800
+14.6900
+13.8900
+15.6700
+15.0200
+15.5000
+15.8100
+17.2200
+15.5500
+15.2600
+14.6100
+14.0500
+15.3100
+13.8800
+13.2200
+15.2100
+14.3200
+15.8200
+16.0400
+15.4400
+16.8000
+15.8400
+16.3400
+16.0300
+17.5700
+16.4500
+15.3100
+17.1800
+15.7900
+17.0300
+16.8500
+16.1700
+17.1300
+16.5600
+18.0400
+17.0100
+18.3800
+17.6400
+16.6800
+17.6700
+8.02000
+11.2200
+16.6700
+16.7200
+16.4600
+18.2000
+18.8200
+16.7700
+20.0200
+17.9000
+16.9300
+19.2800
+18.6600
+18.9400
+19.3600
+18.5900
+18.1600
+18.2800
+18.3700
+16.8500
+19.1200
+16.7700
+16.2000
+18.6100
+18.1200
+17.7900
+18.8500
+18.1400
+19.0900
+19.5300
+19.3400
+18.9200
+20.9300
+18.6300
+18.0100
+21.0100
+19.9700
+20.7100
+21.2000
+19.2100
+21.2800
+20.5700
+20.1900
+19.7400
+21.5800

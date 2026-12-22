@@ -1,0 +1,247 @@
+"c           VAR 0426      08137 EMP CONS R 924-939               MD= 1E-37   "
+"c           REF 0426         LOC 1068 WIDTH  9             DK  18 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              EMPLOYMENT IN CONSUMERS' NON DURABLE GOODS TRADES             "
+"c              -------------------------------------------------             "
+"c                                                                            "
+"c              NBER SERIES:  08137                                           "
+"c              AREA COVERED:  UNITED KINGDOM (GREAT BRITAIN)                 "
+"c              UNITS:  THOUSANDS                                             "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1924-07/1939                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  E.H.PHELPS BROWN AND G.L.S. SHACKLE,"BRITISH         "
+"c              ECONOMIC FLUCTUATIONS 1924-38," OXFORD ECONOMIC PAPERS NO.2,  "
+"c              MAY 1939, PP.100 AND FOLLOWING.                               "
+"c                                                                            "
+"c              NOTES:  CONSUMERS' SERVICES AND NON-DURABLE GOODS. ESTIMATED  "
+"c              TOTAL INSURED PERSONS EMPLOYED IN THE FOLLOWED TRADES. IT     "
+"c              WILL BE NOTED THAT THIS LIST CONTAINS THREE TRADES (LINEN;    "
+"c              MUSICAL INSTRUMENTS; LEATHER TANNING, CURRYING AND DRESSING)  "
+"c              WHICH ALSO APPEAR IN THE 'EXPORTS-SENSITIVE' SERIES. (I)      "
+"c              SILK AND ARTIFICIAL SILK.   SILK SPINNING AND MANUFACTURE     "
+"c              AND ARTIFICIAL SILK WEAVING, ETC.; ARTIFICIAL YARN            "
+"c              MANUFACTURE. (II) CLOTHING.   LINEN; HOSIERY; LACE;           "
+"c              TAILORING; DRESS MAKING AND MILLINERY; HATS AND CAPS          "
+"c              (INCLUDING STRAW PLAIT); SHIRTS, COLLARS, UNDERCLOTHING,      "
+"c              ETC.; OTHER DRESS INDUSTRIES; BOOTS, SHOES, SLIPPERS AND      "
+"c              CLOGS; LEATHER TANNING, CURRYING AND DRESSING; LEATHER        "
+"c              GOODS. (III) FOOD, DRINK AND TOBACCO.   BREAD, BISCUITS,      "
+"c              CAKES, ETC.; GRAIN MILLING; COCOA, CHOCOLATE, AND SUGAR       "
+"c              CONFECTIONERY; OTHER FOOD INDUSTRIES; DRINK INDUSTRIES;       "
+"c              TOBACCO, CIGARS, CIGARETTES, AND SNUFF. (IV) MISCELLANEOUS    "
+"c              CONSUMERS' GOODS.   PAPER AND PAPER BOARDS; PRINTING,         "
+"c              PUBLISHING, AND  BOOKBINDING; BRUSHES AND BROOMS; TOYS,       "
+"c              GAMES, AND SPORTS REQUISITES; MUSICAL INSTRUMENTS; WATCHES,   "
+"c              CLOCKS, PLATE, JEWELLERY, ETC. (V) DISTRIBUTION AND           "
+"c              SERVICES.   DISTRIBUTIVE TRADES; ENTERTAINMENTS, SPORT,       "
+"c              ETC.; HOTEL, PUBLIC HOUSE, RESTAURANT, BOARDING HOUSE, CLUB,  "
+"c              ETC.; SERVICE; LAUNDRY SERVICE.                               "
+"c                  "THE FIGURES FOR SEPTEMBER 1937 AWARDS ARE BASED ON A     "
+"c              NEW METHOD OF COUNTING UNEMPLOYED WHICH RAISES THEM SLIGHTLY  "
+"c              RELATIVE TO THE OTHER FIGURES," (SOURCE, P.105).              "
+"c                   FROM AUGUST 1938, THE FIGURES ARE CALCULATED ON THE OLD  "
+"c              BASIS.  EXCLUDED FROM THE HOTEL, PUBLIC HOUSE, RESTAURANT     "
+"c              AND BOARDING HOUSE SERIES ARE CERTAIN DOMESTIC SERVANTS       "
+"c              BROUGHT UNDER THE INSURANCE SCHEME IN APRIL, 1938.            "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1924.01
+1939.12
+3141.00
+3171.00
+3202.00
+3226.00
+3254.00
+3278.00
+3289.00
+3280.00
+3275.00
+3270.00
+3265.00
+3281.00
+3263.00
+3283.00
+3311.00
+3333.00
+3363.00
+3389.00
+3393.00
+3391.00
+3394.00
+3404.00
+3397.00
+3428.00
+3406.00
+3434.00
+3467.00
+3499.00
+3401.00
+3437.00
+3437.00
+3440.00
+3450.00
+3455.00
+3464.00
+3502.00
+3495.00
+3525.00
+3570.00
+3605.00
+3634.00
+3648.00
+3650.00
+3641.00
+3648.00
+3651.00
+3645.00
+3665.00
+3631.00
+3646.00
+3677.00
+3691.00
+3693.00
+3680.00
+3681.00
+3696.00
+3699.00
+3702.00
+3689.00
+3712.00
+3680.00
+3703.00
+3751.00
+3776.00
+3797.00
+3809.00
+3818.00
+3809.00
+3810.00
+3802.00
+3786.00
+3795.00
+3744.00
+3741.00
+3743.00
+3756.00
+3778.00
+3792.00
+3781.00
+3772.00
+3753.00
+3744.00
+3727.00
+3720.00
+3671.00
+3692.00
+3735.00
+3777.00
+3793.00
+3818.00
+3808.00
+3809.00
+3789.00
+3801.00
+3831.00
+3870.00
+3825.00
+3848.00
+3894.00
+3901.00
+3893.00
+3911.00
+3895.00
+3895.00
+3896.00
+3912.00
+3894.00
+3919.00
+3857.00
+3872.00
+3903.00
+3953.00
+3999.00
+4052.00
+4054.00
+4059.00
+4057.00
+4059.00
+4057.00
+4080.00
+4006.00
+4026.00
+4065.00
+4097.00
+4118.00
+4132.00
+4119.00
+4107.00
+4099.00
+4087.00
+4072.00
+4087.00
+4004.00
+4017.00
+4052.00
+4094.00
+4109.00
+4131.00
+4136.00
+4122.00
+4117.00
+4128.00
+4115.00
+4149.00
+4080.00
+4101.00
+4146.00
+4189.00
+4229.00
+4256.00
+4272.00
+4276.00
+4266.00
+4264.00
+4251.00
+4271.00
+4232.00
+4252.00
+4285.00
+4328.00
+4340.00
+4381.00
+4386.00
+4386.00
+4399.00
+4367.00
+4325.00
+4322.00
+4253.00
+4263.00
+4279.00
+4301.00
+4328.00
+4334.00
+4353.00
+4363.00
+4358.00
+4317.00
+4306.00
+4323.00
+4260.00
+4284.00
+4323.00
+4363.00
+4401.00
+4456.00
+4486.00
+NA
+NA
+NA
+NA
+NA

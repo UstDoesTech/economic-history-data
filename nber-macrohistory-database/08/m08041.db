@@ -1,0 +1,256 @@
+"c           VAR 0299      08041 AVE INDU R 917-934               MD= 1E-37   "
+"c           REF 0299         LOC 2652 WIDTH  9             DK  42 COL 71-79  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              AVERAGE WEEKLY EARNINGS IN TWELVE MANUFACTURING INDUSTRIES    "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  08041                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  DOLLARS                                               "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1917-02/1934                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  COMPUTED BY NBER FROM DATA IN THE MONTHLY LABOR      "
+"c              REVIEW.                                                       "
+"c                                                                            "
+"c              NOTES:  THE TWELVE INDUSTRIES ARE: AUTOMOBILES; BOOTS AND     "
+"c              SHOES; CAR BUILDING AND REPAIRING FOR STEAM RAILROAD; CIGARS  "
+"c              AND CIGARETTES; MEN'S CLOTHING; COTTON GOODS; HOISERY AND     "
+"c              UNDERWEAR; IRON AND STEEL; LEATHER; PAPER AND PULP; SILK      "
+"c              GOODS; WOOLENS.                                               "
+"c                   THE FIGURES FOR THE AMOUNT OF PAYROLL AND THE NUMBER ON  "
+"c              THE PAYROLL OF EACH INDUSTRY WERE TAKEN FROM MONTHLY LABOR    "
+"c              REVIEW. THE TOTAL PAYROLL FOR ALL TWELVE INDUSTRIES WAS THEN  "
+"c              DIVIDED BY THE TOTAL NUMBER ON THE PAYROLL TO GET THE         "
+"c              AVERAGE WEEKLY EARNINGS PER MONTH. THE AVERAGE WEEK WAS       "
+"c              TAKEN TO BE THE WEEK INCLUDING THE 15TH OF THE MONTH. AS      "
+"c              SOME FIGURES WERE ORIGINALLY GIVEN FOR TWO WEEKS OR HALF A    "
+"c              MONTH, SUCH AS PAYROLL DATA, THEY HAVE BEEN ADJUSTED BY       "
+"c              MULTIPLYING BY 1/2 OR 7/15 OR 7/15.5.                         "
+"c                   DATA FOR MARCH-JULY 1922 ARE FOR ELEVEN INDUSTRIES;      "
+"c              WOOLEN REPORTS ARE NOT INCLUDED.                              "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1917.01
+1934.12
+16.1100
+15.5100
+17.0400
+16.6300
+17.9100
+18.1400
+17.0900
+17.7300
+17.9900
+19.1700
+20.4900
+19.9700
+17.8500
+18.7700
+19.9800
+20.4100
+22.1200
+22.2900
+21.9800
+23.1300
+23.9100
+25.1600
+23.6100
+24.9600
+24.2800
+25.6800
+24.3600
+23.8300
+23.7400
+24.0200
+23.7400
+24.8300
+25.9700
+25.8700
+26.4600
+27.7400
+28.3500
+28.6200
+29.3800
+29.2100
+29.4100
+30.6700
+28.9700
+30.3800
+30.7500
+30.7900
+29.6500
+27.5600
+23.4200
+24.3500
+24.8000
+25.1100
+24.4800
+24.1800
+22.8300
+23.5500
+23.1700
+22.0400
+22.0900
+22.7500
+20.0900
+22.7700
+22.4400
+22.9300
+23.4600
+24.1900
+21.9900
+23.1800
+23.6400
+23.9700
+25.0500
+25.1600
+24.3000
+25.3600
+25.5200
+25.6400
+26.6700
+26.4100
+25.6100
+26.4600
+25.8000
+27.0300
+26.6500
+26.3100
+24.9800
+27.0600
+26.7400
+26.4400
+25.5600
+24.1300
+23.0900
+24.5200
+24.8400
+25.6200
+25.0500
+25.9000
+24.5200
+26.4300
+26.5900
+26.2200
+26.4100
+25.7000
+25.3500
+25.6300
+25.1000
+26.6500
+26.7200
+26.6500
+24.8900
+26.4400
+26.8800
+26.4800
+25.9500
+25.8500
+24.8200
+26.0100
+25.6900
+26.6500
+25.5700
+25.1500
+23.5900
+26.0400
+26.4800
+26.5900
+26.4800
+25.3600
+24.6100
+25.7500
+25.1400
+25.6400
+24.8000
+25.5700
+24.6900
+26.6300
+26.8800
+26.3800
+26.4600
+26.1200
+25.6000
+26.5400
+26.1400
+27.2200
+25.9800
+26.2900
+25.3100
+27.5100
+27.6800
+28.0300
+27.7900
+27.1200
+25.2700
+27.3000
+26.6900
+26.6300
+25.0700
+24.7400
+23.7300
+25.6000
+25.8300
+25.7900
+25.4500
+24.7400
+22.9000
+22.2100
+22.5100
+22.4400
+21.5400
+21.4500
+19.5300
+22.4600
+23.0300
+22.9700
+22.5800
+21.1100
+20.0700
+19.9800
+18.2100
+18.6800
+18.4100
+18.4100
+17.5100
+18.1100
+17.9500
+16.4200
+16.5500
+15.2800
+14.8000
+14.4000
+14.1300
+14.9600
+14.7000
+14.5800
+14.3800
+13.9600
+13.5800
+14.2000
+15.5300
+16.2600
+16.5300
+18.2600
+17.5800
+17.5700
+16.3500
+16.3100
+16.3800
+18.1300
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

@@ -1,0 +1,82 @@
+"c           VAR 0142      09032 SIN AIL 3R 881-933               MD= 1E-37   "
+"c           REF 0142         LOC 1239 WIDTH  9             DK  20 COL 44-52  "
+"c                                                 EXP DEC=  3                "
+"c                                                                            "
+"c              LIABILITIES OF BUSINESS FAILURES, BRADSTREET'S                "
+"c              ----------------------------------------------                "
+"c                                                                            "
+"c              NBER SERIES:  09032                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1881-FOURTH, 1892                 "
+"c              MONTHLY COVERAGE:  01/1893-01/1933                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BRADSTREET'S, A JOURNAL OF TRADE, FINANCE, AND       "
+"c              PUBLIC ECONOMY, DATA FOR 1881-1908 WERE COMPUTED BY NBER      "
+"c              FROM THE SOURCE; DATA FOR 1909-1933 ARE DIRECT.               "
+"c                                                                            "
+"c              NOTES:  DATA FOR 1881-1892 WERE DERIVED BY NBER FROM          "
+"c              ORIGINAL CUMULATIVE QUARTERLY TOTALS; FOR 1893-1908, FIGURES  "
+"c              FOR MARCH, JUNE, AND SEPTEMBER WERE OBTAINED BY DEDUCTING     "
+"c              THE SUM OF THE TWO PRECEEDING MONTHS FROM QUARTERLY TOTALS    "
+"c              ENDING WITH THE ABOVE MONTHS.                                 "
+"c                   DATA AFTER JANUARY 1933 IS AVAILABLE IN SERIES 09029     "
+"c              AND 09033.  IN MARCH 1933 THE BRADSTREET COMPANY MERGED WITH  "
+"c              R. G. DUN AND COMPANY, THEREFORE SUBSEQUENT DATA WERE         "
+"c              JOINTLY PUBLISHED.                                            "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1881.1
+1892.4
+24.8930
+15.4660
+9.16500
+27.5680
+29.0110
+23.3720
+18.7790
+22.0760
+42.2360
+31.3580
+49.4600
+52.9140
+39.0470
+85.0570
+71.8470
+52.7890
+41.4640
+27.1070
+22.4050
+28.1450
+29.9960
+23.2450
+23.8690
+36.5380
+25.5920
+27.1870
+37.8630
+39.9630
+34.1090
+30.8790
+18.9540
+36.3000
+41.7620
+25.6500
+34.3440
+38.6030
+33.8140
+29.0540
+29.6740
+82.4910
+44.3490
+48.0210
+46.4420
+54.3660
+35.8620
+20.6740
+20.4360
+31.6230

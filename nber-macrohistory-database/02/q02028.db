@@ -1,0 +1,60 @@
+"c           VAR 0543      02028 SHOE FCT R 919-925               MD= 1E-37   "
+"c           REF 0543         LOC 2743 WIDTH  9             DK  44 COL 44-52  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              CONTRACTS FOR TANNERIES AND SHOE FACTORIES, VALUE, F. W.      "
+"c              DODGE CORP., ORIGINAL DATA, 1919-1925                         "
+"c              --------------------------------------------------------      "
+"c                                                                            "
+"c              NBER SERIES: 02028                                            "
+"c              AREA COVERED: U.S., 27 STATES                                 "
+"c              UNITS: THOUSAND CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE: NONE                                         "
+"c              QUARTERLY COVERAGE: 03/1919-12/1925                           "
+"c              MONTHLY COVERAGE: 01/1919-12/1925                             "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: F. W. DODGE CORP. FILES                               "
+"c                                                                            "
+"c              NOTES: IN 1925 THE F. W. DODGE CORP. EXPANDED ITS COVERAGE    "
+"c              FROM 36 TO 37 STATES, THE 37TH STATE BEING TEXAS. SINCE NO    "
+"c              FIGURES WERE EVER GIVEN IN THIS SERIES FOR TEXAS, DATA FOR    "
+"c              36 AND 37 STATES ARE THE SAME FROM 1925 ON.                   "
+"c                  LARGE FLUCTUATIONS WITHIN THIS SERIES MADE SEASONAL       "
+"c              ADJUSTMENT UNDESIRABLE. ONLY ORIGINAL DATA IS GIVEN.          "
+"c                  SEE INTRODUCTORY NOTES FOR MORE INFORMATION ON F. W.      "
+"c              DODGE CORP. DATA.                                             "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1919.1
+1925.4
+187.400
+863.500
+1124.60
+1476.80
+550.300
+326.300
+492.000
+93.5000
+195.200
+159.700
+134.800
+281.500
+473.700
+367.700
+303.000
+286.000
+426.700
+287.700
+116.000
+126.000
+351.000
+253.300
+97.3000
+114.100
+178.700
+150.300
+50.3000
+481.300

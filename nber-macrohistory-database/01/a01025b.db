@@ -1,0 +1,71 @@
+"c           VAR 0131      01025 SUGAR   1A 902-938               MD= 1E-37   "
+"c           REF 0131         LOC 1140 WIDTH  9             DK  18 COL 71-79  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              SUGAR BEETS CROP                                              "
+"c              ----------------                                              "
+"c                                                                            "
+"c              NBER SERIES:  01025                                           "
+"c              AREA COVERED:  FRANCE                                         "
+"c              UNITS:  MILLIONS OF METRIC TONS                               "
+"c              ANNUAL COVERAGE:  1902-1938                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  STATISTIQUE GENERALE, ANNUAIRE STATISTIQUE;          "
+"c              STATISTIQUE AGRICOLE ANNUAIRE, 1937, P. 302; BULLETIN DE LA   "
+"c              STATISTIQUE GENERALE DE LA FRANCE, OCTOBER-DECEMBER 1938, P.  "
+"c              16.                                                           "
+"c                                                                            "
+"c              NOTES:  SERIES 01025 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1881-1934  (2)--ORIGINAL       "
+"c              DATA, 1902-1938.                                              "
+"c                   DATA INCLUDE SUGAR BEETS AND BEETS FOR DISTILLING.       "
+"c                   DATA GIVEN IN MILLIONS OF QUINTALS, CONVERTED BY NBER    "
+"c              INTO MILLIONS OF METRIC TONS BY DIVIDING BY TEN.              "
+"c                   DATA FOR 1914-1918 DO NOT INCLUDE INVADED TERRITORY.     "
+"c                   DATA FOR 1920-1938 INCLUDE NEW BOUNDARIES.               "
+"c                                                                            "
+"c              NOT CHECKED AGAINST ORIGINALS.                                "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1902.
+1938.
+7.44000
+7.90000
+5.80000
+9.55000
+7.19000
+7.18000
+7.79000
+8.22000
+7.74000
+5.76000
+9.54000
+7.99000
+6.06000
+1.73000
+2.78000
+2.71000
+1.48000
+1.72000
+2.93000
+2.44000
+3.96000
+4.46000
+6.46000
+5.98000
+5.45000
+6.76000
+6.56000
+7.89000
+10.8100
+7.23000
+8.85000
+8.71000
+10.3500
+8.32000
+8.26000
+8.67000
+8.12000

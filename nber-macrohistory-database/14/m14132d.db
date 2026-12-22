@@ -1,0 +1,82 @@
+"c           VAR 0389      14132 MAN SIT 3R 946-949               MD= 1E-37   "
+"c           REF 0389         LOC 3462 WIDTH  9             DK  55 COL 62-70  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              DEMAND DEPOSITS, INDIVIDUALS, CORPORATIONS, AND OTHERS,       "
+"c              WEEKLY REPORTING MEMBER BANKS, FEDERAL RESERVE SYSTEM, NEW    "
+"c              YORK CITY                                                     "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  14132                                           "
+"c              AREA COVERED:  U.S.-- NEW YORK CITY                           "
+"c              UNITS:  BILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  07/1946-10/1949                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FEDERAL RESERVE BOARD, FEDERAL RESERVE BULLETIN,     "
+"c              JULY 1947, PP. 880-881, AND FOLLOWING MONTHLY ISSUES.         "
+"c                                                                            "
+"c              NOTES:  SERIES 14132 IS PRESENTED HERE AS FOUR                "
+"c              VARIABLES--(1)--ORIGNAL DATA, 1919-1934  (2)--ORIGINAL DATA,  "
+"c              1934-1939  (3)--ORIGINAL DATA, 1939-1947  (4)--ORIGINAL       "
+"c              DATA, 1946-1949.                                              "
+"c                   DATA EXCLUDE DEMAND DEPOSITS OF STATES AND POLITICAL     "
+"c              SUBDIVISIONS.                                                 "
+"c                   SIGNIFICANT IMPROVEMENT IN COVERAGE BEGAN IN JULY 1947   "
+"c              (SEE FRB BULLETIN OF JUNE 1947, PP. 692-693).                 "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1946.01
+1949.12
+NA
+NA
+NA
+NA
+NA
+NA
+16.1900
+15.9400
+16.2000
+16.2200
+16.4400
+16.7700
+16.3600
+15.9500
+16.0500
+16.1700
+16.1400
+16.5300
+16.6500
+16.3200
+16.5000
+16.3900
+16.4800
+17.0600
+16.8400
+16.5600
+16.2900
+16.0700
+15.9900
+16.1400
+15.8100
+15.7600
+15.9300
+15.7800
+15.7400
+16.2300
+15.9300
+15.5600
+15.4600
+15.4200
+15.4500
+15.7900
+15.5500
+15.2700
+15.5300
+15.5400
+NA
+NA

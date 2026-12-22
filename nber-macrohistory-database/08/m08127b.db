@@ -1,0 +1,76 @@
+"c           VAR 0213      08127 IP BOOTS R 939-942               MD= 1E-37   "
+"c           REF 0213         LOC 1878 WIDTH  9             DK  30 COL 53-61  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              INDEX OF FACTORY PAYROLLS, BOOTS AND SHOES                    "
+"c              ------------------------------------------                    "
+"c                                                                            "
+"c              NBER SERIES:  08127                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  1939=100                                              "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1939-08/1942                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUREAU OF LABOR STATISTICS,"EMPLOYMENT AND           "
+"c              PAYROLLS".                                                    "
+"c                                                                            "
+"c              NOTES:  SERIES 08127 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1919-1941  (2)--ORIGINAL DATA, "
+"c              1939-1942.                                                    "
+"c                   DATA ARE ADJUSTED TO THE 1939 CENSUS LEVEL.              "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1939.01
+1942.12
+104.600
+115.000
+115.900
+101.700
+84.0000
+92.9000
+108.200
+109.500
+95.7000
+94.1000
+85.5000
+92.9000
+104.700
+106.100
+103.500
+88.1000
+76.9000
+83.0000
+98.7000
+99.2000
+95.3000
+91.4000
+82.7000
+96.9000
+106.000
+117.700
+124.700
+117.900
+114.700
+121.600
+130.700
+133.300
+126.100
+123.500
+117.000
+131.700
+133.700
+142.500
+148.500
+146.100
+141.200
+136.800
+136.900
+134.900
+NA
+NA
+NA
+NA

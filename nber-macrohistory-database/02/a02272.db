@@ -1,0 +1,46 @@
+"c           VAR 0390      02272 DWLG ALT   897-914               MD= 1E-37   "
+"c           REF 0390         LOC 1366 WIDTH  9             DK  22 COL 53-61  "
+"c                                                                            "
+"c                                                                            "
+"c              EXPENDITURES FOR ADDITIONS AND ALTERATIONS, ONE AND           "
+"c              FOUR-FAMILY NONFARM DWELLINGS GOLDSMITH, CONSTANT DOLLARS     "
+"c              ---------------------------------------------------------     "
+"c                                                                            "
+"c              NBER SERIES:  02272                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLION 1929 DOLLARS                                  "
+"c              ANNUAL COVERAGE:  1897-1914                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  RAYMOND W. GOLDSMITH,"A STUDY OF SAVING IN THE       "
+"c              UNITED STATES,"  VOL. I, PRINCETON, 1955, TABLES R-4, P.      "
+"c              587; R-5, P. 588; AND R-31, P. 623.                           "
+"c                                                                            "
+"c              NOTES:  THIS SERIES WAS DERIVED BY APPLYING A BUILDING COST   "
+"c              INDEX TO THE CURRENT DOLLAR SERIES 02271.                     "
+"c                  FOR FURTHER INFORMATION SEE SOURCE.                       "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-1
+1897.
+1914.
+58.0000
+60.0000
+57.0000
+89.0000
+102.000
+188.000
+207.000
+133.000
+123.000
+187.000
+227.000
+180.000
+142.000
+179.000
+213.000
+225.000
+266.000
+228.000

@@ -1,0 +1,54 @@
+"c           VAR 0079      04004 P WHEAT  R 892-934               MD= 1E-37   "
+"c           REF 0079         LOC  672 WIDTH  9             DK  11 COL 44-52  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              WHEAT PRICES                                                  "
+"c              ------------                                                  "
+"c                                                                            "
+"c              NBER SERIES:  04004                                           "
+"c              AREA COVERED:  FRANCE --PARIS                                 "
+"c              UNITS:  FRANCS PER 100 KILOGRAMS                              "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1917-FOURTH, 1921                 "
+"c              MONTHLY COVERAGE:  01/1892-02/1924, 09/1924-06/1934           "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FOR THE YEARS 1892-1912, LA REFORME ECONOMIQUE; FOR  "
+"c              1913-1933, ANNUAIRE STATISTIQUE; FOR 1934, BULLETIN DE        "
+"c              STATISTIQUE GENERALE DE LA FRANCE.                            "
+"c                                                                            "
+"c              NOTES:  FOR 1892-1912, FIGURES ARE MONTHLY AVERAGES OF DAILY  "
+"c              PRICE OR PRICE EVERY FIVE DAYS.  FROM 1913-1934, PRICES ARE   "
+"c              FROM THE END OF THE MONTH.                                    "
+"c                   FIGURES FOR JANUARY-APRIL, 1895 ARE PRICES FOR THE LAST  "
+"c              WEEK OF THE MONTH.  THE QUALITY IS NOT STATED.                "
+"c                   FIGURE FOR DECEMBER, 1916, IS INTERPOLATED.  NO DATA     "
+"c              WERE AVAILABLE. 1916 PRICES ARE FOR NATIVE WHEAT.  1917       "
+"c              PRICES ARE AT THE OFFICIAL RATE FOR NATIVE WHEAT              "
+"c                   THERE WERE NO DATA FOR MARCH-AUGUST, 1924.               "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1917.1
+1921.4
+34.5000
+37.5000
+42.1600
+51.5000
+51.5000
+51.5000
+67.1600
+75.0000
+75.0000
+75.0000
+73.6600
+73.0000
+73.0000
+73.0000
+82.0000
+100.000
+100.000
+100.000
+84.5800
+73.0000

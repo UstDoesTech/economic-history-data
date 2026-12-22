@@ -1,0 +1,101 @@
+"c           VAR 0301      04151 WP SYARN R 932-937               MD= 1E-37   "
+"c           REF 0301         LOC  843 WIDTH  9             DK  14 COL 26-34  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              WHOLESALE PRICE OF SPUN SILK YARN, DOMESTIC GRAY, BUREAU OF   "
+"c              LABOR STATISTICS                                              "
+"c              -----------------------------------------------------------   "
+"c                                                                            "
+"c              NBER SERIES:  04151                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  DOLLARS PER POUND                                     "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1932-12/1937                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BLS FILES, BULLETINS, AND"WHOLESALE PRICES"          "
+"c                                                                            "
+"c              NOTES:  SERIES 04151 HAS BEEN SUBDIVIDED INTO THREE           "
+"c              VARIABLES: (1)-- ORIGINAL DATA, 1913-1932; (2)-- ORIGINAL     "
+"c              DATA, 1932-1937; (3)-- ORIGINAL DATA, 1937-1939.              "
+"c                   DATA REFERS TO DAILY AVERAGES OF QUOTATIONS, MILL TO     "
+"c              CONNECTER AS QUOTED FROM THE TRADE ASSOCIATION.               "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1932.01
+1937.12
+3.20000
+3.20000
+3.10000
+3.10000
+3.10000
+2.60000
+2.60000
+2.60000
+2.60000
+2.60000
+2.60000
+2.60000
+2.40000
+2.40000
+2.40000
+2.40000
+2.40000
+2.40000
+2.58000
+2.85000
+2.92000
+2.95000
+2.95000
+2.95000
+2.95000
+2.95000
+2.95000
+2.95000
+2.95000
+2.95000
+2.95000
+2.95000
+2.95000
+2.95000
+2.95000
+2.95000
+2.95000
+2.95000
+2.95000
+2.95000
+2.95000
+2.95000
+2.95000
+2.95000
+2.95000
+2.95000
+2.95000
+2.95000
+2.85000
+2.85000
+2.85000
+2.85000
+2.85000
+2.85000
+2.85000
+2.85000
+2.85000
+2.85000
+2.85000
+2.85000
+2.85000
+2.85000
+2.85000
+2.85000
+2.85000
+2.85000
+2.85000
+2.85000
+2.85000
+2.85000
+2.85000
+2.85000

@@ -1,0 +1,108 @@
+"c           VAR 0414      04145 WP TINPL R 953-958               MD= 1E-37   "
+"c           REF 0414         LOC 1860 WIDTH  9             DK  30 COL 35-43  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              WHOLESALE PRICE OF TIN PLATE, F.O.B. MILL                     "
+"c              -----------------------------------------                     "
+"c                                                                            "
+"c              NBER SERIES:  04145                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  DOLLARS PER HUNDRED POUNDS                            "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  06/1953-02/1958                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BLS, MONTHLY ISSUES OF"WHOLESALE PRICES AND PRICE    "
+"c              INDEXES" FOR 1953, 1957, AND 1958 DATA.  DATA FOR 1954-1956   "
+"c              ARE FROM THE SUMMARY TABLE IN BLS BULLETIN NO. 1214,          "
+"c              WHOLESALE PRICES AND PRICE INDEXES:  1954-1956 (PUBLISHED     "
+"c              SEPTEMBER, 1957).                                             "
+"c                                                                            "
+"c              NOTES:  SERIES  04145 IS PRESENTED HERE AS TWO                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1898-1955 (2)--ORIGINAL DATA,  "
+"c              1953-1958.                                                    "
+"c                   AS OF MAY, 1953, NEW SPECIFIFACTION (BLS CODE            "
+"c              #10-14-66.02) READS:  TIN PLATE, HOT DIPPED CARBON STEEL,     "
+"c              1.25 POUND COATING WEIGHT, 95 POUND BASIS WEIGHT, 20 INCH     "
+"c              THROUGH 28 INCH, UNASSORTED, STANDARD MULTIPLE PACKAGING,     "
+"c              BASE QUANTITY, MILL TO USER, PER 100 POUND BASE BOX, F.O.B.   "
+"c              MILL.                                                         "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c                                                                            "
+-12
+1953.01
+1958.12
+NA
+NA
+NA
+NA
+8.43000
+8.43000
+8.43000
+8.43000
+8.43000
+8.43000
+8.43000
+8.43000
+8.43000
+8.43000
+8.43000
+8.43000
+8.43000
+8.43000
+8.43000
+8.43000
+8.43000
+8.53000
+8.53000
+8.53000
+8.53000
+8.53000
+8.53000
+8.53000
+8.53000
+8.53000
+8.53000
+8.53000
+8.53000
+8.93000
+8.93000
+8.93000
+8.93000
+8.93000
+8.93000
+8.93000
+9.33000
+9.33000
+9.33000
+9.33000
+9.33000
+9.33000
+9.43000
+9.43000
+9.43000
+9.43000
+9.43000
+9.43000
+9.78000
+9.78000
+9.78000
+9.78000
+9.78000
+9.78000
+9.78000
+9.78000
+9.78000
+9.78000
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

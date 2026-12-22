@@ -1,0 +1,76 @@
+"c           VAR 0439      01095 KNITUND 3R 930-933               MD= 1E-37   "
+"c           REF 0439         LOC  123 WIDTH  9             DK   2 COL 62-70  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              KNIT UNDERWEAR PRODUCTION                                     "
+"c              -------------------------                                     "
+"c                                                                            "
+"c              NBER SERIES:  01095                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOZEN                                     "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1930-09/1933                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. DEPARTMENT OF COMMERCE, BUREAU OF THE CENSUS,   "
+"c              PRESS RELEASES.                                               "
+"c                                                                            "
+"c              NOTES:  SERIES 01095 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1920-1930  (2)--ORIGINAL DATA, "
+"c              1930-1933.                                                    "
+"c                   DATA INCLUDE ABOUT 125 ESTABLISHMENTS.                   "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1930.01
+1933.12
+1.08000
+1.10000
+1.16000
+1.11000
+0.980000
+0.940000
+0.800000
+0.780000
+0.880000
+1.04000
+0.950000
+0.810000
+0.820000
+0.930000
+1.15000
+1.15000
+1.08000
+1.14000
+1.04000
+1.05000
+1.07000
+1.10000
+1.01000
+0.970000
+0.920000
+1.07000
+1.17000
+0.960000
+0.950000
+1.02000
+0.700000
+0.940000
+1.14000
+1.33000
+1.42000
+1.15000
+1.10000
+1.14000
+1.39000
+1.19000
+1.39000
+1.69000
+1.60000
+1.57000
+1.34000
+NA
+NA
+NA

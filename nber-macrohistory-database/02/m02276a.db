@@ -1,0 +1,127 @@
+"c           VAR 0395      02276 RES BLD  R 915-946               MD= 1E-37   "
+"c           REF 0395         LOC 1411 WIDTH  9             DK  23 COL 35-43  "
+"c                                                                            "
+"c                                                                            "
+"c              PUBLIC RESIDENTIAL BUILDINGS VALUE OF NEW CONSTRUCTION PUT    "
+"c              IN PLACE, BLS-DEPARTMENT OF COMMERCE (CONSTANT DOLLARS)       "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  02276                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLION 1947-49 DOLLARS                               "
+"c              ANNUAL COVERAGE:  1915-46                                     "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1939 - 12/1946                          "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUSINESS AND DEFENCE SERVICES ADMINISTRATION,        "
+"c              BUREAU OF LABOR STATISTICS, AND BUREAU OF THE CENSUS (SEE     "
+"c              INTRODUCTORY NOTES ON BLS-DEPT. OF COMMERCE DATA)             "
+"c                                                                            "
+"c              NOTES:  SERIES 02275 IS PRESENTED HERE AS 3 VARIABLES:  (1)   "
+"c              ORIGINAL DATA, 1915-46; (2) SEASONALLY ADJUSTED DATA,         "
+"c              1946-63; AND (3) ORIGINAL DATA, ANNUAL ONLY, 1946-63.         "
+"c                  FOR FURTHER INFORMATION SEE INTRODUCTORY NOTES ON         "
+"c              BLS-DEPT. OF COMMERCE DATA.                                   "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1939.01
+1946.12
+6.00000
+8.00000
+8.00000
+6.00000
+8.00000
+10.0000
+10.0000
+10.0000
+12.0000
+16.0000
+18.0000
+18.0000
+24.0000
+26.0000
+32.0000
+32.0000
+32.0000
+32.0000
+32.0000
+32.0000
+34.0000
+37.0000
+40.0000
+42.0000
+52.0000
+54.0000
+56.0000
+62.0000
+71.0000
+71.0000
+71.0000
+77.0000
+73.0000
+71.0000
+66.0000
+64.0000
+49.0000
+44.0000
+50.0000
+49.0000
+57.0000
+62.0000
+78.0000
+106.000
+111.000
+120.000
+106.000
+108.000
+88.0000
+84.0000
+118.000
+121.000
+148.000
+131.000
+132.000
+104.000
+93.0000
+78.0000
+71.0000
+61.0000
+53.0000
+43.0000
+36.0000
+34.0000
+32.0000
+29.0000
+26.0000
+21.0000
+16.0000
+13.0000
+12.0000
+10.0000
+12.0000
+12.0000
+12.0000
+13.0000
+14.0000
+14.0000
+11.0000
+11.0000
+4.00000
+6.00000
+3.00000
+3.00000
+3.00000
+6.00000
+12.0000
+16.0000
+28.0000
+34.0000
+42.0000
+47.0000
+55.0000
+75.0000
+92.0000
+64.0000

@@ -1,0 +1,48 @@
+"c           VAR 0162      10038 CAT TAN 1R 919-943               MD= 1E-37   "
+"c           REF 0162         LOC 1419 WIDTH  9             DK  23 COL 35-43  "
+"c                                                 EXP DEC=  3                "
+"c                                                                            "
+"c              GROSS CAPITAL FORMATION, TOTAL, IN CONSTANT PRICES            "
+"c              --------------------------------------------------            "
+"c                                                                            "
+"c              NBER SERIES:  10038                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1919-1943                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  SIMON KUZNETS, NATIONAL PRODUCT SINCE 1869 (NBER),   "
+"c              1946, TABLE I-13, COL.(3), P.50                               "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 10/30/93.                         " 
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1919.
+1943.
+16.2570
+15.6490
+10.3980
+12.3720
+16.8860
+14.2300
+18.0160
+18.5730
+17.7970
+17.4190
+20.6620
+14.3410
+10.1520
+3.84800
+4.16000
+5.04300
+9.63400
+13.7740
+14.8110
+11.0080
+15.1220
+19.3230
+24.8260
+26.6290
+33.7060

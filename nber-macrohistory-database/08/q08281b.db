@@ -1,0 +1,127 @@
+"c           VAR 0028      08281 NATL INC S 946-968               MD= 1E-37   "
+"c           REF 0028         LOC  213 WIDTH  9             DK   4 COL 26-34  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              NATIONAL INCOME, SEASONALLY ADJUSTED                          "
+"c              ------------------------------------                          "
+"c                                                                            "
+"c              NBER SERIES:  08281                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS AT ANNUAL RATES                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1946 - FOURTH, 1968               "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY OFFICE OF        "
+"c              BUSINESS ECONOMICS                                            "
+"c              SOURCE:  SURVEY OF CURRENT BUSINESS, FOR 1946-1962: AUGUST    "
+"c              1965 ISSUE; FOR 1963-1968: JULY 1966 AND FOLLOWING MONTHLY    "
+"c              ISSUES. AN ALTERNATIVE SOURCE IS A SURVEY OF CURRENT          "
+"c              BUSINESS SUPPLEMENT OF AUGUST 1966, THE NATIONAL INCOME AND   "
+"c              PRODUCT ACCOUNTS OF THE UNITED STATES, 1929-1965 (FOR DATA    "
+"c              UNTIL 1963).                                                  "
+"c                                                                            "
+"c              NOTES:  SERIES 08281 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1939-1945  (2)--SEASONALLY     "
+"c              ADJUSTED DATA, 1946-1968.                                     "
+"c                   FOR ANNUAL REVISIONS, SEE SURVEY OF CURRENT BUSINESS,    "
+"c              JULY, 1968 AND SUBSEQUENT JULY ISSUES; FOR QUARTERLY          "
+"c              FIGURES, ALSO SEE SURVEY OF CURRENT BUSINESS MONTHLY ISSUES.  "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1946.1
+1968.4
+170.600
+178.000
+186.200
+192.500
+194.600
+195.800
+198.800
+206.800
+215.600
+223.200
+228.000
+229.800
+222.100
+217.000
+217.100
+214.000
+222.300
+232.700
+248.400
+260.800
+270.000
+276.200
+280.500
+285.300
+286.300
+286.600
+291.700
+301.200
+306.000
+307.900
+306.400
+298.500
+299.300
+299.500
+302.900
+310.900
+320.500
+328.700
+334.500
+340.900
+343.000
+348.300
+351.900
+359.300
+364.500
+366.000
+369.500
+364.000
+357.900
+359.300
+370.200
+383.000
+392.400
+404.900
+399.700
+402.800
+414.200
+417.100
+415.200
+411.700
+412.200
+422.600
+430.700
+443.400
+448.800
+456.000
+460.400
+465.600
+470.600
+477.400
+485.700
+493.900
+504.000
+513.700
+524.200
+530.400
+545.200
+556.700
+569.100
+586.300
+604.000
+615.100
+626.700
+637.300
+638.600
+645.100
+656.900
+670.900
+688.100
+705.400
+722.500
+735.100

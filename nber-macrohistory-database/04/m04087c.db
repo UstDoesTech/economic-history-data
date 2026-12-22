@@ -1,0 +1,216 @@
+"c           VAR 0133      04087 WP WOOL  R 938-951               MD= 1E-37   "
+"c           REF 0133         LOC 1158 WIDTH  9             DK  19 COL 26-34  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              WHOLESALE PRICE OF WOOL, EASTERN MARKETS, BOSTON              "
+"c              ------------------------------------------------              "
+"c                                                                            "
+"c              NBER SERIES:  04087                                           "
+"c              AREA COVERED:  U.S. --BOSTON                                  "
+"c              UNITS:  CENTS PER POUND                                       "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1938-12/1951                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BLS,"AVERAGE WHOLESALE PRICE AND INDEX NUMBERS OF    "
+"c              INDIVIDUAL COMMODITIES," JULY, 1942 (MIMEOGRAPHED RELEASE LS  "
+"c              42-2290) FOR 1938-JUNE, 1942; SUBSEQUENT RELEASES AND BLS     "
+"c              BULLETIN NOS. 736, 759, 785, 870, 877, 920, 947, 973, 1007,   "
+"c              1083, AND 1143.                                               "
+"c                                                                            "
+"c              NOTES:  SERIES 04087 IS PRESENTED HERE AS FOUR                "
+"c              VARIABLES--(1)-- ORIGINAL DATA, 1890-1917 (2)--ORIGINAL       "
+"c              DATA, 1917-1942 (3)--ORIGINAL DATA, 1938-1951 (4)--ORIGINAL   "
+"c              DATA, 1947-1957                                               "
+"c                   THIS SEGMENT REPRESENTS THE SPECIFICATION DOMESTIC,      "
+"c              BRIGHT FLEECE, 1/4-3/8 BLOOD, COMBING, 48S, 50S, 56S, GREASE  "
+"c              BASIS, BOSTON.                                                "
+"c                   BLS BULLETIN NO. 973, WHOLESALE PRICES:  1948, SHOWS     "
+"c              55.5 FROM SEPTEMBER-DECEMBER, 1948.  IT HAS HERE BEEN         "
+"c              DECIDED TO USE 54.5 FOR SEPTEMBER-DECEMBER, 1948, FOLLOWING   "
+"c              THE AUGUST, 1949, MIMEOGRAPHED RELEASE LS 50-1188 ON          "
+"c              WHOLESALE PRICES.  ON PAGE 19, IT GIVES A FOOTNOTE WITH       "
+"c              CORRECTED FIGURES FOR THE PERIOD SEPTEMBER, 1948-JULY, 1949.  "
+"c              WHILE THE 1949 CORRECTIONS HAVE BEEN  REPRINTED IN THE BLS    "
+"c              BULLETIN NO. 1007,"WHOLESALE PRICES:  1949" THE 1948          "
+"c              CORRECTIONS HAVE NOT BEEN SHOWN IN THE PRINTED BULLETIN FOR   "
+"c              THAT YEAR.  IT IS ASSUMED THAT THIS IS AN OVERSIGHT AND THAT  "
+"c              54.5 IS THE PRICE THAT PREVAILED FROM SEPTEMBER-DECEMBER,     "
+"c              1948.                                                         "
+"c                   THE DATA END IN DECEMBER, 1951 IN CORRESPONDENCE WITH    "
+"c              THE TERMINATION OF THE 1926-BASED WHOLESALE PRICE INDEX.      "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c                                                                            "
+-12
+1938.01
+1951.12
+31.1000
+28.7000
+26.8000
+26.8000
+26.1000
+24.8000
+29.5000
+31.3000
+30.5000
+31.2000
+32.4000
+31.6000
+31.4000
+32.0000
+30.9000
+28.7000
+30.1000
+31.5000
+32.0000
+32.8000
+41.6000
+48.9000
+47.3000
+46.0000
+45.1000
+42.5000
+39.2000
+36.1000
+37.0000
+39.1000
+39.6000
+39.4000
+41.3000
+44.6000
+46.5000
+45.3000
+44.8000
+44.0000
+44.0000
+44.8000
+45.9000
+46.8000
+46.5000
+45.8000
+48.0000
+49.5000
+50.3000
+51.1000
+51.5000
+51.6000
+52.4000
+52.5000
+51.6000
+49.0000
+49.4000
+50.0000
+52.3000
+52.5000
+53.5000
+53.0000
+53.0000
+53.0000
+54.0000
+54.0000
+54.0000
+54.0000
+54.0000
+54.0000
+54.0000
+54.0000
+54.0000
+54.0000
+54.0000
+54.0000
+54.0000
+54.0000
+54.0000
+54.0000
+54.0000
+54.0000
+54.0000
+54.0000
+54.0000
+54.0000
+54.0000
+54.0000
+54.0000
+54.0000
+54.0000
+54.0000
+54.0000
+54.0000
+54.0000
+54.0000
+53.1000
+49.5000
+49.5000
+49.5000
+46.5000
+46.5000
+46.5000
+46.5000
+46.5000
+46.5000
+46.5000
+47.8000
+49.0000
+53.5000
+53.5000
+55.0000
+56.0000
+57.0000
+57.0000
+57.0000
+57.0000
+57.0000
+57.0000
+55.8000
+51.0000
+51.0000
+51.0000
+51.0000
+51.0000
+51.0000
+51.0000
+54.4000
+55.5000
+55.5000
+54.5000
+54.5000
+54.5000
+54.5000
+54.5000
+54.5000
+54.5000
+54.5000
+54.1000
+53.0000
+53.0000
+53.0000
+53.0000
+53.0000
+53.0000
+53.3000
+54.1000
+56.0000
+56.0000
+55.9000
+60.0000
+66.9000
+69.5000
+74.6000
+86.4000
+89.0000
+94.2000
+105.700
+135.500
+151.000
+153.200
+129.900
+121.600
+112.500
+96.5000
+85.0000
+69.8000
+73.5000
+72.9000
+70.9000

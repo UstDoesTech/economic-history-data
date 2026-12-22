@@ -1,0 +1,79 @@
+"c           VAR 0018      10013 ATE NOT 3R 921-931               MD= 1E-37   "
+"c           REF 0018         LOC  123 WIDTH  9             DK   2 COL 62-70  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              NEW CORPORATE ISSUES, BONDS, NOTES AND STOCKS, FOREIGN        "
+"c              ------------------------------------------------------        "
+"c                                                                            "
+"c              NBER SERIES:  10013                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST,1921 - FOURTH,1931                 "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  NBER COMPUTED FROM DATA IN THE  COMMERCIAL AND       "
+"c              FINANCIAL CHRONICLE                                           "
+"c                                                                            "
+"c              NOTES: "GOVERNMENT" AND "MUNICIPAL" FIGURES ARE NOT           "
+"c              INCLUDED.  DATA WERE COMPUTED FROM JANUARY 1924 TO 1931       "
+"c              ONLY.  EARLIER DATA ARE PUBLISHED IN WHOLE.  DATA COMPUTED    "
+"c              BY ADDING THE FOLLOWING ITEMS:  LONG-TERM BONDS AND NOTES;    "
+"c              SHORT-TERM BONDS AND NOTES; PREFERRED STOCKS; COMMON STOCKS.  "
+"c              DATA WERE CHECKED WITH CUMULATIVE TOTALS (SEE INDIVIDUAL      "
+"c              COMPONENTS AT END.)  DATA REFER TO"NEW CAPITAL";              "
+"c             "REFUNDING" IS EXCLUDED.                                       "
+"c                   THE ONLY FOREIGN ISSUES FROM 1932 TO THE THIRD QUARTER,  "
+"c              1943 ARE $0.06 MILLION IN THE SECOND QUARTER, 1938 AND $0.42  "
+"c              MILLION IN THE FIRST QUARTER OF 1942.                         "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c                                                                            "
+-4
+1921.1
+1931.4
+14.1500
+1.00000
+0.000000
+0.000000
+43.2300
+37.2200
+0.000000
+0.000000
+19.9000
+4.20000
+0.000000
+0.000000
+7.68000
+1.50000
+91.7000
+94.5300
+117.350
+49.7200
+95.4900
+139.150
+122.820
+99.7200
+113.280
+126.380
+100.670
+63.0300
+120.440
+234.460
+134.610
+259.900
+63.7100
+91.9900
+214.990
+60.7700
+16.6800
+30.8200
+153.820
+46.2600
+10.0000
+0.000000
+50.0000
+22.8000
+0.000000
+0.000000

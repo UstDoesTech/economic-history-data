@@ -1,0 +1,171 @@
+"c           VAR 0150      04120 WP ROSIN R 948-958               MD= 1E-37   "
+"c           REF 0150         LOC 1311 WIDTH  9             DK  21 COL 53-61  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              WHOLESALE PRICE OF GUM ROSIN, GRADE WG, SAVANNAH              "
+"c              ------------------------------------------------              "
+"c                                                                            "
+"c              NBER SERIES:  04120                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  DOLLARS PER 100 POUNDS.                               "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1948-01/1952, 03/1952-01/1958           "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BLS,"PRICES AND PRICE RELATIVES FOR INDIVIDUAL       "
+"c              COMMODITIES IN THE REVISED INDEX:  1947-1950," GROUP 6, CODE  "
+"c              NO. 06-22-46.01 (1948- 1950); BLS BULLETIN 1143,"WHOLESALE    "
+"c              PRICES, 1951-1952" (1951); PRICES AND PRICE RELATIVES FOR     "
+"c              INDIVIDUAL COMMODITIES," MONTHLY WHOLESALE PRICE RELEASE,     "
+"c              FOR 1951 AND FOLLOWING YEARS.                                 "
+"c                                                                            "
+"c              NOTES:  SERIES 04120 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)-- ORIGINAL DATA, 1901-1951 (2)-- ORIGINAL DATA,"
+"c              1948-1958.                                                    "
+"c                   NO PRICE IS GIVEN FOR FEBRUARY, 1952.  A NEW PRICE IS    "
+"c              QUOTED BEGINNING MARCH, 1952.  ITS BASE-YEAR AVERAGE APPEARS  "
+"c              TO BE ABOUT 17% ABOVE THE AVERAGE FOR 1947-1949 OF THE        "
+"c              EARLIER SEGMENT.  A CHANGE IN SPECIFICATIONS (BLS MIMEOGRAPH  "
+"c              RELEASE LS 54-24.73) SHOWS THAT 06-22- 46.01 IS A QUOTATION   "
+"c              F.O.B. SAVANNAH, WHILE 06-22-46.02 IS A QUOTATION F.O.B. NEW  "
+"c              YORK, BOTH GRADES WG.  FOR 1947 ONLY A SAVANNAH PRICE GRADE   "
+"c              H IS QUOTED (06-22-46).                                       "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1948.01
+1958.12
+8.83000
+8.54000
+7.19000
+7.00000
+6.80000
+7.52000
+7.29000
+7.28000
+7.41000
+7.62000
+7.73000
+7.68000
+7.66000
+7.15000
+6.22000
+5.68000
+6.41000
+6.42000
+6.49000
+6.53000
+6.70000
+6.60000
+6.58000
+6.66000
+6.66000
+6.40000
+6.29000
+5.71000
+5.29000
+4.92000
+5.59000
+6.11000
+6.61000
+7.26000
+8.27000
+8.43000
+8.90000
+8.90000
+8.90000
+8.90000
+8.90000
+8.90000
+8.23000
+8.32000
+8.66000
+9.07000
+9.40000
+9.40000
+9.40000
+NA
+8.70000
+8.55000
+8.55000
+8.50000
+8.35000
+8.35000
+8.70000
+8.50000
+8.50000
+8.40000
+8.90000
+8.80000
+8.80000
+8.60000
+8.60000
+8.35000
+8.45000
+8.60000
+8.70000
+8.75000
+8.85000
+9.00000
+9.00000
+9.00000
+9.00000
+8.75000
+8.75000
+8.65000
+8.55000
+8.65000
+8.75000
+8.80000
+9.25000
+9.25000
+9.20000
+9.20000
+9.20000
+9.20000
+9.20000
+9.05000
+9.25000
+9.55000
+9.60000
+9.60000
+9.60000
+9.60000
+9.60000
+9.60000
+9.60000
+9.55000
+9.45000
+9.15000
+9.15000
+9.15000
+9.50000
+9.60000
+9.60000
+9.65000
+9.70000
+9.70000
+9.90000
+9.60000
+9.30000
+9.05000
+9.15000
+9.15000
+9.05000
+9.00000
+9.05000
+9.20000
+9.40000
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

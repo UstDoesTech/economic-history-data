@@ -1,0 +1,117 @@
+"c           VAR 0095      08341 COST UNT S 948-969               MD= 1E-37   "
+"c           REF 0095         LOC  816 WIDTH  9             DK  13 COL 62-70  "
+"c                                                 EXP DEC=  3                "
+"c                                                                            "
+"c              LABOR COST PER UNIT OF GROSS PRODUCT, NONFINANCIAL            "
+"c              CORPORATIONS, SEASONALLY ADJUSTED                             "
+"c              --------------------------------------------------            "
+"c                                                                            "
+"c              NBER SERIES:  08341                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  DOLLARS                                               "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1948 - THIRD, 1969                "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY NBER             "
+"c              SOURCE:  FOR 1948-1966 DATA: SURVEY OF CURRENT BUSINESS, MAY  "
+"c              1967 (ALSO BUSINESS CYCLE DEVELOPMENTS, APRIL 1967); FOR      "
+"c              1966-1969 DATA: OFFICE OF BUSINESS ECONOMICS RELEASE,         "
+"c              CORPORATE OUTPUT AND COSTS.                                   "
+"c                                                                            "
+"c              NOTES:  DATA ARE THE RATIO OF COMPENSATION OF EMPLOYEES IN    "
+"c              CURRENT DOLLARS TO GROSS PRODUCT IN 1958 DOLLARS OF           "
+"c              NONFINANCIAL CORPORATIONS.                                    "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 2/20/94.                          "
+"c                                                                            "
+-4
+1948.1
+1969.4
+0.501000
+0.498000
+0.513000
+0.514000
+0.514000
+0.516000
+0.507000
+0.518000
+0.507000
+0.505000
+0.506000
+0.514000
+0.534000
+0.543000
+0.542000
+0.544000
+0.559000
+0.566000
+0.575000
+0.578000
+0.577000
+0.580000
+0.582000
+0.598000
+0.600000
+0.594000
+0.587000
+0.584000
+0.575000
+0.577000
+0.584000
+0.592000
+0.608000
+0.615000
+0.624000
+0.631000
+0.634000
+0.638000
+0.644000
+0.653000
+0.668000
+0.663000
+0.658000
+0.650000
+0.653000
+0.647000
+0.659000
+0.660000
+0.661000
+0.669000
+0.674000
+0.678000
+0.681000
+0.672000
+0.667000
+0.662000
+0.665000
+0.668000
+0.664000
+0.662000
+0.667000
+0.665000
+0.661000
+0.662000
+0.659000
+0.662000
+0.665000
+0.670000
+0.661000
+0.661000
+0.660000
+0.659000
+0.667000
+0.676000
+0.681000
+0.688000
+0.701000
+0.702000
+0.709000
+0.712000
+0.719000
+0.718000
+0.722000
+0.732000
+0.745000
+0.755000
+0.767000
+NA

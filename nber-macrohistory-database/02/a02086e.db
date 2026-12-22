@@ -1,0 +1,116 @@
+"c           VAR 0662      02086ERR CNST    823-908               MD= 1E-37   "
+"c           REF 0662         LOC  880 WIDTH  9             DK  14 COL 71-79  "
+"c                                                 EXP DEC=  3                "
+"c                                                                            "
+"c              FRANCE: RAILROAD CONSTRUCTION EXPENDITURES, MINISTERE DES     "
+"c              TRAVAUX PUBLICS                                               "
+"c              ---------------------------------------------------------     "
+"c                                                                            "
+"c              NBER SERIES: 02086E                                           "
+"c              AREA COVERED: FRANCE                                          "
+"c              UNITS: MILLION CURRENT FRANCS                                 "
+"c              ANNUAL COVERAGE: 1823-1908                                    "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: 1823-81: ALFRED PICARDIN"LES CHEMINS DE FER           "
+"c              FRANCAIS" (J. ROTHSCHILD , ED., PARIS, 1884), VOL. 4, TABLE   "
+"c              15, P. 832, COL. 2, 1882-1908:"REVENUE GENERALE DES CHEMINS   "
+"c              DE FER." COMPUTED BY NBER BY TAKING FIRST DIFFERENCES OF      "
+"c              CUMULATIVE TOTALS.                                            "
+"c                                                                            "
+"c              NOTES: DATA COVER ONLY PRIVATE COMPANIES OF THE MAIN          "
+"c              SYSTEMS. FOR 1871 ON, INCLUDES ALSACE-LORRAINE.               "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c              ----                                                          "
+"c           ...............................................................  "
+-1
+1823.
+1908.
+0.100000
+0.100000
+0.200000
+0.300000
+0.900000
+0.700000
+0.992000
+3.20100
+3.00700
+4.05000
+1.77700
+2.37300
+2.30000
+7.80000
+17.8000
+26.6000
+39.2000
+33.8000
+44.8000
+34.5000
+32.8000
+23.6000
+115.500
+139.800
+215.800
+28.9000
+60.0000
+52.3000
+50.3000
+131.200
+228.100
+346.200
+468.700
+552.000
+468.700
+347.300
+252.100
+328.300
+391.900
+461.200
+420.300
+385.200
+346.500
+337.500
+313.300
+216.700
+212.100
+206.500
+167.500
+242.900
+242.200
+258.200
+262.000
+234.200
+313.500
+268.200
+210.600
+218.900
+258.400
+272.900
+327.900
+377.800
+299.800
+257.000
+218.300
+235.600
+194.000
+33.5000
+192.300
+217.400
+203.100
+143.400
+124.400
+137.000
+257.000
+198.100
+244.600
+290.200
+279.500
+186.500
+156.800
+127.400
+90.3000
+159.800
+339.800
+411.500

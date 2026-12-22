@@ -1,0 +1,88 @@
+"c           VAR 0079      08085 GERM COS A 870-932               MD= 1E-37   "
+"c           REF 0079         LOC  672 WIDTH  9             DK  11 COL 44-52  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              DIVIDENDS OF GERMAN STOCK COMPANIES                           "
+"c              -----------------------------------                           "
+"c                                                                            "
+"c              NBER SERIES:  08085                                           "
+"c              AREA COVERED:  GERMANY                                        "
+"c              UNITS:  PER CENT PER ANNUM                                    "
+"c              ANNUAL COVERAGE:  1870-1913, 1920-1932                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  VIERTELSJAHRSHEFTE ZUR KONJUNKTURFORSCHUNG,          "
+"c              SONDERHEFT 36 P.97.                                           "
+"c                                                                            "
+"c              NOTES:  FIGURES FOR 1931 AND 1932 ARE ESTIMATES.              "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1870.
+1932.
+9.46000
+12.8800
+15.1300
+12.0400
+8.56000
+5.22000
+4.18000
+4.33000
+4.37000
+5.27000
+6.45000
+6.64000
+6.67000
+6.63000
+6.26000
+5.73000
+5.49000
+6.18000
+8.05000
+9.62000
+10.2200
+8.14000
+7.00000
+6.80000
+7.70000
+8.38000
+9.97000
+10.5000
+11.0800
+11.1400
+10.2300
+7.74000
+7.31000
+8.29000
+9.09000
+10.1600
+10.9000
+10.4000
+8.92000
+9.44000
+10.0900
+10.4000
+11.0600
+10.4700
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+5.30000
+6.50000
+8.50000
+8.40000
+8.40000
+6.30000
+3.80000
+3.60000

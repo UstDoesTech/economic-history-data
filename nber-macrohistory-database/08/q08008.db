@@ -1,0 +1,92 @@
+"c                                                                     "
+"c                                                                     "
+"c              NBER SERIES: 08008                                     "
+"c              AREA COVERED: MASSACHUSETTS                            "
+"c              UNITS: PERCENT MEMBERSHIP                              "
+"c              ANNUAL COVERAGE: NONE                                  "
+"c              QUARTERLY COVERAGE: FIRST, 1908 - FOURTH, 1923         "
+"c              MONTHLY COVERAGE: NONE                                 "
+"c              SEASONAL ADJUSTMENT: NONE                              "
+"c              SOURCE: MASSACHUSETTS DEPARTMENT OF LABOR AND          "
+"c              INDUSTRIES, COMPUTED BY NBER FROM DATA IN ANNUAL REPORT"
+"c              OF STATISTICS, 1923, PART III, PP.20-21.               "
+"c                                                                     "
+"c              NOTES: QUARTER ENDING MARCH 31, JUNE 30, SEPTEMBER 31, "
+"c              AND DECEMBER 31.                                       "
+"c              DATA ARE FOR END OF QUARTER.                           "
+"c              COMPUTED BY: 100% EMPLOYED - PERCENT UNEMPLOYED.       "
+"c              FOR FIRST QUARTER, 1912, OVER 9000 ORGANIZED TEXTILE   "
+"c              WORKERS IN LOWELL WHO WERE INVOLVED IN A STRIKE ON     "
+"c              MARCH 30 WERE INCLUDED IN THE AGGREGATE UNEMPLOYMENT.  "
+"c              FOR SECOND, 1912, NO RETURNS WERE RECEIVED FROM THE    "
+"c              ORGANIZATION OF TEXTILE WORKERS IN NEW BEDFORD,        "
+"c              INVOLVED IN A STRIKE ENDING ON JUNE 19.                "
+"c              FIGURES FOR 1923 WERE PROVIDED BY LETTER.              "
+"c      ...........................................................    "
+-4
+1908.01
+1923.04
+56.1
+86.4
+84.5
+79.1
+93.3
+93.1
+94.9
+87.4
+91.3
+82.1
+92.5
+91.4
+90.3
+78.7
+88.1
+92.5
+70.9
+97.6
+94.7
+87.1
+85.3
+87.2
+87.0
+94.1
+94.9
+93.6
+88.4
+78.8
+89.9
+93.1
+96.4
+96.0
+95.7
+96.9
+97.8
+96.5
+95.5
+95.8
+96.2
+96.9
+97.1
+98.2
+93.3
+90.8
+78.9
+97.3
+97.2
+97.0
+88.1
+80.2
+73.7
+41.8
+62.6
+68.0
+85.6
+87.9
+42.1
+57.8
+93.2
+95.6
+98.3
+95.7
+93.7
+78.0

@@ -1,0 +1,81 @@
+"c           VAR 0184      03003B VE NUE 1R 888-935               MD= 1E-37   "
+"c           REF 0184         LOC 1617 WIDTH  9             DK  26 COL 44-52  "
+"c                                                 EXP DEC=  3                "
+"c                                                                            "
+"c              REVENUE PER FREIGHT TON-MILE, ALL RAILROADS                   "
+"c              -------------------------------------------                   "
+"c                                                                            "
+"c              NBER SERIES:  03003B                                          "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  CENTS                                                 "
+"c              ANNUAL COVERAGE:  1888-1935                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  INTERSTATE COMMERCE COMMISSION, DATA FOR 1888-1889:  "
+"c             "STATISTICS OF RAILWAYS", 1893, P. 63;  DATA FOR 1890-1935:    "
+"c             "STATISTICS OF RAILWAYS, 1926 PP. CI, CII; 1935, P. 5-113      "
+"c              (STATEMENT #53, FOR BOTH YEARS).                              "
+"c                                                                            "
+"c              NOTES:  DATA FOR 1908-1935 EXCLUDE SWITCHING AND TERMINAL     "
+"c              COMPANIES.                                                    "
+"c                   DATA FOR 1888-1916 REPRESENT FISCAL YEAR FIGURES WITH    "
+"c              YEAR ENDING JUNE 30 OF YEAR NAMED; DATA FOR 1917-1935         "
+"c              REPRESENT CALENDAR YEARS.                                     "
+"c                   THE FIGURE FOR 1913 INCLUDES CLASS I AND II RAILROADS    "
+"c              ONLY.                                                         "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 1/15/94.                          "
+"c                                                                            "
+"c                                                                            "
+-1
+1888.
+1935.
+1.00100
+0.922000
+0.941000
+0.895000
+0.898000
+0.878000
+0.860000
+0.839000
+0.806000
+0.798000
+0.753000
+0.724000
+0.729000
+0.750000
+0.757000
+0.763000
+0.780000
+0.766000
+0.748000
+0.759000
+0.754000
+0.763000
+0.753000
+0.757000
+0.744000
+0.729000
+0.737000
+0.735000
+0.719000
+0.728000
+0.862000
+0.987000
+1.06900
+1.29400
+1.19400
+1.13200
+1.13200
+1.11400
+1.09600
+1.09500
+1.09400
+1.08800
+1.07400
+1.06200
+1.05600
+1.00900
+0.989000
+0.998000

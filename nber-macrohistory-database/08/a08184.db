@@ -1,0 +1,45 @@
+"c           VAR 0055      08184 NET RENT A 919-938               MD= 1E-37   "
+"c           REF 0055         LOC  456 WIDTH  9             DK   8 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              NET RENT RECEIVED BY INDIVIDUALS                              "
+"c              --------------------------------                              "
+"c                                                                            "
+"c              NBER SERIES:  08184                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1919-1938                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c                                                                            "
+"c              SOURCE:  SIMON KUZNETS, NATIONAL INCOME AND ITS COMPOSITION,  "
+"c              1919-1938, VOLUME I, (NBER NO.40) 1941, TABLE 57, PP.         "
+"c              322-323.                                                      "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1919.
+1938.
+3966.00
+4287.00
+4470.00
+4896.00
+5165.00
+5631.00
+5465.00
+5141.00
+5078.00
+4941.00
+4917.00
+4265.00
+3026.00
+2090.00
+2114.00
+1905.00
+2143.00
+2186.00
+2579.00
+2575.00

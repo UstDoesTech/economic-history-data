@@ -1,0 +1,87 @@
+"c           VAR 0251      02051 NEW BLD    887-944               MD= 1E-37   "
+"c           REF 0251         LOC  115 WIDTH  9             DK   2 COL 62-70  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              VALUE OF PERMITS FOR NEW BUILDINGS, MINNEAPOLIS               "
+"c              -----------------------------------------------               "
+"c                                                                            "
+"c              NBER SERIES:  02051                                           "
+"c              AREA COVERED:  U.S., MINNEAPOLIS                              "
+"c              UNITS:  MILLION CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE:  1887-1944                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  MINNEAPOLIS, INSPECTOR OF BUILDINGS, 1887-89 AND     "
+"c              1914-1935 BY CORRESPONDENCE (LONG'S), 1935-44 BY              "
+"c              CORRESPONDENCE (NBER), 1890-1913 FROM MINNEAPOLIS, ANNUAL     "
+"c              REPORTS OF THE VARIOUS CITY OFFICERS.                         "
+"c                                                                            "
+"c              NOTES:  THIS SERIES WAS COMPUTED BY SUBTRACTING DATA ON       "
+"c             "ADDITIONS AND REPAIRS" FROM "NEW BUILDINGS AND ADDITIONS      "
+"c              AND REPAIRS."                                                 "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1887.
+1944.
+6.03000
+9.38000
+8.23000
+6.77000
+4.18000
+4.09000
+3.81000
+2.84000
+2.19000
+2.13000
+1.18000
+1.88000
+2.37000
+3.29000
+5.21000
+5.30000
+4.82000
+5.42000
+7.51000
+8.04000
+8.42000
+8.53000
+11.3900
+12.0800
+11.6500
+11.8800
+11.0500
+13.1000
+14.3200
+20.3400
+7.41000
+4.12000
+14.8400
+12.9600
+20.6900
+26.7300
+28.2100
+20.1500
+26.3000
+17.3900
+19.5500
+20.0600
+16.4600
+10.8000
+10.9200
+5.55000
+1.78000
+1.93000
+3.06000
+4.66000
+4.23000
+5.74000
+11.9100
+7.51000
+8.27000
+2.14000
+0.350000
+1.48000

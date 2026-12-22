@@ -1,0 +1,118 @@
+"c           VAR 0046      02155 PVT STRC A 921-939               MD= 1E-37   "
+"c           REF 0046         LOC  394 WIDTH  9             DK   7 COL 26-34  "
+"c                                                                            "
+"c                                                                            "
+"c              GROSS PRIVATE DOMESTIC INVESTMENT IN STRUCTURES, SEASONALLY   "
+"c              ADJUSTED, BARGER & KLEIN                                      "
+"c              -----------------------------------------------------------   "
+"c                                                                            "
+"c              NBER SERIES:  02155                                           "
+"c              AREA COVERED:  U.S. (SEE NOTE)                                "
+"c              UNITS:  MILLION CURRENT DOLLARS, QUARTERLY RATE               "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  03/1921-12/1939                          "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY BARGER & KLEIN   "
+"c              SOURCE:  1921-38, UNPUBLISHED ESTIMATES DEVELOPED BY HAROLD   "
+"c              BARGER & LAWRENCE R. KLEIN FOR THEIR ARTICLE,"A QUARTERLY     "
+"c              MODEL FOR THE UNITED STATES ECONOMY."  (JOURNAL OF THE        "
+"c              AMERICAN STATISTICAL ASSOCIATION, SEPT., 1954); 1939,         "
+"c              NATIONAL INCOME SUPPLEMENT TO SURVEY OF CURRENT BUSINESS      "
+"c              (DEPT. OF COMM.), JULY 1947.                                  "
+"c                                                                            "
+"c              NOTES:  SERIES 02155 IS PRESENTED HERE AS 5 VARIABLES:  (1)   "
+"c              ORIGINAL DATA, QUARTERLY, 1939-46; (2) ORIGINAL DATA,         "
+"c              QUARTERLY, 1946-67; (3) SEASONALLY ADJUSTED DATA, QUARTERLY,  "
+"c              1921-39 (4) ANNUAL DATA, 1921-39; (5) ANNUAL DATA, 1929-      "
+"c                  THIS SERIES REPRESENTS THE INVESTMENT-IN-STRUCTURES       "
+"c              COMPONENT OF GROSS PRIVATE DOMESTIC INVESTMENT INCLUDED IN    "
+"c              THE NATIONAL INCOME AND PRODUCT ACCOUNTS, PREPARED BY THE     "
+"c              NATIONAL INCOME DIVISION, OFFICE OF BUSINESS ECONOMICS, U.S.  "
+"c              DEPT. OF COMMERCE.                                            "
+"c                  FOR FURTHER INFORMATION, CONSULT LIPSEY & PRESTON, PP.    "
+"c              272-273.                                                      "
+"c                  THE ESTIMATES PRESENTED IN THIS VARIABLE WERE DEVELOPED   "
+"c              BY BARGER & KLEIN, AND REVISED TO CONFORM TO THE LEVEL OF     "
+"c              OBE ANNUAL SERIES FOR 1929-38.                                "
+"c
+"c              ORIGINALS MISSING; NOT PROOFREAD.
+"c           ...............................................................  "
+-4
+1921.1
+1939.4
+815.000
+926.000
+1059.00
+1187.00
+1180.00
+1359.00
+1531.00
+1470.00
+NA
+1582.00
+1837.00
+1706.00
+2006.00
+2116.00
+1692.00
+1783.00
+1990.00
+2020.00
+2004.00
+2385.00
+2572.00
+2240.00
+1927.00
+2271.00
+2400.00
+2193.00
+1977.00
+2095.00
+2185.00
+2121.00
+2038.00
+2110.00
+2116.00
+1958.00
+1992.00
+1715.00
+1581.00
+1495.00
+1416.00
+1112.00
+987.000
+990.000
+819.000
+761.000
+601.000
+445.000
+299.000
+326.000
+284.000
+206.000
+338.000
+324.000
+332.000
+327.000
+389.000
+363.000
+359.000
+410.000
+549.000
+556.000
+605.000
+681.000
+731.000
+772.000
+953.000
+966.000
+912.000
+881.000
+744.000
+726.000
+839.000
+984.000
+1000.00
+1000.00
+975.000
+1025.00

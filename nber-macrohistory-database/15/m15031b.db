@@ -1,0 +1,205 @@
+"c           VAR 0048      15031 CON WAR 3R 956-969               MD= 1E-37   "
+"c           REF 0048         LOC  393 WIDTH  9             DK   7 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              DEFENSE DEPARTMENT, MILITARY PRIME CONTRACT AWARDS TO U.S.    "
+"c              BUSINESS FIRMS AND INSTITUTIONS                               "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  15031                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1956-02/1969                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. DEPARTMENT OF DEFENSE, DIRECTORATE FOR          "
+"c              STATISTICAL SERVICES,"SELECTED ECONOMIC INDICATORS" (SINCE    "
+"c              JUNE 1968 CALLED"DEFENSE INDICATORS"), MONTHLY.               "
+"c              SOURCE:  UNPUBLISHED TABLE FROM J. SHISKIN, U.S. BUREAU OF    "
+"c              THE CENSUS                                                    "
+"c                                                                            "
+"c              NOTES:  SERIES 15031 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1951-1956  (2)--ORIGINAL DATA, "
+"c              1956-1969.                                                    "
+"c                   DATA FOR THIS VARIABLE HAVE A WIDER COVERAGE THAN THE    "
+"c              SEGMENT SPANNING THE YEARS 1951-1956 AND ARE THEREFORE NOT    "
+"c              STRICTLY COMPARABLE WITH THE EARLIER SEGMENT.  FOR EXAMPLE,   "
+"c              IN 1956 THE ANNUAL TOTAL INCLUDING U.S. BUSINESS FIRMS AND    "
+"c              INSTITUTIONS IS $21.2 BILLION, WHILE IN THE EARLIER SEGMENT,  "
+"c              THE U.S. BUSINESS FIRMS TOTAL IS ONLY $20.6 BILLION.          "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 11/11/93.                         "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1956.01
+1969.12
+1232.00
+1159.00
+1803.00
+1025.00
+1397.00
+4406.00
+896.000
+1372.00
+2137.00
+1643.00
+1582.00
+2593.00
+1452.00
+1594.00
+1871.00
+1699.00
+637.000
+2380.00
+1222.00
+853.000
+1337.00
+1361.00
+1470.00
+2243.00
+1714.00
+1019.00
+2683.00
+1628.00
+2404.00
+4819.00
+1150.00
+1120.00
+2356.00
+1679.00
+1372.00
+2996.00
+1328.00
+1556.00
+2363.00
+1728.00
+1501.00
+4753.00
+1644.00
+1349.00
+1834.00
+1827.00
+1677.00
+1583.00
+1524.00
+1447.00
+2279.00
+1395.00
+1788.00
+4116.00
+1592.00
+1626.00
+2297.00
+1310.00
+1554.00
+2183.00
+1697.00
+1812.00
+2337.00
+1867.00
+1519.00
+4511.00
+1483.00
+1706.00
+2116.00
+2524.00
+1851.00
+2611.00
+2898.00
+1831.00
+2927.00
+1935.00
+1800.00
+4118.00
+1448.00
+1846.00
+2138.00
+2870.00
+2386.00
+1997.00
+2235.00
+2185.00
+2736.00
+1760.00
+2085.00
+4422.00
+1788.00
+2395.00
+2825.00
+2142.00
+1471.00
+2014.00
+2220.00
+2473.00
+2090.00
+2214.00
+2305.00
+3534.00
+2198.00
+1773.00
+2356.00
+1941.00
+1679.00
+1835.00
+1975.00
+1536.00
+2473.00
+2556.00
+1907.00
+4402.00
+2089.00
+2517.00
+2675.00
+2684.00
+2402.00
+2722.00
+2766.00
+2377.00
+2835.00
+3042.00
+2743.00
+6861.00
+3735.00
+2874.00
+3927.00
+3221.00
+2596.00
+3207.00
+3135.00
+3179.00
+2876.00
+2675.00
+3713.00
+6680.00
+3407.00
+3343.00
+4088.00
+3456.00
+3653.00
+3183.00
+2685.00
+2770.00
+2943.00
+3090.00
+3858.00
+5766.00
+3811.00
+2872.00
+4400.00
+3852.00
+2682.00
+3523.00
+3021.00
+2963.00
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

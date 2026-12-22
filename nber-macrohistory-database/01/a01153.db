@@ -1,0 +1,95 @@
+"c           VAR 0714      XXXXX LOCOMOT 1A 880-938               MD= 1E-37   "
+"c           REF 0714         LOC 2598 WIDTH  9             DK  42 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              FREIGHT CARS BUILT, TOTAL                                     "
+"c              -------------------------                                     "
+"c                                                                            "
+"c              NBER SERIES:  01153                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  NUMBER OF CARS BUILT                                  "
+"c              ANNUAL COVERAGE:  1880-1938                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  1880-1898 DATA ARE FROM RAILWAY GAZETTE; 1899-1933   "
+"c              DATA ARE FROM RAILWAY AGE, JANUARY 27, 1934, P. 161;          "
+"c              1934-1938 DATA ARE FROM RAILWAY AGE, JANUARY 7, 1939, P. 76.  "
+"c                                                                            "
+"c              NOTES:  1880-1887 DATA ARE BASED ON 15 PRIVATE CAR WORKS.     "
+"c              1888 DATA BASED ON 43 CAR WORKS.  1889 DATA BASED ON 36       "
+"c              CARWORKS.  FIGURES FOR 1890-1891 WERE BASED ON DATA FOR 50    "
+"c              PRIVATE CAR WORKS. THAT OF 1892 ON 48; THAT OF 1893 ON 43     "
+"c              COMPANIES; THAT OF 1894 ON 27; AND THAT OF 1895-1896 ON 40.   "
+"c              BEGINNING IN 1897, FIGURES ARE BASED ON DATA FOR 30           "
+"c              CONTRACTING CARWORKS AND ESTIMATES FROM 5 OTHERS.  1905-1911  "
+"c              DATA INCLUDE CANADIAN OUTPUT.  1912-1938 FIGURES INCLUDE      "
+"c              CANADIAN OUTPUT PLUS EQUIPMENT BUILT IN RAILROAD SHOPS.       "
+"c              SOME FIGURES FOR CANADIAN PRODUCTION ARE AVAILABLE            "
+"c              SEPARATELY IN THE SOURCE.                                     "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1880.
+1938.
+14098.0
+22496.0
+20671.0
+13683.0
+7468.00
+3802.00
+12937.0
+23775.0
+71719.0
+70546.0
+103774.
+95514.0
+93293.0
+56900.0
+17029.0
+38100.0
+51189.0
+43588.0
+99809.0
+119886.
+115631.
+136950.
+162599.
+152801.
+60806.0
+165155.
+240503.
+284188.
+76555.0
+93570.0
+180945.
+72161.0
+152429.
+207684.
+104451.
+74112.0
+135001.
+151401.
+124708.
+163185.
+75435.0
+55853.0
+67973.0
+178166.
+116623.
+108945.
+93278.0
+67328.0
+52156.0
+93965.0
+84020.0
+18247.0
+3336.00
+2861.00
+25327.0
+8622.00
+48115.0
+82719.0
+23137.0

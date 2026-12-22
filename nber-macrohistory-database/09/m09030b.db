@@ -1,0 +1,112 @@
+"c           VAR 0155      09030 MAN PAN 3R 934-939               MD= 1E-37   "
+"c           REF 0155         LOC 1356 WIDTH  9             DK  22 COL 35-43  "
+"c                                                                            "
+"c                                                                            "
+"c              NUMBER OF BUSINESS FAILURES, MANUFACTURING COMPANIES, DUN'S   "
+"c              -----------------------------------------------------------   "
+"c                                                                            "
+"c              NBER SERIES:  09030                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  NUMBER OF CONCERNS                                    "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  06/1934-12/1939                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DUN AND BRADSTREET, INC., DATA FOR 1934-JANUARY      "
+"c              1937: DUN AND BRADSTREET MONTHLY REVIEW; DATA FOR FEBRUARY    "
+"c              1937-1939: DUN'S STATISTICAL REVIEW; DATA FOR THIS VARIABLE   "
+"c              ARE ALSO AVAILABLE IN SURVEY OF CURRENT BUSINESS, DECEMBER    "
+"c              1938 AND SUPPLEMENT FOR 1940.                                 "
+"c                                                                            "
+"c              NOTES:  SERIES 09030 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1894-1938  (2)--ORIGINAL DATA, "
+"c              1934-1939  (3)--ORIGINAL DATA, 1939-1958.                     "
+"c                   IN SEPTEMBER 1938 THE SEPERATE CLASSIFICATION OF         "
+"c              REORGANIZATION CASES WAS DISCONTINUED, SUBSEQUENT TO          "
+"c              ELIMINATION OF PARAGRAPH 77-B FROM THE NATIONAL BANKRUPTCY    "
+"c              ACT, AND THE DATA WERE REVISED ACCORDINGLY BACK TO JUNE 1934  "
+"c              (SEE DUN'S STATISTICAL REVIEW, FEBRUARY 1939).                "
+"c                   THIS SEGMENT ENDS DUE TO A REVISION OF MARCH 1940,       "
+"c              EFFECTED BY CHANGE TO A MORE COMPLETE COVERAGE OF VOLUNTARY   "
+"c              DISCONTINUANCES WITH LOSSES TO CREDITORS AND OF SMALL         "
+"c              FAILURES NOT PREVIOUSLY COVERED BY DUN AND BRADSTREET (SEE    "
+"c              SOURCE, MARCH 1940).                                          "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c                                                                            "
+-12
+1934.01
+1939.12
+NA
+NA
+NA
+NA
+NA
+280.000
+258.000
+267.000
+233.000
+267.000
+253.000
+250.000
+299.000
+265.000
+247.000
+289.000
+277.000
+248.000
+262.000
+217.000
+206.000
+302.000
+248.000
+253.000
+252.000
+204.000
+227.000
+208.000
+222.000
+197.000
+188.000
+152.000
+166.000
+155.000
+196.000
+195.000
+201.000
+185.000
+224.000
+216.000
+216.000
+194.000
+175.000
+213.000
+164.000
+233.000
+259.000
+301.000
+301.000
+265.000
+296.000
+250.000
+277.000
+257.000
+255.000
+230.000
+233.000
+215.000
+251.000
+223.000
+272.000
+222.000
+253.000
+259.000
+251.000
+208.000
+221.000
+197.000
+178.000
+221.000
+236.000
+231.000

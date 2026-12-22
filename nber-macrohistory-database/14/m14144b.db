@@ -1,0 +1,217 @@
+"c           VAR 0011      14144 ONE STO 3R 955-969               MD= 1E-37   "
+"c           REF 0011         LOC   60 WIDTH  9             DK   1 COL 62-70  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              DEMAND DEPOSITS, ADJUSTED TIME DEPOSITS, ALL COMMERICIAL      "
+"c              BANKS, PLUS CURRENCY HELD BY THE PUBLIC                       "
+"c              --------------------------------------------------------      "
+"c                                                                            "
+"c              NBER SERIES:  14144                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1955-09/1969                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FEDERAL RESERVE BOARD, DATA FOR 1955-1961:           "
+"c              UNPUBLISHED FRB TABLE.  DATA FOR 1962-1969:  FEDERAL RESERVE  "
+"c              BULLETIN, SUCCESSIVE ISSUES.                                  "
+"c                                                                            "
+"c              NOTES:  SERIES 14144 IS PRESENTED HERE AS FOUR                "
+"c              VARIABLES--(1)--SEASONALLY ADJUSTED DATA, 1867-1906           "
+"c              (2)--SEASONALLY ADJUSTED DATA, 1907-1946  (3)--ORIGINAL       "
+"c              DATA, 1955-1969  (4)--SEASONALLY ADJUSTED DATA, 1947-1969.    "
+"c                   DATA ARE MONTHLY AVERAGES OF DAILY FIGURES.              "
+"c                   DEMAND DEPOSITS ARE ADJUSTED IN ALL BANKS.               "
+"c                   DATA FROM JUNE 1966 ON REFLECT THE RECLASSIFICATION OF   "
+"c              BALANCES ACCUMULATED FOR PAYMENT OF PERSONAL LOANS -- THEY    "
+"c              WERE THEREFORE EXCLUDED FROM TIME DEPOSITS REPORTED BY        "
+"c              MEMBER BANKS.  THE TOTAL EXCLUDED AMOUNT FOR ALL COMMERICIAL  "
+"c              BANKS IS 1140 MILLION DOLLARS.                                "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1955.01
+1969.12
+184.900
+183.100
+181.900
+181.700
+181.700
+182.700
+182.800
+182.500
+183.900
+185.000
+185.700
+188.200
+188.900
+185.800
+185.300
+185.400
+184.400
+185.900
+185.700
+185.400
+187.000
+188.000
+189.000
+191.700
+192.600
+190.200
+189.800
+190.300
+189.800
+191.100
+191.200
+191.500
+192.400
+193.100
+193.700
+196.000
+196.000
+195.500
+195.900
+198.100
+198.300
+200.900
+201.400
+202.600
+203.900
+205.000
+206.600
+209.300
+210.500
+207.800
+207.500
+209.000
+208.200
+209.300
+210.200
+209.600
+210.200
+210.400
+210.800
+212.200
+211.800
+207.800
+206.700
+208.200
+206.200
+206.900
+208.200
+209.600
+211.200
+212.700
+213.600
+216.800
+217.700
+216.200
+216.300
+219.000
+218.500
+219.900
+221.100
+221.800
+224.000
+226.000
+227.800
+231.200
+232.600
+231.200
+232.500
+236.000
+234.100
+235.500
+236.800
+236.900
+238.800
+241.500
+243.700
+248.300
+250.400
+248.500
+249.500
+252.900
+251.800
+253.500
+255.700
+256.700
+258.900
+262.000
+265.000
+268.300
+270.700
+268.200
+268.600
+271.600
+270.200
+272.500
+275.000
+276.100
+279.100
+282.400
+284.700
+289.200
+292.700
+290.300
+291.600
+295.500
+292.900
+296.100
+299.100
+300.500
+304.500
+309.200
+311.600
+317.200
+320.400
+316.400
+318.200
+323.900
+320.900
+321.900
+324.200
+324.400
+327.100
+327.600
+327.600
+332.700
+335.900
+334.600
+338.600
+342.400
+341.800
+347.300
+351.000
+353.700
+357.500
+361.200
+364.000
+369.500
+371.900
+367.700
+370.400
+374.100
+371.800
+375.200
+379.200
+382.700
+386.700
+391.600
+396.600
+404.100
+404.500
+397.200
+397.900
+401.900
+396.600
+398.000
+395.500
+391.500
+392.000
+NA
+NA
+NA

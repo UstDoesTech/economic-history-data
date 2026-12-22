@@ -1,0 +1,97 @@
+"c           VAR 0242      02049 TTL BLD    878-944               MD= 1E-37   "
+"c           REF 0242         LOC   34 WIDTH  9             DK   1 COL 44-52  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              VALUE OF TOTAL BUILDING PERMITS, DETROIT                      "
+"c              ----------------------------------------                      "
+"c                                                                            "
+"c              NBER SERIES:  02049                                           "
+"c              AREA COVERED:  U.S., DETROIT                                  "
+"c              UNITS:  MILLION CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE:  1878 - 1935                                 "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  1878-1907, CITY OF DETROIT ANNUAL REPORTS, FIRE      "
+"c              MARSHAL REPORTS; 1908-44, CORRESPONDENCE WITH DETROIT DEPT.   "
+"c              OF BUILDINGS AND SAFETY ENGINEERING.                          "
+"c                                                                            "
+"c              NOTES:  THIS SERIES IS THE SUM OF 02049A (VALUE OF PERMITS    "
+"c              FOR NEW BUILDINGS, DETROIT), AND 02061 (VALUE OF PERMITS FOR  "
+"c              ADDITIONS AND ALTERATIONS, DETROIT).                          "
+"c                  1878 DATUM COVERS FEBUARY 1, 1878 TO JAN. 31, 1879.       "
+"c              CALENDAR YEAR THEREAFTER.                                     "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 1/10/94.                          "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1878.
+1944.
+0.970000
+1.42000
+1.60000
+2.60000
+3.51000
+3.53000
+3.68000
+3.48000
+3.91000
+3.92000
+3.73000
+5.36000
+5.38000
+5.67000
+5.73000
+4.39000
+4.36000
+5.34000
+3.17000
+4.36000
+3.92000
+4.00000
+4.14000
+5.98000
+6.05000
+6.91000
+6.74000
+10.4600
+13.2800
+14.2300
+10.6800
+14.3000
+17.4200
+19.0000
+25.5900
+30.4300
+28.2000
+32.2400
+51.0700
+39.6700
+18.2300
+83.0000
+77.7400
+58.0900
+94.6200
+129.720
+160.060
+180.130
+183.720
+145.560
+129.260
+100.540
+48.3700
+23.0700
+8.68000
+3.95000
+8.84000
+21.2200
+43.1700
+52.9100
+51.4300
+61.6600
+81.1400
+75.8300
+54.9900
+36.2200
+27.2300

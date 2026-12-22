@@ -1,0 +1,57 @@
+"c           VAR 0652      02084CRR MAINT   888-916               MD= 1E-37   "
+"c           REF 0652         LOC  790 WIDTH  9             DK  13 COL 44-52  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              RAILROAD EXPENDITURES ON MAINTENANCE OF WAY AND STRUCTURES,   "
+"c              INTERSTATE COMMERCE COMMISSION, ANNUAL DATA 1888-1916         "
+"c              -----------------------------------------------------------   "
+"c                                                                            "
+"c              NBER SERIES: 02084C                                           "
+"c              AREA COVERED: U.S.                                            "
+"c              UNITS: MILLION CURRENT DOLLARS                                "
+"c              ANNUAL COVERAGE: 1888-1916                                    "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: ICC,"STATISTICS OF RAILWAYS," 1887/8, 1888/9, 1913,   "
+"c              1914, 1926, P. C, 1928, P.LXXVIII; 1935, P.S-113.             "
+"c                                                                            "
+"c              NOTES: CONTENT: INCLUDES ALL STEAM RAILWAYS BUT EXCLUDES      "
+"c              SWITCHING AND TERMINAL COMPANIES FROM 1908-35. YEAR ENDING    "
+"c              JUNE 30 FOR 1888-1916; DEC. 31 FOR 1916-35.                   "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1888.
+1916.
+134.400
+144.800
+152.700
+153.700
+164.200
+169.300
+143.700
+144.000
+160.300
+159.400
+173.300
+180.400
+211.200
+231.100
+248.400
+266.400
+261.300
+275.000
+311.700
+343.500
+329.400
+308.500
+368.500
+366.000
+367.400
+425.200
+423.600
+381.500
+421.500

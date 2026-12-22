@@ -1,0 +1,91 @@
+"c           VAR 0351      14075 ALL FED 3R 937-941               MD= 1E-37   "
+"c           REF 0351         LOC 3120 WIDTH  9             DK  50 COL 35-43  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              ALL OTHER LOANS, REPORTING MEMBER BANKS, FEDERAL RESERVE      "
+"c              SYSTEM                                                        "
+"c              --------------------------------------------------------      "
+"c                                                                            "
+"c              NBER SERIES:  14075                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  06/1937-12/1941                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FEDERAL RESERVE BOARD, BANKING AND MONETARY          "
+"c              STATISTICS.                                                   "
+"c                                                                            "
+"c              NOTES:  SERIES 14075 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1919-1938  (2)--ORIGINAL DATA, "
+"c              1937-1941.                                                    "
+"c                   DATA WERE DERIVED BY ADDING COMMERCIAL, INDUSTRIAL, AND  "
+"c              AGRICULTURAL LOANS, OPEN-MARKET PAPER, REAL ESTATE LOANS,     "
+"c              AND LOANS TO BANKS.                                           "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 2/8/94.                           "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1937.01
+1941.12
+NA
+NA
+NA
+NA
+NA
+7.59000
+7.66000
+7.87000
+8.02000
+8.12000
+8.02000
+7.90000
+7.69000
+7.58000
+7.51000
+7.39000
+7.24000
+7.12000
+7.01000
+7.00000
+7.02000
+7.04000
+7.03000
+7.05000
+6.94000
+6.87000
+6.88000
+6.89000
+6.87000
+6.88000
+6.97000
+7.02000
+7.24000
+7.36000
+7.46000
+7.54000
+7.44000
+7.43000
+7.49000
+7.50000
+7.55000
+7.55000
+7.62000
+7.66000
+7.79000
+7.97000
+8.77000
+8.31000
+8.36000
+8.51000
+8.74000
+8.92000
+9.10000
+9.32000
+9.56000
+9.77000
+9.96000
+10.2000
+10.3000
+10.4000

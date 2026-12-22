@@ -1,0 +1,185 @@
+"c           VAR 0127      04082 WP HIDES R 947-958               MD= 1E-37   "
+"c           REF 0127         LOC 1104 WIDTH  9             DK  18 COL 35-43  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              WHOLESALE PRICE OF HIDES, PACKER, HEAVY NATIVE STEERS,        "
+"c              CHICAGO                                                       "
+"c              ------------------------------------------------------        "
+"c                                                                            "
+"c              NBER SERIES:  04082                                           "
+"c              AREA COVERED:  U.S. --CHICAGO                                 "
+"c              UNITS:  CENTS PER POUND                                       "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1947-02/1958                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BLS,"PRICES AND PRICE RELATIVES FOR INDIVIDUAL       "
+"c              COMMODITIES IN THE REVISED INDEX, 1947-1950," GROUP 4:        "
+"c              HIDES, SKINS, AND LEATHER PRODUCTS (FEBRUARY, 1952);          "
+"c              SIMILARLY TITLED PUBLICATION FOR JANUARY- NOVEMBER, 1951:     "
+"c              VOL. 1, PRICES (FEBRUARY, 1952); DECEMBER, 1951 THROUGH       "
+"c              FEBRUARY, 1958; FROM MONTHLY ISSUES OF WHOLESALE PRICE        "
+"c              INDEX, PRICES AND PRICE RELATIVES FOR INDIVIDUAL              "
+"c              COMMODITIES.                                                  "
+"c                                                                            "
+"c              NOTES:  SERIES 04082 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)-- ORIGINAL DATA, 1890-1951 (2)--ORIGINAL DATA, "
+"c              1947-1958.                                                    "
+"c                   ACCORDING TO SPECIFICATION DESCRIPTION,"OVER 53          "
+"c              POUNDS" (BLS, MIMEOGRAPHED, SPECIFICATIONS OF GROUP 4,        "
+"c              HIDES, SKINS, LEATHER PRODUCTS GROUP, LS 52-2016, NOVEMBER,   "
+"c              1951); CODE NUMBER 04 11 11.                                  "
+"c                   MONTHLY BLS BULLETIN OMITS THE ORIGINAL DATA QUOTATION   "
+"c              FOR FEBRUARY, 1953 AND SHOWS ONLY THE INDEX.  THIS PRICE WAS  "
+"c              TAKEN FROM THE SURVEY OF CURRENT BUSINESS, APRIL, 1954.       "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c                                                                            "
+-12
+1947.01
+1958.12
+22.2000
+23.4000
+22.5000
+21.6000
+21.6000
+22.3000
+25.3000
+28.7000
+29.4000
+33.6000
+36.8000
+34.8000
+29.5000
+24.8000
+21.0000
+23.4000
+26.0000
+26.5000
+28.9000
+28.2000
+27.5000
+25.8000
+28.1000
+25.1000
+25.7000
+21.6000
+19.7000
+19.3000
+20.2000
+20.2000
+18.3000
+22.4000
+23.5000
+23.4000
+23.5000
+22.1000
+20.1000
+19.2000
+20.3000
+19.9000
+20.6000
+23.1000
+26.1000
+29.6000
+31.6000
+30.7000
+31.2000
+34.2000
+36.8000
+33.8000
+33.8000
+33.0000
+33.0000
+33.0000
+33.0000
+30.8000
+32.3000
+31.0000
+21.6000
+18.8000
+14.0000
+13.3000
+12.8000
+10.3000
+14.3000
+14.8000
+15.5000
+17.5000
+16.0000
+16.0000
+17.0000
+16.5000
+12.0000
+13.7000
+12.8000
+13.8000
+15.3000
+15.0000
+15.8000
+17.0000
+17.0000
+14.8000
+15.3000
+12.3000
+12.0000
+10.3000
+10.8000
+10.8000
+12.8000
+11.8000
+12.3000
+13.3000
+12.3000
+11.3000
+12.3000
+9.80000
+10.8000
+10.8000
+10.5000
+11.8000
+10.8000
+12.0000
+13.5000
+13.8000
+14.8000
+14.8000
+13.3000
+13.3000
+10.3000
+11.0000
+10.5000
+12.3000
+12.3000
+12.8000
+13.3000
+13.8000
+14.8000
+12.8000
+12.8000
+10.8000
+10.3000
+9.00000
+9.50000
+9.50000
+10.8000
+11.8000
+13.3000
+13.8000
+12.3000
+11.8000
+10.3000
+9.30000
+9.50000
+9.20000
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

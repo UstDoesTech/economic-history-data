@@ -1,0 +1,202 @@
+"c           VAR 0523      01127 GASOLIN 3R 917-930               MD= 1E-37   "
+"c           REF 0523         LOC  879 WIDTH  9             DK  14 COL 62-70  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              GASOLINE, TOTAL DOMESTIC DEMAND                               "
+"c              -------------------------------                               "
+"c                                                                            "
+"c              NBER SERIES:  01127                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF BARRELS OF 42 U.S. GALLONS                "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  08/1917-12/1930                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUREAU OF MINES, PETROLEUM REFINERY STATISTICS,      "
+"c              VARIOUS ISSUES OF MINERALS YEARBOOK, MONTHLY PETROLEUM        "
+"c              STATEMENTS, MINERAL INDUSTRY SURVEYS, AND SURVEY OF CURRENT   "
+"c              BUSINESS.                                                     "
+"c                                                                            "
+"c              NOTES:  SERIES 01127 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1917-1930 (2)--ORIGINAL DATA,  "
+"c              1926-1962.                                                    "
+"c                   DATA WERE COMPUTED BY THE BUREAU OF MINES FROM STOCKS    "
+"c              AT FIRST OF MONTH, PLUS PRODUCTION, PLUS IMPORTS, MINUS       "
+"c              EXPORTS, MINUS STOCKS AT END OF MONTH.  THE BUREAU OF MINES   "
+"c              PREFERS TO CALL THESE ESTIMATES"DEMAND" RATHER THAN           "
+"c              CONSUMPTION, SINCE THERE ARE SUBSTANTIAL UNREPORTED STOCKS.   "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1917.01
+1930.12
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+6.41000
+5.86000
+4.93000
+3.97000
+3.89000
+3.44000
+3.50000
+5.22000
+6.31000
+7.47000
+7.30000
+8.42000
+8.08000
+6.78000
+7.13000
+5.84000
+5.00000
+4.03000
+4.43000
+4.79000
+5.80000
+7.80000
+7.29000
+9.44000
+8.96000
+8.75000
+8.06000
+6.78000
+5.67000
+5.62000
+5.91000
+6.10000
+7.07000
+9.02000
+10.1800
+10.3500
+11.4200
+10.7400
+9.16000
+8.73000
+6.90000
+7.02000
+5.36000
+8.24000
+7.94000
+8.44000
+10.5500
+10.9000
+12.0200
+10.4300
+10.8300
+8.35000
+7.45000
+6.73000
+6.26000
+9.06000
+9.17000
+11.9000
+12.0700
+13.4800
+13.9000
+12.0900
+11.6800
+11.2300
+10.3400
+10.8800
+9.05000
+10.6300
+11.5600
+13.8700
+13.2900
+15.5100
+16.5500
+15.2500
+14.6500
+12.7300
+12.7800
+11.9200
+9.63000
+10.9600
+14.5800
+15.8900
+16.4200
+18.6100
+19.8200
+16.8700
+18.0300
+16.6100
+15.6600
+14.3900
+13.2100
+14.8900
+19.0100
+20.4600
+20.7200
+22.8800
+22.3200
+20.1800
+19.8300
+18.0200
+17.9500
+17.5000
+15.7400
+19.2300
+20.8100
+24.1800
+23.7700
+24.7200
+26.8600
+22.9700
+23.9400
+20.6700
+21.4200
+17.7000
+18.3300
+22.5000
+23.2300
+26.4800
+27.5400
+29.5200
+29.5600
+28.4000
+25.5100
+24.4800
+23.5500
+20.6900
+21.3200
+24.3200
+25.5600
+28.3600
+29.5700
+32.5300
+33.1700
+29.7700
+30.7000
+25.9400
+26.5800
+22.8200
+22.7800
+27.2700
+32.0000
+34.4500
+32.8800
+37.1100
+37.6500
+34.3400
+32.9200
+31.3700
+26.8900
+24.9300
+25.8200
+30.2200
+33.6100
+35.6600
+35.1400
+37.7800
+36.7200
+37.2400
+31.4400
+30.1800
+28.6400

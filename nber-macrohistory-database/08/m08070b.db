@@ -1,0 +1,129 @@
+"c           VAR 0144      08070 FOOD PRO R 947-954               MD= 1E-37   "
+"c           REF 0144         LOC 1257 WIDTH  9             DK  20 COL 62-70  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              FACTORY PAYROLLS, FOOD PRODUCTS, BUREAU OF LABOR STATISTICS,  "
+"c              NATIONAL BUREAU OF ECONOMIC RESEARCH.                         "
+"c              ------------------------------------------------------------  "
+"c                                                                            "
+"c              NBER SERIES:  08070                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1947-03/1954                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DATA HAVE BEEN DERIVED BY MULTIPLYING EMPLOYMENT     "
+"c              (SEE SERIES 08012) WITH AVERAGE WEEKLY EARNINGS, SEE BUREAU   "
+"c              OF LABOR STATISTICS, EMPLOYMENT, HOURS, AND EARNINGS,         "
+"c              MANUFACTURING DIVISION, NONDURABLE GOODS SUBDIVISION, FOOD    "
+"c              AND KINDRED PRODUCTS RELEASES LS 53-3122 (FEBRUARY, 1953)     "
+"c              AND (APRIL, 1953) FOR DATA THROUGH 1952; THEREAFTER, MONTHLY  "
+"c              LABOR REVIEW.                                                 "
+"c                                                                            "
+"c              NOTES:  SERIES 08070 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1919-1942 (2)--ORIGINAL DATA,  "
+"c              1947-1954.                                                    "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1947.01
+1954.12
+52.6800
+50.0500
+49.4700
+49.9000
+51.9000
+55.4900
+61.5000
+69.1000
+70.5700
+64.4400
+61.9300
+60.7200
+55.8800
+54.2200
+53.5900
+50.8600
+53.3300
+61.2700
+66.3600
+66.6400
+74.7400
+67.0500
+63.0100
+60.9000
+56.6400
+54.8000
+54.4300
+54.3400
+56.7700
+60.1700
+65.1600
+70.3800
+70.4400
+66.6800
+61.9200
+59.9000
+56.8600
+54.7700
+55.3100
+55.1800
+57.4400
+61.2300
+67.8200
+72.9600
+74.2900
+69.2700
+66.8700
+66.2900
+63.8300
+61.3600
+61.1300
+61.5100
+63.0000
+67.7000
+72.6500
+77.4300
+79.9900
+75.2700
+70.3800
+68.6600
+64.6500
+63.8100
+63.5200
+63.9000
+65.7900
+71.4100
+76.0400
+79.3300
+82.5100
+77.7100
+73.8200
+71.7900
+68.2900
+66.8500
+66.9100
+66.3900
+69.5400
+73.6500
+79.1900
+83.2100
+87.1600
+80.8100
+77.2600
+72.7800
+69.4000
+67.1000
+67.3300
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

@@ -1,0 +1,43 @@
+"c           VAR 0102      08191 WG CONST A 919-938               MD= 1E-37   "
+"c           REF 0102         LOC  879 WIDTH  9             DK  14 COL 62-70  "
+"c                                                 EXP DEC=  3                "
+"c                                                                            "
+"c              WAGES IN CONSTRUCTION                                         "
+"c              ---------------------                                         "
+"c                                                                            "
+"c              NBER SERIES:  08191                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1919-1938                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  SIMON KUZNETS, NATIONAL INCOME AND ITS COMPOSITION,  "
+"c              1919-1938, VOLUME II, 1941, WORKSHEETS FOR TABLE C2, P.641.   "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1919.
+1938.
+1.36400
+1.95400
+1.35800
+1.64600
+2.56100
+2.59900
+2.65400
+3.04200
+2.90200
+2.89700
+2.92400
+2.40400
+1.57700
+0.878000
+0.565000
+0.643000
+0.725000
+1.03600
+1.23800
+1.05800

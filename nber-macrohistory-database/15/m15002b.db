@@ -1,0 +1,112 @@
+"c           VAR 0022      15002 FED TAX 3R 953-959               MD= 1E-37   "
+"c           REF 0022         LOC  159 WIDTH  9             DK   3 COL 35-43  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              FEDERAL BUDGET RECEIPTS, INCOME TAX                           "
+"c              -----------------------------------                           "
+"c                                                                            "
+"c              NBER SERIES:  15002                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  02/1954-04/1959                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. TREASURY DEPARTMENT, MONTHLY STATEMENT OF       "
+"c              RECEIPTS AND EXPENDITURES OF THE U.S. GOVERNMENT, FEBRUARY    "
+"c              1954 AND FOLLOWING ISSUES.                                    "
+"c                                                                            "
+"c              NOTES:  SERIES 15002 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1910-1953  (2)--ORIGINAL DATA, "
+"c              1953-1959.                                                    "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1953.01
+1959.12
+NA
+4089.50
+10282.2
+2661.30
+3273.10
+8810.50
+2182.70
+3300.60
+4783.10
+1829.50
+3225.50
+3724.50
+3901.20
+4506.90
+11220.8
+2561.30
+3099.50
+9581.80
+1819.00
+2970.60
+3955.10
+1636.80
+3126.50
+2811.50
+3477.30
+4071.20
+9278.60
+3635.20
+3969.50
+9162.90
+1708.10
+3446.70
+4389.20
+1583.60
+3424.60
+3567.30
+3515.40
+4986.70
+10771.9
+3874.90
+4713.00
+10652.2
+2281.50
+3891.30
+5395.30
+1977.60
+3815.30
+4215.90
+3586.70
+5153.40
+10195.2
+4165.90
+5089.20
+10775.1
+1857.00
+4161.10
+6290.20
+1965.50
+3879.70
+4753.80
+3519.50
+5147.00
+9195.60
+4060.10
+4702.10
+9570.30
+1931.50
+3915.10
+6175.60
+1761.70
+4054.10
+4931.60
+3368.10
+5563.10
+8397.40
+4478.10
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

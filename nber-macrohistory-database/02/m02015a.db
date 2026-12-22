@@ -1,0 +1,120 @@
+"c           VAR 0367      02015 APT HSES R 919-925               MD= 1E-37   "
+"c           REF 0367         LOC 1159 WIDTH  9             DK  19 COL 35-43  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              APARTMENT HOUSES, VALUE OF CONTRACTS, F. W. DODGE CORP.       "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES:  02015                                           "
+"c              AREA COVERED:  U.S., 27 STATES                                "
+"c              UNITS:  MILLION CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1919 - 12/1925                          "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  1919-25:  DODGE CORPORATION FILES.                   "
+"c                                                                            "
+"c              NOTES:  SERIES 02015 IS PRESENTED HERE AS 4 VARIABLES:  (1)   "
+"c              ORIGINAL DATA, 27 STATES, 1919-25; (2) ORIGINAL DATA, 36      "
+"c              STATES, 1923-28; (3) ORIGINAL DATA, 37 STATES, 1925-56; (4)   "
+"c              ORIGINAL DATA, 48 STATES, 1956-63.                            "
+"c                  CONTENT FOR THIS SERIES CONSISTS OF (1) APARTMENT         "
+"c              BUILDINGS (ALL BUILDINGS DESIGNED TO HOUSE FAMILIES AND CON-  "
+"c              TAINING THREE OR MORE DWELLING UNITS); (2) DORMITORIES OF     "
+"c              SCHOOLS OR INSTITUTIONS, NURSES OR STAFF HOMES, FRATERNITY    "
+"c              AND SORORITY HOUSES, ETC; (3) APARTMENT HOTELS, DESIGNED      "
+"c              PRIMARILY TO HOUSE FAMILIES ON A RELATIVELY PERMANENT BASIS   "
+"c              (INCLUDED 1919-42 ONLY; THEREAFTER INCLUDED IN"HOTELS,"       "
+"c              SERIES 02016).                                                "
+"c                  FOR FURTHER INFORMATON SEE INTRODUCTORY NOTE ON F. W.     "
+"c              DODGE CORP. DATA.                                             "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-12
+1919.01
+1925.12
+2.30000
+5.70000
+10.9000
+17.1000
+23.7000
+32.7000
+31.2000
+22.2000
+14.0000
+21.9000
+20.4000
+16.9000
+10.6000
+13.1000
+13.1000
+23.7000
+14.9000
+7.00000
+9.70000
+6.60000
+9.10000
+11.9000
+12.6000
+6.50000
+8.70000
+13.8000
+21.0000
+30.8000
+31.6000
+27.0000
+24.9000
+26.6000
+40.3000
+36.4000
+41.4000
+45.9000
+34.4000
+32.1000
+56.2000
+53.4000
+55.7000
+55.8000
+43.3000
+37.5000
+35.4000
+44.7000
+45.4000
+53.4000
+53.0000
+46.1000
+83.0000
+74.5000
+58.3000
+54.6000
+47.2000
+49.2000
+43.9000
+66.0000
+72.1000
+68.3000
+70.8000
+59.3000
+87.5000
+90.4000
+75.1000
+60.2000
+46.7000
+57.9000
+56.4000
+73.9000
+73.3000
+78.4000
+54.8000
+52.5000
+85.2000
+111.200
+96.1000
+77.9000
+81.5000
+106.600
+91.5000
+118.800
+117.700
+119.700

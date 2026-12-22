@@ -1,0 +1,92 @@
+"c           VAR 0333      02104 PVT HSNG R 959-963               MD= 1E-37   "
+"c           REF 0333         LOC  853 WIDTH  9             DK  14 COL 44-52  "
+"c                                                                            "
+"c                                                                            "
+"c              NEW PRIVATE HOUSING UNITS AUTHORIZED BY BUILDING PERMIT,      "
+"c              NUMBER, BLS-BUREAU OF THE CENSUS                              "
+"c              --------------------------------------------------------      "
+"c                                                                            "
+"c              NBER SERIES:  02104                                           "
+"c              AREA COVERED:  U.S. (SEE NOTE)                                "
+"c              UNITS:  NUMBER OF UNITS                                       "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1959 - 12/1963                          "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  JANUARY 1959- DECEMBER 1963 (10,000                  "
+"c              PERMIT ISSUING PLACES): "CONSTRUCTION REPORTS, HOUSING        "
+"c              STARTS,"  NO. C20-50, AUGUST 1963, TABLE 6; NO. C20-63,       "
+"c              SEPTEMBER 1964, TABLE 6.                                      "
+"c                                                                            "
+"c              NOTES:  SERIES 02104 IS PRESENTED HERE AS 3 VARIABLES:  (1)   "
+"c              ORIGINAL DATA, URBAN PLACES, 1939-54; (2) ORIGINAL DATA,      "
+"c              6600 PERMIT-ISSUING PLACES, 1954-60; (3) ORIGINAL DATA,       "
+"c              10,000 PERMIT-ISSUING PLACES, 1959-63.                        "
+"c                  FOR FURTHER DETAILS SEE INTRODUCTORY NOTES ON BLS-CENSUS  "
+"c              BUILDING PERMIT DATA.                                         "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-12
+1959.01
+1963.12
+75716.0
+78999.0
+118963.
+127852.
+120791.
+120891.
+112262.
+106432.
+102492.
+94592.0
+75835.0
+73503.0
+62358.0
+68101.0
+89003.0
+101172.
+103473.
+94847.0
+86307.0
+93681.0
+84944.0
+81630.0
+73890.0
+58642.0
+59683.0
+58797.0
+92664.0
+94048.0
+105358.
+104551.
+92855.0
+108591.
+90299.0
+98046.0
+87329.0
+71659.0
+73189.0
+74625.0
+101421.
+120773.
+117512.
+106992.
+105849.
+110962.
+95204.0
+107611.
+94469.0
+77994.0
+81415.0
+76185.0
+104538.
+125773.
+133759.
+113919.
+116681.
+110031.
+110819.
+123163.
+95046.0
+93699.0

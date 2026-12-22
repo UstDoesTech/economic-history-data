@@ -1,0 +1,174 @@
+"c           VAR 0019      04057 WI ALLCM R 903-938               MD= 1E-37   "
+"c           REF 0019         LOC  132 WIDTH  9             DK   2 COL 71-79  "
+"c                                                                            "
+"c                                                                            "
+"c              INDEX OF WHOLESALE PRICES, ALL COMMODITIES (20 FOODS, 25 RAW  "
+"c              MATERIALS)                                                    "
+"c              ------------------------------------------------------------  "
+"c                                                                            "
+"c              NBER SERIES:  04057                                           "
+"c              AREA COVERED:  FRANCE                                         "
+"c              UNITS:  JULY, 1914=100                                        "
+"c              ANNUAL COVERAGE:  1903-1938                                   "
+"c              QUARTERLY COVERAGE:  FIRST, 1902-FOURTH, 1933                 "
+"c              MONTHLY COVERAGE:  01/1913-08/1939                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  STATISTIQUE GENERALE DE LA FRANCE.  QUARTERLY DATA,  "
+"c                                                                            "
+"c              1902-1914 ARE FROM BULLETIN DE LA STATISTIQUE DE LA FRANCE,   "
+"c              OCTOBER, 1912, P.25 AND JANUARY, 1919, P.109.  MONTHLY DATA,  "
+"c              1913-1931 ARE FROM INDICES GENERAUX DU MOUVEMENT ECONOMIQUE   "
+"c              EN FRANCE DE 1901 A 1931, PP.120-123, 158. DATA FOR           "
+"c              1932-1934 ARE FROM BULLETIN DE LA STATISTIQUE.                "
+"c                                                                            "
+"c              NOTES:  THE QUARTERLY DATA ORIGINALLY APPEARS ON 1901-10=100  "
+"c              BASE AND HAS HERE (NBER) BEEN CONVERTED TO THE JULY,          "
+"c              1914=100 BASE (TO AGREE WITH THE MONTHLY SERIES GIVEN ON THE  "
+"c              JULY, 1914 BASE) BY DIVIDING THE ORIGINAL DATA BY BY 113.2,   "
+"c              THE VALUE OF JULY, 1914 ON THE 1901-10 BASE AND MULTIPLYING   "
+"c              BY 100.  THE FIGURE, 113.2, IS GIVEN BY DE BERNONVILLE IN     "
+"c              JOURNAL DE LA SOCIETE DE STATISTIQUE DE PARIS, JUNE 1924,     "
+"c              P.244.  IT WILL BE NOTED THAT THE QUARTERLY DATA AS THUS      "
+"c              CONVERTED WILL AGREE WITH THE QUARTERLY AVERAGES COMPUTED     "
+"c              FROM MONTHLY DATA, BEGINNING IN 1913.                         "
+"c                   FOR A DESCRIPTION OF THE INDEX, SEE JOURNAL DE SOCIETE   "
+"c              DE STATISTIQUE DE PARIS, JUNE, 1924, P.234, AND THE SOURCES   "
+"c              MENTIONED IN"SOURCES" ABOVE.                                  "
+"c                   MONTHLY DATA ARE FOR THE END OF THE MONTH.  QUARTERLY    "
+"c              DATA ARE AVERAGES FOR THE QUARTER.                            "
+"c                   FIGURES ARE UNWEIGHTED ARITHMETICAL AVERAGES.            "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1902.1
+1933.4
+84.0000
+84.0000
+83.0000
+82.0000
+85.0000
+87.0000
+84.0000
+83.0000
+84.0000
+83.0000
+83.0000
+84.0000
+86.0000
+87.0000
+87.0000
+88.0000
+89.0000
+91.0000
+91.0000
+95.0000
+97.0000
+99.0000
+96.0000
+93.0000
+90.0000
+89.0000
+90.0000
+87.0000
+87.0000
+90.0000
+90.0000
+91.0000
+94.0000
+96.0000
+97.0000
+95.0000
+100.000
+101.000
+99.0000
+101.000
+103.000
+106.000
+105.000
+103.000
+103.000
+103.000
+102.000
+101.000
+102.000
+102.000
+103.000
+109.000
+127.000
+138.000
+145.000
+161.000
+183.000
+194.000
+190.000
+202.000
+228.000
+262.000
+279.000
+300.000
+326.000
+339.000
+355.000
+364.000
+349.000
+336.000
+359.000
+412.000
+532.000
+555.000
+518.000
+475.000
+389.000
+341.000
+342.000
+337.000
+316.000
+325.000
+335.000
+358.000
+420.000
+418.000
+423.000
+450.000
+523.000
+467.000
+491.000
+513.000
+525.000
+536.000
+568.000
+616.000
+647.000
+707.000
+814.000
+702.000
+645.000
+643.000
+626.000
+608.000
+626.000
+641.000
+633.000
+635.000
+650.000
+633.000
+615.000
+595.000
+572.000
+552.000
+542.000
+507.000
+493.000
+484.000
+453.000
+418.000
+421.000
+418.000
+398.000
+391.000
+388.000
+387.000
+392.000
+385.000

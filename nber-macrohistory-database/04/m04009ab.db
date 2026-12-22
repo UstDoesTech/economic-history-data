@@ -1,0 +1,71 @@
+"c           VAR 0130      4009A HIDES WP R 921-923               MD= 1E-37   "
+"c           REF 0130         LOC 1131 WIDTH  9             DK  18 COL 62-70  "
+"c                                                                            "
+"c                                                                            "
+"c              HIDES, WHOLESALE PRICE                                        "
+"c              ----------------------                                        "
+"c                                                                            "
+"c              NBER SERIES:  04009A                                          "
+"c              AREA COVERED:  GERMANY --FRANKFORT                            "
+"c              UNITS:  MARKS PER 100 KILOGRAMS                               "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1921-12/1923                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  STATISTICHES JAHRBUCH FUR DAS DEUTSCHE REICH,        "
+"c              1921/1922, P.283, AND FOLLOWING TWO ISSUES.                   "
+"c                                                                            "
+"c              NOTES:  SERIES 04009A IS PRESENTED HERE AS TWO                "
+"c              VARIABLES--(1)-- ORIGINAL DATA, 1890-1917, 1919, 1924-1934    "
+"c              (2)--ORIGINAL DATA, 1921-1923.                                "
+"c                   THE 1921-1923 DATA HAVE NOT BEEN CONVERTED TO GOLD       "
+"c              MARKS AS IN OTHER SERIES IN ORDER TO SHOW THE EFFECTS OF      "
+"c              INFLATION (NBER NOTE).                                        "
+"c                   DATA ARE CONVERTED FROM MARKS PER POUND TO MARKS PER     "
+"c              100 KILOGRAMS BY MULTIPLYING BY 200.                          "
+"c                   NO DATA ARE GIVEN FOR HIDES AT MUNICH.  THIS SERIES IS   "
+"c              TAKEN FROM YOUNG COWS, SALTED, AT FRANKFORT.  SEE             "
+"c              STATISTISCHES JAHRBUCH, 1922, P.283 AND FOLLOWING ISSUES.     "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 1/25/94.                          "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1921.01
+1923.12
+1800.00
+1400.00
+1400.00
+1700.00
+2100.00
+2400.00
+2600.00
+3000.00
+4000.00
+5000.00
+5500.00
+3400.00
+5000.00
+6000.00
+7500.00
+7500.00
+9500.00
+11500.0
+17000.0
+42000.0
+52000.0
+160000.
+240000.
+260000.
+430000.
+650000.
+600000.
+800000.
+0.140000E+07
+0.400000E+07
+0.120000E+08
+0.140000E+09
+0.600000E+10
+0.160000E+10
+200.000
+160.000

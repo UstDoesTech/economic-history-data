@@ -1,0 +1,119 @@
+"c           VAR 0493      02022 NDST BLD R 919-925               MD= 1E-37   "
+"c           REF 0493         LOC 2293 WIDTH  9             DK  37 COL 35-43  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              CONTRACTS FOR INDUSTRIAL BUILDINGS, VALUE, F. W. DODGE CORP.  "
+"c              ------------------------------------------------------------  "
+"c                                                                            "
+"c              NBER SERIES: 02022                                            "
+"c              AREA COVERED: U.S., 27 STATES                                 "
+"c              UNITS: MILLION CURRENT DOLLARS                                "
+"c              ANNUAL COVERAGE: NONE                                         "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: 01/1919-12/1925                             "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: F. W. DODGE CORP. FILES                               "
+"c                                                                            "
+"c              NOTES: SERIES 02022 IS PRESENTED HERE AS 4 VARIABLES: (1)     "
+"c              ORIGINAL DATA, 27 STATES, 1919-25; (2) ORIGINAL DATA, 36      "
+"c              STATES, 1923-28; (3) ORIGINAL DATA, 37 STATES 1925-56; (4)    "
+"c              ORIGINAL DATA, 48 STATES, 1956-63.                            "
+"c                  CONTENT: MANUFACTURING, ASSEMBLY AND WAREHOUSE BUILDINGS  "
+"c              IN PROCESSING OR MECHANICAL INDUSTRIES; REFRIGERATION, ICE    "
+"c              AND COLD STORAGE PLANTS OF WAREHOUSE; INDUSTRIAL GRAIN        "
+"c              ELEVATORS AND STORAGE SILOS; DRY CLEANING PLANTS, LAUNDRIES,  "
+"c              AND LIGHT MANUFACTURING BUILDINGS. PIPE LINES AND OIL AND     "
+"c              GAS WELLS ARE INCLUDED EXCEPT FOR 1956-63, 48-STATE SEGMENT.  "
+"c              INDUSTRIAL POWER PLANTS ARE EXCLUDED THROUGHOUT.              "
+"c                  FOR FURTHER INFORMATION SEE INTRODUCTORY NOTES ON F. W.   "
+"c              DODGE CORP. DATA.                                             "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-12
+1919.01
+1925.12
+17.9000
+9.80000
+14.9000
+19.5000
+36.4000
+36.8000
+51.6000
+62.4000
+42.0000
+71.8000
+69.8000
+65.1000
+88.7000
+59.4000
+94.0000
+53.8000
+46.1000
+43.2000
+32.5000
+29.7000
+39.1000
+23.8000
+27.6000
+17.2000
+14.8000
+8.70000
+10.5000
+12.5000
+17.9000
+12.2000
+11.2000
+9.80000
+10.8000
+16.8000
+16.4000
+11.7000
+15.0000
+10.1000
+18.5000
+20.7000
+22.4000
+18.5000
+25.6000
+56.0000
+20.6000
+25.6000
+27.1000
+18.1000
+15.2000
+19.9000
+31.6000
+22.5000
+37.2000
+19.6000
+17.3000
+13.2000
+16.3000
+19.8000
+22.4000
+19.9000
+10.4000
+15.0000
+17.8000
+15.6000
+14.5000
+15.2000
+13.2000
+14.4000
+17.6000
+14.3000
+15.4000
+24.3000
+15.6000
+14.3000
+16.9000
+31.8000
+20.6000
+15.3000
+19.6000
+19.7000
+35.7000
+28.3000
+37.0000
+24.1000

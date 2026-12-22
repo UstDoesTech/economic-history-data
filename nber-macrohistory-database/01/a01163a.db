@@ -1,0 +1,92 @@
+"c           VAR 0699      01163A COKE   1A 880-946               MD= 1E-37   "
+"c           REF 0699         LOC 2463 WIDTH  9             DK  39 COL 71-79  "
+"c                                                                            "
+"c                                                                            "
+"c              TOTAL COKE OVENS IN EXISTENCE                                 "
+"c              -----------------------------                                 "
+"c                                                                            "
+"c              NBER SERIES:  01163A                                          "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  NUMBER OF OVENS                                       "
+"c              ANNUAL COVERAGE:  1880-1946                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  NBER                                                 "
+"c                                                                            "
+"c              NOTES:  THIS SERIES WAS CALCULATED BY NBER BY ADDING THE      "
+"c              NUMBER OF BEEHIVE AND BYPRODUCT COKE OVENS (NBER SERIES       "
+"c              01162 AND 01163, REPECTIVELY).                                "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "                                 "
+"c                                                                            "
+-1
+1880.
+1946.
+12372.0
+14119.0
+16356.0
+18304.0
+19557.0
+20116.0
+22597.0
+26001.0
+30059.0
+34165.0
+37158.0
+40057.0
+42002.0
+44201.0
+44772.0
+45565.0
+46944.0
+47668.0
+48383.0
+49603.0
+58484.0
+63951.0
+69069.0
+79334.0
+83599.0
+87508.0
+93901.0
+99680.0
+101218.
+103982.
+104440.
+103879.
+102230.
+102650.
+99755.0
+99378.0
+98864.0
+95896.0
+93914.0
+92939.0
+86179.0
+77156.0
+75170.0
+73505.0
+71845.0
+68877.0
+64274.0
+62270.0
+53832.0
+42731.0
+36738.0
+34696.0
+32493.0
+29910.0
+27169.0
+26534.0
+25861.0
+24912.0
+23540.0
+23666.0
+27884.0
+31685.0
+29598.0
+31919.0
+30898.0
+26689.0
+27358.0

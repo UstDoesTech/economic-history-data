@@ -1,0 +1,115 @@
+"c           VAR 0137      02250 TTL BLD    856-935               MD= 1E-37   "
+"c           REF 0137         LOC 1213 WIDTH  9             DK  20 COL 26-34  "
+"c                                                                            "
+"c                                                                            "
+"c              INDEX OF NUMBER OF TOTAL NEW BUILDINGS, LONG                  "
+"c              --------------------------------------------                  "
+"c                                                                            "
+"c              NBER SERIES:  02250                                           "
+"c              AREA COVERED:  U.S., 1 TO 29 CITIES                           "
+"c              UNITS:  1920-30 = 100                                         "
+"c              ANNUAL COVERAGE:  1856-1935                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  CLARENCE D. LONG, JR.,"BUILDING CYCLES AND THE       "
+"c              THEORY OF INVESTMENT," (PRINCETON UNIVERSITY PRESS, 1940)     "
+"c              APPENDIX B, SECTION 3."                                       "
+"c                                                                            "
+"c              NOTES:  THIS SERIES AND SERIES 02251 AND 02252 ARE BASED ON   "
+"c              THE SAME LIST OF CITIES. (SEE INTRODUCTORY NOTES ON LONG      "
+"c              DATA AND THE SOURCE CITED ABOVE.)  THE COVERAGE WAS LIMITED   "
+"c              TO PHILADELPHIA THROUGH 1862.  IN 1863                        "
+"c              MANHATTAN AND THE BRONX WERE ADDED.  THE NUMBER OF CITIES     "
+"c              INCLUDED WAS INCREASED GRADUALLY UNTIL THE FULL COMPLEMENT    "
+"c              OF TWENTY- NINE CITIES WAS REACHED IN 1912.  THE BASE IS THE  "
+"c              ANNUAL AVERAGE IN 1920-1930 OF THE TOTAL NUMBER OF            "
+"c              BUILDINGS, IN THE RESPECTIVE CATEGORIES,  IN THE CITIES       "
+"c              INCLUDED IN THE INDEX FOR THE PARTICULAR YEAR BEING           "
+"c              MENTIONED.                                                    "
+"c                                                                            "        
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c                                                                            "
+-1
+1856.
+1935.
+21.0000
+18.0000
+18.0000
+22.0000
+27.0000
+18.0000
+26.0000
+28.0000
+16.0000
+22.0000
+29.0000
+38.0000
+47.0000
+54.0000
+52.0000
+62.0000
+52.0000
+47.0000
+30.0000
+29.0000
+25.0000
+26.0000
+19.0000
+19.0000
+14.0000
+18.0000
+20.0000
+24.0000
+27.0000
+33.0000
+37.0000
+34.0000
+30.0000
+36.0000
+34.0000
+30.0000
+35.0000
+26.0000
+24.0000
+27.0000
+25.0000
+26.0000
+20.0000
+24.0000
+17.0000
+23.0000
+22.0000
+24.0000
+29.0000
+39.0000
+42.0000
+39.0000
+37.0000
+46.0000
+46.0000
+46.0000
+46.0000
+43.0000
+42.0000
+48.0000
+52.0000
+36.0000
+23.0000
+67.0000
+58.0000
+81.0000
+112.000
+133.000
+139.000
+144.000
+128.000
+102.000
+89.0000
+67.0000
+48.0000
+43.0000
+20.0000
+15.0000
+15.0000
+23.0000

@@ -1,0 +1,91 @@
+"c           VAR 0125      02227 MIL FCL    915-962               MD= 1E-37   "
+"c           REF 0125         LOC 1105 WIDTH  9             DK  18 COL 44-52  "
+"c                                                                            "
+"c                                                                            "
+"c              MILITARY FACILITIES, BLS-DEPT. OF COMMERCE (CURRENT DOLLARS)  "
+"c              ------------------------------------------------------------  "
+"c                                                                            "
+"c              NBER SERIES:  02227                                           "
+"c              AREA COVERED:  U.S. (SEE NOTE)                                "
+"c              UNITS:  MILLION CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE:  1915-62                                     "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUREAU OF LABOR STATISTICS; BUSINESS AND DEFENSE     "
+"c              SERVICES ADMINISTRATION, DEPT. OF COMMERCE; BUREAU OF THE     "
+"c              CENSUS (SEE NOTE)                                             "
+"c                                                                            "
+"c              NOTES:  THIS SERIES REPRESENTS ONE COMPONENT OF THE OFFICIAL  "
+"c              SERIES ON NEW PUBLIC CONSTRUCTION (02193).  MONTHLY DATA ARE  "
+"c              AVAILABLE IN THE SOURCE FOR 1934-62. THE DATA INCLUDE ALL     "
+"c              FEDERALLY OWNED CONSTRUCTION PROJECTS AT MILITARY             "
+"c              ESTABLISHMENTS EXCEPT FOR:  (1) CAPEHART HOUSING, AND         "
+"c              REHABILITATION OF WHERRY HOUSING FOR THE ARMED SERVICES (2)   "
+"c              INDUSTRIAL FACILITIES, AND (3) THE CORPS OF ENGINEERS-CIVIL   "
+"c              WORKS PROGRAM.  MILITARY CONSTRUCTION BY STATES SUCH AS       "
+"c              ARMORIES AND RIFLE RANGES, IS EXCLUDED.  TYPES OF PROJECTS    "
+"c              COVERED INCLUDE TROOP HOUSING, ADMINISTRATION AND TRAINING    "
+"c              BUILDINGS, WAREHOUSES, MESS HALLS, RECREATION CENTERS,        "
+"c              EDUCATIONAL FACILITIES, HOSPITALS, AIRFIELDS, MISSILE SITES,  "
+"c              FLEET FACILITIES, COMMUNICATION NETWORKS, ETC.                "
+"c                  ESTIMATES OF VALUE OF CONSTRUCTION PUT IN PLACE ARE       "
+"c              BASED ON MONTHLY REPORTS FROM THE AGENCIES SUPERVISING        "
+"c              CONSTRUCTION; OR, FOR PROGRAMS CONSISTING OF A NUMBER OF      "
+"c              SMALL PROJECTS, ON ANNUAL DATA FROM THE FEDERAL BUDGET.       "
+"c                  SEE INTRODUCTORY NOTES ON BLS-DEPT. OF COMMERCE SERIES    "
+"c              AND LIPSEY & PRESTON, PP. 268-269.                            "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-1
+1915.
+1962.
+17.0000
+21.0000
+608.000
+1555.00
+1089.00
+161.000
+49.0000
+25.0000
+16.0000
+9.00000
+8.00000
+11.0000
+12.0000
+15.0000
+19.0000
+29.0000
+40.0000
+34.0000
+36.0000
+47.0000
+37.0000
+29.0000
+37.0000
+62.0000
+125.000
+385.000
+1620.00
+5016.00
+2550.00
+837.000
+690.000
+188.000
+204.000
+158.000
+137.000
+177.000
+887.000
+1387.00
+1290.00
+1003.00
+1287.00
+1360.00
+1287.00
+1402.00
+1465.00
+1366.00
+1371.00
+1222.00

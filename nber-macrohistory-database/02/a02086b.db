@@ -1,0 +1,68 @@
+"c           VAR 0665      02086BTRAMWYS    874-913               MD= 1E-37   "
+"c           REF 0665         LOC  907 WIDTH  9             DK  15 COL 35-43  "
+"c                                                                            "
+"c                                                                            "
+"c              FRANCE: INCREASES IN TRAMWAY MILEAGE OPERATED, STATISTIQUE    "
+"c              GENERALE                                                      "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES: 02086B                                           "
+"c              AREA COVERED: FRANCE                                          "
+"c              UNITS: KILOMETERS                                             "
+"c              ANNUAL COVERAGE: 1874-1913                                    "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: MINISTERE DES TRAVAUX PUBLICS ET DES TRANSPORTS,      "
+"c             "STATISTIQUE DES CHEMINS DE FER FRANCAIS," 1912, VOL. 2        "
+"c              (INTERET LOCAL ET TRAMWAYS), P.11 AND STATISTIQUE GENERALE    "
+"c              DE LA FRANCE,"ANNUAIRE STATISTIQUE," 1935, P.93*              "
+"c                                                                            "
+"c              NOTES: INCLUDES TRAMWAYS OF ALL KINDS.                        "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1874.
+1913.
+19.0000
+39.0000
+58.0000
+83.0000
+99.0000
+41.0000
+48.0000
+124.000
+65.0000
+17.0000
+50.0000
+6.00000
+17.0000
+58.0000
+191.000
+53.0000
+93.0000
+302.000
+144.000
+120.000
+215.000
+301.000
+257.000
+478.000
+380.000
+460.000
+489.000
+686.000
+524.000
+516.000
+490.000
+364.000
+357.000
+396.000
+330.000
+386.000
+410.000
+290.000
+733.000
+523.000

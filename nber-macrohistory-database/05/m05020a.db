@@ -1,0 +1,101 @@
+"c           VAR 0298      05020 REF COP 3R 909-914               MD= 1E-37   "
+"c           REF 0298         LOC 2643 WIDTH  9             DK  42 COL 62-70  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              REFINED COPPER STOCKS, END OF THE MONTH                       "
+"c              ---------------------------------------                       "
+"c                                                                            "
+"c              NBER SERIES:  05020                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  THOUSANDS OF SHORT TONS                               "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1909-12/1914                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DATA FOR 1909-MAY 1914:  THE RECORD BOOK OF          "
+"c              BUSINESS STATISTICS, PART II, P. 47; DATA FOR JUNE-DECEMBER   "
+"c              1914:  AMERICAN COPPER PRODUCERS' ASSOCIATION,"AMERICAN       "
+"c              METAL MARKET"                                                 "
+"c                                                                            "
+"c              NOTES:  SERIES 05020 IS PRESENTED HERE AS FOUR                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1909-1914 (2)--ORIGINAL DATA,  "
+"c              1919-1938 (3)--ORIGINAL, 1937-1946 (4)--ORIGINAL, 1933-1957.  "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1909.01
+1914.12
+72.1000
+86.6000
+91.1000
+91.6000
+84.9000
+77.4000
+61.3000
+67.6000
+75.7000
+76.8000
+76.5000
+70.9000
+49.2000
+53.6000
+61.9000
+71.0000
+80.2000
+84.2000
+85.3000
+84.4000
+74.4000
+69.6000
+65.2000
+61.0000
+71.2000
+78.3000
+81.0000
+82.8000
+83.0000
+78.7000
+68.9000
+66.7000
+70.4000
+67.5000
+55.9000
+44.7000
+33.1000
+31.5000
+31.2000
+32.5000
+24.8000
+22.2000
+25.1000
+23.4000
+31.5000
+38.4000
+43.1000
+52.7000
+61.6000
+61.2000
+52.1000
+37.8000
+33.7000
+26.5000
+26.8000
+19.2000
+14.9000
+16.3000
+24.0000
+45.7000
+43.6000
+39.2000
+32.3000
+35.2000
+42.2000
+53.1000
+57.1000
+79.9000
+103.200
+119.300
+111.300
+98.3000

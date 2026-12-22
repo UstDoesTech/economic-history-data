@@ -1,0 +1,173 @@
+"c           VAR 0725      02223 PUB WRKS   791-919               MD= 1E-37   "
+"c           REF 0725         LOC 1447 WIDTH  9             DK  23 COL 71-79  "
+"c                                                                            "
+"c                                                                            "
+"c              FEDERAL CONSTRUCTION EXPENDITURES FOR PUBLIC WORKS, FEDERAL   "
+"c              WORKS AGENCY-DEPARTMENT OF TREASURY                           "
+"c              -----------------------------------------------------------   "
+"c                                                                            "
+"c              NBER SERIES: 02223                                            "
+"c              AREA COVERED: U.S.                                            "
+"c              UNITS: THOUSAND CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE: 1791-1919, FISCAL YEARS                      "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE:"HISTORICAL STATISTICS OF THE U.S. 1789-1945," U.S.    "
+"c              BUREAU OF THE CENSUS, SERIES H27, P. 169, AND SERIES H33,     "
+"c              P. 170.                                                       "
+"c                                                                            "
+"c              NOTES: STATISTICS WERE COMPILED BY THE FEDERAL WORKS AGENCY   "
+"c              FOR 1920-39 AND BY THE DEPARTMENT OF THE TREASURY AT THE      "
+"c              REQUEST OF THE FEDERAL WORKS AGENCY FOR 1791-1919.            "
+"c                   CONSTRUCTION WAS DEFINED IN THE SOURCE (NOTES ON SERIES  "
+"c              H33-35, P. 162) AS"THE ERECTION OF ANY NEW STRUCTURAL OR      "
+"c              NONSTRUCTURAL IMPROVEMENT TO LAND, SHIPS, AND FLOATING        "
+"c              EQUIPMENT, ADDITIONS TO AND COMPLETE REPLACEMENT OF EXISTING  "
+"c              WORKS."                                                       "
+"c                  REPAIR COMPRISES"WORK NECESSARY FOR THE RESTORATION AND   "
+"c              PRESERVATION OF STRUCTURES, NONSTRUCTURAL IMPROVEMENTS TO     "
+"c              MAINTAIN LAND AND FLOATING EQUIPMENT IN A SOUND AND           "
+"c              SERVICEABLE CONDITION, AND MINOR ALTERATIONS."                "
+"c                  DESPITE THE DEFINITIONS, THE SERIES DOES APPEAR TO        "
+"c              INCLUDE CERTAIN EXPENDITURES THAT WERE NOT CONSTRUCTION OR    "
+"c              REPAIR. FOR EXAMPLE, THE PURCHASE OF THE PANAMA CANAL FOR     "
+"c              $50 MILLION IN FISCAL YEAR 1904 WAS INCLUDED IN"OTHER."       "
+"c                  SEE LIPSEY AND PRESTON, PP. 275-76, FOR FURTHER           "
+"c              INFORMATION.                                                  "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c                                                                            "
+"c                                                                            "
+-1
+1791.
+1919.
+23.0000
+46.0000
+24.0000
+79.0000
+112.000
+61.0000
+88.0000
+239.000
+241.000
+163.000
+166.000
+140.000
+78.0000
+143.000
+122.000
+106.000
+331.000
+1186.00
+743.000
+578.000
+251.000
+564.000
+662.000
+404.000
+963.000
+687.000
+1077.00
+1436.00
+1783.00
+1181.00
+609.000
+620.000
+776.000
+823.000
+1429.00
+1677.00
+1551.00
+1585.00
+2499.00
+2525.00
+2128.00
+2185.00
+3318.00
+2606.00
+2980.00
+3928.00
+4226.00
+2934.00
+3043.00
+1660.00
+2091.00
+1884.00
+901.000
+1623.00
+2016.00
+1889.00
+1961.00
+1302.00
+1710.00
+2601.00
+2037.00
+1947.00
+2552.00
+4543.00
+7044.00
+5801.00
+7535.00
+8550.00
+5323.00
+3816.00
+3301.00
+3582.00
+5314.00
+6424.00
+8170.00
+4299.00
+6888.00
+10935.0
+8371.00
+9957.00
+12394.0
+15144.0
+19362.0
+18404.0
+19647.0
+14459.0
+12560.0
+9160.00
+14529.0
+13834.0
+15572.0
+17422.0
+20854.0
+15364.0
+17540.0
+10132.0
+13948.0
+14434.0
+20410.0
+21662.0
+20991.0
+25439.0
+27935.0
+32411.0
+30054.0
+28278.0
+25156.0
+37068.0
+34923.0
+40758.0
+46094.0
+38249.0
+50595.0
+109593.
+70595.0
+86036.0
+94825.0
+119703.
+119617.
+118207.
+122009.
+117226.
+118607.
+120375.
+123566.
+83092.0
+102673.
+0.125762E+07
+0.199761E+07

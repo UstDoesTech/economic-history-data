@@ -1,0 +1,103 @@
+"c           VAR 0057      10122 IN DUST 2R 948-964               MD= 1E-37   "
+"c           REF 0057         LOC  474 WIDTH  9             DK   8 COL 35-43  "
+"c                                                                            "
+"c                                                                            "
+"c              NEW CORPORATE SECURITIES ISSUED, STOCK, ALL INDUSTRIES        "
+"c              ------------------------------------------------------        "
+"c                                                                            "
+"c              NBER SERIES:  10122                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST,1948 - FIRST,1964                  "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  SECURITIES AND EXCHANGE COMMISSION, FOR 1948-1959    "
+"c              DATA:  UNPUBLISHED TABLE ON NET CHANGE IN CORPORATE           "
+"c              SECURITIES OUTSTANDING, APRIL 1, 1959; FOR 1960-1964 DATA:    "
+"c              SEC STATISTICAL BULLETIN                                      "
+"c                                                                            "
+"c              NOTES:  DATA ARE BASED ON CORPORATE OFFERING STATISTICS (SEE  "
+"c              SERIES 10114) WITH CERTAIN ADJUSTMENTS.  NOT INCLUDED IN THE  "
+"c              BASIS FIGURES, BUT ADDED HERE ARE SALES TO THE GENERAL        "
+"c              PUBLIC OF SECURITIES HELD BY AFFILIATED COMPANIES OR BY       "
+"c              GOVERNMENT AGENCIES; SALES OF SECURITIES SOLD PRIVATELY TO    "
+"c              FOREIGNERS AND SALES BY INVESTMENT COMPANIES.  DEDUCTED FROM  "
+"c              THE ORIGINAL FIGURES ARE SALES OF SECURITIES OF FOREIGN       "
+"c              COMPANIES IN THE U.S., AS WELL AS THE AMOUNT OF ISSUES        "
+"c              OFFERED BUT NOT ACTUALLY SOLD.                                "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1948.1
+1964.4
+485.000
+530.000
+284.000
+333.000
+295.000
+598.000
+420.000
+552.000
+572.000
+876.000
+386.000
+584.000
+681.000
+963.000
+687.000
+1035.00
+795.000
+908.000
+640.000
+992.000
+836.000
+844.000
+548.000
+670.000
+1106.00
+998.000
+739.000
+1018.00
+1322.00
+1106.00
+1071.00
+1404.00
+1218.00
+1177.00
+1190.00
+1683.00
+1316.00
+1419.00
+945.000
+1032.00
+778.000
+1628.00
+1276.00
+1405.00
+1472.00
+1654.00
+1167.00
+1437.00
+1341.00
+1293.00
+1238.00
+1042.00
+1759.00
+2293.00
+1582.00
+1906.00
+1558.00
+1491.00
+928.000
+920.000
+978.000
+1163.00
+1108.00
+1255.00
+1997.00
+NA
+NA
+NA

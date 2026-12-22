@@ -1,0 +1,124 @@
+"c           VAR 0185      02195 BLD CNST A 939-946               MD= 1E-37   "
+"c           REF 0185         LOC 1645 WIDTH  9             DK  27 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              NONFARM BUILDING CONSTRUCTION, SEASONALLY ADJUSTED,           "
+"c              BLS-DEPARTMENT OF COMMERCE (CURRENT DOLLARS)                  "
+"c              ---------------------------------------------------           "
+"c                                                                            "
+"c              NBER SERIES:  02195                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLION CURRENT DOLLARS, ANNUAL RATE                  "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1939 - 12/1946                          "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY SOURCE           "
+"c              SOURCE:  BUSINESS & DEFENSE SERVICES ADMINISTRATION AND       "
+"c              BUREAU OF LABOR STATISTICS PUBLICATIONS (SEE V183)            "
+"c                                                                            "
+"c              NOTES:  SERIES 02195 IS PRESENTED HERE AS 3 VARIABLES:  (1)   "
+"c              ORIGINAL DATA, 1915-46; (2) ORIGINAL DATA, 1946-63; (3)       "
+"c              SEASONALLY ADJUSTED DATA, 1939-46.                            "
+"c                  SEE V195                                                  "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-12
+1939.01
+1946.12
+4572.00
+4548.00
+4500.00
+4764.00
+4548.00
+4548.00
+4536.00
+4416.00
+4380.00
+4320.00
+4464.00
+4416.00
+4440.00
+4260.00
+4272.00
+4488.00
+4632.00
+4800.00
+4836.00
+4908.00
+5052.00
+5196.00
+5424.00
+5592.00
+5928.00
+6180.00
+6396.00
+6924.00
+7272.00
+7524.00
+7704.00
+7572.00
+7488.00
+7464.00
+7332.00
+7032.00
+6852.00
+6972.00
+6888.00
+7020.00
+6816.00
+6480.00
+6288.00
+6240.00
+6648.00
+6420.00
+6588.00
+5748.00
+5052.00
+4920.00
+4596.00
+4188.00
+4080.00
+3876.00
+3780.00
+3396.00
+3240.00
+3060.00
+3084.00
+3132.00
+3288.00
+3240.00
+3084.00
+2928.00
+2772.00
+2688.00
+2532.00
+2496.00
+2400.00
+2400.00
+2484.00
+2544.00
+2664.00
+2760.00
+2844.00
+3000.00
+3132.00
+3132.00
+3240.00
+3276.00
+3240.00
+3564.00
+4116.00
+4788.00
+5722.00
+6814.00
+7601.00
+8319.00
+8697.00
+8995.00
+9499.00
+9755.00
+9942.00
+10151.0
+10388.0
+10135.0

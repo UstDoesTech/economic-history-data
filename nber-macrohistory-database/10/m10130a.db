@@ -1,0 +1,100 @@
+"c           VAR 0111      10130 MOR DEB 3R 955-959               MD= 1E-37   "
+"c           REF 0111         LOC  960 WIDTH  9             DK  16 COL 17-25  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              MORTGAGE DEBT HELD BY FINANCIAL INSTITUTIONS AND LIFE         "
+"c              INSURANCE COMPANIES, END OF MONTH                             "
+"c              -----------------------------------------------------         "
+"c                                                                            "
+"c              NBER SERIES:  10130                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1955-06/1959                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DATA DERIVED BY NBER FROM THE FOLLOWING SOURCES:     "
+"c              FEDERAL RESERVE BULLETINS; FHLB"SELECTED BALANCE SHEET        "
+"c              DATA, ALL OPERATING SAVINGS AND LOAN ASSOCIATIONS"; SAVINGS   "
+"c              BANK JOURNAL; STATISTICAL BULLETIN, NATIONAL ASSOCIATION OF   "
+"c              MUTUAL SAVINGS BANKS;"TRENDS IN SAVINGS AND LENDING AT        "
+"c              SAVINGS AND LOAD ASSOCIATIONS";"THE LIFE INSURANCE TALLY"     "
+"c                                                                            "
+"c              NOTES:  SERIES 10130 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1955-1959 (2)--ORIGINAL DATA,  "
+"c              1959-1966  (3)--ORIGINAL DATA, 1965-1968.                     "
+"c                   BANK HOLDINGS ARE HERE REPRESENTED BY THOSE OF THE       "
+"c              WEEKLY REPORTING MEMBER BANKS (BETWEEN 80% AND 90% OF         "
+"c              COMMERCIAL BANKS) AND THEY REFER TO THE LAST WEDNESDAY OF     "
+"c              EACH MONTH.                                                   "
+"c                   THE MEMBER BANK STATEMENT WAS REVISED IN JULY 1959;      "
+"c              THERE WAS ONLY LITTLE EFFECT ON REAL ESTATE LOANS EXCEPT      "
+"c              THAT OF INCREASE IN COVERAGE (SEE THE VARIABLES COVERING      "
+"c              1959-1966.                                                    "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONE NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1955.01
+1959.12
+77.4400
+78.3000
+79.4800
+80.5400
+81.6900
+82.9900
+84.1200
+85.3100
+86.4000
+87.0900
+87.9600
+88.9300
+89.7300
+90.6000
+91.6200
+92.5600
+93.6300
+94.6800
+95.6900
+96.7600
+97.6100
+98.5600
+99.4300
+100.180
+100.900
+101.530
+102.300
+103.020
+103.810
+104.540
+105.360
+106.210
+106.910
+107.720
+108.310
+108.980
+109.590
+110.090
+110.720
+111.350
+112.170
+112.990
+113.890
+114.870
+115.880
+117.090
+118.080
+119.260
+120.050
+121.000
+122.110
+123.390
+124.720
+126.180
+NA
+NA
+NA
+NA
+NA
+NA

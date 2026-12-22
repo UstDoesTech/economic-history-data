@@ -1,0 +1,56 @@
+"c           VAR 0039      08282 DISP INC R 939-945               MD= 1E-37   "
+"c           REF 0039         LOC  312 WIDTH  9             DK   5 COL 62-70  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              DISPOSABLE PERSONAL INCOME                                    "
+"c              --------------------------                                    "
+"c                                                                            "
+"c              NBER SERIES:  08282                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1939-FOURTH, 1945                 "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  1939-1945 DATA ARE FROM NATIONAL INCOME, 1954        "
+"c              SUPPLEMENT TO THE SURVEY OF CURRENT BUSINESS                  "
+"c                                                                            "
+"c              NOTES:  SERIES 08282 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--SEASONALLY ADJUSTED DATA, 1921-1939           "
+"c              (2)--ORIGINAL DATA, 1939-1945 (3)--SEASONALLY ADJUSTED DATA,  "
+"c              1946-1968.                                                    "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1939.1
+1945.4
+67.2000
+68.8000
+69.6000
+76.0000
+71.2000
+74.4000
+75.6000
+83.2000
+81.2000
+90.4000
+96.4000
+104.000
+98.4000
+113.200
+122.800
+135.600
+128.000
+135.200
+132.800
+138.400
+140.000
+140.800
+147.600
+158.400
+137.600
+154.400
+153.200
+156.400

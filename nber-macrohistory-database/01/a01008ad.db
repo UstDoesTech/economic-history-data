@@ -1,0 +1,41 @@
+"c           VAR 0032      01008A ITRIAL 1R 919-931               MD= 1E-37   "
+"c           REF 0032         LOC  249 WIDTH  9             DK   4 COL 62-70  "
+"c                                                                            "
+"c                                                                            "
+"c              INDEX OF INDUSTRIAL PRODUCTION                                "
+"c              ------------------------------                                "
+"c                                                                            "
+"c              NBER SERIES:  01008A                                          "
+"c              AREA COVERED:  GERMANY                                        "
+"c              UNITS:  1928=100                                              "
+"c              ANNUAL COVERAGE:  1919-1931                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  INSTITUT FUR KONJUNKTURFORSCHUNG, VIERTELJAHRSHEFTE  "
+"c              ZUR KONJUNKTURFORSCHUNG, SONDERHEFT 31, PP. 23, 28, 64.       "
+"c                                                                            "
+"c              NOTES:  SERIES 01008A IS PRESENTED HERE AS FIVE               "
+"c              VARIBLES--(1)--ORIGINAL DATA, 1860-1913  (2)--ORIGINAL DATA,  "
+"c              1913-1931  (3)--ORIGINAL DATA, 1925-1937  (4)--ORIGINAL       "
+"c              DATA, 1919-1931  (5)--ORIGINAL DATA, 1925-1937.               "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1919.
+1931.
+37.0000
+54.0000
+65.0000
+70.0000
+46.0000
+69.0000
+81.0000
+78.0000
+98.0000
+100.000
+101.000
+89.0000
+72.0000

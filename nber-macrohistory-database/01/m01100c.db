@@ -1,0 +1,79 @@
+"c           VAR 0575      01100 SHOE    3R 953-956               MD= 1E-37   "
+"c           REF 0575         LOC 1347 WIDTH  9             DK  22 COL 26-34  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              MEN'S SHOE PRODUCTION                                         "
+"c              ---------------------                                         "
+"c                                                                            "
+"c              NBER SERIES:  01100                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF PAIRS                                     "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1953-06/1956                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. BUREAU OF THE CENSUS, FACTS FOR INDUSTRY,       "
+"c              SERIES M68A-94 AND M68A-03 (REVISED), SHOES AND SLIPPERS,     "
+"c              NOVEMBER 26, 1954 AND FOLLOWING MONTHLY ISSUES.               "
+"c                                                                            "
+"c              NOTES:  SERIES 01100 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1921-1945  (2)--ORIGINAL DATA, "
+"c              1944-1954  (3 )--ORIGINAL DATA, 1953-1956.                    "
+"c                   DATA ARE REVISED ON THE BASIS OF A NEW 1953 BENCHMARK    "
+"c              CORRECTED FOR UNDERESTIMATES MONTHLY FROM 1953 ON; ONLY       "
+"c              ANNUAL REVISIONS WERE MADE FOR 1950-1952.                     "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1953.01
+1956.12
+9.17000
+8.94000
+9.33000
+9.18000
+8.72000
+8.31000
+7.72000
+8.13000
+7.84000
+8.18000
+6.95000
+8.27000
+8.04000
+7.81000
+8.58000
+8.06000
+7.14000
+7.81000
+6.78000
+7.85000
+7.51000
+8.09000
+7.88000
+8.93000
+8.90000
+8.77000
+9.81000
+9.11000
+8.92000
+8.89000
+7.41000
+9.32000
+9.13000
+9.25000
+7.90000
+8.71000
+9.68000
+10.3000
+10.0200
+9.88000
+10.0300
+8.09000
+NA
+NA
+NA
+NA
+NA
+NA

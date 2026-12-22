@@ -1,0 +1,90 @@
+"c           VAR 0203      03015B RR EAR 3R 886-890               MD= 1E-37   "
+"c           REF 0203         LOC 1788 WIDTH  9             DK  29 COL 26-34  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              RAILROAD GROSS EARNINGS                                       "
+"c              -----------------------                                       "
+"c                                                                            "
+"c              NBER SERIES:  O3015B                                          "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1886-12/1890                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BABSON STATISTICAL ORGANIZATION, INC., DIRECT FROM   "
+"c              FILES.                                                        "
+"c                                                                            "
+"c              NOTES:  SERIES 03015B IS PRESENTED HERE AS FIVE               "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1870-1879  (2)--ORIGINAL DATA, "
+"c              1879-1886  (3)--ORIGINAL DATA, 1886-1890  (4)--ORIGINAL DATA, "
+"c              1890-1902  (5)--ORIGINAL DATA, 1902-1909.                     " 
+"c                   THE NUMBER OF COMPANIES COVERED CHANGES FOR EACH TIME    "
+"c              SEGMENT.                                                      "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1886.01
+1890.12
+25.9000
+28.4000
+32.7000
+31.2000
+32.0000
+33.5000
+35.1000
+37.4000
+40.2000
+42.0000
+38.7000
+37.1000
+31.5000
+30.0000
+37.8000
+35.7000
+36.9000
+37.2000
+37.0000
+41.2000
+42.3000
+45.5000
+42.9000
+39.5000
+31.6000
+33.1000
+35.2000
+35.9000
+37.3000
+38.5000
+38.3000
+42.2000
+43.1000
+46.9000
+41.5000
+40.0000
+35.2000
+33.2000
+37.2000
+36.6000
+38.8000
+37.9000
+41.4000
+46.2000
+46.2000
+51.2000
+45.8000
+43.9000
+38.8000
+36.6000
+41.4000
+41.8000
+44.5000
+41.8000
+43.8000
+47.3000
+49.5000
+53.0000
+48.0000
+45.6000

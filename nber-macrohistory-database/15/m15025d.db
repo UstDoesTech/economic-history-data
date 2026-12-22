@@ -1,0 +1,139 @@
+"c           VAR 0056      15025 DER BUD 3R 939-947               MD= 1E-37   "
+"c           REF 0056         LOC  465 WIDTH  9             DK   8 COL 26-34  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              FEDERAL BUDGET SURPLUS OR DEFICIT                             "
+"c              ---------------------------------                             "
+"c                                                                            "
+"c              NBER SERIES:  15025                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  07/1939-06/1947                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DATA WERE DERIVED BY NBER FROM U.S. TREASURY         "
+"c              DEPARTMENT FIGURES                                            "
+"c                                                                            "
+"c              NOTES:  SERIES 15025 IS PRESENTED HERE AS FIVE                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1879-1915  (2)--ORIGINAL DATA, "
+"c              1914-1932 (3)--ORIGINAL, 1930-1940  (4)--ORIGINAL, 1939-1947  "
+"c              (5)--ORIGINAL, 1945-1962.                                     "
+"c                   NBER DERIVED DATA BY SUBTRACTING SERIES 15005 (TOTAL     "
+"c              FEDERAL BUDGET EXPENDITURES) FROM SERIES 15004 (TOTAL         "
+"c              FEDERAL BUDGET RECEIPTS).                                     "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c                                                                            "
+-12
+1939.01
+1947.12
+NA
+NA
+NA
+NA
+NA
+NA
+-499.300
+-402.000
+-65.4000
+-442.200
+-283.600
+-311.200
+-397.600
+-224.200
+-22.2000
+-478.800
+-247.200
+-238.200
+-487.200
+-258.600
+-48.0000
+-535.700
+-455.000
+-431.900
+-770.800
+-533.900
+167.300
+-749.900
+-747.200
+-252.500
+-1184.70
+-1133.00
+-739.200
+-1637.30
+-1293.80
+-1329.30
+-2050.10
+-1870.80
+126.300
+-3057.60
+-3390.80
+-2037.40
+-4413.40
+-4628.10
+-3404.40
+-5330.70
+-5761.40
+-3799.00
+-5583.90
+-5163.60
+-2147.40
+-5952.40
+-5955.00
+-3757.80
+-5105.10
+-4896.20
+-2087.40
+-5425.70
+-5739.90
+-1715.60
+-4822.80
+-5358.70
+-1951.90
+-4771.80
+-5341.50
+-2378.10
+-5947.10
+-5550.90
+-2004.10
+-6023.30
+-5587.50
+-2999.30
+-4645.40
+-3693.10
+-2540.40
+-5039.70
+-6190.00
+-3727.30
+-5862.10
+-4356.70
+-1422.00
+-3420.50
+-2282.00
+-1327.50
+-1072.80
+168.200
+1145.60
+-1573.40
+-943.800
+-1034.00
+-1975.10
+-362.700
+1626.50
+-478.800
+-193.100
+489.600
+814.300
+432.300
+2208.60
+-1424.50
+-1600.60
+902.800
+NA
+NA
+NA
+NA
+NA
+NA

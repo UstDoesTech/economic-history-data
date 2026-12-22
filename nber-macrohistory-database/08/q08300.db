@@ -1,0 +1,109 @@
+"c           VAR 0093      08300 LAB COST S 947-966               MD= 1E-37   "
+"c           REF 0093         LOC  798 WIDTH  9             DK  13 COL 44-52  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              LABOR COST PER DOLLAR OF REAL GROSS NATIONAL PRODUCT,         "
+"c              SEASONALLY ADJUSTED                                           "
+"c              -----------------------------------------------------         "
+"c                                                                            "
+"c              NBER SERIES:  08300                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  CENTS                                                 "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1947 - THIRD, 1966                "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY NBER             "
+"c              SOURCE:  SURVEY OF CURRENT BUSINESS, SUPPLEMENT, AUGUST       "
+"c              1966,"THE NATIONAL INCOME AND PRODUCT ACCOUNTS OF THE         "
+"c              UNITED STATES, 1929-1965."                                    "
+"c                                                                            "
+"c              NOTES:  THE COMPENSATION OF EMPLOYEES (NATIONAL INCOME        "
+"c              COMPONENT) IS EXPRESSED IN PERCENTAGE OF GROSS NATIONAL       "
+"c              PRODUCT IN 1958 DOLLARS.                                      "
+"c                   DATA ARE AT ANNUAL RATES.                                "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+-4
+1947.1
+1966.4
+41.0000
+41.3000
+41.6000
+42.4000
+43.2000
+43.0000
+44.1000
+44.1000
+44.1000
+43.7000
+43.0000
+43.3000
+42.4000
+43.0000
+43.6000
+44.9000
+46.5000
+47.1000
+47.1000
+47.8000
+48.7000
+49.3000
+49.6000
+50.1000
+50.2000
+50.5000
+50.9000
+51.1000
+51.4000
+51.4000
+50.9000
+50.9000
+50.4000
+51.1000
+51.4000
+52.0000
+53.3000
+54.1000
+55.0000
+55.5000
+56.0000
+56.4000
+56.7000
+57.3000
+57.9000
+57.6000
+57.5000
+57.5000
+58.2000
+58.4000
+59.0000
+59.0000
+59.5000
+60.2000
+60.7000
+60.8000
+61.1000
+60.8000
+60.8000
+60.9000
+61.0000
+61.2000
+61.1000
+61.1000
+61.6000
+61.9000
+61.9000
+62.1000
+62.4000
+62.7000
+63.2000
+63.9000
+63.6000
+63.8000
+64.0000
+64.4000
+65.5000
+66.5000
+67.5000
+NA

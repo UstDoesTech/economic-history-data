@@ -1,0 +1,76 @@
+"c           VAR 0523      02277 MFG STRC   929-962               MD= 1E-37   "
+"c           REF 0523         LOC 2563 WIDTH  9             DK  41 COL 53-61  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              PRIVATE PURCHASES OF STRUCTURES FOR MANUFACTURING             "
+"c              ESTABLISHMENTS, CURRENT DOLLARS, DEPARTMENT OF COMMERCE       "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES: 02277                                            "
+"c              AREA COVERED: U.S.                                            "
+"c              UNITS: BILLION CURRENT DOLLARS                                "
+"c              ANNUAL COVERAGE: 1929-62                                      "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: DEPARTMENT OF COMMERCE: 1929-1955:"U.S. INCOME AND    "
+"c              OUTPUT," SUPPLEMENT TO THE"SURVEY OF CURRENT BUSINESS,"       "
+"c              1958, TABLE V-12, PP. 196-197. 1956-1958:"SURVEY OF CURRENT   "
+"c              BUSINESS," JULY 1962, TABLE 40, P. 25. 1959-1962:"SURVEY OF   "
+"c              CURRENT BUSINESS," JULY 1963, TABLE 40, P. 30.                "
+"c                                                                            "
+"c              NOTES: FOR 1929-55, ESTIMATES OF EXPENDITURES FOR STRUCTURES  "
+"c              FROM THE 1939 AND 1947 CENSUSES OF MANUFACTURES AND THE       "
+"c              ANNUAL SURVEYS OF MANUFACTURES FOR 1949-53 WERE USED AS       "
+"c              BENCHMARKS FOR THE PRIVATELY BUILT STRUCTURES PART OF THIS    "
+"c              SERIES, AFTER ADJUSTMENT OF THE EARLIER FIGURES TO COVER      "
+"c              EXPENDITURES BY ESTABLISHMENTS NOT IN OPERATION DURING THE    "
+"c              YEAR, AND TO ALLOW FOR OTHER UNDERCOVERAGE. THESE WERE        "
+"c              INTERPOLATED AND EXTRAPOLATED BY COMMERCE DATA ON INDUSTRIAL  "
+"c              CONSTRUCTION PUT IN PLACE (SERIES 02185).                     "
+"c                  PURCHASES OF STRUCTURES BUILT FOR THE FEDERAL             "
+"c              GOVERNMENT, OF SOME SIGNIFICANCE AFTER WORLD WAR II, WERE     "
+"c              DERIVED FROM DATA OF THE WAR ASSETS ADMINISTRATION, THE       "
+"c              GENERAL SERVICES ADMINISTRATION, AND THE FEDERAL FACILITIES   "
+"c              CORPORATION. LAND AND PIPELINES WERE EXCLUDED.                "
+"c                  FOR FURTHER INFORMATION SEE LIPSEY AND PRESTON, P. 281.   "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c                                                                            "
+-1
+1929.
+1962.
+1.50000
+0.800000
+0.300000
+0.100000
+0.300000
+0.300000
+0.300000
+0.400000
+0.800000
+0.400000
+0.400000
+0.700000
+1.30000
+0.600000
+0.200000
+0.300000
+1.00000
+3.10000
+2.70000
+2.40000
+1.80000
+1.60000
+2.60000
+2.60000
+2.60000
+2.40000
+3.00000
+3.50000
+3.90000
+3.30000
+2.70000
+2.80000
+2.70000
+2.90000

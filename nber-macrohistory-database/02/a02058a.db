@@ -1,0 +1,81 @@
+"c           VAR 0250      02058 ADD&ALT    901-944               MD= 1E-37   "
+"c           REF 0250         LOC  106 WIDTH  9             DK   2 COL 53-61  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              VALUE OF PLANS FOR ADDITIONS AND ALTERATIONS, MANHATTAN       "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES:  02058                                           "
+"c              AREA COVERED:  MANHATTAN                                      "
+"c              UNITS:  MILLION CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE:  1901-1944                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  1868-80 AND 1893-1901:"NEW YORK CITY RECORD";        "
+"c              1881-92: NY CITY,"ANNUAL REPORT OF THE FIRE DEPT.;"           "
+"c              1902-35: NY CITY (MANHATTAN),"ANNUAL REPORT OF THE DEPT. OF   "
+"c              BUILDINGS" (ESPECIALLY 1910, P. 6); 1902-09:  NY CITY         "
+"c              (BRONX),"ANNUAL REPORT OF THE PRESIDENT," 1936-44:  RECORDS   "
+"c              OF THE DEPT. OF HOUSING AND BUILDINGS.                        "
+"c                                                                            "
+"c              NOTES:  SERIES 02058 IS PRESENTED AS 2 VARIABLES: (1)         "
+"c              MANHATTAN AND SUCH PORTIONS OF THE BRONX AS WERE, FROM TIME   "
+"c              TO TIME, ANNEXED, 1868-1909 (LARGE ANNEXATION IN 1895; ENTIRE "
+"c              BRONX INCLUDED 1898 - 1909); AND (2) MANHATTAN ONLY, 1901-44. "
+"c                  THE DATA REPRESENT ESTIMATED COST OF ADDITIONS AND        "
+"c              ALTERATIONS FOR WHICH PLANS WERE FILED.  NO ALLOWANCE IS      "
+"c              MADE FOR PLANS WITHDRAWN OR DISAPPROVED.                      "
+"c                  NOT ALL ALTERATIONS REQUIRED PLANS; ALTERATIONS REFER     "
+"c              ONLY TO STRUCTURAL CHANGES.                                   "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "        
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1901.
+1944.
+10.2000
+9.50000
+11.4000
+8.90000
+14.1000
+18.1000
+16.8000
+10.5000
+13.1000
+11.9000
+12.8000
+11.1000
+11.4000
+10.9000
+9.00000
+19.4000
+13.7000
+9.20000
+34.5000
+43.0000
+23.6000
+24.3000
+25.1000
+27.9000
+28.2000
+30.6000
+31.2000
+38.6000
+47.9000
+31.9000
+24.0000
+8.00000
+12.0000
+14.6000
+20.1000
+23.9000
+26.4000
+23.9000
+21.1000
+18.7000
+16.1000
+4.60000
+2.40000
+17.5000

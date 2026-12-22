@@ -1,0 +1,142 @@
+"c           VAR 0096      04032 WP POTAT R 890-952               MD= 1E-37   "
+"c           REF 0096         LOC  825 WIDTH  9             DK  13 COL 71-79  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              WHOLESALE PRICE OF POTATOES, CHICAGO                          "
+"c              ------------------------------------                          "
+"c                                                                            "
+"c              NBER SERIES:  04032                                           "
+"c              AREA COVERED:  U.S. --CHICAGO                                 "
+"c              UNITS:  AVERAGE PRICE PER HUNDRED POUNDS IN DOLLARS           "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1890-FOURTH, 1910                 "
+"c              MONTHLY COVERAGE:  01/1890-06/1891, 09/1891-07/1892,          "
+"c              09/1892-06/1894, 08/1894-06/1895, 09/1895-06/1896,            "
+"c              09/1896-07/1897, 09/1897-07/1898, 09/1898-07/1899,            "
+"c              09/1899-06/1900, 09/1900-06/1901, 08/1901-06/1902,            "
+"c              09/1902-06/1903, 10/1903-06/1904, 10/1904-06/1905,            "
+"c              09/1905-06/1906, 09/1906-06/1907, 10/1907-08/1952             "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BLS BULLETIN NOS. 39, FOR 1890-1901; 45, 51, 57,     "
+"c              63, 69, 75, 81, 87, 93, 99, 114, 149, 181, 200, 226, 269,     "
+"c              296, 335, 367, 415, 440, 473, 493, 521, 543, AND 572, FOR     "
+"c              1902-1931; MONTHLY WHOLESALE PRICES, THROUGH 1941; BULLETIN   "
+"c              NOS. 718, 736, 759, 785, 870, 877, AND 920 FOR 1942-1946;     "
+"c              FOR 1947-1952, NBER MULTIPLIED NEW INDEXES (1947-1949= 100)   "
+"c              WTH RATIO OF JANUARY-MARCH, 1947 PRICES (OLD) TO              "
+"c              JANUARY-MARCH, 1947 INDEXES (NEW).  DATA ARE FROM"PRICES      "
+"c              AND PRICE RELATIVES FOR INDIVIDUAL COMMODITIES IN THE         "
+"c              REVISED INDEX, 1947-1950," GROUP I; JANUARY-NOVEMBER, 1951,   "
+"c              VOLUME 2; MONTHLY ISSUES OF"PRICES AND PRICE RELATIVES"       "
+"c              THEREAFTER.                                                   "
+"c                                                                            "
+"c              NOTES:  PRICES FOR 1890-1906 ARE FOR BURBANK POTATOES. FOR    "
+"c              1907 1910, THE SERIES WAS CALLED WHITE, GOOD TO FANCY.  FROM  "
+"c              1911-1912, THE SERIES WAS CALLED WHITE, FAIR TO FANCY; IN     "
+"c              1913, ORDINARY TO CHOICE; FROM 1914-1925, GOOD TO CHOICE;     "
+"c              1926-1946, WHITE; AND 1947- 1952, THE SERIES WAS CALLED       "
+"c              WHITE, U.S. NO. 1, NEW AND OLD, ARITHMETICAL AVERAGE ALL      "
+"c              PRICES, CHICAGO L.C.L. MARKET.                                "
+"c                   DATA FOR 1890-1901 WERE COMPUTED FROM THE WEEKLY RANGE   "
+"c              FIGURES BY OBTAINING THE MEAN PRICE OF THE RANGE FOR EACH     "
+"c              DATE AND COMPUTING MONTHLY AVERAGE THEREFROM.  THESE IN TURN  "
+"c              WERE CONVERTED FROM PRICE PER BUSHEL TO PRICE PER HUNDRED     "
+"c              POUNDS BY MULTIPLYING BY 100 OVER 60. DATA FOR 1902-1920      "
+"c              WERE CONVERTED FROM PRICE PER BUSHEL TO PRICE PER HUNDRED     "
+"c              POUNDS.                                                       "
+"c                   ORIGINAL DATA, 1890-1912 ARE WEEKLY RANGE FIGURES;       "
+"c              ORIGINAL DATA, 1913-1914 ARE PRICE PER BUSHEL ON MONDAY OF    "
+"c              EACH WEEK; ORIGINAL 1915-1916 DATA ARE PRICE PER BUSHEL ON    "
+"c              TUESDAY OF EACH WEEK; THEREAFTER DATA ARE ALSO AVERAGE OF     "
+"c              TUESDAY PRICES.                                               "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c                                                                            "
+-4
+1890.1
+1910.4
+0.670000
+0.820000
+1.50000
+1.45000
+1.72000
+1.77000
+0.520000
+0.540000
+0.520000
+0.620000
+0.980000
+1.16000
+1.28000
+1.23000
+0.990000
+0.910000
+0.960000
+1.32000
+1.16000
+0.850000
+1.06000
+0.780000
+0.390000
+0.350000
+0.320000
+0.260000
+0.390000
+0.370000
+0.370000
+0.420000
+0.840000
+0.910000
+1.04000
+0.970000
+0.620000
+0.560000
+0.880000
+0.600000
+0.520000
+0.690000
+0.630000
+0.560000
+0.540000
+0.690000
+0.640000
+0.800000
+1.40000
+1.26000
+1.27000
+1.08000
+0.580000
+0.760000
+0.750000
+1.02000
+0.970000
+1.11000
+1.59000
+1.84000
+0.590000
+0.590000
+0.490000
+0.370000
+0.840000
+1.05000
+0.920000
+1.05000
+0.780000
+0.700000
+0.710000
+0.840000
+0.940000
+0.920000
+1.13000
+1.42000
+1.15000
+1.12000
+1.49000
+1.43000
+0.840000
+0.660000
+0.520000
+0.500000
+1.14000
+0.680000

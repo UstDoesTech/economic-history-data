@@ -1,0 +1,63 @@
+"c           VAR 0425      02163 HM MTGS  R 938-940               MD= 1E-37   "
+"c           REF 0425         LOC 1681 WIDTH  9             DK  27 COL 53-61  "
+"c                                                                            "
+"c                                                                            "
+"c              EXISTING HOME MORTGAGE APPLICATIONS, NUMBER PER WORKDAY,      "
+"c              F.H.A.                                                        "
+"c              --------------------------------------------------------      "
+"c                                                                            "
+"c              NBER SERIES: 02163                                            "
+"c              AREA COVERED: U.S.                                            "
+"c              UNITS: NUMBER PER WORKDAY                                     "
+"c              ANNUAL COVERAGE: NONE                                         "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: 01/1938-12/1940                             "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: FEDERAL HOUSING ADMINISTRATION,"MONTHLY REPORT OF     "
+"c              FHA INSURING OPERATIONS"                                      "
+"c                                                                            "
+"c              NOTES: SERIES 02163 IS PRESENTED HERE AS 2 VARIABLES: (1)     "
+"c              ORIGINAL DATA, 1938-40; (2) ORIGINAL DATA, 1945-56.           "
+"c                                                                            "
+"c              CHECKED MANAULLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1938.01
+1940.12
+250.000
+315.000
+483.000
+511.000
+485.000
+489.000
+517.000
+470.000
+488.000
+511.000
+437.000
+361.000
+362.000
+398.000
+441.000
+450.000
+414.000
+370.000
+303.000
+339.000
+355.000
+319.000
+272.000
+241.000
+240.000
+266.000
+299.000
+328.000
+336.000
+317.000
+311.000
+314.000
+334.000
+286.000
+258.000
+217.000

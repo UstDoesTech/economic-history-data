@@ -1,0 +1,57 @@
+"c           VAR 0014      05064C NE PRI 1R 929-958               MD= 1E-37   "
+"c           REF 0014         LOC   87 WIDTH  9             DK   2 COL 26-34  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              CHANGE IN BUSINESS INVENTORIES, TOTAL, IN 1954 PRICES         "
+"c              -----------------------------------------------------         "
+"c                                                                            "
+"c              NBER SERIES:  05064C                                          "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLLARS                                  "
+"c              ANNUAL COVERAGE:  1929-1958                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  SURVEY OF CURRENT BUSINESS, JULY 1959, TABLE I-2,    "
+"c              P. 6                                                          "
+"c                                                                            "
+"c              NOTES:  SERIES 05064C IS PRESENTED HERE AS TWO                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1919-1939  (2)--ORIGINAL       "
+"c              DATA, 1929-1958.                                              "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "         
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1929.
+1958.
+3.00000
+-0.700000
+-1.80000
+-5.60000
+-4.20000
+-2.80000
+2.60000
+2.40000
+5.20000
+-1.80000
+1.00000
+4.50000
+8.60000
+3.60000
+-0.600000
+-1.70000
+-2.40000
+9.00000
+-0.100000
+4.40000
+-3.60000
+7.20000
+9.70000
+2.60000
+0.500000
+-1.60000
+6.10000
+4.50000
+2.00000
+-3.50000

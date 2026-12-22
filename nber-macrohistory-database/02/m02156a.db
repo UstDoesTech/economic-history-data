@@ -1,0 +1,130 @@
+"c           VAR 0018      02156 TTL CNST R 915-946               MD= 1E-37   "
+"c           REF 0018         LOC  142 WIDTH  9             DK   3 COL 26-34  "
+"c                                                                            "
+"c                                                                            "
+"c              TOTAL NEW CONSTRUCTION, VALUE IN CURRENT DOLLARS, BUREAU OF   "
+"c              LABOR STATISTICS & DEPARTMENT OF COMMERCE                     "
+"c              -----------------------------------------------------------   "
+"c                                                                            "
+"c              NBER SERIES: 02156                                            "
+"c              AREA COVERED:  U.S. (SEE NOTE)                                "
+"c              UNITS:  MILLION CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1939 -12/1946                           "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  PUBLICATIONS OF BUSINESS AND DEFENSE SERVICES        "
+"c              ADMINISTRATION AND BUREAU OF LABOR STATISTICS (SEE            "
+"c              INTRODUCTORY NOTES ON BLS-DEPARTMENT OF COMMERCE SERIES).     "
+"c                                                                            "
+"c              NOTES:  NBER SERIES 02156 HAS BEEN DECOMPOSED INTO 2          "
+"c              VARIABLES, AS FOLLOWS:  (1) ORIGINAL DATA, 1915-46; (2)       "
+"c              ORIGINAL DATA, 1946-63.                                       "
+"c                  THIS VARIABLE CONTAINS ORIGINAL DATA FOR 1915-46.         "
+"c              DETAILED INFORMATION AND REFERENCES FOR BLS-DEPARTMENT OF     "
+"c              COMMERCE DATA ARE GIVEN IN THE INTRODUCTORY NOTES.            "
+"c                  THIS SERIES REPRESENTS INCLUDES ALL NEW CONSTRUCTION.     "
+"c              IT IS THE SUM OF PRIVATE CONSTRUCTION (NBER 02168) AND        "
+"c              PUBLIC CONSTRUCTION (NBER 02193).                             "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-12
+1939.01
+1946.12
+569.000
+517.000
+560.000
+630.000
+688.000
+757.000
+791.000
+791.000
+787.000
+757.000
+717.000
+634.000
+538.000
+486.000
+534.000
+611.000
+702.000
+772.000
+821.000
+843.000
+854.000
+849.000
+863.000
+809.000
+794.000
+767.000
+836.000
+888.000
+965.000
+1045.00
+1108.00
+1167.00
+1168.00
+1174.00
+1095.00
+950.000
+861.000
+828.000
+1035.00
+1103.00
+1181.00
+1274.00
+1533.00
+1457.00
+1408.00
+1315.00
+1151.00
+929.000
+821.000
+755.000
+773.000
+759.000
+772.000
+755.000
+752.000
+722.000
+648.000
+588.000
+504.000
+452.000
+442.000
+422.000
+410.000
+432.000
+455.000
+465.000
+478.000
+484.000
+458.000
+436.000
+405.000
+372.000
+360.000
+355.000
+393.000
+422.000
+473.000
+499.000
+528.000
+545.000
+532.000
+559.000
+570.000
+573.000
+591.000
+620.000
+716.000
+851.000
+995.000
+1128.00
+1240.00
+1339.00
+1366.00
+1352.00
+1283.00
+1146.00

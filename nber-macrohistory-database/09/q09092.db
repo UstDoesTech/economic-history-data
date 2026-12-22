@@ -1,0 +1,121 @@
+"c           VAR 0040      09092 WORTH   3R 947-965               MD= 1E-37   "
+"c           REF 0040         LOC  321 WIDTH  9             DK   5 COL 71-79  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              RATIO : WORTH TO DEBT, ALL MANUFACTURING CORPORATIONS,        "
+"c              FTC-SEC                                                       "
+"c              ------------------------------------------------------        "
+"c                                                                            "
+"c              NBER SERIES:  09092                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  PERCENTAGE                                            "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1947 - FIRST, 1969                "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  COMPUTED BY ELIZABETH JENKS OF NBER WITH DATA        "
+"c              FURNISHED BY THE QUARTERLY FINANCIAL REPORT FOR               "
+"c              MANUFACTURING CORPORATIONS OF THE FEDERAL TRADE COMMISSION    "
+"c              AND SECURITIES EXCHANGE COMMISSION.                           "
+"c                                                                            "
+"c              NOTES:  STOCKHOLDER'S EQUITY AS A PER CENT OF TOTAL           "
+"c              LIABILITIES.                                                  "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 11/24/93.                         "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1947.1
+1969.4
+219.700
+220.500
+216.400
+207.100
+207.200
+214.400
+208.500
+205.800
+216.800
+228.400
+233.000
+239.600
+241.500
+238.600
+223.900
+199.700
+191.400
+185.200
+179.400
+170.400
+172.700
+179.300
+173.200
+168.200
+171.800
+172.600
+168.500
+172.400
+182.100
+194.500
+191.700
+187.300
+190.100
+194.500
+188.300
+179.100
+185.700
+188.300
+183.000
+177.000
+179.300
+185.100
+183.500
+186.600
+195.400
+200.800
+199.100
+198.000
+196.900
+193.000
+194.700
+190.900
+190.700
+189.500
+190.400
+190.100
+192.100
+190.700
+188.300
+183.900
+184.100
+182.100
+179.900
+179.500
+179.500
+178.100
+177.400
+174.600
+176.900
+175.900
+175.100
+170.100
+164.800
+162.100
+160.200
+154.800
+151.700
+149.900
+148.200
+143.100
+143.300
+143.800
+142.600
+139.000
+135.900
+132.700
+131.300
+128.500
+126.900
+NA
+NA
+NA

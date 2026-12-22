@@ -1,0 +1,92 @@
+"c           VAR 0637      01137A STEEL  3R 914-918               MD= 1E-37   "
+"c           REF 0637         LOC 1905 WIDTH  9             DK  31 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              RAW STEEL PRODUCTION                                          "
+"c              --------------------                                          "
+"c                                                                            "
+"c              NBER SERIES:  01137A                                          "
+"c              AREA COVERED:  GERMANY                                        "
+"c              UNITS:  THOUSANDS OF METRIC TONS                              "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1914-10/1918                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  WIRTSCHAFTSGRUPPE EISEN SCHAFFENDE INDUSTRIE         "
+"c              (FORMERLY VEREIN DEUTSCHER EISEN UND STAHL INDUSTRIELLER),    "
+"c             "DIE ROHSTAHL - GERWINNUNG IM DEUTSCHER ZOLLGEBIET, 1910 BIS   "
+"c              1924", FEBRUARY 1925, PP. 9-12.                               "
+"c                                                                            "
+"c              NOTES:  SERIES 01137A IS PRESENTED HERE AS THREE              "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1914-1918  (2)--ORIGINAL       "
+"c              DATA, 1914-1920  (3)--ORIGINAL DATA, 1914-1935                "
+"c                   DATA COVER THE TERRITORY OF PRE-WAR GERMANY.  COVERAGE   "
+"c              INCLUDES INGOTS AND CASTINGS; WELDED STEEL (SCHWEISS STAHL)   "
+"c              IS EXCLUDED.                                                  "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1914.01
+1918.12
+1600.00
+1510.00
+1634.00
+1489.00
+1578.00
+1559.00
+1628.00
+568.000
+661.000
+900.000
+893.000
+928.000
+971.000
+953.000
+1105.00
+1019.00
+1051.00
+1088.00
+1145.00
+1162.00
+1178.00
+1219.00
+1196.00
+1169.00
+1236.00
+1246.00
+1371.00
+1221.00
+1423.00
+1328.00
+1365.00
+1426.00
+1403.00
+1439.00
+1382.00
+1342.00
+1407.00
+1201.00
+1469.00
+1355.00
+1457.00
+1411.00
+1436.00
+1492.00
+1373.00
+1439.00
+1336.00
+1210.00
+1251.00
+1225.00
+1339.00
+1417.00
+1458.00
+1451.00
+1436.00
+1462.00
+1373.00
+1354.00
+NA
+NA

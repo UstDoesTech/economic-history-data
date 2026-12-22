@@ -1,0 +1,137 @@
+"c           VAR 0188      04190 WP COAL  R 947-954               MD= 1E-37   "
+"c           REF 0188         LOC 1653 WIDTH  9             DK  27 COL 17-25  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              WHOLESALE PRICE OF BITUMINOUS COAL, MINES                     "
+"c              -----------------------------------------                     "
+"c                                                                            "
+"c              NBER SERIES:  04190                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  1947-1949=100                                         "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1947-05/1954                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BLS, PRICES AND PRICE RELATIVES FOR INDIVIDUAL       "
+"c              COMMODITIES IN THE REVISED INDEX:  1947-50, GROUP 5 (FEB.     "
+"c              1952); SAME FOR JANUARY- NOVEMBER, 1951; MONTHLY RELEASES     "
+"c              THEREAFTER.                                                   "
+"c                                                                            "
+"c              NOTES:  SERIES 04190 IS PRESENTED HERE AS FOUR                "
+"c              VARIABLES--(1)-- ORIGINAL DATA, 1906-1930 (2)--ORIGINAL DATA, "
+"c              1923-1948 (3)-- ORIGINAL DATA, 1947-1954 (4)--ORIGINAL DATA,  "
+"c              1954-1956.                                                    "
+"c                   THE PRICE FOR THIS TYPE OF COAL WAS DELETED FROM THE     "
+"c              LIST OF THE PRICES QUOTED, SEE ISSUE OF MAY-JUNE, 1954, P.    "
+"c              11.  THE NEW PRICE QUOTED IS FOR"LARGE PERCENTAGES OF         "
+"c              DOMESTIC SIZES, F.O.B. CAR AT MINE, TO RETAIL DEALERS" (BLS   "
+"c              CODE # 05-12-04).  THE INDEX DOES NOT APPEAR TO HAVE BEEN     "
+"c              MADE COMPARABLE FOR BOTH QUOTATIONS, NO ANNUAL AVERAGE HAS    "
+"c              BEEN PUBLISHED FOR BITUMINOUS COAL, 1954.  A NEW SERIES HAS   "
+"c              THEREFORE BEEN STARTED, SEE NEXT ENTRY.                       "
+"c                   PREVAILING PRICE ON A DAY INCLUDING THE 15TH OF THE      "
+"c              MONTH:"RUN OF MINE, F.O.B. CAR AT MINE" (BLS CODE #           "
+"c              05-12-02).                                                    "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c                                                                            "
+-12
+1947.01
+1954.12
+77.0000
+77.3000
+77.5000
+78.2000
+78.7000
+79.3000
+93.6000
+98.2000
+99.4000
+100.000
+99.8000
+100.000
+100.800
+100.700
+100.700
+101.600
+102.500
+102.600
+111.100
+111.100
+111.300
+111.300
+111.100
+111.100
+110.000
+109.600
+108.000
+104.800
+104.400
+103.900
+103.800
+103.500
+103.700
+103.700
+104.600
+105.000
+105.000
+105.600
+106.000
+104.300
+103.800
+103.600
+103.500
+103.600
+103.600
+103.600
+104.000
+104.000
+104.000
+106.800
+106.600
+106.900
+106.500
+106.500
+104.100
+103.900
+104.500
+104.800
+104.800
+104.800
+104.800
+104.800
+104.800
+103.500
+103.500
+103.600
+103.800
+103.800
+104.100
+110.700
+110.900
+111.000
+111.100
+111.000
+109.700
+109.200
+108.900
+108.600
+108.600
+106.700
+106.700
+107.200
+107.100
+107.100
+105.700
+104.300
+101.900
+101.400
+100.800
+NA
+NA
+NA
+NA
+NA
+NA
+NA

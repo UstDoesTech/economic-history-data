@@ -1,0 +1,47 @@
+"c           10054 CAPITAL FORMATION AND RELATED AGGREGATES     MD=0.1E-36    "
+"c                                                                            "
+"c                                                                            "
+"c        CAPITAL CONSUMPTION IN CURRENT PRICES                               "
+"c        ----------------------------------------------                      "
+"c                                                                            "
+"c                                                                            "
+"c              NBER SERIES:  10054                                           "
+"c              AREA COVERED:  US                                             "
+"c              UNITS:                                                        "
+"c              ANNUAL COVERAGE:  1919-1943                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE  : SIMON KUZNETS, NATIONAL PRODUCT SINCE 1869,         "
+"c              NBER , NO. 46, 1946, WORKSHEET FOR TABLE T-16, P.53           "
+"c                                                                            "
+"c              NOTE:   1919-28 = 8743.8;1929-38 = 9699.5;1919-38 = 9221.6    "
+"c           ...............................................................  "
+-1
+1919
+1943
+8273.
+8195.
+7840.
+8253.
+8484.
+8586.
+8926.
+9571.
+9565.
+9745.
+10169.
+10137.
+9987.
+9526.
+9336.
+9258.
+9300.
+9505.
+9804.
+9973.
+10139.
+10380.
+11295.
+13730.
+17257.

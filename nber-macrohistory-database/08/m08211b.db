@@ -1,0 +1,205 @@
+"c           VAR 0367      08211 ELEC MAN R 947-960               MD= 1E-37   "
+"c           REF 0367         LOC  537 WIDTH  9             DK   9 COL 53-61  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              AVERAGE HOURLY EARNINGS, ELECTRICAL MANUFACTURING             "
+"c              -------------------------------------------------             "
+"c                                                                            "
+"c              NBER SERIES:  08211                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  CENTS                                                 "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1947-12/1960                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUREAU OF LABOR STATISTICS, FOR 1947-1952 DATA:      "
+"c             "EMPLOYMENT, HOURS, AND EARNINGS", DURABLE GOODS               "
+"c              SUBDIVISION, ELECTRICAL MACHINERY, RELEASES LS 53-2836,       "
+"c              FEBRUARY 1953 AND MAY 1955; THEREAFTER: BLS RELEASES OF JUNE  "
+"c              1956 AND JULY 1958, PP. 283-284A OF SUMMARY TABLE IN INDEX;   "
+"c              MONTHLY LABOR REVIEW,"EMPLOYMENT AND EARNINGS";               "
+"c              MIMEOGRAPHED RELEASES FOR MOST RECENT DATA.                   "
+"c                                                                            "
+"c              NOTES:  SERIES 08211 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1920-1948  (2)--ORIGINAL DATA, "
+"c              1947-1960.                                                    "
+"c                   THIS BUREAU OF LABOR STATISTICS VARIABLE IS ROUGHLY      "
+"c              COMPARABLE TO THE PRECEEDING DATA FROM THE NATIONAL           "
+"c              INDUSTRIAL CONFERENCE BOARD.                                  "
+"c                   BEGINNING IN 1951 THE FIGURES HAVE BEEN ROUNDED AND NO   "
+"c              FRACTIONS OF CENTS ARE AVAILABLE.                             "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1947.01
+1960.12
+118.700
+119.100
+120.000
+120.200
+124.800
+128.300
+129.600
+130.100
+130.900
+131.600
+132.200
+132.900
+133.200
+133.300
+133.600
+133.600
+134.200
+135.800
+139.400
+141.900
+142.600
+143.200
+142.800
+142.900
+142.700
+143.200
+143.700
+143.500
+143.400
+143.100
+143.800
+144.100
+143.700
+142.400
+142.300
+143.300
+143.100
+142.900
+143.000
+143.200
+143.800
+143.700
+144.800
+145.100
+146.800
+150.500
+152.100
+153.600
+152.000
+153.000
+154.000
+155.000
+156.000
+158.000
+159.000
+159.000
+160.000
+161.000
+161.000
+163.000
+164.000
+165.000
+166.000
+166.000
+166.000
+167.000
+166.000
+167.000
+169.000
+170.000
+170.000
+171.000
+172.000
+174.000
+174.000
+174.000
+174.000
+176.000
+176.000
+176.000
+178.000
+178.000
+179.000
+180.000
+180.000
+181.000
+181.000
+180.000
+181.000
+182.000
+182.000
+181.000
+182.000
+183.000
+184.000
+184.000
+184.000
+185.000
+185.000
+186.000
+186.000
+186.000
+188.000
+187.000
+189.000
+190.000
+191.000
+191.000
+193.000
+193.000
+193.000
+196.000
+196.000
+197.000
+198.000
+198.000
+201.000
+202.000
+203.000
+205.000
+205.000
+205.000
+206.000
+206.000
+205.000
+206.000
+205.000
+206.000
+207.000
+208.000
+210.000
+211.000
+212.000
+213.000
+214.000
+214.000
+214.000
+215.000
+215.000
+214.000
+216.000
+215.000
+219.000
+220.000
+220.000
+221.000
+221.000
+221.000
+221.000
+222.000
+222.000
+222.000
+223.000
+224.000
+224.000
+227.000
+228.000
+228.000
+228.000
+227.000
+229.000
+230.000
+230.000
+230.000
+232.000
+231.000
+233.000
+236.000

@@ -1,0 +1,47 @@
+"c           VAR 0093      02190 NON-RES    946-963               MD= 1E-37   "
+"c           REF 0093         LOC  817 WIDTH  9             DK  13 COL 71-79  "
+"c                                                                            "
+"c                                                                            "
+"c              PRIVATE NONFARM NONRESIDENTIAL BUILDINGS OTHER THAN           "
+"c              COMMERCIAL AND INDUSTRIAL, BLS-DEPARTMENT OF COMMERCE         "
+"c              (CONSTANT DOLLARS)                                            "
+"c              -----------------------------------------------------         "
+"c                                                                            "
+"c              NBER SERIES:  02190                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLION 1957-59 DOLLARS                               "
+"c              ANNUAL COVERAGE:  1946-63                                     "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUREAU OF THE CENSUS PUBLICATIONS (SEE V90)          "
+"c                                                                            "
+"c              NOTES: SERIES 02190 IS PRESENTED HERE AS 4 VARIABLES:  (1)    "
+"c              ORIGINAL DATA, 1920-46; (2) SEASONALLY ADJUSTED DATA,         "
+"c              1939-46; (3) SEASONALLY ADJUSTED DATA, 1946-63; AND (4)       "
+"c              ORIGINAL DATA, ANNUAL ONLY, 1946-63.                          "
+"c                  SEE V190                                                  "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c                                                                            "
+-1
+1946.
+1963.
+1100.00
+925.000
+1352.00
+1715.00
+1944.00
+2137.00
+1920.00
+1965.00
+2318.00
+2238.00
+2262.00
+2508.00
+2703.00
+2735.00
+2944.00
+3017.00
+3265.00
+3234.00

@@ -1,0 +1,102 @@
+"c           VAR 0036      09090 RATCASH 3R 947-965               MD= 1E-37   "
+"c           REF 0036         LOC  285 WIDTH  9             DK   5 COL 35-43  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              RATIO : CASH AND GOVERNMENT SECURITIES AND CURRENT            "
+"c              LIABILITIES, ALL MANUFACTURING CORPORATIONS, FTC-SEC          "
+"c              ----------------------------------------------------          "
+"c                                                                            "
+"c              NBER SERIES:  09090                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  PERCENTAGE                                            "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1947 - FIRST, 1965                "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  COMPUTED BY ELIZABETH JENKS OF NBER WITH DATA        "
+"c              FURNISHED BY THE QUARTERLY FINANCIAL REPORT FOR               "
+"c              MANUFACTURING CORPORATIONS OF THE FEDERAL TRADE COMMISSION    "
+"c              AND SECURITIES EXCHANGE COMMISSION.                           "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1947.1
+1965.4
+79.6000
+82.1000
+79.8000
+75.5000
+75.5000
+75.5000
+73.5000
+71.5000
+76.3000
+87.5000
+95.4000
+97.3000
+97.6000
+97.0000
+91.3000
+76.5000
+71.4000
+69.0000
+65.9000
+63.3000
+61.5000
+65.5000
+63.1000
+62.3000
+60.4000
+61.8000
+62.7000
+64.9000
+62.9000
+65.6000
+68.0000
+68.8000
+68.2000
+70.0000
+68.6000
+66.7000
+60.9000
+58.2000
+55.3000
+55.3000
+51.1000
+51.1000
+51.7000
+54.5000
+53.1000
+54.9000
+56.3000
+61.5000
+58.1000
+56.9000
+57.3000
+56.9000
+51.4000
+49.8000
+48.3000
+51.9000
+48.4000
+48.3000
+46.6000
+48.9000
+44.7000
+44.4000
+42.5000
+47.7000
+43.6000
+43.1000
+42.8000
+46.4000
+43.3000
+42.6000
+40.2000
+40.4000
+36.8000
+NA
+NA
+NA

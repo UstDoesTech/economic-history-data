@@ -1,0 +1,112 @@
+"c           VAR 0183      09031 DING CO 3R 934-939               MD= 1E-37   "
+"c           REF 0183         LOC 1608 WIDTH  9             DK  26 COL 35-43  "
+"c                                                                            "
+"c                                                                            "
+"c              NUMBER OF BUSINESS FAILURES, TRADING COMPANIES                "
+"c              ----------------------------------------------                "
+"c                                                                            "
+"c              NBER SERIES:  09031                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  NUMBER OF CONCERNS                                    "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  06/1934-12/1939                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DUN AND BRADSTREET, INC., DATA FOR 1934-AUGUST,      "
+"c              1937: UNPUBLISHED DATA OBTAINED DIRECTLY FROM DUN AND         "
+"c              BRADSTREET; DATA FOR SEPTEMBER, 1937-1939:  DUN'S             "
+"c              STATISTICAL REVIEW.                                           "
+"c                                                                            "
+"c              NOTES:  SERIES 09031 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1894-1938  (2)--ORIGINAL DATA, "
+"c              1934-1939  (3)--ORIGINAL DATA, 1939-1958.                     "
+"c                   IN SEPTEMBER, 1938, THE SEPARATE CLASSIFICATIONS OF      "
+"c              REORGANIZATION CASES WAS DISCONTINUED SUBSEQUENT TO           "
+"c              ELIMINATION OF PARAGRAPH 77-B FROM THE NATIONAL BANKRUPTCY    "
+"c              ACT.  THESE DATA WERE REVISED ACCORDINGLY, BEGINNING IN       "
+"c              JUNE, 1934. (SEE DUN'S STATISTICAL REVIEW, FEBRUARY, 1939).   "
+"c              THE COVERAGE ENDS IN MARCH, 1940.                             "
+"c                   THE FOLLOWING SEGMENT (V 130) REPRESENTS A BETTER        "
+"c              COVERAGE OF VOLUNTARY DISCONTINUANCES WITH LOSSES TO          "
+"c              CREDITORS AND OF SMALL FAILURES NOT PREVIOUSLY COVERED BY     "
+"c              DUN AND BRADSTREET'S BRANCH OFFICES (SEE SOURCE, MARCH,       "
+"c              1940).                                                        "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1934.01
+1939.12
+NA
+NA
+NA
+NA
+NA
+674.000
+606.000
+614.000
+539.000
+761.000
+631.000
+683.000
+860.000
+679.000
+687.000
+808.000
+744.000
+701.000
+657.000
+673.000
+573.000
+746.000
+636.000
+655.000
+808.000
+665.000
+708.000
+613.000
+615.000
+572.000
+441.000
+485.000
+401.000
+447.000
+481.000
+480.000
+597.000
+513.000
+578.000
+572.000
+626.000
+481.000
+447.000
+488.000
+392.000
+542.000
+537.000
+653.000
+1018.00
+817.000
+821.000
+872.000
+799.000
+769.000
+732.000
+751.000
+600.000
+735.000
+685.000
+615.000
+937.000
+709.000
+755.000
+762.000
+735.000
+591.000
+639.000
+621.000
+546.000
+666.000
+622.000
+598.000

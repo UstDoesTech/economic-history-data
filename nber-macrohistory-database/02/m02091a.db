@@ -1,0 +1,113 @@
+"c           VAR 0742      02091 BRIDGES  R 919-925               MD= 1E-37   "
+"c           REF 0742         LOC 1600 WIDTH  9             DK  26 COL 35-43  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              CONTRACTS FOR BRIDGES, VALUE, F. W. DODGE CORP.               "
+"c              -----------------------------------------------               "
+"c                                                                            "
+"c              NBER SERIES: 02091                                            "
+"c              AREA COVERED: U.S., 27 STATES                                 "
+"c              UNITS: MILLION CURRENT DOLLARS                                "
+"c              ANNUAL COVERAGE: NONE                                         "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: 01/1919-12/1925                             "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: F. W. DODGE CORP. FILES                               "
+"c                                                                            "
+"c              NOTES: SERIES 02091 IS PRESENTED HERE AS 3 VARIABLES: (1)     "
+"c              ORIGINAL DATA, 27 STATES, 1919-25; (2) ORIGINAL DATA, 36      "
+"c              STATES, 1923-28; (3) ORIGINAL DATA, 37 STATES, 1925-56.       "
+"c                  SERIES INCLUDES BRIDGES, CULVERTS, AND TRESTLES.          "
+"c                  FOR FURTHER INFORMATION SEE INTRODUCTORY NOTES ON F. W.   "
+"c              DODGE CORP. DATA.                                             "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c                                                                            "
+-12
+1919.01
+1925.12
+0.420000
+2.09000
+2.21000
+3.15000
+3.85000
+2.67000
+4.96000
+5.24000
+4.88000
+7.02000
+1.33000
+1.72000
+1.28000
+3.43000
+5.82000
+7.21000
+7.33000
+4.35000
+4.81000
+6.74000
+5.18000
+3.55000
+3.45000
+3.50000
+4.19000
+1.00000
+2.02000
+2.61000
+6.10000
+2.96000
+5.94000
+4.52000
+6.35000
+2.57000
+2.42000
+5.18000
+2.22000
+1.28000
+2.80000
+3.78000
+4.24000
+5.80000
+6.87000
+4.53000
+3.10000
+2.35000
+1.28000
+2.16000
+5.27000
+3.86000
+3.63000
+3.20000
+6.49000
+5.68000
+4.26000
+3.88000
+2.53000
+4.54000
+2.97000
+5.46000
+1.62000
+1.68000
+5.59000
+15.3300
+4.98000
+9.24000
+7.91000
+4.96000
+3.58000
+3.39000
+2.47000
+1.61000
+5.09000
+2.72000
+4.69000
+12.3400
+5.14000
+7.09000
+6.46000
+6.46000
+3.37000
+8.21000
+10.6500
+2.85000

@@ -1,0 +1,44 @@
+"c           VAR 0170      10039 NET CAT 1R 919-939               MD= 1E-37   "
+"c           REF 0170         LOC 1491 WIDTH  9             DK  24 COL 44-52  "
+"c                                                                            "
+"c                                                                            "
+"c              NET CAPITAL FORMATION, TOTAL, IN CURRENT PRICES               "
+"c              -----------------------------------------------               "
+"c                                                                            "
+"c              NBER SERIES:  10039                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1919-1939                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  SIMON KUZNETS, NATIONAL PRODUCT SINCE 1869 (NBER)    "
+"c              1946, TABLE I-17, P. 54                                       "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1919.
+1939.
+10215.0
+11221.0
+3149.00
+4502.00
+8739.00
+5914.00
+9459.00
+9441.00
+8245.00
+7740.00
+10511.0
+3805.00
+46.0000
+-4350.00
+-3703.00
+-3229.00
+443.000
+3658.00
+4620.00
+585.000
+4691.00

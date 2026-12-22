@@ -1,0 +1,82 @@
+"c           VAR 0359      14127 US GOVT 3R 946-949               MD= 1E-37   "
+"c           REF 0359         LOC 3192 WIDTH  9             DK  51 COL 44-52  "
+"c                                                 EXP DEC=  3                "
+"c                                                                            "
+"c              INVESTMENTS OTHER THAN UNITED STATES GOVERNMENT SECURITIES,   "
+"c              REPORTING FEDERAL RESERVE MEMBER BANKS IN NINETY-FOUR         "
+"c              LEADING CITIES                                                "
+"c              -----------------------------------------------------------   "
+"c                                                                            "
+"c              NBER SERIES:  14127                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  07/1946-06/1949                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FEDERAL RESERVE BOARD, MONTHLY ISSUES OF FEDERAL     "
+"c              RESERVE BULLETIN.                                             "
+"c                                                                            "
+"c              NOTES:  SERIES 14127 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1919-1947  (2)--ORIGINAL DATA, "
+"c              1946-1949.                                                    "
+"c                   DATA ARE MONTHLY AVERAGES OF WEEKLY DATA.                "
+"c                   A REVISION IN DATA IN JULY 1946 INCREASES AND IMPROVES   "
+"c              COVERAGE.  THE TOTAL NUMBER OF CITIES WAS REDUCED FROM 101    "
+"c              TO 94, BUT THE COVERAGE OF BANKS WITHIN THE CITIES WAS        "
+"c              INCREASED (SEE FRB BULLETIN OF JUNE 1947, P. 692).            "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 2/8/94.                           "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1946.01
+1949.12
+NA
+NA
+NA
+NA
+NA
+NA
+3.98100
+3.99200
+4.02800
+4.02700
+3.92800
+3.94600
+3.95400
+3.93900
+4.05000
+4.10900
+4.02300
+4.09000
+4.14400
+4.23100
+4.28300
+4.28000
+4.22400
+4.23300
+4.25300
+4.19100
+4.29400
+4.32100
+4.22700
+4.21300
+4.30400
+4.37600
+4.44300
+4.35100
+4.19700
+4.16700
+4.18000
+4.22900
+4.33900
+4.38300
+4.41000
+4.51400
+NA
+NA
+NA
+NA
+NA
+NA

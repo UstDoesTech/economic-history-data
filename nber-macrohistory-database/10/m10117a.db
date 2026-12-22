@@ -1,0 +1,284 @@
+"c           VAR 0024      10117 RAT ASH 3R 934-953               MD= 1E-37   "
+"c           REF 0024         LOC  177 WIDTH  9             DK   3 COL 53-61  "
+"c                                                                            "
+"c                                                                            "
+"c              NEW CORPORATE SECURITIES OFFERED FOR CASH, PROPOSED USE OF    "
+"c              ESTIMATED NET PROCEEDS, RETIREMENT OF SECURITIES, ALL         "
+"c              INDUSTRIES                                                    "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  10117                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                         "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1934-12/1953                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FOR 1934-1940 DATA:  BANKING AND MONETARY            "
+"c              STATISTICS. 1943, TABLE 138 IN THE SECTION ENTITLED"MONEY     "
+"c              RATES AND SECURITY MARKETS"; FOR 1941-1953 DATA:  BUSINESS    "
+"c              STATISTICS, 1947, THE SUPPLEMENT TO THE SURVEY OF CURRENT     "
+"c              BUSINESS AND SUBSEQUENT SUPPLEMENTS                           "
+"c                                                                            "
+"c              NOTES:  SERIES 10117 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1934-1953  (2)--ORIGINAL       "
+"c              DATA, 1953-1964.                                              "
+"c                   BEGINNING IN 1941, FIGURES WERE OBTAINED BY DEDUCTING    "
+"c             "OTHER DEBT" FROM "TOTAL DEBT AND STOCK."  "OTHER" DEBT        "
+"c              PROBABLY INCLUDES BANK LOANS AND MORTGAGES, NO DEFINITION IS  "
+"c              GIVEN.                                                        "
+"c                   FIGURES FOR 1953 WERE OBTAINED FROM THE SURVEY OF        "
+"c              CURRENT BUSINESS, FEBRUARY 1954, AFTER WHICH THE ESTIMATES    "
+"c              OF SECURITIES ISSUED FOR RETIREMENT WERE REVISED. THE 20TH    "
+"c              ANNUAL REPORT OF THE SEC (FISCAL YEAR ENDED JUNE 30, 1954)    "
+"c              INDICATES THAT A NUMBER OF AMENDMENTS TO THE SECURITIES LAWS  "
+"c              AS WELL AS REVISIONS OF RULES BECAME EFFECTIVE IN THAT YEAR,  "
+"c              THERE IS, HOWEVER, NO EXPLANATION FOR THE CHANGE IN THE       "
+"c              STATISTICS.                                                   "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1934.01
+1953.12
+12.0000
+0.000000
+0.000000
+3.00000
+61.0000
+47.0000
+52.0000
+4.00000
+6.00000
+2.00000
+36.0000
+8.00000
+13.0000
+28.0000
+111.000
+100.000
+115.000
+153.000
+481.000
+118.000
+207.000
+198.000
+223.000
+118.000
+232.000
+125.000
+444.000
+580.000
+231.000
+428.000
+258.000
+102.000
+162.000
+266.000
+131.000
+410.000
+168.000
+222.000
+192.000
+42.0000
+116.000
+172.000
+43.0000
+37.0000
+40.0000
+57.0000
+1.00000
+9.00000
+2.00000
+106.000
+0.000000
+62.0000
+25.0000
+88.0000
+41.0000
+189.000
+81.0000
+283.000
+70.0000
+259.000
+14.0000
+132.000
+46.0000
+141.000
+26.0000
+333.000
+143.000
+339.000
+96.0000
+150.000
+55.0000
+220.000
+111.000
+204.000
+67.0000
+188.000
+79.0000
+114.000
+197.000
+103.000
+57.0000
+316.000
+53.0000
+364.000
+208.000
+135.000
+173.000
+132.000
+189.000
+141.000
+56.0000
+209.000
+150.000
+91.0000
+37.0000
+62.0000
+84.0000
+24.0000
+45.0000
+20.0000
+14.0000
+61.0000
+31.0000
+4.00000
+25.0000
+41.0000
+28.0000
+17.0000
+6.00000
+34.0000
+44.0000
+96.0000
+49.0000
+54.0000
+63.0000
+83.0000
+51.0000
+105.000
+71.0000
+81.0000
+114.000
+37.0000
+150.000
+100.000
+121.000
+128.000
+131.000
+151.000
+415.000
+594.000
+338.000
+109.000
+214.000
+211.000
+160.000
+525.000
+355.000
+95.0000
+730.000
+303.000
+682.000
+854.000
+88.0000
+338.000
+102.000
+310.000
+291.000
+396.000
+645.000
+331.000
+310.000
+116.000
+98.0000
+52.0000
+78.0000
+136.000
+121.000
+31.0000
+123.000
+90.0000
+238.000
+207.000
+112.000
+110.000
+155.000
+36.0000
+77.0000
+54.0000
+13.0000
+23.0000
+90.0000
+66.0000
+2.00000
+45.0000
+10.0000
+2.00000
+16.0000
+23.0000
+8.00000
+10.0000
+7.00000
+3.00000
+38.0000
+7.00000
+22.0000
+58.0000
+19.0000
+17.0000
+39.0000
+61.0000
+17.0000
+114.000
+50.0000
+35.0000
+130.000
+99.0000
+219.000
+311.000
+22.0000
+142.000
+31.0000
+85.0000
+64.0000
+84.0000
+27.0000
+35.0000
+80.0000
+74.0000
+36.0000
+63.0000
+29.0000
+23.0000
+18.0000
+12.0000
+43.0000
+44.0000
+10.0000
+24.0000
+17.0000
+21.0000
+139.000
+49.0000
+47.0000
+122.000
+57.0000
+89.0000
+38.0000
+46.0000
+21.0000
+28.0000
+13.0000
+17.0000
+19.0000
+27.0000
+9.00000
+3.00000
+3.00000
+22.0000
+1.00000
+24.0000

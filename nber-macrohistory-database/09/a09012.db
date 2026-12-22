@@ -1,0 +1,55 @@
+"c           VAR 0095      09012 CORPINC 1A 916-940               MD= 1E-37   "
+"c           REF 0095         LOC  816 WIDTH  9             DK  13 COL 62-70  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              CORPORATTIONS REPORTING INCOME, MINING AND QUARRYING          "
+"c              ----------------------------------------------------          "
+"c                                                                            "
+"c              NBER SERIES:  09012                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1916-1940                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUREAU OF INTERNAL REVENUE, STATISTICS OF INCOME,    "
+"c              1916 AND SUBSEQUENT ISSUES.                                   "
+"c                                                                            "
+"c              NOTES:  1936-1940 DATA WERE COMPUTED FROM DATA IN STATISTICS  "
+"c              OF INCOME.  THE FIGURE FOR 1938 GIVEN HERE IS ADJUSTED TO     "
+"c              CONFORM TO THE 1937 INDUSTRIAL CLASSIFICATION.  THE FIGURES   "
+"c              FOR 1939 AND 1940 HAVE BEEN ADJUSTED TO CONFORM TO THE 1938   "
+"c              STANDARD INDUSTRIAL CLASSIFICATION.  THE FIGURE FOR 1938, IF  "
+"c              ADJUSTED TO THE 1938 STANDARD, WOULD BE 156.8.                "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c                                                                            "
+-1
+1916.
+1940.
+798.900
+948.400
+567.800
+432.600
+702.100
+185.100
+286.400
+283.600
+240.100
+453.600
+455.800
+276.300
+332.700
+430.500
+194.100
+71.2000
+62.7000
+71.7000
+156.100
+162.900
+236.500
+345.100
+165.200
+213.100
+273.900

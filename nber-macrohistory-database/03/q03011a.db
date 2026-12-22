@@ -1,0 +1,91 @@
+"c           VAR 0057      03011A EX DON 3S 920-948               MD= 1E-37   "
+"c           REF 0057         LOC  474 WIDTH  9             DK   8 COL 35-43  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              RAILWAY PASSENGER TRAFFIC, EXCLUDING LONDON UNDERGROUND,      "
+"c              SEASONALLY ADJUSTED                                           "
+"c              --------------------------------------------------------      "
+"c                                                                            "
+"c              NBER SERIES:  03011A                                          "
+"c              AREA COVERED:  GREAT BRITAIN                                  "
+"c              UNITS:  MILLIONS OF PASSENGER JOURNEYS                        "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST,1931 - FOURTH,1938                 "
+"c              MONTHLY COVERAGE:  07/1920-04/1939; 01/1944-12/1948           "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY NBER             "
+"c              SOURCE:  DATA FOR 1920-1939:  MINISTRY OF TRANSPORT, RAILWAY  "
+"c              STATISTICS, NO. 8, 1920, AND FOLLOWING ISSUES; DATA FOR       "
+"c              1944-1948:  CENTRAL STATISTICS OFFICE, MONTHLY DIGEST OF      "
+"c              STATISTICS                                                    "
+"c                                                                            "
+"c              NOTES:  SERIES 03011A IS PRESENTED HERE AS TWO                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1921-1948  (2)--ORIGINAL DATA, "
+"c              1947-1952                                                     "
+"c                   COVERAGE EXCLUDES SEASON TICKET HOLDERS; STANDARD GAUGE  "
+"c              RAILWAYS.                                                     "
+"c                   DATA FOR 1920-1923 WERE COMPUTED BY DEDUCTING"LONDON     "
+"c              ELECTRIC" WHICH INCLUDES METROPOLITAN DISTRICT LONDON         "
+"c              ELECTRIC, CENTRAL LONDON, AND CITY AND SOUTH LONDON RAILWAYS  "
+"c              AND"METROPOLITAN" WHICH INCLUDES HAMMERSMITH AND CITY JOINT   "
+"c              RAILWAY, FROM TOTAL GREAT BRITAIN PASSENGER TRAFFIC.          "
+"c                   DATA FOR 1924-1925 WERE COMPUTED BY DEDUCTING            "
+"c             "METROPOLITAN" FROM THE GROUP "EXCLUDING LONDON TUBES AND      "
+"c              METROPOLITAN DISTRICT."                                       "
+"c                   DATA FOR 1926-JULY 1933 WERE COMPUTED BY DEDUCTING       "
+"c             "METROPOLITIAN" AND "HAMMERSMITH AND CITY" FROM "EXCLUDING     "
+"c              LONDON TUBES AND METROPOLITAN DISTRICT RAILWAYS."             "
+"c                   A GENERAL STRIKE AFFECTED THE FIGURE FOR MAY 1926.       "
+"c                   BEGINNING IN JANARY 1928, LONDON ELECTRIC INCLUDES:      "
+"c              CENTRAL LONDON CITY AND SOUTH LONDON ELECTRIC METROPOLITAN    "
+"c              DISTRICT, WHITE CHAPEL AND BOW RAILWAYS, A PORTION OF         "
+"c              BOOKINGS FROM STATIONS ON THE METROPOLITAN DISTRICT JOINT     "
+"c              (CITY LINES AND EXTENSIONS) RAILWAYS.  AN OVERLAP FOR 1927    "
+"c              SHOWS THIS TO BE COMPARABLE WITH LONDON ELECTRIC GIVEN        "
+"c              PREVIOUSLY.                                                   "
+"c                   DATA BEGINNING JULY 1933 WERE COMPUTED BY DEDUCTING      "
+"c             "HAMMERSMITH AND CITY" FROM THE GROUP "EXCLUDING RAILWAY       "
+"c              UNDERTAKINGS OF LONDON PASSENGER TRANSPORT AND WHITE CHAPEL   "
+"c              AND BOW RAILWAYS."  LONDON TRANSPORT BOARD UNDERTAKINGS ARE   "
+"c              COMPARABLE TO"LONDON ELECTRIC" PLUS "METROPOLITAN", ETC.      "
+"c                   THE CORONATION OF GEORGE VII ON MAY 12, 1937 AFFECTED    "
+"c              THE MONTHLY FIGURE.                                           "
+"c                   DATA FOR 1944-1948 COVER MAIN LINES ONLY.                "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1931.1
+1938.4
+198.700
+198.800
+193.300
+194.000
+197.700
+189.100
+189.300
+192.500
+188.900
+199.500
+201.800
+197.400
+205.500
+202.900
+204.900
+206.300
+206.500
+212.000
+213.600
+211.700
+216.000
+214.000
+216.500
+217.500
+220.900
+233.400
+224.100
+214.000
+212.300
+209.400
+206.300
+209.600

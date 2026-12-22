@@ -1,0 +1,201 @@
+"c           VAR 0334      08231 WOOL MAN R 947-959               MD= 1E-37   "
+"c           REF 0334         LOC  240 WIDTH  9             DK   4 COL 71-79  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              AVERAGE HOURLY EARNINGS, WOOLEN AND WORSTED MANUFACTURING,    "
+"c              BUREAU OF LABOR STATISTICS                                    "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  08231                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  CENTS PER HOUR                                        "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1947-03/1959                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FOR 1947-1952, BUREAU OF LABOR STATISTICS,           "
+"c             "EMPLOYMENT, HOURS, AND EARNINGS, MANUFACTURING DIVISION,      "
+"c              TEXTILE-MILL PRODUCTS GROUP:  WOOLEN AND WORSTED", RELEASES   "
+"c              LS 53-1609 (FEBRUARY, 1953) AND (MAY, 1955); FOR 1953-1957,   "
+"c              JUNE, 1956 AND JULY, 1958 RELEASES; FOR 1958, MONTHLY LABOR   "
+"c              REVIEW,"EMPLOYMENT AND EARNINGS".                             "
+"c                                                                            "
+"c              NOTES:  SERIES 08231 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1920-1948 (2)--ORIGINAL DATA,  "
+"c              1947-1959.                                                    "
+"c                   THE BLS SERIES IS BELIEVED NOT TO BE COMPARABLE TO THE   "
+"c              NICB DATA, SINCE IT COVERS ONLY THE WEAVING OF WOOLEN AND     "
+"c              WORSTED FABRICS OVER 12 INCHES WIDE, WHILE THE NICB SERIES    "
+"c              COVERS THE SPINNING OF WOOLEN AND WORSTED YARNS AS WELL AS    "
+"c              THE WEAVING AND FINISHING OF WOOLEN AND WORSTED FABRICS (SEE  "
+"c              NICB, RESEARCH REPORT, NO. 69,"WAGES, HOURS, AND EMPLOYMENT   "
+"c              IN AMERICAN MANUFACTURING INDUSTRIES, 1924, P. 57).  IN THE   "
+"c              CURRENT BLS CLASSIFICATION, WOOLEN YARN MILLS ARE NOT         "
+"c              SEGREGATED FROM THOSE SPINNING YARN FROM COTTON, SILK, RAYON  "
+"c              OR OTHER FIBERS; AND THE WEAVING OF WOOLEN AND WORSTED        "
+"c              FABRICS OF NARROWER THAN 12" WIDTHS IS NOT TREATED            "
+"c              SEPARATELY, BUT COMBINED WITH THAT OF OTHER MATERIALS.        "
+"c                   FOR 1951 ON, THE FIGURES HAVE BEEN ROUNDED AND NO        "
+"c              FRACTIONS OF CENTS ARE AVAILABLE IN THE SOURCE.               "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+-12
+1947.01
+1959.12
+104.600
+115.900
+116.100
+116.300
+116.000
+116.400
+116.400
+116.000
+117.100
+117.500
+118.600
+118.500
+119.200
+130.100
+131.700
+131.200
+131.800
+132.200
+133.100
+131.800
+132.400
+131.700
+132.600
+132.400
+132.600
+131.200
+130.200
+129.400
+130.100
+131.400
+131.600
+130.500
+131.500
+133.800
+132.600
+133.100
+133.300
+132.600
+131.100
+131.300
+131.500
+132.400
+133.100
+133.200
+134.000
+144.000
+145.200
+145.600
+146.000
+145.000
+143.000
+146.000
+146.000
+147.000
+147.000
+146.000
+148.000
+151.000
+153.000
+155.000
+155.000
+154.000
+154.000
+153.000
+155.000
+155.000
+157.000
+156.000
+156.000
+158.000
+159.000
+159.000
+157.000
+157.000
+156.000
+156.000
+156.000
+157.000
+157.000
+155.000
+156.000
+156.000
+156.000
+156.000
+154.000
+153.000
+153.000
+154.000
+155.000
+154.000
+152.000
+151.000
+152.000
+152.000
+152.000
+151.000
+151.000
+150.000
+151.000
+151.000
+151.000
+152.000
+152.000
+151.000
+152.000
+153.000
+153.000
+153.000
+153.000
+153.000
+153.000
+154.000
+158.000
+158.000
+157.000
+157.000
+157.000
+160.000
+160.000
+161.000
+160.000
+161.000
+160.000
+160.000
+160.000
+160.000
+160.000
+159.000
+160.000
+159.000
+159.000
+159.000
+159.000
+159.000
+159.000
+159.000
+160.000
+161.000
+161.000
+160.000
+160.000
+160.000
+160.000
+160.000
+161.000
+161.000
+164.000
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

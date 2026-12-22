@@ -1,0 +1,119 @@
+"c           VAR 0192      02177 NON-RES  R 919-925               MD= 1E-37   "
+"c           REF 0192         LOC 1708 WIDTH  9             DK  28 COL 17-25  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              TOTAL NONRESIDENTIAL BUILDING CONTRACTS, VALUE, F.W. DODGE    "
+"c              CORP.                                                         "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  02177                                           "
+"c              AREA COVERED:  U.S., 27 STATES                                "
+"c              UNITS:  MILLION CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1919-12/1925                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  F.W. DODGE CORP. FILES                               "
+"c                                                                            "
+"c              NOTES:  SERIES 02177 HAS BEEN DECOMPOSED INTO 4 VARIABLES:    "
+"c              (1) ORIGINAL DATA, 27 STATES, 1919-25; (2) ORIGINAL DATA, 36  "
+"c              STATES, 1923-28; (3) ORIGINAL DATA, 37 STATES, 1925-56; (4)   "
+"c              ORIGINAL DATA, 48 STATES, 1956-63.                            "
+"c                  CONTENT FOR THIS SERIES IS AS FOLLOWS:  COMMERCIAL        "
+"c              BUILDINGS (02019); INDUSTRIAL BUILDINGS (02022); PUBLIC AND   "
+"c              INSTITUTIONAL BUILDINGS (AS IN SERIES 02032, BUT EXCLUDING    "
+"c              THEATER BUILDINGS); AND MISCELLANEOUS NONRESIDENTIAL          "
+"c              BUILDINGS (RAILROAD, BUS, AND AIR TERMINAL BUILDINGS ARE      "
+"c              INCLUDED FOR THE 1956-63 48 STATE SEGMENT ONLY.)              "
+"c                  FOR FURTHER INFORMATION SEE INTRODUCTORY NOTES ON F.W.    "
+"c              DODGE CORP. DATA.                                             "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-12
+1919.01
+1925.12
+35.3000
+36.6000
+52.3000
+79.2000
+104.100
+141.400
+162.200
+153.800
+113.500
+171.400
+138.700
+144.500
+155.300
+135.100
+192.600
+161.500
+148.200
+142.600
+118.900
+96.4000
+102.700
+86.8000
+72.0000
+52.8000
+56.3000
+46.0000
+72.0000
+102.300
+83.9000
+89.8000
+100.400
+91.7000
+112.200
+91.6000
+68.4000
+61.7000
+66.2000
+75.3000
+110.300
+140.000
+148.900
+146.600
+152.300
+155.700
+110.800
+90.8000
+92.0000
+67.5000
+73.0000
+91.1000
+121.100
+136.100
+138.700
+111.600
+103.500
+83.2000
+89.6000
+96.8000
+91.9000
+97.5000
+75.4000
+101.500
+138.100
+117.300
+130.300
+127.600
+119.200
+108.900
+115.900
+112.900
+102.300
+106.900
+119.400
+87.5000
+143.200
+165.100
+159.900
+207.600
+163.100
+201.500
+187.000
+134.300
+132.100
+142.400

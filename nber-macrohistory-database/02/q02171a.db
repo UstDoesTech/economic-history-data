@@ -1,0 +1,130 @@
+"c           VAR 0051      02171 PVT STRC R 939-960               MD= 1E-37   "
+"c           REF 0051         LOC  439 WIDTH  9             DK   7 COL 71-79  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              GROSS PRIVATE DOMESTIC INVESTMENT IN STRUCTURES OTHER THAN    "
+"c              RESIDENTIAL NONFARM, OFFICE OF BUSINESS ECONOMICS             "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  02171                                           "
+"c              AREA COVERED:  U.S. (SEE NOTE)                                "
+"c              UNITS:  BILLION CURRENT DOLLARS, ANNUAL RATE                  "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  03/1939-12/1960                          "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  1939-45,"NATIONAL INCOME," 1954 ED., SUPPLEMENT TO   "
+"c             "SURVEY OF CURRENT BUSINESS," DEPT. OF COMM.; 1946 F.F.,       "
+"c             "U.S. INCOME & OUTPUT," SUPPLEMENT TO "SURVEY OF CURRENT       "
+"c              BUSINESS" (NOV. 1958), AND"SURVEY OF CURRENT BUSINESS"        "
+"c                                                                            "
+"c              NOTES:  SERIES 02171 HAS BEEN DECOMPOSED INTO 3 VARIABLES,    "
+"c              AS FOLLOWS:  (1) ORIGINAL DATA, OLD SERIES, 1939-60; (2)      "
+"c              ORIGINAL DATA, REVISED SERIES, 1946-67; (3) ANNUAL DATA,      " 
+"c              REVISED SERIES, 1929-63.                                      "
+"c                  THIS SERIES REPRESENTS PART OF THE                        "
+"c              INVESTMENT-IN-STRUCTURES COMPONENT OF GROSS PRIVATE DOMESTIC  "
+"c              INVESTMENT INCLUDED IN THE NATIONAL INCOME AND PRODUCTS       "
+"c              ACCOUNTS, PREPARED BY NATIONAL INCOME DIVISION, OFFICE OF     "
+"c              BUSINESS ECONOMICS, U.S. DEPARTMENT OF COMMERCE.              "
+"c                  MAJOR REVISIONS OF THESE ACCOUNTS IN 1965 ("REVISED       "
+"c              SERIES") PROVIDED ESTIMATES OF FIXED INVESTMENT IN            "
+"c              NONRESIDENTIAL, NONFARM RESIDENTIAL, AND FARM RESIDENTIAL     "
+"c              STRUCTURES, ANNUALLY FROM 1929 AND QUARTERLY FROM 1946.       "
+"c                  SERIES 02171 IS THE SUM OF NONRESIDENTIAL AND FARM        "
+"c              RESIDENTIAL.  FOR FURTHER DETAILS, SEE LIPSEY & PRESTON, PP.  "
+"c              272-73, AND THE SOURCES CITED ABOVE.                          "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c           ...............................................................  "
+-4
+1939.1
+1960.4
+1.60000
+2.00000
+2.40000
+2.40000
+2.00000
+2.40000
+2.80000
+2.80000
+2.80000
+3.20000
+3.60000
+3.20000
+2.40000
+2.00000
+2.00000
+1.60000
+1.20000
+1.20000
+1.60000
+1.60000
+1.60000
+2.00000
+2.00000
+2.00000
+2.00000
+2.40000
+3.20000
+3.60000
+4.40000
+6.00000
+7.60000
+7.20000
+6.40000
+7.20000
+8.80000
+8.40000
+7.60000
+9.20000
+10.4000
+10.0000
+8.40000
+9.20000
+10.0000
+9.20000
+8.40000
+10.0000
+11.2000
+11.2000
+10.4000
+12.4000
+14.0000
+12.4000
+11.6000
+12.8000
+13.6000
+12.8000
+12.0000
+13.6000
+15.2000
+14.4000
+12.8000
+14.0000
+15.6000
+14.8000
+13.6000
+16.0000
+18.0000
+17.2000
+15.6000
+17.6000
+19.6000
+18.8000
+16.8000
+18.8000
+20.8000
+19.6000
+16.4000
+17.2000
+18.4000
+17.6000
+15.2000
+17.6000
+19.6000
+19.2000
+17.6000
+19.2000
+20.8000
+21.2000

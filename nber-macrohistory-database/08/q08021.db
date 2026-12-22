@@ -1,0 +1,47 @@
+"c           VAR 0573      08021 MET TRA 3R 903-932               MD= 1E-37   "
+"c           REF 0573         LOC 2391 WIDTH  9             DK  39 COL 17-25  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              EMPLOYMENT, METAL TRADES                                      "
+"c              ------------------------                                      "
+"c                                                                            "
+"c              NBER SERIES:  08021                                           "
+"c              AREA COVERED:  GERMANY                                        "
+"c              UNITS:  PER CENT OF TOTAL MEMBERSHIP                          "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  THIRD, 1903 - FOURTH, 1908               "
+"c              MONTHLY COVERAGE:  01/1907-12/1932                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FOR 1903-JULY 1927 DATA: STATISTISCHES REICHSAMT,    "
+"c              REICHS-ARBEITSBLATT; FOR 1924-1930 DATA: JAHR UND HANDBUCH    "
+"c              DIS DEUTSCHEN METALLARBEITER VEIBANDES.                       "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 2/21/94.                          "
+"c                                                                            "
+-4
+1903.1
+1908.4
+NA
+NA
+98.8000
+98.0000
+98.6000
+98.4000
+98.5000
+98.2000
+98.6000
+98.7000
+99.0000
+98.6000
+99.0000
+99.1000
+99.4000
+98.9000
+98.9000
+99.0000
+99.0000
+97.6000
+97.3000
+96.7000
+96.9000
+95.8000

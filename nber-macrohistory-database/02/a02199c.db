@@ -1,0 +1,46 @@
+"c           VAR 0081      02199 PVT FM     946-963               MD= 1E-37   "
+"c           REF 0081         LOC  709 WIDTH  9             DK  12 COL 26-34  "
+"c                                                                            "
+"c                                                                            "
+"c              PRIVATE FARM CONSTRUCTION, BLS-DEPT. OF COMMERCE (CONSTANT    "
+"c              DOLLARS)                                                      "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  02199                                           "
+"c              AREA COVERED:  U.S. (SEE NOTE)                                "
+"c              UNITS:  MILLION 1957-59 DOLLARS                               "
+"c              ANNUAL COVERAGE:  1946-63                                     "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUREAU OF THE CENSUS PUBLICATIONS (SEE V078)         "
+"c                                                                            "
+"c              NOTES: SERIES 02199 HAS BEEN DECOMPOSED INTO 4 VARIABLES: (1) "
+"c              ORIGINAL DATA, 1915-46; (2) SEASONALLY ADJUSTED DATA,         "
+"c              1939-46; (3) SEASONALLY ADJUSTED DATA, 1946-63; (4) ORIGINAL  "
+"c              DATA, ANNUAL ONLY, 1946-63.                                   "
+"c                  SEE V199                                                  "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c                                                                            "
+-1
+1946.
+1963.
+1933.00
+1939.00
+2046.00
+2003.00
+1909.00
+1808.00
+1799.00
+1679.00
+1587.00
+1511.00
+1457.00
+1434.00
+1384.00
+1359.00
+1270.00
+1248.00
+1228.00
+1187.00

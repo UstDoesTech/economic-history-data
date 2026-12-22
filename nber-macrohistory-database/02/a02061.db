@@ -1,0 +1,96 @@
+"c           VAR 0244      02061 ADD&ALT    878-944               MD= 1E-37   "
+"c           REF 0244         LOC   52 WIDTH  9             DK   1 COL 62-70  "
+"c                                                                            "
+"c                                                                            "
+"c              VALUE OF PERMITS FOR ADDITIONS AND ALTERATIONS, DETROIT       "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES:  02061                                           "
+"c              AREA COVERED:  U.S., DETROIT                                  "
+"c              UNITS:  THOUSAND CURRENT DOLLARS                              "
+"c              ANNUAL COVERAGE:  1878, 1880-1944                             "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  1878-1907:  CITY OF DETROIT ANNUAL REPORTS, FIRE     "
+"c              MARSHAL REPORTS, 1908-44:  CORRESPONDENCE WITH DETROIT DEPT.  "
+"c              OF BUILDINGS AND SAFETY ENGINEERING.                          "
+"c                                                                            "
+"c              NOTES:  1878 DATUM COVERS FEB. 1, 1878 TO JAN. 31, 1879       "
+"c                  CALENDAR YEAR THEREAFTER.                                 "
+"c                  THIS SERIES COVERS ONLY ADDITIONS, REPAIRS, AND           "
+"c              ALTERATIONS TO EXISTING STRUCTURES.                           "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 1/10/94.                          "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1878.
+1944.
+83.0000
+NA
+257.000
+442.000
+384.000
+492.000
+487.000
+341.000
+289.000
+367.000
+334.000
+574.000
+442.000
+642.000
+630.000
+508.000
+485.000
+383.000
+366.000
+339.000
+349.000
+525.000
+580.000
+624.000
+556.000
+567.000
+755.000
+1039.00
+945.000
+1864.00
+1663.00
+1177.00
+1005.00
+1790.00
+2080.00
+2980.00
+3226.00
+4971.00
+4655.00
+4765.00
+5080.00
+10312.0
+15741.0
+12078.0
+10618.0
+14092.0
+10807.0
+13133.0
+13899.0
+13401.0
+11802.0
+15539.0
+6539.00
+4123.00
+1587.00
+1430.00
+2875.00
+4533.00
+6320.00
+7453.00
+5274.00
+6533.00
+9752.00
+11168.0
+7529.00
+7392.00
+8997.00

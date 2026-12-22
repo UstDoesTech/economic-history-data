@@ -1,0 +1,54 @@
+"c           VAR 0092      09010 NET AGR 1A 916-940               MD= 1E-37   "
+"c           REF 0092         LOC  789 WIDTH  9             DK  13 COL 35-43  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              NET INCOME, AGRICULTURAL CORPORATIONS REPORTING               "
+"c              -----------------------------------------------               "
+"c                                                                            "
+"c              NBER SERIES:  09010                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1916-1940                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:   NONE                                      "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUREAU OF INTERNAL REVENUE, STATISTICS OF INCOME     "
+"c                                                                            "
+"c              NOTES:  1936-1940 DATA WERE COMPUTED FROM DATA IN STATISTICS  "
+"c              OF INCOME.  THE FIGURE FOR 1938 GIVEN HERE IS ADJUSTED TO     "
+"c              CONFORM TO THE 1937 INDUSTRIAL CLASSIFICATION.  THE FIGURES   "
+"c              FOR 1939 AND 1940 HAVE BEEN ADJUSTED TO CONFORM TO THE 1938   "
+"c              STANDARD INDUSTRIAL CLASSIFICATION.  THE FIGURE FOR 1938, IF  "
+"c              ADJUSTED TO THE 1938 STANDARD, WOULD BE 25.40.                "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1916.
+1940.
+69.8600
+97.8600
+52.6600
+93.5100
+71.4800
+40.7200
+62.9000
+92.2000
+64.2300
+76.8600
+70.8100
+78.5800
+80.4800
+72.8000
+40.4800
+14.0000
+5.98000
+14.8900
+30.5700
+43.9000
+53.7700
+46.0300
+26.1000
+34.4700
+43.1300

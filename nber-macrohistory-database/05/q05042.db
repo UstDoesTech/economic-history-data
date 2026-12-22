@@ -1,0 +1,126 @@
+"c           VAR 0235      05042 OIL WAR 2R 919-942               MD= 1E-37   "
+"c           REF 0235         LOC 2076 WIDTH  9             DK  33 COL 62-70  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              LINSEED OIL STOCKS AT FACTORIES AND WAREHOUSES, END OF        "
+"c              QUARTER                                                       "
+"c              ------------------------------------------------------        "
+"c                                                                            "
+"c              NBER SERIES:  05042                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF POUNDS                                    "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST,1919 - FOURTH,1942                 "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. BUREAU OF THE CENSUS,"ANIMAL AND VEGETABLE      "
+"c              FATS AND OILS" (DATA WERE CHECKED AGAINST QUARTELY AVERAGES   "
+"c              EACH YEAR IN SUVERY OF CURRENT BUSINESS 1938 SUPPLEMENT, P.   "
+"c              97 AND AGREE EXACTLY THROUGHOUT)                              "
+"c                                                                            "
+"c              NOTES:  SERIES 05042 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1919-1942  (2)--ORIGINAL DATA, "
+"c              1942-1955.                                                    "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1919.1
+1942.4
+74.1000
+54.1000
+52.1000
+81.4000
+67.8000
+64.4000
+77.5000
+104.100
+122.900
+83.7000
+69.5000
+123.700
+155.400
+97.1000
+68.9000
+81.6000
+71.6000
+81.5000
+91.7000
+97.5000
+87.7000
+74.1000
+56.8000
+107.000
+152.200
+126.800
+86.4000
+155.800
+190.400
+129.700
+107.200
+174.200
+206.800
+152.900
+117.600
+193.900
+242.000
+191.200
+121.200
+158.000
+181.900
+123.500
+103.200
+140.900
+154.800
+108.800
+83.9000
+113.400
+113.200
+78.2000
+107.500
+154.500
+166.500
+117.000
+97.5000
+121.800
+140.500
+86.5000
+99.6000
+157.700
+160.800
+128.400
+109.400
+113.700
+125.400
+104.900
+106.300
+146.500
+187.400
+140.800
+99.7000
+117.300
+138.100
+142.500
+142.900
+191.500
+223.100
+145.900
+113.000
+141.800
+161.400
+130.200
+112.600
+142.500
+173.200
+132.800
+115.100
+153.800
+193.400
+151.000
+161.200
+198.500
+235.900
+225.600
+242.900
+297.200

@@ -1,0 +1,120 @@
+"c           VAR 0045      02155 PVT STRC R 946-967               MD= 1E-37   "
+"c           REF 0045         LOC  385 WIDTH  9             DK   7 COL 17-25  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              GROSS PRIVATE DOMESTIC INVESTMENT IN STRUCTURES, OFFICE OF    "
+"c              BUSINESS ECONOMICS                                            "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  02155                                           "
+"c              AREA COVERED:  U.S. (SEE NOTE)                                "
+"c              UNITS:  BILLION CURRENT DOLLARS, ANNUAL RATE                  "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  03/1946-12/1967                          "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  1946-63,"THE NATIONAL INCOME AND PRODUCT ACCOUNTS    "
+"c              OF THE UNITED STATES,"  (SUPPLEMENT TO"SURVEY OF CURRENT      "
+"c              BUSINESS"), DEPT. OF COMMERCE; 1964 F.F.,"SURVEY OF CURRENT   "
+"c              BUSINESS."                                                    "
+"c                                                                            "
+"c              NOTES:  SERIES 02155 IS PRESENTED HERE AS 4 VARIABLES:  (1)   "
+"c              ORIGINAL DATA, QUARTERLY, 1939-46; (2) ORIGINAL DATA,         "
+"c              QUARTERLY, 1946-67; (3) ANNUAL DATA, 1921-39; (7) ANNUAL DATA,"
+"c              1929-63.                                                      "
+"c                  SEE V155                                                  "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1946.1
+1967.4
+9.60000
+13.6000
+16.4000
+16.4000
+14.4000
+16.8000
+20.8000
+22.4000
+18.4000
+23.6000
+26.4000
+24.0000
+18.4000
+21.2000
+24.4000
+24.4000
+21.6000
+28.0000
+34.0000
+31.6000
+26.0000
+28.4000
+30.4000
+28.8000
+24.4000
+28.8000
+30.8000
+30.8000
+26.0000
+31.2000
+33.2000
+31.6000
+26.4000
+32.0000
+36.4000
+35.6000
+31.6000
+38.0000
+41.6000
+39.2000
+32.8000
+39.2000
+42.4000
+40.8000
+33.2000
+38.0000
+41.2000
+39.6000
+32.0000
+36.0000
+40.0000
+41.2000
+34.4000
+42.0000
+47.2000
+44.0000
+36.0000
+42.0000
+43.6000
+41.6000
+34.0000
+41.6000
+45.2000
+44.0000
+36.0000
+45.2000
+50.0000
+46.8000
+36.0000
+47.6000
+51.6000
+50.0000
+39.6000
+48.8000
+53.6000
+50.8000
+42.8000
+52.4000
+58.0000
+58.0000
+47.2000
+54.8000
+58.4000
+52.8000
+42.4000
+50.4000
+58.8000
+58.4000

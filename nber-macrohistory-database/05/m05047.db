@@ -1,0 +1,336 @@
+"c           VAR 0273      05047 HID ALL 3R 920-943               MD= 1E-37   "
+"c           REF 0273         LOC 2418 WIDTH  9             DK  39 COL 26-34  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              CATTLE HIDE LEATHER, FINISHED STOCKS IN ALL HANDS, END OF     "
+"c              MONTH                                                         "
+"c              ---------------------------------------------------------     "
+"c                                                                            "
+"c              NBER SERIES:  05047                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF EQUIVALENT HIDES                          "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  12/1920-08/1943                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  NBER COMPUTED THIS VARIABLE BY DEDUCTING"IN          "
+"c              PROCESS" STOCKS FROM TOTAL"IN PROCESSED AND FINISHED"         "
+"c              STOCKS; TOTAL DATA FOR 1920-1921: DIRECT FROM THE TANNERS'    "
+"c              COUNCIL OF AMERICA; IN PROCESS DATA FOR 1922-1931:  SAME      "
+"c              SOURCE; TOTAL DATA FOR 1922-1931: SURVEY OF CURRENT           "
+"c              BUSINESS, JANUARY 1935, P. 19; ALL DATA FOR 1932-1938:        "
+"c              COMMODITY EXCHANGE INC, MONTHLY STATISTICAL SUPPLEMENTS TO    "
+"c              DAILY MARKET REPORT,"HIDES," JANUARY 1939 AND FOLLOWING       "
+"c              ISSUES; ALL DATA FOR 1939-1940:  NEW YORK COMMODITY           "
+"c              EXCHANGE, STATISTICAL SUPPLEMENT TO THE WEEKLY MARKET         "
+"c              REPORT; DATA FOR 1941-1943:  DIRECT FROM THE TANNERS'         "
+"c              COUNCIL OF AMERICA                                            "
+"c                                                                            "
+"c              NOTES:  DATA INCLUDE ALL FINISHED LEATHER HELD BY TANNERS,    "
+"c              SHOE MANUFACTURERS, GLOVE MANUFACTURERS, BELTING              "
+"c              MANUFACTURERS, ETC.  STOCK FIGURES ARE REPORTED CURRENTLY TO  "
+"c              THE COUNCIL BY PRACTICALLY THE ENTIRE INDUSTRY AND ARE        "
+"c              ADJUSTED TO AN INDUSTRY BASIS, SO THAT THEY ARE COMPARABLE    "
+"c              WITH CENSUS FIGURES (FROM SCB 1938 SUPPLEMENT, P. 194 NOTE 4  "
+"c              FOR P. 124).                                                  "
+"c                   ACCORDING TO THE TANNERS' COUNCIL, 1920-1921 FIGURES     "
+"c              ARE UNREVISED AND THE ORIGINAL DATA WAS NOT CHECKED BY THE    "
+"c              COUNCIL.  THERE IS SOME SPECULATION THAT THE FIGURE FOR MAY   "
+"c              1921 IS TOO LARGE.                                            "
+"c                   1938 DATA WERE REVISED FROM THE COMMODITIES EXCHANGE     "
+"c              INCORPORATED"HIDES", OCTOBER 1939.                            "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1920.01
+1943.12
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+14.0600
+14.0500
+13.9100
+14.1800
+14.0600
+14.6300
+14.1800
+13.9900
+13.8600
+13.6300
+13.6200
+13.6000
+13.6400
+13.9000
+14.1400
+14.0700
+14.1600
+14.1400
+13.9600
+13.5800
+12.8500
+12.7300
+12.4300
+12.3800
+12.5400
+12.3100
+12.1400
+12.0400
+11.9600
+12.0500
+12.1600
+12.1000
+12.0300
+11.9700
+12.0300
+12.0500
+12.2100
+12.0600
+11.9000
+11.7800
+11.5000
+11.3600
+11.4100
+11.1000
+10.7800
+10.3600
+10.1800
+9.69000
+9.62000
+9.44000
+9.49000
+9.40000
+9.49000
+9.64000
+9.70000
+9.67000
+9.44000
+9.35000
+9.06000
+9.06000
+8.95000
+8.87000
+8.63000
+8.58000
+8.46000
+8.28000
+8.01000
+7.71000
+7.42000
+6.95000
+6.67000
+6.70000
+6.68000
+6.59000
+6.58000
+6.50000
+6.45000
+6.35000
+6.11000
+6.03000
+5.95000
+5.91000
+5.96000
+6.03000
+5.97000
+5.93000
+6.01000
+6.17000
+6.34000
+6.48000
+6.84000
+6.97000
+7.08000
+7.10000
+7.18000
+7.24000
+7.34000
+7.46000
+7.51000
+7.43000
+7.32000
+7.04000
+6.87000
+6.77000
+6.42000
+6.15000
+6.28000
+6.52000
+6.63000
+6.70000
+6.89000
+7.00000
+7.06000
+7.14000
+7.23000
+7.26000
+7.32000
+7.42000
+7.69000
+7.88000
+7.99000
+7.91000
+7.75000
+7.57000
+7.53000
+7.40000
+7.29000
+7.06000
+6.93000
+6.87000
+7.15000
+7.28000
+7.48000
+7.40000
+7.37000
+7.29000
+7.32000
+7.28000
+7.29000
+7.21000
+7.08000
+6.95000
+6.78000
+6.74000
+6.84000
+6.95000
+6.98000
+7.06000
+6.83000
+6.50000
+5.96000
+5.54000
+5.42000
+5.30000
+5.42000
+5.57000
+5.68000
+5.86000
+5.85000
+5.88000
+5.86000
+5.82000
+5.80000
+5.79000
+5.72000
+5.64000
+5.80000
+5.99000
+6.26000
+6.34000
+6.35000
+6.37000
+6.31000
+6.35000
+6.33000
+6.19000
+6.00000
+5.87000
+6.02000
+6.34000
+6.43000
+6.47000
+6.58000
+6.76000
+6.81000
+6.77000
+6.73000
+6.59000
+6.33000
+5.96000
+5.97000
+6.22000
+6.29000
+6.23000
+6.11000
+5.99000
+5.95000
+6.04000
+6.13000
+5.92000
+5.72000
+5.74000
+6.01000
+6.42000
+6.65000
+6.67000
+6.58000
+6.28000
+5.94000
+5.78000
+5.83000
+5.64000
+5.22000
+4.94000
+4.89000
+5.16000
+5.41000
+5.44000
+5.42000
+5.07000
+4.96000
+4.95000
+5.03000
+4.86000
+4.66000
+4.55000
+4.53000
+4.78000
+5.04000
+5.00000
+4.86000
+4.66000
+4.58000
+4.63000
+4.70000
+4.57000
+4.48000
+4.42000
+4.58000
+4.76000
+4.96000
+4.95000
+4.80000
+4.40000
+4.19000
+4.06000
+4.00000
+3.77000
+3.60000
+3.50000
+3.60000
+3.86000
+4.07000
+4.08000
+4.00000
+4.00000
+3.99000
+3.95000
+3.94000
+3.88000
+3.76000
+3.71000
+3.78000
+3.74000
+3.82000
+3.76000
+3.68000
+3.58000
+3.43000
+3.32000
+3.17000
+2.98000
+2.90000
+NA
+NA
+NA
+NA

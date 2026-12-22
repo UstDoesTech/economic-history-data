@@ -1,0 +1,95 @@
+"c           VAR 0047      09007 NETOPER 3R 924-942               MD= 1E-37   "
+"c           REF 0047         LOC  384 WIDTH  9             DK   6 COL 71-79  "
+"c                                                                            "
+"c                                                                            "
+"c              NET OPERATING INCOME, U.S. STEEL CORPORATIONS                 "
+"c              ---------------------------------------------                 "
+"c                                                                            "
+"c              NBER SERIES:  09007                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  THOUSANDS OF DOLLARS                                  "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  SECOND, 1927 - FOURTH, 1942              "
+"c              MONTHLY COVERAGE:  01/1924-12/1931                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  COMMERCIAL AND FINANCIAL CHRONICLE.                  "
+"c                                                                            "
+"c              NOTES:  SERIES 09097 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1901-1929  (2)--ORIGINAL DATA, "
+"c              1924-1942.                                                    "
+"c                   DATA ARE EARNINGS BEFORE DEDUCTION OF INTEREST ON BONDS  "
+"c              AND FIXED CHARGES OF SUBSIDIARY COMPANIES.                    "
+"c                   BEGINNING IN 1932, ONLY QUARTERLY FIGURES ARE            "
+"c              AVAILABLE.                                                    "
+"c                   THE FIRST QUARTER, 1932 THROUGH THE FIRST QUARTER, 1933  "
+"c              EQUAL DEFICITS.                                               "
+"c                   BEGINNING WITH THE THIRD QUARTER, 1940, FEDERERAL        "
+"c              INCOME AND EXCESS PROFITS TAX PROVISIONS ARE NOT EXCLUDED,    "
+"c              AS WAS DONE BEFORE; TO OBTAIN COMPARABLE DATA, THEY WERE      "
+"c              CONTRUCTED AS FOLLOWS:                                        "
+"c                                                                            "
+"c                   EARNINGS AS SHOWN IN SOURCE (HERE CALLED NET OPERATING   "
+"c              INCOME)                                                       "
+"c              (1)        1940        1941       1942                        "
+"c                 I.      --        73,588     99,672                        "
+"c                 II.     --        84,215    119,516                        "
+"c                 III.  69,598     100,153     97,063                        "
+"c                 IV.   70,166     105,119     70,425                        "
+"c                                                                            "
+"c              (1)        FEDERAL INCOME AND EXCESS PROFITS TAX PROVISIONS   "
+"c              (1)        1940        1941       1942                        "
+"c                 I.      --        11,800     39,755                        "
+"c                 II.     --        32,800     77,245                        "
+"c                 III.  11,533      37,686     44,600                        "
+"c                 IV.    7,347      36,414      6,200 CREDIT                 "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1932.1
+1942.4
+-1137.00
+-3363.00
+-4475.00
+-3756.00
+-4045.00
+4632.00
+11817.0
+5588.00
+6579.00
+21082.0
+3769.00
+3788.00
+12428.0
+14118.0
+13470.0
+20418.0
+17665.0
+29227.0
+30193.0
+36594.0
+45260.0
+53717.0
+48213.0
+18716.0
+11334.0
+11170.0
+11500.0
+21337.0
+17326.0
+17324.0
+28247.0
+48802.0
+34464.0
+39444.0
+58045.0
+62819.0
+61788.0
+51415.0
+62467.0
+68705.0
+59917.0
+42271.0
+52463.0
+76625.0

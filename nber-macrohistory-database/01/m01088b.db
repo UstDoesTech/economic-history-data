@@ -1,0 +1,62 @@
+"c           VAR 0421      01088 TOBACCO 3R 952-954               MD= 1E-37   "
+"c           REF 0421         LOC 3750 WIDTH  9             DK  60 COL 35-43  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              TOBACCO CONSUMPTION, MANUFACTURED TOBACCO AND SNUFF           "
+"c              ---------------------------------------------------           "
+"c                                                                            "
+"c              NBER SERIES:  01088                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF POUNDS                                    "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  05/1952-04/1954                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  SURVEY OF CURRENT BUSINESS, JULY 1953 AND FOLLOWING  "
+"c              ISSUES.                                                       "
+"c                                                                            "
+"c              NOTES:  SERIES 01088 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA,1915-1954 (2)--ORIGINAL DATA,   "
+"c              1952-1954.                                                    "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "          
+"c                                                                            "
+-12
+1952.01
+1954.12
+NA
+NA
+NA
+NA
+18.8000
+17.9000
+16.2000
+18.5000
+19.3000
+20.8000
+15.7000
+15.8000
+16.8000
+15.5000
+17.1000
+17.9000
+17.5000
+17.8000
+15.9000
+17.5000
+18.1000
+18.6000
+15.8000
+15.2000
+15.0000
+14.7000
+18.1000
+17.4000
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

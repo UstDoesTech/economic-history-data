@@ -1,0 +1,71 @@
+"c           VAR 0054      03010G PASCAR 1R 875-916               MD= 1E-37   "
+"c           REF 0054         LOC  447 WIDTH  9             DK   7 COL 71-79  "
+"c                                                 EXP DEC=  3                "
+"c                                                                            "
+"c              REVENUE PASSENGERS CARRIED, PULLMAN COMPANY                   "
+"c              -------------------------------------------                   "
+"c                                                                            "
+"c              NBER SERIES:  03010G                                          "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF PASSENGERS                                "
+"c              ANNUAL COVERAGE:  1875-1916                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DATA FOR 1875-1910:  LETTER FROM THE PULLMAN         "
+"c              COMPANY.  DATA FOR 1911-1916:  THE STATISTICAL ABSTRACT OF    "
+"c              THE UNITED STATES, 1924, P. 381.                              "
+"c                                                                            "
+"c              NOTES:  SERIES 03010G IS PRESENTED HERE AS TWO                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1875-1916  (2)--ORIGINAL       "
+"c              DATA, 1911-1937.                                              "
+"c                   DATA FOR 1875-1916 ARE BASED ON A FISCAL YEAR ENDING     "
+"c              JULY 31.                                                      "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+-1
+1875.
+1916.
+1.38500
+1.39900
+1.38300
+1.11800
+1.13300
+1.36200
+1.56200
+1.86000
+2.06000
+2.36600
+2.67200
+2.61100
+2.89200
+3.25000
+3.93600
+4.68900
+4.94900
+4.89600
+5.27800
+4.89800
+4.38200
+4.67700
+4.41400
+4.91800
+5.54500
+7.16400
+8.92100
+10.0220
+11.4070
+12.3360
+13.9180
+15.1580
+16.8740
+17.4530
+18.4670
+20.2100
+21.6550
+22.9150
+24.8640
+26.1890
+24.2520
+26.7820

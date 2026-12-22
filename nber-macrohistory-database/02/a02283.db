@@ -1,0 +1,85 @@
+"c           VAR 0223      02283 RES UNTS   857-915               MD= 1E-37   "
+"c           REF 0223         LOC 1987 WIDTH  9             DK  32 COL 44-52  "
+"c                                                                            "
+"c                                                                            "
+"c              NUMBER OF RESIDENTIAL UNITS ERECTED, OHIO, GOTTLIEB           "
+"c              ---------------------------------------------------           "
+"c                                                                            "
+"c              NBER SERIES:  02283                                           "
+"c              AREA COVERED:  U.S., OHIO                                     "
+"c              UNITS:  NUMBER OF UNITS                                       "
+"c              ANNUAL COVERAGE:  1857-1915                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  MANUEL GOTTLIEB,"LONG SWINGS IN URBAN                "
+"c              DEVELOPMENT,"  TABLE E-3                                      "
+"c                                                                            "
+"c              NOTES:  FOR FUTHER INFORMATION SEE THE SOURCE WORK CITED      "
+"c              ABOVE AND LIPSEY & PRESTON, PP. 270-271.                      "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c                                                                            "
+-1
+1857.
+1915.
+8113.00
+7203.00
+6290.00
+7685.00
+6338.00
+4958.00
+5388.00
+5168.00
+8685.00
+12259.0
+13419.0
+14230.0
+11360.0
+9939.00
+12601.0
+15172.0
+16993.0
+14975.0
+15377.0
+11148.0
+11005.0
+8408.00
+10747.0
+9825.00
+19415.0
+19354.0
+20735.0
+18567.0
+15996.0
+14949.0
+20765.0
+20759.0
+21025.0
+15927.0
+20897.0
+22254.0
+19587.0
+15668.0
+17771.0
+16067.0
+15551.0
+15237.0
+18237.0
+15967.0
+22796.0
+25804.0
+25701.0
+27417.0
+31003.0
+29345.0
+29042.0
+22797.0
+24248.0
+23659.0
+26209.0
+29299.0
+29690.0
+29690.0
+37827.0

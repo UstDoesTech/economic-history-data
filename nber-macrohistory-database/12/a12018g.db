@@ -1,0 +1,88 @@
+"c           VAR 0058      12018G DCLEAR 1A 875-935               MD= 1E-37   "
+"c           REF 0058         LOC  483 WIDTH  9             DK   8 COL 44-52  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              DEFLATED CLEARINGS, OUTSIDE NEW YORK CITY                     "
+"c              -----------------------------------------                     "
+"c                                                                            "
+"c              NBER SERIES: 12018G                                           "
+"c              AREA COVERED: U.S.                                            "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1875-1935                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  F.R. MACAULAY, THE MOVEMENTS OF INTEREST RATES,      "
+"c              BOND YIELDS AND STOCK PRICES IN THE U.S. SINCE 1956, NBER     "
+"c              PUBLICATION #33, NEW YORK CITY, 1938, APPENDIX--TABLE 27.     "
+"c                                                                            "
+"c              NOTES:  THE FIGURES ARE FOR JUNE OF ORIGINAL DATA             "
+"c                   THIS SERIES IS UNADJUSTED FOR TREND                      "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 10/4/93.                          " 
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1875.
+1935.
+36.3400
+34.5800
+29.8900
+29.8000
+35.3900
+41.2400
+58.1600
+51.4500
+55.9600
+49.1600
+52.6700
+60.7700
+75.7400
+69.2000
+74.6500
+86.6200
+83.0900
+94.9700
+87.6600
+80.3900
+89.2800
+88.4000
+89.1500
+103.260
+120.590
+118.300
+134.200
+131.140
+146.180
+139.070
+158.280
+167.070
+173.540
+155.940
+181.360
+189.680
+193.970
+192.330
+203.280
+205.950
+203.370
+235.240
+250.000
+271.840
+345.900
+344.070
+326.170
+362.300
+392.210
+372.030
+425.530
+418.110
+464.170
+511.910
+492.140
+486.130
+431.240
+333.360
+337.710
+358.980
+368.380

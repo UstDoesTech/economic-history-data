@@ -1,0 +1,196 @@
+"c           VAR 0670      02244 MRCH VSL   797-940               MD= 1E-37   "
+"c           REF 0670         LOC  952 WIDTH  9             DK  16 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              MERCHANT VESSELS BUILT AND DOCUMENTED, TONNAGE, BUREAU OF     "
+"c              THE CENSUS-CUSTOMS BUREAU, ANNUAL DATA 1797-1940              "
+"c              ---------------------------------------------------------     "
+"c                                                                            "
+"c              NBER SERIES: 02244                                            "
+"c              AREA COVERED: U.S.                                            "
+"c              UNITS: GROSS TONS                                             "
+"c              ANNUAL COVERAGE: 1797-1940                                    "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: (SERIES) 1797-1957:"HISTORICAL STATISTICS OF THE      "
+"c              UNITED STATES, COLONIAL TIMES TO 1957", BUREAU OF THE         "
+"c              CENSUS, SERIES Q179. 1958-1962:                               "
+"c             "HISTORICAL STATISTICS OF THE UNITED STATES, CONTINUATION TO   "
+"c              1962 AND REVISIONS," BUREAU OF THE CENSUS.                    "
+"c                                                                            "
+"c              NOTES: THE BASIC SOURCES USED FOR COMPILATION OF THIS SERIES  "
+"c              WERE VARIOUS ANNUAL ISSUES OF"MERCHANT MARINE STATISTICS"     "
+"c              (ORIGINALLY PREPARED BY THE COMMERCE DEPARTMENT AND NOW       "
+"c              ISSUED BY THE BUREAU OF CUSTOMS), SUPPLEMENTED BY RECORDS OF  "
+"c              THE BUREAU OF CUSTOMS.                                        "
+"c                  THIS SERIES COVERS DOCUMENTED MERCHANT VESSELS OF FIVE    "
+"c              GROSS TONS OR MORE THAT WERE GRANTED REGISTERS, ENROLLMENTS   "
+"c              AND LICENSES , OR LICENSES AS"VESSELS OF THE UNITED           "
+"c              STATES." DOCUMENTATION, WHICH IMPLIES OWNERSHIP BY UNITED     "
+"c              STATES CITIZENS, CONFERS CERTAIN BENEFITS AND PRIVILEGES,     "
+"c              SUCH AS THAT OF ENGAGING IN COASTING TRADE.                   "
+"c                  THESE DATA ARE REPORTED IN"GROSS TONNAGE," WHICH REFERS   "
+"c              TO SPACE CAPACITY RATHER THAN WEIGHT. CURRENTLY ONE TON IS    "
+"c              CONSIDERED EQUIVALENT TO 100 CUBIC FEET; BEFORE 1865, ONE     "
+"c              TON EQUALED 95 CUBIC FEET. FOR 1797-1834 DATA, YEARS ENDED    "
+"c              DECEMBER 31; 1835-1842, SEPTEMBER 30; 1843-1940, JUNE 30;     "
+"c              AND 1941-1962, JANUARY 1. FIGURES FOR 1835 AND 1843 COVER     "
+"c              ONLY NINE MONTHS. FIGURES FOR 1938-62 ARE NOT COMPARABLE      "
+"c              WITH THOSE FOR EARLIER YEARS AS THEY REPRESENT ONLY THOSE     "
+"c              VESSELS STILL IN EXISTENCE AS PART OF THE MERCHANT FLEET AT   "
+"c              THE END OF THE TWELVE-MONTH PERIOD IN WHICH THEY WERE BUILT.  "
+"c              THEREFORE, THEY EXCLUDE THOSE VESSELS WHICH WERE LOST, SOLD   "
+"c              TO THE U.S. GOVERNMENT, SOLD TO ALIENS, OR REMOVED FROM THE   "
+"c              MERCHANT FLEET FOR ANY OTHER REASON, BEFORE THE END OF THE    "
+"c              PERIOD.                                                       "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-1
+1797.
+1940.
+56679.0
+49435.0
+77921.0
+106261.
+124755.
+NA
+88448.0
+103753.
+128507.
+126093.
+99783.0
+31755.0
+91397.0
+127575.
+146691.
+85148.0
+32583.0
+29751.0
+155579.
+135186.
+87626.0
+87346.0
+86670.0
+51394.0
+57275.0
+77569.0
+75857.0
+92798.0
+116464.
+130373.
+106456.
+98964.0
+79408.0
+58560.0
+85556.0
+144544.
+161492.
+118389.
+75107.0
+116230.
+125913.
+115905.
+125260.
+118309.
+118893.
+129083.
+63617.0
+103537.
+146018.
+188203.
+243732.
+318075.
+256577.
+272218.
+298203.
+351493.
+425572.
+535616.
+583450.
+469393.
+378804.
+244712.
+156602.
+214798.
+233194.
+175076.
+311045.
+415740.
+394523.
+336146.
+305594.
+285304.
+275230.
+276953.
+273227.
+209052.
+359246.
+432725.
+297639.
+203586.
+176592.
+235504.
+193031.
+157410.
+280459.
+282270.
+265430.
+225514.
+159056.
+95453.0
+150450.
+218087.
+231134.
+294123.
+369302.
+199633.
+211639.
+131195.
+111602.
+227097.
+232233.
+180458.
+300038.
+393790.
+483489.
+468831.
+436152.
+378542.
+330316.
+418745.
+471332.
+614216.
+238090.
+342068.
+291162.
+232669.
+346155.
+316250.
+225122.
+325413.
+664479.
+0.130087E+07
+0.332662E+07
+0.388064E+07
+0.226511E+07
+661232.
+335791.
+223968.
+199846.
+224673.
+245144.
+257180.
+128976.
+254296.
+386906.
+212892.
+190803.
+66649.0
+62919.0
+224084.
+471364.
+237374.
+339899.
+193229.

@@ -1,0 +1,113 @@
+"c           VAR 0006      08260 GROSS PD S 921-941               MD= 1E-37   "
+"c           REF 0006         LOC   15 WIDTH  9             DK   1 COL 17-25  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              GROSS NATIONAL PRODUCT, SEASONALLY ADJUSTED                   "
+"c              -------------------------------------------                   "
+"c                                                                            "
+"c              NBER SERIES:  08260                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1921 - FOURTH, 1941               "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY IBM              "
+"c              SOURCE:  BARGER AND KLEIN FROM DATA DEVELOPPED BY BARGER IN   "
+"c             "OUTLAY AND INCOME IN THE UNITED STATES, 1921-1938 (NEW YORK   "
+"c              NBER, 1942)                                                   "
+"c                                                                            "
+"c              NOTES:  SERIES 08260 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--SEASONALLY ADJUSTED DATA, 1921-1941           "
+"c              (2)--ORIGINAL DATA, 1939-1946 (3)--SEASONALLY ADJUSTED DATA,  "
+"c              1946-1969.                                                    "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1921.1
+1941.4
+76.2000
+68.6000
+66.2000
+59.0000
+67.9000
+66.0000
+68.5000
+75.5000
+77.4000
+82.8000
+83.0000
+82.0000
+85.1000
+84.5000
+80.9000
+82.9000
+89.0000
+86.4000
+88.2000
+94.0000
+95.8000
+92.8000
+92.8000
+96.1000
+93.8000
+93.3000
+94.1000
+93.2000
+99.1000
+92.5000
+97.1000
+102.600
+104.200
+102.400
+105.600
+103.000
+99.7000
+97.5000
+92.6000
+83.7000
+80.7000
+79.5000
+75.1000
+70.4000
+64.9000
+60.8000
+53.7000
+53.6000
+53.2000
+56.6000
+59.2000
+55.9000
+62.4000
+65.7000
+67.2000
+67.0000
+67.8000
+69.8000
+72.4000
+75.5000
+78.1000
+83.2000
+84.7000
+87.5000
+87.4000
+92.5000
+97.2000
+85.3000
+81.6000
+81.5000
+84.0000
+88.6000
+87.4000
+88.4000
+91.3000
+94.8000
+97.7000
+98.2000
+100.800
+105.300
+112.300
+120.400
+129.700
+138.600

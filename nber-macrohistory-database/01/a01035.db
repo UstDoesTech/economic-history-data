@@ -1,0 +1,105 @@
+"c           VAR 0087      01035 PO TATO 1R 866-939               MD= 1E-37   "
+"c           REF 0087         LOC  744 WIDTH  9             DK  12 COL 53-61  "
+"c                                                                            "
+"c                                                                            "
+"c              POTATO CROP ACREAGE                                           "
+"c              -------------------                                           "
+"c                                                                            "
+"c              NBER SERIES:  01035                                           "
+"c              AREA COVERED:  GREAT BRITIAN -- ENGLAND, WALES, SCOTLAND      "
+"c              UNITS:  THOUSANDS OF ACRES                                    "
+"c              ANNUAL COVERAGE:  1866-1939                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  GREAT BRITIAN AGRICULTURAL AND FISHERIES BOARD,      "
+"c              DATA FOR 1866, 1868-1932, 1934-1939:  AGRICULTURAL            "
+"c              STATISTICS (PRIOR TO 1931 CALLED AGRICULTURAL RETURNS),       "
+"c              ANNUAL ISSUES OF 1867-1939.  DATA FOR 1867:  STATISTICAL      "
+"c              ABSTRACT OF GREAT BRITAIN, 1872, P. 100.  DATA FOR 1933:      "
+"c              INTERNATIONAL INSTITUE OF AGRICULTURE, MONTHLY CROP REPORT,   "
+"c              FEBRUARY 1934, P. 108.                                        "
+"c                                                                            "
+"c              NOTES:  THE FIGURE FOR 1866 NOT STRICTLY COMPARABLE AS        "
+"c              RETURNS WERE LIMITED TO FARMS OF FIVE ACRES OR MORE.          "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIOSN NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1866.
+1939.
+499.000
+492.000
+542.000
+585.000
+588.000
+628.000
+564.000
+515.000
+520.000
+523.000
+503.000
+512.000
+508.000
+541.000
+551.000
+579.000
+541.000
+543.000
+565.000
+549.000
+554.000
+560.000
+590.000
+579.000
+530.000
+533.000
+525.000
+528.000
+504.000
+541.000
+564.000
+505.000
+525.000
+548.000
+561.000
+577.000
+574.000
+564.000
+570.000
+608.000
+566.000
+549.000
+562.000
+575.000
+540.000
+572.000
+613.000
+591.000
+614.000
+608.000
+558.000
+656.000
+803.000
+630.000
+707.000
+712.000
+719.000
+604.000
+591.000
+635.000
+641.000
+661.000
+633.000
+664.000
+548.000
+575.000
+653.000
+671.000
+628.000
+594.000
+590.000
+591.000
+610.000
+689.000

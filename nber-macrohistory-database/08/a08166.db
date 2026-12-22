@@ -1,0 +1,58 @@
+"c           VAR 0025      08166 PROD PRI A 919-955               MD= 1E-37   "
+"c           REF 0025         LOC  186 WIDTH  9             DK   3 COL 62-70  "
+"c                                                                            "
+"c                                                                            "
+"c              GROSS NATIONAL PRODUCT IN 1929 PRICES                         "
+"c              -------------------------------------                         "
+"c                                                                            "
+"c              NBER SERIES:  08166                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1919-1955                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  NATIONAL BUREAU OF ECONOMIC RESEARCH                 "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+-1
+1919.
+1955.
+70271.0
+71383.0
+68355.0
+73150.0
+82994.0
+85222.0
+87359.0
+93438.0
+94161.0
+95715.0
+101444.
+91513.0
+84300.0
+70682.0
+68337.0
+74609.0
+85806.0
+95798.0
+103917.
+96670.0
+103736.
+112961.
+126237.
+122571.
+121918.
+126633.
+130218.
+151895.
+153515.
+158828.
+153970.
+172756.
+178565.
+180234.
+184993.
+186435.
+202248.

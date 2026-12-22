@@ -1,0 +1,139 @@
+"c           VAR 0140      03057 PAS CAR 3R 935-943               MD= 1E-37   "
+"c           REF 0140         LOC 1221 WIDTH  9             DK  20 COL 26-34  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              PASSENGER CAR-MILES, CLASS I RAILROADS                        "
+"c              --------------------------------------                        "
+"c                                                                            "
+"c              NBER SERIES:  03057                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF PASSENGER CAR-MILES                       "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1935-08/1943                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  INTERSTATE COMMERCE COMMISSION,"REVENUE TRAFFIC      "
+"c              STATISTICS OF CLASS I STEAM RAILWAYS IN THE UNITED STATES"    "
+"c                                                                            "
+"c              NOTES:  SERIES 03057 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1920-1935  (2)--ORIGINAL DATA, "
+"c              1935-1943                                                     "
+"c                   DATA EXCLUDES SWITCHING AND TERMINAL COMPANIES;          "
+"c              COMBINATION AND OBSERVATION PASSENGER CAR-MILES.              "
+"c                   DATA FOR AUGUST-DECEMBER 1935 WERE COMPUTED BY DIVIDING  "
+"c             "REVENUE PASSENGER-MILES" BY "PASSENGER-MILES PER CAR-MILE."   "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1935.01
+1943.12
+141.500
+123.100
+136.000
+131.900
+133.000
+135.000
+144.800
+148.400
+139.400
+136.500
+131.700
+147.700
+137.700
+123.500
+129.800
+128.500
+128.300
+132.700
+148.700
+148.400
+143.500
+142.300
+133.900
+153.800
+153.200
+133.000
+148.800
+143.000
+140.700
+143.200
+158.200
+156.500
+151.000
+144.300
+134.900
+151.000
+150.700
+128.500
+139.000
+133.600
+130.500
+134.400
+146.700
+141.500
+137.000
+130.300
+124.600
+141.800
+142.800
+123.700
+136.500
+132.000
+132.600
+139.600
+155.000
+152.900
+144.900
+138.400
+127.800
+146.000
+147.500
+130.000
+141.000
+132.900
+130.700
+138.200
+151.700
+155.700
+142.800
+139.500
+129.200
+153.400
+156.900
+136.000
+153.000
+145.700
+143.100
+151.800
+162.000
+163.400
+151.900
+150.000
+144.900
+171.000
+172.300
+152.000
+166.400
+169.100
+175.100
+178.000
+194.400
+204.200
+207.400
+209.900
+209.600
+224.200
+220.800
+201.100
+229.200
+221.500
+224.300
+228.000
+247.000
+250.400
+NA
+NA
+NA
+NA

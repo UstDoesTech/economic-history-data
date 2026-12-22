@@ -1,0 +1,177 @@
+"c           VAR 0027      10118 RAT PRO 3R 953-964               MD= 1E-37   "
+"c           REF 0027         LOC  204 WIDTH  9             DK   4 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              NEW CORPORATE SECURITIES OFFERED FOR CASH, PROPOSED USE OF    "
+"c              ESTIMATED NET PROCEEDS OTHER THAN NEW MONEY AND RETIREMENT    "
+"c              OF SECURITIES                                                 "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  10118                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1953-04/1964                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  SURVEY OF CURRENT BUSINESS, 1947 STATISTICAL         "
+"c              SUPPLEMENT AND SUBSEQUENT ISSUES; THE LATEST FIGURES CAN BE   "
+"c              FUND IN THE SECURITIES AND EXCHANGE COMMISSION STATISTICAL    "
+"c              BULLETIN                                                      "
+"c                                                                            "
+"c              NOTES:  SERIES 10118 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1934-1953  (2)--ORIGINAL       "
+"c              DATA, 1953-1964.                                              "
+"c                   THE SEC STATISTICAL BULLETIN DOES NOT SHOW MONTHLY       "
+"c              REVISED BACK DATA.                                            "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c                                                                            "
+-12
+1953.01
+1964.12
+39.0000
+36.0000
+38.0000
+32.0000
+85.0000
+89.0000
+24.0000
+55.0000
+62.0000
+28.0000
+23.0000
+25.0000
+31.0000
+34.0000
+82.0000
+14.0000
+60.0000
+53.0000
+81.0000
+31.0000
+42.0000
+146.000
+46.0000
+89.0000
+67.0000
+62.0000
+48.0000
+50.0000
+112.000
+76.0000
+70.0000
+30.0000
+111.000
+88.0000
+42.0000
+108.000
+87.0000
+40.0000
+28.0000
+116.000
+41.0000
+59.0000
+60.0000
+104.000
+23.0000
+84.0000
+41.0000
+39.0000
+36.0000
+153.000
+76.0000
+59.0000
+62.0000
+79.0000
+61.0000
+8.00000
+21.0000
+30.0000
+25.0000
+53.0000
+15.0000
+13.0000
+45.0000
+104.000
+69.0000
+169.000
+77.0000
+50.0000
+97.0000
+118.000
+58.0000
+100.000
+64.0000
+147.000
+95.0000
+61.0000
+29.0000
+63.0000
+73.0000
+41.0000
+48.0000
+78.0000
+61.0000
+56.0000
+22.0000
+53.0000
+98.0000
+86.0000
+63.0000
+52.0000
+79.0000
+71.0000
+55.0000
+60.0000
+152.000
+103.000
+28.0000
+56.0000
+77.0000
+63.0000
+169.000
+191.000
+182.000
+100.000
+36.0000
+138.000
+40.0000
+70.0000
+85.0000
+67.0000
+97.0000
+80.0000
+139.000
+180.000
+78.0000
+129.000
+138.000
+108.000
+209.000
+180.000
+50.0000
+146.000
+88.0000
+118.000
+74.0000
+230.000
+89.0000
+71.0000
+65.0000
+100.000
+212.000
+316.000
+85.0000
+162.000
+77.0000
+103.000
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

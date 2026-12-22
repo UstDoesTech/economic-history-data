@@ -1,0 +1,36 @@
+"c           VAR 0030      09052 OUTSIDE 1A 915-922               MD= 1E-37   "
+"c           REF 0030         LOC  231 WIDTH  9             DK   4 COL 44-52  "
+"c                                                                            "
+"c                                                                            "
+"c              CHANGES IN FUNDS FROM OUTSIDE, LARGE MANUFACTURING            "
+"c              CORPORATION, NBER                                             "
+"c              --------------------------------------------------            "
+"c                                                                            "
+"c              NBER SERIES:  09052                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1915-1922                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FRIEDRICH A. LUTZ, CORPORATE CASH BALANCES           "
+"c              1914-1943, MANUFACTURING AND TRADE (1945), PP. 116 AND 118.   "
+"c                                                                            "
+"c              NOTES:  SERIES 09052 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1915-1922  (2)--ORIGINAL       "
+"c              DATA, 1921-1943.                                              "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1915.
+1922.
+139.000
+73.0000
+501.000
+433.000
+-50.0000
+170.000
+-290.000
+-37.0000

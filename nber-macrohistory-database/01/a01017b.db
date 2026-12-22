@@ -1,0 +1,54 @@
+"c           VAR 0147      01017 POTATO  1A 914-938               MD= 1E-37   "
+"c           REF 0147         LOC 1284 WIDTH  9             DK  21 COL 26-34  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              POTATO CROP                                                   "
+"c              -----------                                                   "
+"c                                                                            "
+"c              NBER SERIES:  01017                                           "
+"c              AREA COVERED:  FRANCE                                         "
+"c              UNITS:  MILLIONS OF BUSHELS                                   "
+"c              ANNUAL COVERAGE:  1914-1938                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  STATISTIQUE AGRICOLE ANNUELLE.                       "
+"c                                                                            "
+"c              NOTES:  SERIES 01017 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1815-1919  (2)--ORIGINAL       "
+"c              DATA, 1914-1938  (3)--ORIGINAL DATA, 1933-1944.               "
+"c                   DATA PUBLISHED IN QUINTALS.  CONVERTED TO BUSHELS BY     "
+"c              NBER BY MULTIPLYING QUINTALS BY 3.6744.                       "
+"c                   DATA INCLUDE ALSACE-LORRAINE.                            "
+"c                                                                            "
+"c              NOT CHECKED AGAINST ORIGINALS.                                "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1914.
+1938.
+472.500
+385.400
+336.600
+399.800
+251.700
+312.700
+427.700
+305.300
+464.800
+364.500
+564.000
+558.500
+409.300
+644.100
+413.700
+594.200
+511.500
+598.900
+605.500
+544.500
+611.800
+526.200
+560.300
+583.500
+636.000

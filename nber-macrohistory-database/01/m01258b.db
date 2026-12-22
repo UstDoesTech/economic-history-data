@@ -1,0 +1,114 @@
+"c           VAR 0746      XXXXX LOCOMOT 3R 937-943               MD= 1E-37   "
+"c           REF 0746         LOC 2886 WIDTH  9             DK  46 COL 53-61  "
+"c                                                                            "
+"c                                                                            "
+"c              SERVICEABLE PASSENGER LOCOMOTIVES                             "
+"c              ---------------------------------                             "
+"c                                                                            "
+"c              NBER SERIES:  01258                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  LOCOMOTIVES                                           "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1937-07/1943                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  INTERSTATE COMMERCE COMMISSION, MOTIVE POWER AND     "
+"c              CAR EQUIPMENT OF CLASS I STEAM RAILWAYS IN THE U.S.           "
+"c                                                                            "
+"c              NOTES:  SERIES 01258 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1921-1937  (2)--ORIGINAL DATA, "
+"c              1937-1943                                                     "
+"c                   DATA INCLUDE SWITCHING AND TERMINAL COMPANIES.           "
+"c                   DATA ARE MIDMONTH FIGURES COMPUTED FROM END-OF-MONTH     "
+"c              DATA.                                                         "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1937.01
+1943.12
+6656.00
+6519.00
+6440.00
+6402.00
+6428.00
+6472.00
+6513.00
+6530.00
+6475.00
+6420.00
+6368.00
+6532.00
+6585.00
+6356.00
+6271.00
+6236.00
+6206.00
+6186.00
+6156.00
+6074.00
+5938.00
+5849.00
+5799.00
+5979.00
+6012.00
+5826.00
+5812.00
+5812.00
+5796.00
+5881.00
+5924.00
+5920.00
+5895.00
+5739.00
+5670.00
+5852.00
+5896.00
+5752.00
+5764.00
+5715.00
+5652.00
+5736.00
+5778.00
+5822.00
+5778.00
+5586.00
+5550.00
+5746.00
+5781.00
+5662.00
+5624.00
+5588.00
+5632.00
+5730.00
+5764.00
+5834.00
+5838.00
+5743.00
+5778.00
+5974.00
+6018.00
+5880.00
+5823.00
+5745.00
+5770.00
+5816.00
+5802.00
+5815.00
+5791.00
+5786.00
+5813.00
+5958.00
+6030.00
+5945.00
+5919.00
+5914.00
+5920.00
+5886.00
+5875.00
+NA
+NA
+NA
+NA
+NA

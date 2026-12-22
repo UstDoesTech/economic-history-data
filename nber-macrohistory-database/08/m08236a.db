@@ -1,0 +1,90 @@
+"c           VAR 0563      08236 BLA FUR 3R 919-923               MD= 1E-37   "
+"c           REF 0563         LOC 2301 WIDTH  9             DK  37 COL 53-61  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              INDEX OF FACTORY EMPLOYMENT, BLAST FURNACES, STEEL WORKS,     "
+"c              AND ROLLING MILLS                                             "
+"c              ---------------------------------------------------------     "
+"c                                                                            "
+"c              NBER SERIES:  08236                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  1923-1925=100                                         "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1919-12/1923                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUREAU OF LABOR STATISTICS MEMORANDUM                "
+"c                                                                            "
+"c              NOTES:  SERIES 08236 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1919-1923  (2)--ORIGINAL DATA, "
+"c              1923-1942.                                                    "
+"c                   FOR THIS VARIABLE"IRON AND STEEL AND THEIR PRODUCTS"     "
+"c              DATA WERE USED BECAUSE THE BUREAU OF LABOR STATISTICS"BLAST   "
+"c              FURNACES, STEEL WORKS, AND ROLLING MILLS" SERIES BEGINS IN    "
+"c              1923. SEE MEMORANDUM.                                         "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+-12
+1919.01
+1923.12
+109.200
+104.100
+100.300
+95.5000
+93.4000
+94.2000
+100.300
+102.900
+102.700
+91.5000
+100.700
+106.900
+111.100
+112.200
+114.300
+113.100
+107.600
+110.300
+110.200
+108.200
+108.800
+107.700
+102.400
+90.8000
+73.9000
+76.9000
+74.1000
+67.0000
+66.8000
+62.1000
+54.8000
+59.1000
+61.4000
+65.8000
+69.7000
+70.3000
+66.7000
+71.9000
+74.2000
+79.4000
+82.3000
+86.4000
+87.0000
+88.0000
+88.3000
+92.6000
+95.6000
+98.3000
+99.4000
+101.800
+104.000
+104.400
+105.600
+107.600
+104.700
+106.600
+105.900
+105.600
+103.500
+100.200

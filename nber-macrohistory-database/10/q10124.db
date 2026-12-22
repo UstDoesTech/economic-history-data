@@ -1,0 +1,98 @@
+"c           VAR 0101      10124 NET OUT 2R 948-964               MD= 1E-37   "
+"c           REF 0101         LOC  870 WIDTH  9             DK  14 COL 53-61  "
+"c                                                                            "
+"c                                                                            "
+"c              NET CHANGE IN CORPORATE SECURITIES OUTSTANDING, STOCK, ALL    "
+"c              INDUSTRIES                                                    "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  10124                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST,1948 - FIRST,1964                  "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  SECURITIES AND EXCHANGE COMMISSION, FOR 1948-1959    "
+"c              DATA:  UNPUBLISHED TABLE, APRIL 1, 1959; FOR 1960-1964 DATA:  "
+"c              SEC STATISTICAL BULLETIN                                      "
+"c                                                                            "
+"c              NOTES:  DATA REPRESENT THE DIFFERENCE BETWEEN DATA IN SERIES  "
+"c              10122 (NEW CORPORATE SECURITIES ISSUED, STOCKS, ALL           "
+"c              INDUSTRIES) AND SERIES 10123 (CORPORATE SECURITIES RETIRED,   "
+"c              STOCKS, ALL INDUSTRIES.)                                      "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "        
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1948.1
+1964.4
+358.000
+427.000
+223.000
+224.000
+246.000
+525.000
+346.000
+456.000
+451.000
+660.000
+201.000
+408.000
+503.000
+767.000
+523.000
+906.000
+726.000
+824.000
+535.000
+902.000
+697.000
+695.000
+435.000
+539.000
+874.000
+599.000
+327.000
+465.000
+725.000
+383.000
+539.000
+1039.00
+843.000
+483.000
+842.000
+1264.00
+1064.00
+1145.00
+684.000
+794.000
+502.000
+1334.00
+911.000
+862.000
+990.000
+1180.00
+701.000
+1051.00
+859.000
+847.000
+872.000
+586.000
+1112.00
+1740.00
+1046.00
+766.000
+882.000
+651.000
+376.000
+304.000
+263.000
+253.000
+334.000
+-185.000
+895.000
+NA
+NA
+NA

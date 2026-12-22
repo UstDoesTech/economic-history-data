@@ -1,0 +1,144 @@
+"c           VAR 0208      06085 SON CON 2R 939-968               MD= 1E-37   "
+"c           REF 0208         LOC 1833 WIDTH  9             DK  29 COL 71-79  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              PERSONAL CONSUMPTION EXPENDITURES, TOTAL                      "
+"c              ----------------------------------------                      "
+"c                                                                            "
+"c              NBER SERIES:  06085                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS AT ANNUAL RATES                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1939 - FOURTH, 1967               "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. DEPARTMENT OF COMMERCE, DATA FOR 1939-1945:     "
+"c             "NATIONAL INCOME", 1954 EDITION, A SUPPLEMENT TO THE SURVEY    "
+"c              OF CURRENT BUSINESS; DATA FOR 1946-1967: "U.S. INCOME AND     "
+"c              OUTPUT", A SUPPLEMENT TO SCB, NOVEMBER 1958; AND SCB, ISSUES  "
+"c              OF JULY 1959, FEBRUARY 1960, JULY 1961 AND FOLLOWING ISSUES.  "
+"c                                                                            "
+"c              NOTES:  UNADJUSTED FIGURES WERE MULTIPLIED BY FOUR TO DERIVE  "
+"c              TOTALS AT ANNUAL RATES.                                       "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+-4
+1939.1
+1967.4
+62.4000
+66.8000
+66.4000
+74.8000
+67.2000
+71.2000
+70.0000
+79.6000
+72.8000
+81.2000
+82.4000
+91.2000
+82.0000
+86.8000
+88.4000
+101.600
+92.4000
+98.8000
+99.2000
+111.600
+100.400
+107.200
+108.800
+123.200
+112.400
+116.400
+118.800
+139.200
+126.400
+138.000
+144.000
+164.800
+146.000
+157.600
+157.600
+181.600
+160.400
+170.400
+171.200
+192.400
+164.000
+176.000
+172.800
+194.400
+170.800
+184.000
+196.000
+212.800
+196.000
+200.800
+201.200
+227.200
+198.800
+212.800
+211.600
+243.200
+215.200
+229.200
+226.400
+249.200
+219.200
+234.400
+231.600
+260.400
+234.000
+251.200
+252.000
+280.000
+249.600
+262.000
+262.000
+293.200
+261.600
+278.000
+279.600
+306.400
+270.400
+284.800
+286.000
+319.200
+289.200
+307.200
+307.200
+341.600
+304.400
+324.000
+318.400
+354.400
+312.000
+329.200
+329.200
+370.400
+330.800
+349.600
+346.400
+393.200
+349.200
+368.800
+368.000
+414.000
+374.000
+393.200
+394.800
+442.800
+397.200
+424.000
+424.800
+485.600
+439.600
+462.000
+461.600
+498.800
+457.200
+488.400
+492.800
+530.800

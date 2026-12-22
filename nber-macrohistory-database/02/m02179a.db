@@ -1,0 +1,137 @@
+"c           VAR 0304      02179 PVT RES  R 915-946               MD= 1E-37   "
+"c           REF 0304         LOC  592 WIDTH  9             DK  10 COL 35-43  "
+"c                                                                            "
+"c                                                                            "
+"c              PRIVATE NONFARM RESIDENTIAL BUILDINGS, VALUE IN CURRENT       "
+"c              DOLLARS, BLS-DEPARTMENT OF COMMERCE                           "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES:  02179                                           "
+"c              AREA COVERED:  U.S. (SEE NOTE)                                "
+"c              UNITS:  MILLION CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE:  1915-46                                     "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1939 -12/1946                           "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  PUBLICATIONS OF BUSINESS AND DEFENSE SERVICES        "
+"c              ADMINISTRATION, BUREAU OF LABOR STATISTICS, AND BUREAU OF     "
+"c              THE CENSUS. (FOR SPECIFICS SEE INTRODUCTORY NOTE ON           "
+"c              BLS-DEPARTMENT OF COMMERCE DATA)                              "
+"c                                                                            "
+"c              NOTES:  SERIES 02179 IS PRESENTED HERE AS 2 VARIABLES:  (1)   "
+"c              ORIGINAL DATA, 1915-46; (2) ORIGINAL DATA, 1946-63.           "
+"c                  THIS CATEGORY OF CONSTRUCTION IS THE SUM OF NEW           "
+"c              HOUSING UNITS (SERIES 02181); RESIDENTIAL ADDITIONS AND       "
+"c              ALTERATIONS (02264); AND A"NONHOUSEKEEPING" CATEGORY. THE     "
+"c              NONHOUSEKEEPING CLASSIFICATION INCLUDES FIXED STRUCTURES,     "
+"c              SUCH AS TRANSIENT HOTELS, MOTELS, DORMITORIES, CLUBHOUSES,    "
+"c              NURSES' HOMES, ETC.  DATA ARE ESTIMATED FROM F. W. DODGE      "
+"c              COMPANY CONTRACT AWARD DATA FOR THIRTY-SEVEN EASTERN STATES,  "
+"c              AND FROM BUILDING PERMIT DATA. THE ESTIMATING PROCEDURE IS    "
+"c              THE SAME AS FOR PRIVATE NONRESIDENTIAL BUILDINGS (SEE SERIES  "
+"c              02183).                                                       "
+"c                  FOR FURTHER INFORMATON SEE INTRODUCTORY NOTES ON          "
+"c              BLS-DEPT. OF COMMERCE DATA AND LIPSEY AND PRESTON,            "
+"c              PP. 259-260.                                                  "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-12
+1939.01
+1946.12
+203.000
+174.000
+182.000
+220.000
+229.000
+241.000
+249.000
+249.000
+244.000
+239.000
+234.000
+216.000
+199.000
+168.000
+176.000
+210.000
+250.000
+283.000
+292.000
+295.000
+296.000
+287.000
+277.000
+252.000
+231.000
+199.000
+207.000
+252.000
+305.000
+346.000
+375.000
+374.000
+352.000
+328.000
+295.000
+246.000
+202.000
+170.000
+177.000
+202.000
+198.000
+157.000
+122.000
+107.000
+106.000
+104.000
+92.0000
+78.0000
+62.0000
+51.0000
+50.0000
+60.0000
+73.0000
+81.0000
+84.0000
+87.0000
+89.0000
+86.0000
+84.0000
+78.0000
+71.0000
+66.0000
+64.0000
+67.0000
+70.0000
+75.0000
+75.0000
+74.0000
+69.0000
+64.0000
+62.0000
+58.0000
+52.0000
+46.0000
+49.0000
+60.0000
+78.0000
+91.0000
+115.000
+124.000
+137.000
+155.000
+176.000
+193.000
+205.000
+223.000
+265.000
+323.000
+383.000
+436.000
+477.000
+500.000
+511.000
+498.000
+485.000
+446.000

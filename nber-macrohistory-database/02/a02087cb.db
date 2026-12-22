@@ -1,0 +1,35 @@
+"c           VAR 0660      02087CRR MNT     917-923               MD= 1E-37   "
+"c           REF 0660         LOC  862 WIDTH  9             DK  14 COL 53-61  "
+"c                                                                            "
+"c                                                                            "
+"c              GERMANY: RAILROADS, MAINTENANCE OF WAY AND STRUCTURES,        "
+"c              DEUTSCHE REICHSBAHN GESELLSCHAFT                              "
+"c              ------------------------------------------------------        "
+"c                                                                            "
+"c              NBER SERIES: 02087C                                           "
+"c              AREA COVERED: GERMANY                                         "
+"c              UNITS: MILLION CURRENT PAPER MARKS                            "
+"c              ANNUAL COVERAGE: 1917-23                                      "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: SEE V087                                              "
+"c                                                                            "
+"c              NOTES: SERIES 02087C IS PRESENTED HERE AS 3 VARIABLES: (1)    "
+"c              ANNUAL DATA, 1880-1919; (2) ANNUAL DATA, PAPER MARKS,         "
+"c              1917-23; (3) ANNUAL DATA, GOLD MARKS, 1923-35.                "
+"c                  SEE V087. ANNUAL FIGURE FOR 1923, CODED MISSING DATA IN   "
+"c              THE DATA SET, IS 9.437 QUINTILLION PAPER MARKS.               "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1917.
+1922.
+379.000
+652.000
+930.000
+3138.00
+4667.00
+220163.

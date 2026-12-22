@@ -1,0 +1,61 @@
+"c           VAR 0746      08292 PLO RAT 3S 940-946               MD= 1E-37   "
+"c           REF 0746         LOC 1275 WIDTH  9             DK  21 COL 17-25  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              UNEMPLOYMENT RATE, SEASONALLY ADJUSTED                        "
+"c              --------------------------------------                        "
+"c                                                                            "
+"c              NBER SERIES:  08292                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  PER CENT                                              "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  SECOND, 1940-FOURTH, 1946                "
+"c              MONTHLY COVERAGE:  01/1940, 03/1940-12/1946                   "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY NBER             "
+"c              SOURCE:  UNITED STATES BUREAU OF THE CENSUS, CURRENT          "
+"c              POPULATION REPORTS:  LABOR FORCE SERIES P-50, NOS. 2, 13,     "
+"c              AND 19 (1940-1946, 1947-1948, AND 1949 ANNUAL REPORTS).       "
+"c              DATA WERE DERIVED FROM NBER SERIES ON UNEMPLOYMENT AND        "
+"c              CIVILIAN LABOR FORCE.                                         "
+"c                                                                            "
+"c              NOTES: SERIES 08292 IS PRESENTED HERE AS THREE                "
+"c              VARIABLES--(1)--SEASONALLY ADJUSTED, 1929-1942                "
+"c              (2)--SEASONALLY ADJUSTED, 1940-1946 (3)--ORIGINAL DATA,       "
+"c              1947-1966.                                                    "
+"c                   DATA ARE UNEMPLOYMENT EXPRESSED AS A PERCENTAGE OF THE   "
+"c              CIVILIAN LABOR FORCE.                                         "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1940.1
+1946.4
+NA
+16.4500
+15.5300
+15.5500
+13.0900
+12.0900
+10.1700
+8.09000
+7.35000
+5.59000
+4.15000
+3.38000
+2.49000
+2.14000
+2.08000
+1.60000
+1.39000
+1.49000
+1.39000
+1.06000
+1.18000
+1.30000
+2.36000
+3.95000
+4.44000
+4.46000
+4.12000
+4.44000

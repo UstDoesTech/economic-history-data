@@ -1,0 +1,58 @@
+"c           VAR 0672      02098 VESSELS  R 910-914               MD= 1E-37   "
+"c           REF 0672         LOC  970 WIDTH  9             DK  16 COL 35-43  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              VESSELS UNDER CONSTRUCTION AT END OF QUARTER, TONNAGE,        "
+"c              LLOYD'S REGISTER                                              "
+"c              ------------------------------------------------------        "
+"c                                                                            "
+"c              NBER SERIES: 02098                                            "
+"c              AREA COVERED: U.S.                                            "
+"c              UNITS: THOUSAND GROSS TONS                                    "
+"c              ANNUAL COVERAGE: NONE                                         "
+"c              QUARTERLY COVERAGE: THIRD, 1910 - SECOND, 1914                "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE:"LLOYD'S REGISTER SHIPBUILDING RETURNS" AND LETTER     "
+"c              FROM LONDON OFFICE OF LLOYD'S REGISTER OF SHIPPING.           "
+"c                                                                            "
+"c              NOTES: SERIES 02098 IS PRESENTED HERE AS 2 VARIABLES: (1)     "
+"c              ORIGINAL DATA, 1910-14; (2) ORIGINAL DATA,1918-39.            "
+"c                  EARLIER SEGMENTS ARE COMPARABLE IN COVERAGE TO LATER      "
+"c              SEGMENTS; THE HIATUS IS DUE TO THE FIRST WORLD WAR.           "
+"c                  CONTENT: ONLY MERCHANT VESSELS OF 100 TONS GROSS AND      "
+"c              OVER. DATA FOR END OF QUARTER. NO SEASONALITY FOUND FOR       "
+"c              1918-22 AND 1931-39.                                          "
+"c                  SECOND QUARTER DATA FOR 1913 DOES NOT INCLUDE TONNAGE OF  "
+"c              FOUR VESSELS UNDER CONSTRUCTION IN SEATTLE, WASHINGTON.       "
+"c                  COMPUTED ANNUAL VALUES ARE MEANS OF QUARTERLY DATA.       "
+"c                  GROSS TONNAGE REPRESENTS, IN UNITS OF 100 CUBIC FEET,     "
+"c              THE ENTIRE CAPACITY OF THE VESSEL, INCLUDING CREW AND ENGINE  "
+"c              SPACE.                                                        "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1910.1
+1914.4
+NA
+NA
+117.600
+96.3000
+98.9000
+97.8000
+88.5000
+105.800
+153.100
+204.500
+215.300
+236.200
+228.200
+169.400
+131.800
+147.600
+149.800
+148.500
+NA
+NA

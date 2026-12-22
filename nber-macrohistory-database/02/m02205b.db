@@ -1,0 +1,118 @@
+"c           VAR 0340      02205 PVT HSNG R 954-960               MD= 1E-37   "
+"c           REF 0340         LOC  916 WIDTH  9             DK  15 COL 44-52  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              NEW PRIVATE HOUSING UNITS AUTHORIZED BY BUILDING PERMITS,     "
+"c              VALUE, BLS-BUREAU OF THE CENSUS                               "
+"c              ---------------------------------------------------------     "
+"c                                                                            "
+"c              NBER SERIES:  02205                                           "
+"c              AREA COVERED:  U.S. (SEE NOTE)                                "
+"c              UNITS:  MILLION CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1954 - 04/1960                          "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  JANUARY 1954-APRIL 1960 (6,600 PERMIT-ISSUING        "
+"c              PLACES): 1954-1956 (ANNUAL DATA),"TRENDS IN BUILDING PERMIT   "
+"c              ACTIVITY,"  BLS BULLETIN 1243, 1959, TABLE B-7.  1954-1956    "
+"c              (MONTHLY DATA),"CONSTRUCTION REVIEW," ISSUES OF APRIL 1955    "
+"c              TO APRIL 1957.  1957-1960,"CONSTRUCTION REVIEW," ISSUES OF    "
+"c              APRIL 1958 TO AUGUST 1960.                                    "
+"c                                                                            "
+"c              NOTES:  SERIES 02205 IS PRESENTED HERE AS 3 VARIABLES:  (1)   "
+"c              ORIGINAL DATA, URBAN PLACES, 1939-54; (2) ORIGINAL DATA,      "
+"c              6600 PERMIT-ISSUING PLACES, 1954-60; (3) ORIGINAL DATA,       "
+"c              10,000 PERMIT-ISSUING PLACES, 1959-63.                        "
+"c                  FOR FURTHER DETAILS SEE INTRODUCTORY NOTES ON BLS-CENSUS  "
+"c              BUILDING PERMIT DATA.                                         "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c                                                                            "
+-12
+1954.01
+1960.12
+467.900
+564.100
+825.800
+904.300
+845.700
+961.500
+891.900
+906.600
+893.800
+888.200
+826.200
+718.000
+708.000
+726.000
+1126.80
+1193.10
+1184.50
+1151.10
+1007.70
+1083.70
+993.000
+904.900
+718.800
+584.100
+625.300
+732.300
+978.200
+1054.90
+1031.80
+937.500
+886.000
+954.200
+745.300
+839.000
+672.000
+515.500
+528.200
+571.900
+801.500
+884.000
+920.700
+826.300
+808.700
+853.300
+786.000
+828.000
+604.600
+525.300
+550.500
+493.000
+732.300
+919.200
+936.700
+952.000
+1039.80
+982.100
+1021.30
+1083.70
+876.200
+717.800
+704.000
+746.400
+1178.60
+1309.60
+1235.60
+1240.90
+1151.90
+1096.50
+1058.10
+984.100
+756.300
+722.400
+621.000
+677.400
+916.300
+1049.80
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

@@ -1,0 +1,56 @@
+"c           VAR 0097      03082 CO TEAM 3R 921-935               MD= 1E-37   "
+"c           REF 0097         LOC  834 WIDTH  9             DK  14 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              AGGREGATE COAL CONSUMPTION BY FREIGHT STEAM LOCOMOTIVES       "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES:  03082                                           "
+"c              AREA COVERED:  GREAT BRITAIN                                  "
+"c              UNITS:  MILLIONS OF POUNDS OF COAL                            "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST,1931 - FOURTH,1935                 "
+"c              MONTHLY COVERAGE:  08/1921-12/1931                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  COMPUTED BY NBER FROM MINISTRY OF TRANSPORT DATA IN  "
+"c             "RAILWAY STATISTICS".                                          "
+"c                                                                            "
+"c              NOTES:  SERIES 03082 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1921-1935  (2)--ORIGINAL DATA, "
+"c              1935-1939                                                     "
+"c                   DATA FOR 1921-1935 WERE DERIVED BY NBER BY ADDING        "
+"c              FREIGHT STEAM LOCOMOTIVE MILES TO DEPARTMENTAL MILES,         "
+"c              SUBTRACTING SHUNTING BY FREIGHT SHUNTING STEAM ENGINE-MILES,  "
+"c              AND MULTIPLYING THE RESULT BY POUNDS OF COAL CONSUMPTION BY   "
+"c              FREIGHT STEAM LOCOMOTIVES (INCLUDING DEPARTMENTAL).           "
+"c                   DURING PROCESSING IT WAS DISCOVERED THAT MONTHLY AND     "
+"c              QUARTERLY FIGURES FOR 1931 AS PROVIDED BY NBER DO NOT AGREE,  "
+"c              BUT DATA HAVE NOT BEEN CHANGED.  THE ANNUAL FIGURE PROVIDED   "
+"c              HERE WAS COMPUTED FROM MONTHLY DATA.                          "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1931.1
+1935.4
+3639.00
+3174.00
+3044.00
+3274.00
+3306.00
+2991.00
+2734.00
+3096.00
+3235.00
+2778.00
+2787.00
+3260.00
+3483.00
+3022.00
+2914.00
+3227.00
+3370.00
+3015.00
+2884.00
+3379.00

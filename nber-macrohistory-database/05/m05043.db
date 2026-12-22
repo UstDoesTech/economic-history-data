@@ -1,0 +1,271 @@
+"c           VAR 0232      05043 ALCOHAL 3R 920-938               MD= 1E-37   "
+"c           REF 0232         LOC 2049 WIDTH  9             DK  33 COL 35-43  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              ETHYL ALCOHOL STOCKS, AT WAREHOUSES, END OF THE MONTH         "
+"c              -----------------------------------------------------         "
+"c                                                                            "
+"c              NBER SERIES:  05043                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF PROOF GALLONS                             "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  05/1920-06/1926; 06/1928-05/1938           "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. DEPARTMENT OF COMMERCE, SURVEY OF CURRENT       "
+"c              BUSINESS, DATA FOR MAY 1920-1922:  DIRECT FROM SCB FILES TO   "
+"c              NBER, OCTOBER 31, 1938; DATA FOR 1923-1931:  SCB 1932 ANNUAL  "
+"c              SUPPLEMENT, PP. 124-125; DATA FOR 1932-1938:  1932            "
+"c              SUPPLEMENT AND FOLLOWING ISSUES                               "
+"c                                                                            "
+"c              NOTES:  ACCORDING TO THE SCB 1936 SUPPLEMENT (P. 167), DATA   "
+"c              WERE COMPILED BY THE U.S. TREASURY DEPARTMENT, BUREAU OF      "
+"c              INTERNAL REVENUE AND REPRESENT COMPLETE COVERAGE OF THE       "
+"c              INDUSTRY.  THE AMOUNT OF ALCOHOL WITHDRAWN FROM BONDED        "
+"c              WAREHOUSES REPRESENTS ONLY THE AMOUNTS WITHDRAWN TAX-PAID     "
+"c              AND FOR DENATURATION.  ADDITIONAL QUANTITIES ARE WITHDRAWN    "
+"c              FOR HOSPITAL, SCIENTIFIC, AND EDUCATIONAL USE; FOR USE OF     "
+"c              U.S. AND SUBDIVISIONS, FOR EXPORTS, AND FOR TRANSFER TO       "
+"c              VINEGAR PLANTS.  THESE TRANSACTIONS, OF COURSE, AFFECT THE    "
+"c              STOCK FIGURES WHICH REPRESENT THE AMOUNT REMAINING IN         "
+"c              WAREHOUSES AT THE END OF EACH MONTH.  STOCKS ARE ALSO         "
+"c              AFFECTED BY LOSSES.                                           "
+"c                   ACCORDING TO THE SCB 1938 SUPPLEMENT (PP. 4 AND 90),     "
+"c              COVERAGE INCLUDES OPERATIONS IN HAWAII AND PUERTO RICO AND    "
+"c              FIGURES FOR JULY 1926-MAY 1928 ARE ERRONEOUS AS PUBLISHED IN  "
+"c              THE SURVEY AND SHOULD NOT BE USED.                            "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1920.01
+1938.12
+NA
+NA
+NA
+NA
+1.88000
+2.46000
+3.22000
+3.97000
+5.00000
+4.93000
+6.25000
+8.03000
+8.02000
+8.82000
+8.90000
+8.27000
+8.07000
+7.56000
+7.89000
+7.35000
+6.08000
+4.07000
+3.65000
+5.80000
+6.14000
+6.04000
+5.76000
+5.56000
+5.98000
+6.17000
+5.12000
+4.38000
+4.76000
+6.73000
+2.68000
+1.57000
+2.77000
+3.80000
+5.13000
+5.85000
+5.97000
+6.61000
+5.79000
+6.43000
+5.74000
+3.85000
+2.67000
+2.44000
+1.92000
+3.56000
+4.83000
+6.24000
+7.24000
+6.04000
+4.61000
+3.48000
+3.63000
+2.88000
+1.98000
+1.35000
+1.93000
+4.04000
+5.01000
+5.98000
+7.83000
+9.04000
+6.97000
+7.83000
+8.91000
+7.41000
+6.64000
+5.97000
+3.87000
+5.80000
+7.68000
+8.80000
+8.33000
+5.73000
+NA
+NA
+NA
+NA
+NA
+NA
+9.15000
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+6.65000
+7.35000
+9.26000
+11.3000
+9.91000
+8.13000
+8.95000
+8.70000
+9.66000
+10.4200
+11.7200
+12.3400
+11.8600
+11.1700
+11.4900
+11.6200
+11.9300
+11.4600
+8.20000
+7.30000
+7.50000
+7.62000
+8.07000
+9.14000
+10.0800
+9.50000
+9.32000
+10.0100
+8.90000
+8.30000
+6.86000
+9.44000
+11.0100
+13.6300
+13.0700
+14.7100
+16.1700
+14.8900
+17.0200
+15.8800
+15.1300
+12.6900
+5.87000
+9.15000
+12.5700
+14.0300
+16.2200
+18.4900
+19.0700
+20.0700
+18.0800
+18.7800
+19.1500
+18.0200
+16.1400
+14.7800
+15.9200
+16.6400
+19.1900
+19.0900
+20.3800
+22.2300
+24.6000
+25.4200
+18.9500
+13.0200
+15.6100
+17.1800
+20.6400
+21.5900
+24.3800
+25.8900
+27.9700
+28.9700
+29.7900
+27.0900
+14.4500
+15.5700
+15.2200
+15.6300
+16.9600
+15.2300
+18.0900
+22.2100
+24.4700
+26.0600
+25.8500
+25.5000
+16.9500
+16.6900
+18.4600
+19.3900
+20.3200
+22.4300
+22.1400
+21.3300
+21.3000
+25.0500
+27.4800
+26.3600
+18.8400
+13.3600
+9.70000
+14.0400
+19.8200
+25.2200
+26.6500
+27.4300
+28.4600
+30.9200
+30.9800
+25.7800
+16.8800
+15.1600
+17.9000
+21.5000
+27.5800
+32.8800
+33.0800
+33.8700
+NA
+NA
+NA
+NA
+NA
+NA
+NA

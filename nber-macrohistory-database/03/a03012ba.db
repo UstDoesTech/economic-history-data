@@ -1,0 +1,42 @@
+"c           VAR 0239      03012B RAN IN 1R 917-927               MD= 1E-37   "
+"c           REF 0239         LOC 2112 WIDTH  9             DK  34 COL 35-43  "
+"c                                                 EXP DEC=  3                "
+"c                                                                            "
+"c              TOTAL REVENUE PASSENGERS CARRIED BY THE TRANSIT INDUSTRY      "
+"c              --------------------------------------------------------      "
+"c                                                                            "
+"c              NBER SERIES:  03012B                                          "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF REVENUE PASSENGERS                        "
+"c              ANNUAL COVERAGE:  1917-1927                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DIRECT FROM AMERICAN TRANSIT ASSOCIATION FILES; AND  "
+"c             "BUS TRANSPORTATION".                                          "
+"c                                                                            "
+"c              NOTES:  SERIES 03012B IS PRESENTED HERE AS TWO                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1917-1927  (2)-- ORIGINAL      "
+"c              DATA 1926-1939.                                               "
+"c                   DATA INCLUDE PASSENGERS ON SUBWAYS, ELEVATED TRAINS,     "
+"c              STREET CAR, AND BUSES OPERATED BY STREET CAR COMPANIES,       "
+"c              THEIR AFFILIATES, AND COMPANIES FORMERLY IN THE STREET        "
+"c              RAILWAY BUSINESS.                                             "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1917.
+1927.
+11.3050
+11.1750
+11.7150
+12.2770
+11.5360
+12.2400
+12.5560
+12.4570
+12.5150
+12.7990
+12.7040

@@ -1,0 +1,51 @@
+"c           VAR 0279      01270 GRO CAP 1A 919-943               MD= 1E-37   "
+"c           REF 0279         LOC 2472 WIDTH  9             DK  40 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              GROSS CAPITAL FORMATION, PRODUCER DURABLE GOODS, IN CURRENT   "
+"c              PRICES                                                        "
+"c              -----------------------------------------------------------   "
+"c                                                                            "
+"c              NBER SERIES:  01270                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1919-1943                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:   SIMON KUZNETS, NATIONAL PRODUCT SINCE 1869, NBER,   "
+"c              NO. 46, 1946, WORKSHEET TO TABLE I-6, P. 36.                  "
+"c                                                                            "
+"c              NOTES:  FIGURE FOR OVERLAP IN COVERAGE FOR 1939 IS 6200.      "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1919.
+1943.
+6194.00
+6302.00
+4025.00
+4139.00
+5805.00
+5441.00
+5924.00
+6395.00
+5924.00
+6348.00
+7485.00
+5765.00
+3731.00
+2090.00
+2186.00
+3000.00
+3900.00
+4900.00
+6100.00
+4400.00
+6300.00
+8000.00
+14200.0
+35100.0
+56500.0

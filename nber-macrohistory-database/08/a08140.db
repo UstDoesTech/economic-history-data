@@ -1,0 +1,48 @@
+"c           VAR 0270      08140 DAILY RT A 860-880               MD= 1E-37   "
+"c           REF 0270         LOC 2391 WIDTH  9             DK  38 COL 62-70  "
+"c                                                                            "
+"c                                                                            "
+"c              LABORERS' AVERAGE DAILY RATE OF WAGES                         "
+"c              -------------------------------------                         "
+"c                                                                            "
+"c              NBER SERIES:  08140                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  DOLLARS                                               "
+"c              ANNUAL COVERAGE:  1860-1880                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  NBER COMPILED DATA FROM FIGURES PUBLISHED BY THE     "
+"c              U.S. CENSUS BUREAU, REPORT ON STATISTICS IN THE               "
+"c              MANUFACTURING INDUSTRIES, 10TH CENSUS REPORT, VOLUME 20,      "
+"c              1888.                                                         "
+"c                                                                            "
+"c              NOTES:  DATA COVER CUMULATIVE UNWEIGHTED AVERAGE OF           "
+"c              LABORERS' WAGES IN 78 ESTABLISHMENTS.                         "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+-1
+1860.
+1880.
+1031.00
+1040.00
+1080.00
+1204.00
+1392.00
+1483.00
+1525.00
+1527.00
+1511.00
+1529.00
+1521.00
+1504.00
+1517.00
+1521.00
+1430.00
+1386.00
+1333.00
+1280.00
+1260.00
+1271.00
+1324.00

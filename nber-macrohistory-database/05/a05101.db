@@ -1,0 +1,53 @@
+"c           VAR 0320      05101 TORYRAT 1R 920-945               MD= 1E-37   "
+"c           REF 0320         LOC 2841 WIDTH  9             DK  45 COL 71-79  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              INVENTORY HOLDINGS, TRADING CORPORATIONS, YEAR-END            "
+"c              --------------------------------------------------            "
+"c                                                                            "
+"c              NBER SERIES:  05101                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1920-1945                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  CONFIDENTIAL NBER REPORT OF MAY 1955 OF CORPORATE    "
+"c              FINANCIAL DATA FOR STUDIES IN BUSINESS FINANCE, SECTION A -   "
+"c              LARGE CORPORATIONS; COMPILED BY NBER FROM SOURCE MATERIALS    "
+"c              SUCH AS MOODY'S INDUSTRIALS, POOR'S INDUSTRIAL MANUALS, THE   "
+"c              COMMERCIAL AND FINANCIAL CHRONICLE, ANNUAL REPORTS OF         "
+"c              CORPORATIONS, ETC.                                            "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1920.
+1945.
+218.200
+140.900
+154.900
+184.100
+195.800
+236.500
+244.800
+7275.00
+352.600
+401.200
+329.600
+292.700
+267.300
+350.500
+362.700
+400.700
+469.000
+457.700
+434.900
+495.000
+543.000
+717.900
+696.100
+734.100
+617.100
+731.600

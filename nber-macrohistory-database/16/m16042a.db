@@ -1,0 +1,88 @@
+"c           VAR 0045      16042 DIF MAN 3S 948-953               MD= 1E-37   "
+"c           REF 0045         LOC  366 WIDTH  9             DK   6 COL 53-61  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              CUMULATED NET DIFFUSION INDEX, MANUFACTURERS' NEW ORDERS FOR  "
+"c              DURABLE GOODS, TWENTY-ONE INDUSTRIES, ONE MONTH SPAN,         "
+"c              SEASONALLY ADJUSTED                                           "
+"c              ------------------------------------------------------------  "
+"c                                                                            "
+"c              NBER SERIES:  16042                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  NET PER CENT EXPANDING                                "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  02/1949-12/1953                            "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY NBER             "
+"c              SOURCE:  NBER                                                 "
+"c                                                                            "
+"c              NOTES:  SERIES 16042 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--SEASONALLY ADJUSTED DATA, 1949-1953           "
+"c              (2)--SEASONALLY ADJUSTED, 1954-1963.                          "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1949.01
+1953.12
+NA
+2.40000
+-9.50000
+-28.5000
+-40.4000
+-33.3000
+-54.7000
+-38.0000
+-2.30000
+-33.3000
+0.000000
+2.40000
+19.1000
+26.2000
+33.3000
+59.5000
+90.5000
+92.9000
+138.100
+171.400
+152.400
+135.700
+142.800
+178.500
+202.300
+183.300
+185.700
+183.300
+185.700
+164.300
+161.900
+150.000
+123.800
+154.800
+142.900
+126.200
+116.700
+123.800
+119.000
+130.900
+99.9000
+111.800
+128.500
+107.100
+123.800
+138.100
+126.200
+133.300
+150.000
+130.600
+120.900
+140.300
+116.700
+80.6000
+108.400
+77.8000
+73.6000
+58.3000
+52.7000
+61.0000

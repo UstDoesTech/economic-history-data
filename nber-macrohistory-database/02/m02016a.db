@@ -1,0 +1,117 @@
+"c           VAR 0381      02016 HOTELS   R 919-925               MD= 1E-37   "
+"c           REF 0381         LOC 1285 WIDTH  9             DK  21 COL 35-43  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              HOTELS, VALUE OF CONTRACTS, F. W. DODGE CORP.                 "
+"c              ---------------------------------------------                 "
+"c                                                                            "
+"c              NBER SERIES:  02016                                           "
+"c              AREA COVERED:  U.S., 27 STATES                                "
+"c              UNITS:  MILLION CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1919 - 12/1925                          "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DODGE CORPORATION FILES.                             "
+"c                                                                            "
+"c              NOTES:  SERIES 02015 IS PRESENTED HERE AS 4 VARIABLES:  (1)   "
+"c              ORIGINAL DATA, 27 STATES, 1919-25; (2) ORIGINAL DATA, 36      "
+"c              STATES, 1923-28; (3) ORIGINAL DATA, 37 STATES, 1925-56; (4)   "
+"c              ORIGINAL DATA, 48 STATES, 1952-62.                            "
+"c                  CONTENT FOR THIS SERIES CONSISTS OF (1) ALL               "
+"c              TRANSIENT HOTELS, INNS, ETC; (2) APARTMENT HOTELS DESIGNED    "
+"c              PRIMARILY TO HOUSE FAMILIES ON A RELATIVELY PERMANENT BASIS   "
+"c              (INCLUDED ONLY FROM 1943 ON; PRIOR TO THAT DATE INCLUDED IN   "
+"c             "APARTMENT HOUSES," SERIES 02015).                             "
+"c                  FOR FURTHER INFORMATION SEE INTRODUCTORY NOTES ON F. W.   "
+"c              DODGE CORP. DATA AND LIPSEY AND PRESTON, P. 234.              "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-12
+1919.01
+1925.12
+1.46000
+0.470000
+2.16000
+0.920000
+4.57000
+9.82000
+7.54000
+10.0100
+14.5800
+11.7200
+5.62000
+6.19000
+8.19000
+2.17000
+6.05000
+1.49000
+2.18000
+2.30000
+3.84000
+2.02000
+1.62000
+0.800000
+1.94000
+0.620000
+3.75000
+4.68000
+5.39000
+1.34000
+5.37000
+7.79000
+2.43000
+10.9500
+4.84000
+3.44000
+5.65000
+12.1800
+3.12000
+6.95000
+5.48000
+9.71000
+10.8500
+9.26000
+9.14000
+4.77000
+11.6400
+5.65000
+11.5500
+10.6400
+11.7600
+8.40000
+4.44000
+4.50000
+5.33000
+7.36000
+7.45000
+6.05000
+2.98000
+9.86000
+5.11000
+1.04000
+18.3700
+3.01000
+4.70000
+5.07000
+9.30000
+8.68000
+6.58000
+12.5500
+8.60000
+1.82000
+29.1100
+7.16000
+3.20000
+4.22000
+9.20000
+6.90000
+4.63000
+10.1300
+3.55000
+31.6700
+26.3700
+14.5200
+11.3500
+32.2000

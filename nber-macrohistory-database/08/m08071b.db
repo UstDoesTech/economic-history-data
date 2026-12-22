@@ -1,0 +1,96 @@
+"c           VAR 0158      08071 PAYROL T R 947-951               MD= 1E-37   "
+"c           REF 0158         LOC 1383 WIDTH  9             DK  22 COL 62-70  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              FACTORY PAYROLLS, TEXTILES                                    "
+"c              --------------------------                                    "
+"c                                                                            "
+"c              NBER SERIES:  08071                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1947-03/1951                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUREAU OF LABOR STATISTICS REPORTS LS53-1629 (2-53)  "
+"c              AND (4-53), AND LS53-2343 (2-53) AND (4-53).                  "
+"c                                                                            "
+"c              NOTES:  SERIES 08071 IS PRESENTED HERE AS THREE VARIABLES--   "
+"c              (1)--ORIGINAL DATA, 1919-1942 (2)--ORIGINAL DATA, 1947-1951   "
+"c              (3)--ORIGINAL DATA, 1951-1954.                                "
+"c                   DATA DERIVED BY ADDING PAYROLLS OF THE TWO SUBDIVISIONS  "
+"c              OF MANUFACTURING NONDURABLE GOODS,"TEXTILE MILL PRODUCTS"     "
+"c              AND"APPAREL AND OTHER FINISHED TEXTILE PRODUCTS".  THE        "
+"c              PAYROLLS WERE OBTAINED BY MULTIPLYING NUMBER OF PRODUCTION    "
+"c              WORKERS WITH AVERAGE WEEKLY EARNINGS IN THE RESPECTIVE        "
+"c              INDUSTRIES.                                                   "
+"c                   SERIES ENDS IN MARCH, 1951 BECAUSE OF THE CHANGE IN      "
+"c              AVERAGE WEEKLY EARNINGS IN THE COMPONENT,"APPAREL AND OTHER   "
+"c              FINISHED TEXTILE PRODUCTS". NEW SERIES BEGINS JANUARY, 1951.  "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1947.01
+1951.12
+93.6900
+96.8700
+96.8400
+90.1400
+87.3400
+86.3900
+86.0000
+89.8400
+94.8800
+98.9600
+99.5500
+105.250
+106.300
+108.180
+108.740
+101.970
+100.570
+101.350
+97.8800
+104.980
+105.330
+101.490
+102.950
+102.040
+98.2600
+100.540
+97.1400
+86.8200
+84.2200
+85.4900
+84.8600
+92.7000
+100.230
+101.730
+97.9400
+100.630
+100.640
+104.930
+103.030
+94.9200
+93.8500
+96.2400
+97.8500
+111.440
+110.810
+117.260
+114.720
+117.130
+119.470
+123.930
+118.460
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

@@ -1,0 +1,45 @@
+"c           VAR 0075      01032 EAT AGE 1R 933-944               MD= 1E-37   "
+"c           REF 0075         LOC  636 WIDTH  9             DK  10 COL 71-79  "
+"c                                                                            "
+"c                                                                            "
+"c              WHEAT CROP ACREAGE                                            "
+"c              ------------------                                            "
+"c                                                                            "
+"c              NBER SERIES:  01032                                           "
+"c              AREA COVERED:  GERMANY                                        "
+"c              UNITS:  THOUSANDS OF HECTARES                                 "
+"c              ANNUAL COVERAGE:  1933-1944                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  LEAGUE OF NATIONS, STATISTICAL YEARBOOK, 1939/1945,  "
+"c              P. 90; INTERNATIONAL INSTITUTE OF AGRICULTURE, INTERNATIONAL  "
+"c              YEARBOOK OF AGRICULTURAL STATISTICS, 1941-42 TO 1944-45, P.   "
+"c              4.                                                            "
+"c                                                                            "
+"c              NOTES:  SERIES 01032 IS PRESENTED AS THREE                    "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1878-1917  (2)--ORIGINAL       "
+"c              DATA, 1911-1937  (3)--ORIGINAL DATA, 1933-1944.               "
+"c                   DATA INCLUDE THE SAAR LAND.  THE FIGURE FOR 1935 WAS     "
+"c              OBTAINED BY ADDING THE AVERAGE FOR THE SAAR REGION TO THE     "
+"c              TOTAL OF OTHER TERRITORY (SEE STATISTICHES JAHRBUCH FUR DAS   "
+"c              DEUTSCHE REICH, 1936, P. 40).                                 "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1933.
+1944.
+2326.00
+2207.00
+2114.00
+2084.00
+1975.00
+2038.00
+2112.00
+1897.00
+1941.00
+1715.00
+1796.00
+1781.00

@@ -1,0 +1,116 @@
+"c           VAR 0581      02033 PUB&INST R 919-925               MD= 1E-37   "
+"c           REF 0581         LOC  151 WIDTH  9             DK   3 COL 35-43  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              TOTAL CONTRACTS FOR PUBLIC AND INSTITUTIONAL BUILDINGS,       "
+"c              FLOOR SPACE, F. W. DODGE CORP.                                "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES: 02033                                            "
+"c              AREA COVERED: U.S., 27 STATES                                 "
+"c              UNITS: MILLION SQUARE FEET                                    "
+"c              ANNUAL COVERAGE: NONE                                         "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: 01/1919-12/1925                             "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: F. W. DODGE CORP. FILES                               "
+"c                                                                            "
+"c              NOTES: SERIES 02033 IS PRESENTED HERE AS 4 VARIABLES: (1)     "
+"c              ORIGINAL DATA, 27 STATES, 1919-25; (2) ORIGINAL DATA, 36      "
+"c              STATES, 1923-28; (3) ORIGINAL DATA, 37 STATES, 1925-56; (4)   "
+"c              ORIGINAL DATA, 48 STATES, 1956-63.                            "
+"c                  CONTENT IS THE SUM OF PUBLIC BUILDINGS (SERIES 02034)     "
+"c              AND INSTITUTIONAL BUILDINGS (SERIES 02036).                   "
+"c                  FOR FURTHER INFORMATION SEE INTRODUCTORY NOTES ON F. W.   "
+"c              DODGE CORP. DATA AND LIPSEY AND PRESTON, P.235.               "
+"c                  PARKS AND PLAYGROUNDS ARE EXCLUDED FROM THIS SERIES.      "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-12
+1919.01
+1925.12
+1.34000
+1.71000
+1.89000
+2.75000
+3.60000
+6.12000
+7.04000
+5.71000
+4.52000
+5.38000
+3.03000
+4.21000
+3.53000
+2.47000
+5.18000
+5.42000
+5.13000
+5.56000
+5.04000
+4.64000
+3.50000
+3.75000
+2.27000
+2.06000
+2.92000
+2.69000
+4.99000
+6.57000
+6.86000
+7.54000
+8.54000
+7.44000
+9.76000
+6.14000
+5.24000
+5.56000
+4.16000
+4.79000
+8.22000
+10.6100
+11.7800
+14.2200
+11.6500
+10.1200
+6.83000
+6.66000
+5.22000
+3.65000
+3.96000
+6.50000
+8.01000
+9.59000
+6.96000
+7.67000
+7.22000
+5.88000
+5.16000
+7.43000
+5.83000
+5.19000
+4.71000
+7.79000
+9.37000
+8.44000
+9.73000
+7.77000
+9.47000
+7.22000
+8.05000
+6.32000
+4.51000
+5.01000
+4.20000
+6.29000
+8.83000
+8.99000
+8.51000
+12.5400
+11.1000
+10.7600
+9.67000
+6.47000
+5.42000
+5.78000

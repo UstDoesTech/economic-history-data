@@ -1,0 +1,59 @@
+"c           VAR 0159      01290 TOMATO  1A 918-951               MD= 1E-37   "
+"c           REF 0159         LOC 1392 WIDTH  9             DK  22 COL 71-79  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              TOMATO CROP FOR PROCESSING, YIELD PER ACRE                    "
+"c              ------------------------------------------                    "
+"c                                                                            "
+"c              NBER SERIES:  01290                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  SHORT TONS                                            "
+"c              ANNUAL COVERAGE:  1918-1951                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. DEPARTMENT OF AGRICULTURE, AGRICULTURAL         "
+"c              STATISTICS, 1942, 1950, 1951.                                 "
+"c                                                                            "
+"c              NOTES:  DATA ARE FOR ACREAGE HARVESTED.                       "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 12/15/93.                         "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1918.
+1951.
+4.42000
+4.01000
+4.66000
+4.84000
+5.10000
+4.34000
+4.09000
+5.09000
+3.79000
+4.46000
+3.68000
+4.74000
+4.31000
+3.30000
+4.28000
+3.86000
+3.87000
+3.60000
+4.74000
+4.27000
+4.44000
+5.58000
+5.56000
+6.09000
+5.27000
+4.79000
+5.45000
+4.92000
+5.94000
+6.34000
+7.27000
+7.30000
+7.60000
+10.0800

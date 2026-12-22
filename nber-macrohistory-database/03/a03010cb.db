@@ -1,0 +1,51 @@
+"c           VAR 0200      03010C ALL RA 1R 916-935               MD= 1E-37   "
+"c           REF 0200         LOC 1761 WIDTH  9             DK  28 COL 62-70  "
+"c                                                 EXP DEC=  3                "
+"c                                                                            "
+"c              REVENUE PER PASSENGER-MILE, ALL RAILROADS                     "
+"c              -----------------------------------------                     "
+"c                                                                            "
+"c              NBER SERIES:  03010C                                          "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  CENTS                                                 "
+"c              ANNUAL COVERAGE:  1916-1935                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  INTERSTATE COMMERCE COMMISSION,"STATISTICS OF        "
+"c              RAILWAYS", 1926, NO.53, PP. CI-CII; 1939, NO. 53, PP. 5-113.  "
+"c                                                                            "
+"c              NOTES:  SERIES 03010C IS PRESENTED HERE AS TWO                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1888-1916  (2)--ORIGINAL       "
+"c              DATA, 1916-1935.                                              "
+"c                   DATA ARE FOR CALENDAR YEARS.                             "
+"c                   DATA EXCLUDE SWITCHING AND TERMINAL COMPANIES.           "
+"c                   DATA INCLUDE CLASS I AND II RAILROADS ONLY (EXCLUDING    "
+"c              CLASS III).                                                   "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c                                                                            "
+-1
+1916.
+1935.
+2.05100
+2.09700
+2.42100
+2.54800
+2.75500
+3.09300
+3.03700
+3.02600
+2.98500
+2.94400
+2.94100
+2.90100
+2.85400
+2.81100
+2.71900
+2.51500
+2.22100
+2.01500
+1.92000
+1.93600

@@ -1,0 +1,86 @@
+"c           VAR 0130      01025 SUGAR   1A 881-934               MD= 1E-37   "
+"c           REF 0130         LOC 1131 WIDTH  9             DK  18 COL 62-70  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              SUGAR BEETS CROP                                              "
+"c              ----------------                                              "
+"c                                                                            "
+"c              NBER SERIES:  01025                                           "
+"c              AREA COVERED:  FRANCE                                         "
+"c              UNITS:  MILLIONS OF METRIC TONS                               "
+"c              ANNUAL COVERAGE:  1881-1934                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  STATISTIQUE GENERALE, ANNUAIRE STATISTIQUE, 1932,    "
+"c              P. 59; OCTOBER-DECEMBER 1938, P. 16; BULLETIN DE LA           "
+"c              STATISTIQUE DE LA FRANCE, JANUARY-MARCH 1934, P. 185;         "
+"c              STATISTIQUE AGRICOLE ANNUELLE, 1937, P. 302.                  "
+"c                                                                            "
+"c              NOTES:  SERIES 01025 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1881-1934  (2)--ORIGINAL       "
+"c              DATA, 1902-1938.                                              "
+"c                   DATA GIVEN IN MILLIONS OF QUINTALS, CONVERTED BY NBER    "
+"c              INTO MILLIONS OF METRIC TONS BY DIVIDING BY TEN.              "
+"c                   DATA FOR 1914-1918 DO NOT INCLUDE INVADED TERRITORY.     "
+"c                   DATA FOR 1919-1934 INCLUDE NEW BOUNDARIES.               "
+"c                                                                            "
+"c              NOT CHECKED AGAINST ORIGINALS.                                "
+"c                                                                            "
+-1
+1881.
+1934.
+7.57000
+8.31000
+8.34000
+7.08000
+5.48000
+6.89000
+5.12000
+5.46000
+7.14000
+6.48000
+6.53000
+6.22000
+6.05000
+7.64000
+6.38000
+8.48000
+7.76000
+6.59000
+7.23000
+8.59000
+9.02000
+6.28000
+6.21000
+4.47000
+7.66000
+5.41000
+5.24000
+5.80000
+6.25000
+5.83000
+4.23000
+7.22000
+5.94000
+3.75000
+1.15000
+1.99000
+1.97000
+1.14000
+1.28000
+2.46000
+2.06000
+3.29000
+3.79000
+5.78000
+5.37000
+4.86000
+6.00000
+5.81000
+6.84000
+9.44000
+6.20000
+7.59000
+7.46000
+8.79000

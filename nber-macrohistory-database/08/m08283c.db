@@ -1,0 +1,107 @@
+"c           VAR 0132      08283 PRO WORK R 957-962               MD= 1E-37   "
+"c           REF 0132         LOC 1149 WIDTH  9             DK  19 COL 17-25  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              PRODUCTION WORKER WAGE COST PER UNIT OF OUTPUT, TOTAL         "
+"c              MANUFACTURES                                                  "
+"c              -----------------------------------------------------         "
+"c                                                                            "
+"c              NBER SERIES:  08283                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  1957=100                                              "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1957-09/1962                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUREAU OF LABOR STATISTICS, PRODUCTION WORKER        "
+"c              PAYROLL, TOTAL MANUFACTURING (UNPUBLISHED TABULATION)         "
+"c              CONVERTED TO RELATIVES ON THE BASE 1957, DIVIDED BY THE       "
+"c              FEDERAL RESERVE BOARD INDEX OF MANUFACTURING PRODUCTION       "
+"c              (UNPUBLISHED TABULATION OF UNADJUSTED SERIES, REVISED IN      "
+"c              DECEMBER, 1959).                                              "
+"c                                                                            "
+"c              NOTES:  SERIES 08283 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1919-1950 (2)--ORIGINAL DATA,  "
+"c              1947-1958 (3)--ORIGINAL DATA, 1957-1962.                      "
+"c                   THE DATA HAVE BEEN COMPUTED USING REVISED MANHOURS AND   "
+"c              EARNING DATA AS SHOWN IN BUREAU OF LABOR STATISTICS BULLETIN  "
+"c              1312 ISSUED IN 1961.                                          "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1957.01
+1962.12
+99.8000
+97.3000
+96.8000
+97.6000
+98.0000
+98.0000
+104.100
+99.8000
+100.700
+99.6000
+101.400
+105.500
+102.200
+100.600
+99.7000
+99.7000
+98.9000
+97.8000
+102.500
+98.9000
+99.4000
+95.3000
+98.2000
+102.500
+98.9000
+95.7000
+96.4000
+95.4000
+95.8000
+97.1000
+103.700
+99.4000
+99.6000
+96.7000
+99.3000
+100.800
+96.9000
+95.4000
+95.3000
+94.4000
+96.1000
+96.9000
+101.500
+98.7000
+98.4000
+95.5000
+96.6000
+98.4000
+96.5000
+94.4000
+94.1000
+92.8000
+93.9000
+94.0000
+99.0000
+95.4000
+95.0000
+93.1000
+95.8000
+97.8000
+95.5000
+93.3000
+92.7000
+93.9000
+94.6000
+95.0000
+98.9000
+96.0000
+95.6000
+NA
+NA
+NA

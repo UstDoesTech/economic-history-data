@@ -1,0 +1,91 @@
+"c           VAR 0655      02085ARR MNT     860-912               MD= 1E-37   "
+"c           REF 0655         LOC  817 WIDTH  9             DK  13 COL 71-79  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              GREAT BRITAIN-UNITED KINGDOM: RAILWAYS, MAINTENANCE OF WAY    "
+"c              AND STRUCTURES, BOARD OF TRADE                                "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES: 02085A                                           "
+"c              AREA COVERED: GREAT BRITAIN-UNITED KINGDOM (SEE NOTE)         "
+"c              UNITS: MILLION CURRENT POUNDS                                 "
+"c              ANNUAL COVERAGE: 1860-1912                                    "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: 1860-82:"PARLIAMENTARY PAPERS" (RAILWAY RETURNS),     "
+"c              1861-83; 1883-92:"PARLIAMENTARY PAPERS", 1893 LXXVIII, P.27   "
+"c              (GENERAL REPORT TO THE BOARD OF TRADE IN REGARD TO SHARE AND  "
+"c              LOAN CAPITAL, ETC.), 1893-1912 AND 1919-35:"RAILWAY           "
+"c              RETURNS," 1902 TO DATE.                                       "
+"c                                                                            "
+"c              NOTES: SERIES 02085A IS PRESENTED HERE AS 3 VARIABLES: (1)    "
+"c              ORIGINAL DATA, 1860-1912; (2) ORIGINAL DATA, 1919-33; (3)     "
+"c              ORIGINAL DATA, 1928-35.                                       "
+"c                  CONTENT: 1864-68: COMPUTED BY SUMMING ENGLAND AND WALES,  "
+"c              SCOTLAND, AND IRELAND; 1919 ON: EXCLUDES IRELAND AND          "
+"c              MANCHESTER SHIP CANAL. ADVISABLE TO CHECK WHETHER 1860-63     "
+"c              AND 1869-1912 ALSO INCLUDE IRELAND. 1928-35 EXCLUDES          "
+"c              COMPANIES TRANSFERRED TO THE LONDON PASSENGER TRANSPORT       "
+"c              BOARD IN JULY 1933; SUCH COMPANIES WERE INCLUDED IN THE       "
+"c              SEGMENT 1919-33.                                              "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c              ----                                                          "
+"c           ...............................................................  "
+-1
+1860.
+1912.
+2.44000
+2.54000
+2.71000
+2.85000
+3.00000
+3.14000
+3.47000
+3.77000
+3.76000
+3.90000
+4.16000
+4.46000
+4.87000
+5.88000
+6.56000
+6.54000
+6.69000
+6.89000
+6.47000
+6.00000
+6.11000
+6.39000
+6.61000
+6.74000
+6.62000
+6.31000
+6.04000
+6.07000
+6.20000
+6.57000
+7.04000
+7.29000
+7.40000
+7.49000
+7.56000
+7.66000
+8.17000
+8.62000
+8.99000
+9.40000
+9.54000
+9.93000
+10.2100
+10.5300
+10.5900
+10.5900
+10.9900
+11.2600
+11.0800
+11.1400
+11.4700
+11.7600
+11.7100

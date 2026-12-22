@@ -1,0 +1,109 @@
+"c           VAR 0400      14139 WEE REP 3R 942-947               MD= 1E-37   "
+"c           REF 0400         LOC 3561 WIDTH  9             DK  57 COL 35-43  "
+"c                                                                            "
+"c                                                                            "
+"c              INTERBANK DEPOSITS, WEEKLY REPORTING MEMBER BANKS, FEDERAL    "
+"c              RESERVE SYSTEM, NEW YORK CITY                                 "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  14139                                           "
+"c              AREA COVERED:  U.S. -- NEW YORK CITY                          "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  07/1942-06/1947                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FEDERAL RESERVE BOARD, FEDERAL RESERVE BULLETIN,     "
+"c              SUCCESSIVE ISSUES.                                            "
+"c                                                                            "
+"c              NOTES:  SERIES 14139 IS PRESENTED HERE AS FOUR                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1920-1935  (2)--ORIGINAL       "
+"c              DATA, 1934-1942  (3)--ORIGINAL DATA, 1942-1947                "
+"c              (4)--ORIGINAL DATA, 1946-1949.                                "
+"c                   DATA ARE FOR ALL INTERBANK DEPOSITS -- DEMAND, DOMESTIC  "
+"c              AND FOREIGN PLUS TIME, DOMESTIC AND FOREIGN.                  "
+"c                   BEGINNING JUNE 30, 1942 ALL MEMBER BANKS WERE            "
+"c              INSTRUCTED THAT RECIPROCAL BALANCES SHOULD BE REPORTED AS     "
+"c             "NET".  PRIOR TO THIS THEY WERE SHOWN AS "GROSS".              "
+"c                   ALTHOUGH NO OVERLAP WAS AVAILABLE, THE AMOUNT OF         "
+"c              DUPLICATIVE ITEMS ON JULY 1, 1942 WAS CALCULATED TO BE 46     "
+"c              MILLION DOLLARS.                                              "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1942.01
+1947.12
+NA
+NA
+NA
+NA
+NA
+NA
+3761.00
+3663.00
+3717.00
+3738.00
+3813.00
+3824.00
+3812.00
+3702.00
+3759.00
+3743.00
+3560.00
+3547.00
+3557.00
+3493.00
+3604.00
+3449.00
+3452.00
+3475.00
+3578.00
+3485.00
+3427.00
+3397.00
+3398.00
+3624.00
+3767.00
+3553.00
+3529.00
+3618.00
+3733.00
+3762.00
+3803.00
+3700.00
+3704.00
+3727.00
+3832.00
+4115.00
+4041.00
+3898.00
+3913.00
+4018.00
+4131.00
+4352.00
+4416.00
+4234.00
+4130.00
+4132.00
+4116.00
+4106.00
+4091.00
+4011.00
+4083.00
+4019.00
+3961.00
+4021.00
+4061.00
+3913.00
+3978.00
+3945.00
+3938.00
+3920.00
+NA
+NA
+NA
+NA
+NA
+NA

@@ -1,0 +1,212 @@
+"c           VAR 0089      09079 PERCENT 2R 920-963               MD= 1E-37   "
+"c           REF 0089         LOC  762 WIDTH  9             DK  12 COL 71-79  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              PERCENTAGE OF COMPANIES WITH PROFITS                          "
+"c              ------------------------------------                          "
+"c                                                                            "
+"c              NBER SERIES:  09079                                           "
+"c              AREA COVERED:  U.S                                            "
+"c              UNITS:  PER CENT                                              "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1920-FOURTH, 1938, FIRST,         "
+"c              1946-SECOND, 1963                                             "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c                                                                            "
+"c              SOURCE:  PUBLISHED DATA FOR 1920-1958 ARE IN VOL. II OF       "
+"c              BUSINESS CYCLE INDICATORS, P. 106; 1959 AND FOLLOWING YEARS   "
+"c              WERE OBTAINED FROM FIRST NATIONAL CITY BANK FILES, QUARTERLY  "
+"c              TABULATION OF CORPORATE EARNINGS.                             "
+"c                                                                            "
+"c              NOTES:  THIS SERIES IS MORE FULLY DESCRIBED IN G.H. MOORE,    "
+"c              BUSINESS CYCLE INDICATORS, VOL. 2, P. 22.  SAMPLE SIZES AND   "
+"c              SCOPE OF THE SERIES ARE INDICATED, AS IS METHOD OF            "
+"c              CALCULATING THESE DATA.  SEE ALSO VOL. 1, CHAPTER 12 OF       "
+"c              BUSINESS CYCLE INDICATORS FOR A COMPARISON OF THESE DATA      "
+"c              WITH OTHER PROFITS STATISTICS.                                "
+"c                   THIS SERIES IS ALSO CALLED"PERCENTAGE OF COMPANIES       "
+"c              (MANUFACTURING, MINING, TRADE, AND SERVICE) WITH PROFITS."    "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1920.1
+1963.4
+96.0000
+96.2000
+91.3000
+69.6000
+70.7000
+58.5000
+63.4000
+65.9000
+74.6000
+81.5000
+90.8000
+93.9000
+95.7000
+96.9000
+87.2000
+86.2000
+90.4000
+84.3000
+85.3000
+87.9000
+95.3000
+93.4000
+94.1000
+92.8000
+93.6000
+93.7000
+94.4000
+92.8000
+92.1000
+86.9000
+90.1000
+84.8000
+88.3000
+91.1000
+90.6000
+93.4000
+92.1000
+94.1000
+94.3000
+89.8000
+84.1000
+83.0000
+71.6000
+65.2000
+67.2000
+63.1000
+59.3000
+50.9000
+45.7000
+40.2000
+39.5000
+41.8000
+38.6000
+52.3000
+70.0000
+64.6000
+69.7000
+72.2000
+64.4000
+65.6000
+74.7000
+76.2000
+78.9000
+87.9000
+84.8000
+88.3000
+89.4000
+89.0000
+90.3000
+89.5000
+85.7000
+75.1000
+61.5000
+56.0000
+68.1000
+77.8000
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+82.3000
+93.6000
+95.5000
+95.6000
+95.9000
+96.0000
+96.3000
+97.4000
+97.4000
+97.8000
+97.8000
+94.2000
+92.2000
+89.3000
+89.6000
+92.6000
+94.9000
+96.4000
+98.2000
+98.2000
+97.3000
+97.1000
+96.7000
+95.9000
+96.1000
+95.2000
+96.4000
+97.2000
+96.2000
+97.1000
+96.1000
+95.3000
+92.8000
+95.6000
+93.8000
+93.0000
+95.1000
+95.7000
+95.6000
+95.2000
+96.5000
+96.1000
+97.2000
+96.9000
+97.7000
+97.4000
+95.9000
+91.9000
+92.1000
+91.6000
+93.9000
+94.6000
+96.8000
+98.0000
+94.2000
+95.8000
+96.2000
+95.9000
+93.2000
+91.9000
+89.8000
+97.3000
+95.0000
+95.4000
+95.0000
+96.8000
+95.1000
+95.2000
+92.9000
+97.3000
+NA
+NA

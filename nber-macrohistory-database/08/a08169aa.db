@@ -1,0 +1,46 @@
+"c           VAR 0037      08169 PAY INDV A 919-938               MD= 1E-37   "
+"c           REF 0037         LOC  294 WIDTH  9             DK   5 COL 44-52  "
+"c                                                                            "
+"c                                                                            "
+"c              AGGREGATE PAYMENTS TO INDIVIDUALS                             "
+"c              ---------------------------------                             "
+"c                                                                            "
+"c              NBER SERIES:  08169A                                          "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1919-1938                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  SIMON KUZNETS, NATIONAL INCOME AND ITS COMPOSITION,  "
+"c              1919-1938, VOLUME I, 1941, PP. 322-323, TABLE 57.             "
+"c                                                                            "
+"c              NOTES:  THE 1934 FIGURE IS THE AVERAGE OF TWO FIGURES. SEE    "
+"c              PAGE 321 OF THE SOURCE FOR AN EXPLANATION.                    "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1919.
+1938.
+59004.0
+68523.0
+57111.0
+59718.0
+67895.0
+69088.0
+71992.0
+75035.0
+76119.0
+77944.0
+82421.0
+76520.0
+65061.0
+52069.0
+48658.0
+53758.0
+58015.0
+64537.0
+70966.0
+66061.0

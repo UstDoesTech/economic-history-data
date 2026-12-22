@@ -1,0 +1,108 @@
+"c           VAR 0006      04216 GNP DEFL S 921-946               MD= 1E-37   "
+"c           REF 0006         LOC   15 WIDTH  9             DK   1 COL 17-25  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              GROSS NATIONAL PRODUCT IMPLICIT PRICE DEFLATOR, TOTAL,        "
+"c              SEASONALLY ADJUSTED                                           "
+"c              ------------------------------------------------------        "
+"c                                                                            "
+"c              NBER SERIES:  04216                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  1958=100                                              "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1921-FOURTH, 1939                 "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY NBER             "
+"c              SOURCE:  BARGER AND KLEIN, NBER SERIES NO. 8260:  SEE NOTE    "
+"c              BELOW                                                         "
+"c                                                                            "
+"c              NOTES:  SERIES 04216 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)-- SEASONALLY ADJUSTED DATA, 1921-1946          "
+"c              (2)--SEASONALLY ADJUSTED DATA, 1947-1970.                     "
+"c                   1921-1938 ORIGINAL NBER SERIES 08260 WAS DIVIDED BY      "
+"c              SERIES 8296. THESE DATA GIVEN IN 1939 DOLLARS ARE CONVERTED   "
+"c              TO THE BASE 1958=100 BY MULTIPLYING THAT QUOTIENT BY 43.2,    "
+"c              THE 1939 FIGURE ON THE 1958 BASE.                             "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1921.1
+1939.4
+61.4000
+56.1000
+53.9000
+52.3000
+51.6000
+51.6000
+51.3000
+52.6000
+53.8000
+53.8000
+53.7000
+53.8000
+54.2000
+52.8000
+52.7000
+53.5000
+54.2000
+54.1000
+54.4000
+54.7000
+55.0000
+54.3000
+53.8000
+53.9000
+53.7000
+53.2000
+52.7000
+52.8000
+52.9000
+53.1000
+52.8000
+53.0000
+52.9000
+52.8000
+53.2000
+52.8000
+52.5000
+51.2000
+50.0000
+49.2000
+47.3000
+45.8000
+44.1000
+43.3000
+41.5000
+40.3000
+40.1000
+39.0000
+37.2000
+37.7000
+40.2000
+41.1000
+41.6000
+42.0000
+42.4000
+42.4000
+42.7000
+43.1000
+42.7000
+43.0000
+42.7000
+42.7000
+43.1000
+43.6000
+44.3000
+45.5000
+45.9000
+45.0000
+44.5000
+44.0000
+43.6000
+43.2000
+43.2000
+42.8000
+43.2000
+43.8000

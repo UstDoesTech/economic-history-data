@@ -1,0 +1,127 @@
+"c           VAR 0281      02012 RES BLD  R 956-963               MD= 1E-37   "
+"c           REF 0281         LOC  385 WIDTH  9             DK   7 COL 17-25  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              TOTAL RESIDENTIAL BUILDING CONTRACTS, FLOOR SPACE, F.W.       "
+"c              DODGE CORPORATION                                             "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES:  02012                                           "
+"c              AREA COVERED:  U.S., 48 STATES                                "
+"c              UNITS:  MILLION SQUARE FEET                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1956 - 12/1963                          "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  1956, F.W. DODGE CORP.,"RECORD OF CONSTRUCTION       "
+"c              CONTRACTS, 48 STATES,"; 1957-63,"CONSTRUCTION CONTRACTS,      "
+"c              UNITED STATES SUMMARY"                                        "
+"c                                                                            "
+"c              NOTES:  SERIES 02012 IS PRESENTED HERE AS 4 VARIABLES:  (1)   "
+"c              ORIGINAL DATA, 27 STATES, 1919-26; (2) ORIGINAL DATA, 36      "
+"c              STATES, 1923-28; (3) ORIGINAL DATA, 37 STATES, 1925-56; (4)   "
+"c              ORIGINAL DATA, 48 STATES, 1956-63.                            "
+"c              1925-56; (8) SEASONALLY ADJUSTED DATA, 48 STATES, 1956-63.    "
+"c                 SEE V012                                                   "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c                                                                            "
+-12
+1956.01
+1963.12
+77.1000
+88.6000
+112.000
+127.300
+122.400
+112.900
+105.400
+112.400
+95.7000
+96.0000
+81.4000
+62.5000
+73.3000
+82.1000
+99.4000
+113.500
+120.100
+106.400
+117.400
+116.900
+105.200
+106.600
+86.4000
+67.2000
+72.6000
+68.5000
+98.4000
+114.700
+124.500
+125.700
+140.700
+132.400
+131.200
+144.600
+107.800
+89.1000
+92.5000
+95.3000
+139.400
+162.300
+149.700
+155.500
+147.400
+136.800
+128.600
+128.300
+95.8000
+88.3000
+82.3000
+86.2000
+112.300
+128.300
+125.300
+128.300
+113.800
+123.600
+108.100
+114.700
+109.200
+74.4000
+81.0000
+74.4000
+118.700
+123.600
+132.100
+131.600
+125.100
+134.700
+116.200
+129.000
+110.400
+92.1000
+102.300
+100.500
+130.800
+154.300
+154.000
+138.300
+136.200
+138.400
+124.100
+135.500
+114.900
+98.1000
+105.900
+104.000
+140.000
+170.400
+176.700
+167.400
+165.600
+158.700
+153.200
+174.100
+130.600
+114.800

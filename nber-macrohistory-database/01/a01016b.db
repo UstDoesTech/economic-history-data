@@ -1,0 +1,57 @@
+"c           VAR 0144      01016 POTATO  1A 911-934               MD= 1E-37   "
+"c           REF 0144         LOC 1257 WIDTH  9             DK  20 COL 62-70  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              POTATO CROP                                                   "
+"c              -----------                                                   "
+"c                                                                            "
+"c              NBER SERIES:  01016                                           "
+"c              AREA COVERED:  GERMANY                                        "
+"c              UNITS:  MILLIONS OF BUSHELS                                   "
+"c              ANNUAL COVERAGE:  1911-1934                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:   DATA FOR 1911-1918, AND 1934:  VIERTELJAHRSHEFTE    "
+"c              ZUR STATISTIK, 1926, I, P. 51; 1935, I, P. 50.  DATA FOR      "
+"c              1919-1933:  STATISTICHES JAHRBUCH.                            "
+"c                                                                            "
+"c              NOTES:  SERIES 01016 IS PRESENTED HERE AS FOUR                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1878-1898  (2)--ORIGINAL       "
+"c              DATA, 1893-1917  (3)--ORIGINAL DATA, 1911-1934                "
+"c              (4)--ORIGINAL DATA, 1929-1938.                                "
+"c                   DATA CONVERTED BY NBER, TO BUSHELS FROM METRIC TONS.     "
+"c              ONE METRIC TON=36.743 AMERICAN BUSHELS OF 60 LBS.             "
+"c                   DATA REPRESENT ESTIMATES FROM YIELDS REPORTED BY         "
+"c              FEDERAL CROP REPORTERS, AND EXCLUDE CEDED TERRITORY.          "
+"c                                                                            "
+"c              NOT CHECKED AGAINST ORIGINALS.                                "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1911.
+1934.
+1037.10
+1530.20
+1617.20
+1392.20
+1619.60
+747.500
+1061.70
+900.400
+781.100
+1024.20
+960.800
+1494.00
+1197.10
+1337.50
+1532.80
+1103.40
+1379.70
+1516.30
+1472.50
+1730.60
+1611.80
+1727.50
+1619.30
+1718.90

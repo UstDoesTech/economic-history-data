@@ -1,0 +1,61 @@
+"c           VAR 0006      09074 PROFTAX 2R 939-946               MD= 1E-37   "
+"c           REF 0006         LOC   15 WIDTH  9             DK   1 COL 17-25  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              CORPORATE PROFITS TAX LIABILITY, DEPARTMENT OF COMMERCE       "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES:  09074                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1939 - FOURTH, 1946               "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  NATIONAL INCOME, 1954 EDITION.  A SUPPLEMENT TO THE  "
+"c              SURVEY OF CURRENT BUSINESS, THROUGH 1945.                     "
+"c                                                                            "
+"c              NOTES:  SERIES 09074 IS PRESENTED  HERE AS 2 VARIABLES--      "
+"c              (1)--ORIGINAL DATA, 1939-1946  (2)--ORIGINAL DATA, 1946-1965. "
+"c                   DATA REFLECT THE QUARTERLY TOTALS AT ANNUAL RATES.       "
+"c              UNADJUSTED FIGURES WERE MULTIPLIED BY FOUR TO OBTAIN          "
+"c              QUARTERLY TOTALS AT ANNUAL RATES.                             "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1939.1
+1946.4
+0.800000
+1.20000
+1.60000
+2.40000
+2.00000
+2.40000
+2.80000
+4.00000
+5.20000
+7.60000
+8.40000
+8.80000
+9.60000
+11.2000
+12.0000
+13.2000
+13.6000
+14.4000
+14.4000
+14.0000
+13.2000
+13.6000
+12.4000
+12.4000
+12.8000
+13.2000
+8.80000
+8.40000
+5.20000
+7.60000
+10.4000
+13.2000

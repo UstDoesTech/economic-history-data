@@ -1,0 +1,125 @@
+"c           VAR 0139      07052 BLNC PAY R 945-966               MD= 1E-37   "
+"c           REF 0139         LOC 1212 WIDTH  9             DK  20 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              EXCESS OF RECEIPTS OR PAYMENTS IN BALANCE OF PAYMENTS,        "
+"c              DEPARTMENT OF COMMERCE                                        "
+"c              ------------------------------------------------------        "
+"c                                                                            "
+"c              NBER SERIES:  07052                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1945-FOURTH, 1966                 "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  1945-1959: OFFICE OF BUSINESS ECONOMICS, BALANCE OF  "
+"c              PAYMENTS, STATISTICAL SUPPLEMENT, REVISED EDITION (A          "
+"c              SUPPLEMENT TO THE SURVEY OF CURRENT BUSINESS, 1962); SURVEY   "
+"c              OF CURRENT BUSINESS, JUNE 1963 AND QUARTERLY TABULATIONS      "
+"c              THEREAFTER.                                                   "
+"c                                                                            "
+"c              NOTES:   THESE FIGURES REPRESENT THE BALANCE ON LIQUIDITY     "
+"c              BASIS, THAT IS, MEASURED BY INCREASE IN U.S. OFFICIAL         "
+"c              RESERVE ASSETS AND DECREASE IN LIQUID LIABILITIES TO          "
+"c              FOREIGNERS.  THE FIGURES EQUAL THE SUM OF THE BALANCES OF     "
+"c              GOODS AND SERVICES, GOVERNMENT ASSISTANCE AND LONG-TERM       "
+"c              CAPITAL ACCOUNTS, PLUS RECORDED U.S. PRIVATE CAPITAL OUTFLOW  "
+"c              (SHORT TERM) LESS FOREIGN SHORT-TERM CREDITS TO U.S.          "
+"c              (EXCUDING FOREIGN LIQUID DOLLAR HOLDINGS) PLUS UNRECORDED     "
+"c              TRANSACTIONS, AS SHOWN IN THE TABLES THROUGH MARCH, 1966.     "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1945.1
+1966.4
+-784.000
+-831.000
+-677.000
+-445.000
+160.000
+297.000
+167.000
+637.000
+965.000
+1185.00
+794.000
+1623.00
+497.000
+542.000
+128.000
+-162.000
+-84.0000
+371.000
+274.000
+-386.000
+-469.000
+-613.000
+-1571.00
+-927.000
+-861.000
+-100.000
+316.000
+340.000
+392.000
+-399.000
+-695.000
+-344.000
+-660.000
+-450.000
+-676.000
+-366.000
+-507.000
+-226.000
+-515.000
+-302.000
+-94.0000
+-494.000
+-377.000
+-180.000
+-481.000
+-270.000
+-490.000
+306.000
+555.000
+-126.000
+298.000
+-207.000
+-595.000
+-1105.00
+-957.000
+-872.000
+-836.000
+-1177.00
+-1259.00
+-471.000
+-698.000
+-828.000
+-1181.00
+-1174.00
+-331.000
+73.0000
+-912.000
+-1200.00
+-474.000
+-322.000
+-693.000
+-714.000
+-705.000
+-1191.00
+-596.000
+-178.000
+224.000
+-632.000
+-1021.00
+-1369.00
+-185.000
+189.000
+-1006.00
+-335.000
+-48.0000
+-149.000
+-699.000
+-528.000

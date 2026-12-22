@@ -1,0 +1,148 @@
+"c           VAR 0191      05038 AW SILK 3R 923-931               MD= 1E-37   "
+"c           REF 0191         LOC 1680 WIDTH  9             DK  27 COL 44-52  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              RAW SILK, TOTAL VISIBLE STOCKS, END OF MONTH                  "
+"c              --------------------------------------------                  "
+"c                                                                            "
+"c              NBER SERIES:  05038                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  THOUSANDS OF BALES (OF 132.25 LBS. APPROXIMATELY)     "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1923-12/1931                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. DEPARTMENT OF COMMERCE, SURVEY OF CURRENT       "
+"c              BUSINESS, JULY 1936, P. 20, AND DECEMBER 1936, P. 57          "
+"c                                                                            "
+"c              NOTES:  SERIES 05038 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1923-1931 (2)--ORIGINAL,       " 
+"c              1930-1941.                                                    "
+"c                   DATA WERE COMPILED BY THE COMMODITY EXCHANGE, INC., AND  "
+"c              REPRESENT THE TOTAL STOCKS OF RAW SILK HELD IN NEW YORK       "
+"c              WAREHOUSES, IN JAPANESE PORTS, AND THE ESTIMATED AMOUNT IN    "
+"c              TRANSIT BETWEEN JAPAN AND THE U.S. AT THE END OF THE MONTH.   "
+"c                   ALTHOUGH THIS SERIES HAS BEEN SUBDIVIDED INTO TWO TIME   "
+"c              SEGMENTS, BOTH RAW VARIABLES AND BOTH SEASONALLY ADJUSTED     "
+"c              VARIABLES MAY BE CONSIDERED COMPARABLE AND RUN AS ONE         "
+"c              VARIABLE.                                                     "
+"c                   DATA HAVE BEEN CHECKED WITH THE FILES OF COMMODITY       "
+"c              EXCHANGE AND THEIR FIGURES AGREE EXACTLY WITH THE SCB.  DATA  "
+"c              BEGINNING JULY 1933 ARE AVAILABLE IN THE COMMODITY EXCHANGE,  "
+"c              INC. MONTHLY STATISTICAL SUPPLEMENT TO THE DAILY MARKET       "
+"c              REPORT ON RAW SILK.                                           "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1923.01
+1931.12
+92.3000
+72.9000
+68.7000
+57.6000
+59.4000
+53.9000
+69.3000
+42.0000
+32.6000
+67.1000
+83.4000
+96.8000
+86.1000
+77.9000
+76.0000
+70.6000
+70.2000
+61.8000
+66.2000
+80.1000
+81.3000
+91.6000
+104.700
+115.000
+102.100
+89.1000
+85.4000
+85.2000
+85.6000
+80.0000
+83.1000
+92.6000
+92.9000
+103.200
+110.300
+116.900
+94.1000
+88.8000
+88.3000
+84.8000
+76.1000
+66.4000
+86.5000
+93.0000
+101.400
+112.500
+116.800
+127.000
+109.300
+96.8000
+94.8000
+90.7000
+85.4000
+83.6000
+106.800
+118.000
+118.500
+126.900
+134.000
+145.000
+112.500
+92.7000
+93.1000
+98.6000
+99.1000
+84.7000
+109.200
+113.500
+112.100
+120.600
+119.600
+134.400
+111.900
+97.0000
+101.200
+96.8000
+94.9000
+85.6000
+110.600
+122.000
+129.100
+153.100
+167.500
+189.800
+161.300
+140.600
+145.600
+156.700
+172.200
+178.800
+214.800
+231.700
+245.200
+239.700
+236.700
+237.000
+229.500
+228.100
+198.700
+199.700
+202.900
+197.100
+214.800
+230.200
+242.100
+263.400
+268.900
+278.200

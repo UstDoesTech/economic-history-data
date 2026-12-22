@@ -1,0 +1,120 @@
+"c           VAR 0010      15024 GO GOOD 2R 946-967               MD= 1E-37   "
+"c           REF 0010         LOC   51 WIDTH  9             DK   1 COL 53-61  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              GOVERNMENT PURCHASING OF GOODS AND SERVICES, TOTAL,           "
+"c              ---------------------------------------------------           "
+"c                                                                            "
+"c              NBER SERIES:  15024                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS AT ANNUAL RATE                    "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1946 - FOURTH, 1967               "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. DEPARTMENT OF COMMERCE, SURVEY OF CURRENT       "
+"c              BUSINESS, AUGUST 1965;"THE NATIONAL INCOME AND PRODUCT        "
+"c              ACCOUNTS OF THE UNITED STATES, 1929-1965," A SUPPLEMENT TO    "
+"c              SURVEY OF CURRENT BUSINESS, AUGUST 1966 FOR 1946-1963 DATA;   "
+"c              THEREAFTER, SEE THE SURVEY OF CURRENT BUSINESS, JULY 1968     "
+"c              AND SUBSEQUENT JULY ISSUES FOR ANNUAL REVISIONS.  SEE SURVEY  "
+"c              OF CURRENT BUSINESS MONTHLY ISSUES FOR QUARTERLY DATA.        "
+"c                                                                            "
+"c              NOTES:  SERIES 15024 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1939-1946  (2)--ORIGINAL DATA, "
+"c              1946-1967.                                                    "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1946.1
+1967.4
+31.2000
+28.0000
+23.2000
+25.6000
+22.4000
+25.6000
+25.6000
+26.8000
+24.8000
+29.6000
+33.2000
+38.0000
+34.8000
+36.4000
+39.6000
+40.4000
+36.4000
+34.4000
+38.0000
+43.2000
+46.4000
+55.2000
+65.6000
+69.6000
+67.2000
+73.2000
+78.0000
+80.4000
+78.0000
+82.0000
+80.4000
+86.4000
+74.4000
+75.2000
+73.6000
+76.0000
+69.6000
+72.0000
+76.8000
+78.4000
+71.6000
+78.8000
+78.8000
+84.8000
+80.8000
+85.2000
+88.0000
+90.8000
+85.2000
+92.0000
+96.8000
+102.400
+92.0000
+97.2000
+98.4000
+100.400
+92.4000
+97.2000
+104.400
+104.400
+99.6000
+105.200
+109.200
+116.000
+110.000
+116.400
+117.600
+124.400
+115.200
+120.000
+126.400
+128.400
+120.800
+130.800
+131.200
+132.400
+124.400
+135.200
+139.600
+148.800
+141.200
+154.400
+162.400
+166.800
+166.400
+178.400
+180.800
+187.600

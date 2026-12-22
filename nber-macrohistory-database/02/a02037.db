@@ -1,0 +1,95 @@
+"c           VAR 0216      02037 BLD PMTS   875-933               MD= 1E-37   "
+"c           REF 0216         LOC 1924 WIDTH  9             DK  31 COL 44-52  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              ADJUSTED INDEX OF BUILDING PERMITS, NEW ENGLAND CITIES,       "
+"c              RIGGLEMAN                                                     "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES:  02037                                           "
+"c              AREA COVERED:  U.S., NEW ENGLAND CITIES                       "
+"c              UNITS:  SEE NOTE                                              "
+"c              ANNUAL COVERAGE:  1875-1933                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  JOHN R. RIGGLEMAN,"VARIATIONS IN BUILDING ACTIVITY   "
+"c              IN UNITED STATES CITIES,"  UNPUBLISHED PH. D. DISSERTATION,   "
+"c              THE JOHNS HOPKINS UNIVERSITY, 1934                            "
+"c                                                                            "
+"c              NOTES:  NBER SERIES 02037-02043 REPRESENT THE AGGREGATE       "
+"c              VALUE OF BUILDING PERMITS DIVIDED BY A COMBINED POPULATION    "
+"c              ESTIMATE FOR COVERED CITIES, DEFLATED BY A COST INDEX (1913   "
+"c              = 100) AND EXPRESSED AS PERCENTAGES OF THE ORDINATES OF A     "
+"c              LONG-TERM TREND LINE.  FOR DETAILS SEE LIPSEY & PRESTON, P.   "
+"c              249.  THE DATA IN EACH SERIES (EXCEPT 02040, 02041, AND       "
+"c              02043) COVER 2 CITIES IN 1875; IN EACH OF THE OTHER SERIES,   "
+"c              4 CITIES.  COVERAGE INCREASED GRADUALLY TO A TOTAL IN 1900    "
+"c              AND SUBSEQUENT YEARS OF 10 IN 02037; 11 IN 02038, 02040, AND  "
+"c              02043; 6 IN 02039; 9 IN 02041; AND 7 IN 02042.                "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 1/10/94.                          "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1875.
+1933.
+128.700
+91.2000
+84.3000
+58.4000
+29.4000
+39.7000
+36.6000
+79.6000
+87.2000
+98.4000
+115.200
+124.000
+104.200
+103.900
+138.700
+128.900
+151.800
+147.400
+130.000
+84.3000
+108.100
+138.000
+155.100
+117.300
+111.600
+94.5000
+97.9000
+78.6000
+79.9000
+94.4000
+74.6000
+98.3000
+87.0000
+71.0000
+109.600
+109.300
+111.400
+138.000
+114.400
+110.500
+129.800
+150.400
+71.1000
+29.8000
+63.1000
+63.3000
+63.2000
+110.900
+102.300
+122.600
+147.700
+121.300
+122.500
+99.2000
+106.200
+72.5000
+71.6000
+27.3000
+17.3000

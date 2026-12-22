@@ -1,0 +1,72 @@
+"c           VAR 0048      10070 DOME BO 2R 920-930               MD= 1E-37   "
+"c           REF 0048         LOC  393 WIDTH  9             DK   7 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              DOMESTIC BOND ISSUES                                          "
+"c              --------------------                                          "
+"c                                                                            "
+"c              NBER SERIES:  10070                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST,1920 - FOURTH,1930                 "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  ILSE MINTZ, DETERMINATION IN THE QUALITY OF FOREIGN  "
+"c              BONDS ISSUED IN THE UNITED STATES 1920-1930, TABLE 13, P.88.  "
+"c                                                                            "
+"c              NOTES:  THIS SERIES COVERS DOMESTIC LONG-TERM CORPORATE AND   "
+"c              MUNICIPAL ISSUES, BOTH FOR NEW CAPITAL AND REFUNDING; DATA    "
+"c              CAN BE CONTINUED BEYOND 1938 (SEE SURVEY OF CURRENT           "
+"c              BUSINESS, FEBRUARY 1938).                                     "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1920.1
+1930.4
+378.000
+471.000
+450.000
+509.000
+615.000
+868.000
+599.000
+905.000
+797.000
+1110.00
+764.000
+621.000
+1034.00
+854.000
+506.000
+918.000
+834.000
+1144.00
+880.000
+861.000
+1116.00
+1150.00
+865.000
+936.000
+1166.00
+1238.00
+900.000
+1121.00
+1606.00
+1787.00
+969.000
+1614.00
+1539.00
+1364.00
+590.000
+1097.00
+1062.00
+1157.00
+748.000
+833.000
+1421.00
+1346.00
+883.000
+649.000

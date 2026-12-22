@@ -1,0 +1,210 @@
+"c           VAR 0346      08215 CHEM ALL R 947-960               MD= 1E-37   "
+"c           REF 0346         LOC  348 WIDTH  9             DK   6 COL 53-61  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              AVERAGE HOURLY EARNINGS, CHEMICALS AND ALLIED PRODUCT         "
+"c              MANUFACTURING, BUREAU OF LABOR STATISTICS                     "
+"c              -----------------------------------------------------         "
+"c                                                                            "
+"c              NBER SERIES:  08215                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  CENTS PER HOUR                                        "
+"c              ANNUAL COVERAGE:  1947-1960                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1947-12/1960                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FOR 1947-1952, BUREAU OF LABOR STATISTICS,           "
+"c             "EMPLOYMENT, HOURS AND EARNINGS, MANUFACTURING DIVISION,       "
+"c              NONDURABLE GOODS SUBDIVISION, CHEMICALS AND ALLIED PRODUCTS,  "
+"c              RELEASES LS 53-2660 (FEBRUARY, 1953) AND (MAY, 1955); FOR     "
+"c              1953-1960, JUNE, 1956 AND JULY, 1958 RELEASES (PP. 145-146A   "
+"c              OF SUMMARY TABLES IN BINDER), MONTHLY LABOR REVIEW,           "
+"c             "EMPLOYMENT AND EARNINGS" (ADVANCE ESTIMATE IN MIMEOGRAPHED    "
+"c              MONTHLY RELEASE).                                             "
+"c                                                                            "
+"c              NOTES:  SERIES 08215 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1920-1942 (2)--ORIGINAL DATA,  "
+"c              1947-1960.                                                    "
+"c                   THE NICB SERIES ARE NOT CONSIDERED COMPARABLE WITH THE   "
+"c              PRESENT ONE BECAUSE THE NATIONAL INDUSTRIAL CONFERENCE BOARD  "
+"c              TREATS FERTILIZERS AS A DIFFERENT INDUSTRY WHEN THE BUREAU    "
+"c              OF LABOR STATISTICS INCLUDES THEIR MANUFACTURE IN THE         "
+"c              CHEMICAL INDUSTRY; THE BLS DATA ALSO COVER NEW INDUSTRIES     "
+"c              SUCH AS PLASTICS, SYNTHETIC RUBBER, SYNTHETIC FIBERS, ETC.    "
+"c                   FROM 1951 ON, THE FIGURES HAVE BEEN ROUNDED AND NO       "
+"c              FRACTIONS OF CENTS ARE AVAILABLE IN THE SOURCE.               "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1947.01
+1960.12
+115.300
+117.400
+119.000
+120.400
+122.200
+124.200
+125.300
+126.100
+127.000
+126.000
+127.500
+128.300
+130.000
+130.900
+130.800
+132.000
+133.900
+135.800
+137.500
+139.300
+139.300
+137.700
+138.900
+139.600
+140.400
+141.000
+140.600
+141.500
+143.000
+144.800
+146.400
+145.100
+144.100
+142.700
+143.200
+143.700
+145.400
+145.900
+146.200
+147.000
+148.500
+150.700
+152.900
+152.600
+153.500
+153.700
+156.000
+157.800
+158.000
+159.000
+160.000
+161.000
+162.000
+163.000
+165.000
+164.000
+164.000
+163.000
+165.000
+166.000
+166.000
+166.000
+167.000
+168.000
+170.000
+172.000
+173.000
+173.000
+173.000
+173.000
+174.000
+175.000
+177.000
+178.000
+179.000
+180.000
+182.000
+183.000
+186.000
+186.000
+188.000
+185.000
+186.000
+187.000
+187.000
+187.000
+187.000
+188.000
+190.000
+192.000
+194.000
+193.000
+193.000
+191.000
+193.000
+193.000
+194.000
+194.000
+194.000
+197.000
+198.000
+200.000
+202.000
+201.000
+203.000
+201.000
+204.000
+204.000
+205.000
+205.000
+206.000
+208.000
+209.000
+212.000
+213.000
+214.000
+214.000
+214.000
+215.000
+216.000
+216.000
+217.000
+217.000
+218.000
+220.000
+223.000
+225.000
+225.000
+225.000
+224.000
+226.000
+226.000
+227.000
+228.000
+227.000
+227.000
+229.000
+231.000
+233.000
+234.000
+234.000
+234.000
+235.000
+236.000
+236.000
+237.000
+237.000
+236.000
+239.000
+242.000
+244.000
+244.000
+247.000
+243.000
+244.000
+245.000
+246.000
+246.000
+247.000
+248.000
+249.000
+252.000
+255.000
+254.000
+254.000
+253.000
+254.000
+255.000

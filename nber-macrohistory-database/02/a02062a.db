@@ -1,0 +1,47 @@
+"c           VAR 0260      02062 ADD&ALT    900-915               MD= 1E-37   "
+"c           REF 0260         LOC  196 WIDTH  9             DK   4 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              VALUE OF BUILDING PERMITS FOR ADDITIONS AND ALTERATIONS, ST.  "
+"c              LOUIS                                                         "
+"c              ------------------------------------------------------------  "
+"c                                                                            "
+"c              NBER SERIES:  02062                                           "
+"c              AREA COVERED:  U.S., ST. LOUIS                                "
+"c              UNITS:  THOUSAND CURRENT DOLLARS                              "
+"c              ANNUAL COVERAGE:  1900-1915                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  CITY OF ST. LOUIS, DEPT. OF PUBLIC SAFETY, 1900-15:  "
+"c              ANNUAL REPORT OF COMMISSIONER OF PUBLIC BUILDINGS, 1915-35:   "
+"c              CORRESPONDENCE WITH COMMISSIONER; 1936-44:  CORRESPONDENCE    "
+"c              WITH DIVISION OF BUILDING AND INSPECTION.                     "
+"c                                                                            "
+"c              NOTES:  SERIES 02062 IS PRESENTED HERE AS 2 VARIABLES:  (1)   "
+"c              1900-15:  YEAR RUNS FROM ABOUT END OF FIRST FULL WEEK IN      "
+"c              APRIL OF GIVEN YEAR TO ABOUT THE SAME TIME IN THE FOLLOWING   "
+"c              YEAR; (2) 1915-44:  CALENDAR YEAR.                            "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1900.
+1915.
+977.000
+1456.00
+1630.00
+1482.00
+1698.00
+2712.00
+1710.00
+1872.00
+1541.00
+1831.00
+1837.00
+2112.00
+1840.00
+2513.00
+1974.00
+1942.00

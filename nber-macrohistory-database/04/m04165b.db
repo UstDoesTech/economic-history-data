@@ -1,0 +1,157 @@
+"c           VAR 0323      04165 WI PAPER R 947-956               MD= 1E-37   "
+"c           REF 0323         LOC 1041 WIDTH  9             DK  17 COL 35-43  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              INDEX OF WHOLESALE PRICES OF PAPER, BUREAU OF LABOR           "
+"c              STATISTICS                                                    "
+"c              ---------------------------------------------------           "
+"c                                                                            "
+"c              NBER SERIES:  04165                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  1947-1949=100                                         "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1947-07/1956                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BLS"WHOLESALE PRICE INDEX (1947-49=100)," INDEXES    "
+"c              FOR GROUPS, SUBGROUPS, AND PRODUCT CLASSES, 1947-1951         "
+"c              (FEBRUARY, 1952) FOR 1947-NOVEMBER, 1951; BLS MONTHLY         "
+"c              WHOLESALE PRICE INDEX RELEASES THEREAFTER (ALTERNATE SOURCE:  "
+"c              MONTHLY LABOR REVIEW AND SURVEY OF CURRENT BUSINESS, MARCH,   "
+"c              1952 AND FOLLOWING).                                          "
+"c                                                                            "
+"c              NOTES:  SERIES 04165 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)-- ORIGINAL DATA, 1913-1940 (2)--ORIGINAL       "
+"c              DATA, 1947-1956.                                              "
+"c                   BLS CODE 09-3                                            "
+"c                   ROUGHLY COMPARABLE TO COMPUTED DATA 1913-1940; CAN BE    "
+"c              EXTENDED BACK TO 1926, BLS RELEASE  PP. 53-356, 09-3-0-00,    "
+"c             "REVISED WHOLESALE PRICE INDEX, PAPER INCLUDING NEWSPRINT,"    "
+"c              PRICE FILES.                                                  "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1947.01
+1956.12
+88.3000
+89.6000
+89.7000
+92.1000
+92.6000
+92.9000
+93.7000
+94.9000
+95.6000
+96.2000
+97.1000
+97.9000
+99.7000
+100.200
+100.600
+100.700
+101.000
+101.700
+102.600
+104.200
+105.100
+105.700
+106.000
+106.000
+106.000
+105.800
+105.700
+105.600
+104.000
+102.600
+102.500
+102.400
+102.800
+102.800
+102.900
+102.900
+102.900
+103.000
+103.100
+103.200
+103.200
+103.300
+105.200
+106.800
+108.300
+110.600
+112.400
+115.500
+117.100
+117.100
+117.100
+117.100
+117.100
+117.600
+118.300
+119.800
+121.500
+122.100
+122.400
+122.400
+122.800
+123.700
+123.800
+123.500
+123.500
+124.200
+123.800
+124.000
+124.000
+124.900
+124.900
+124.900
+124.900
+124.900
+124.900
+124.900
+124.900
+124.700
+125.100
+125.900
+126.500
+126.600
+126.800
+126.800
+126.800
+126.800
+126.800
+126.800
+126.500
+126.500
+126.500
+126.500
+126.500
+126.500
+126.500
+126.900
+127.500
+128.000
+128.000
+128.000
+128.900
+129.200
+130.700
+130.500
+131.000
+131.200
+131.700
+132.600
+134.600
+135.000
+136.200
+136.200
+136.200
+136.000
+138.400
+NA
+NA
+NA
+NA
+NA

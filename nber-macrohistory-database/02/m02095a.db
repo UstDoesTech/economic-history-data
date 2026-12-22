@@ -1,0 +1,117 @@
+"c           VAR 0777      02095 PWR PLNT R 919-925               MD= 1E-37   "
+"c           REF 0777         LOC 1915 WIDTH  9             DK  31 COL 35-43  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              CONTRACTS FOR POWER PLANTS, VALUE, F. W. DODGE CORP.          "
+"c              ----------------------------------------------------          "
+"c                                                                            "
+"c              NBER SERIES: 02095                                            "
+"c              AREA COVERED: U.S., 27 STATES                                 "
+"c              UNITS: MILLION CURRENT DOLLARS                                "
+"c              ANNUAL COVERAGE: NONE                                         "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: 01/1919-12/1925                             "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: F. W. DODGE CORP. FILES                               "
+"c                                                                            "
+"c              NOTES: SERIES 02095 IS PRESENTED HERE AS 3 VARIABLES: (1)     "
+"c              ORIGINAL DATA, 27 STATES, 1919-25; (2) ORIGINAL DATA, 36      "
+"c              STATES, 1923-28 (3) ORIGINAL DATA, 37 STATES, 1925-56.        "
+"c                  COMPUTED BY NBER BY ADDING: 1919-25: ELECTRIC POWER       "
+"c              PLANTS, ELECTRIC LIGHTING SYSTEMS, GAS, GAS LIGHTING          "
+"c              SYSTEMS, AND RADIO STATIONS: 1926- 31: POWER PLANTS AND       "
+"c              LIGHTING SYSTEMS; 1932 ON: ELECTRIC LIGHT AND POWER PLANTS    "
+"c              PLUS GAS PLANTS.                                              "
+"c                  FOR FURTHER INFORMATION SEE INTRODUCTORY NOTES ON F. W.   "
+"c              DODGE CORP. DATA.                                             "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1919.01
+1925.12
+0.300000
+0.960000
+1.62000
+0.560000
+0.590000
+1.24000
+2.38000
+0.860000
+3.31000
+4.27000
+0.570000
+1.87000
+0.980000
+6.91000
+2.71000
+2.98000
+2.40000
+22.8000
+6.29000
+22.5800
+2.57000
+14.2700
+6.39000
+4.58000
+1.03000
+0.780000
+1.97000
+0.630000
+3.13000
+6.91000
+2.76000
+1.37000
+0.940000
+1.94000
+1.62000
+3.50000
+5.12000
+0.810000
+7.10000
+5.54000
+3.12000
+3.05000
+7.96000
+13.0500
+6.57000
+2.41000
+3.41000
+1.67000
+7.20000
+8.56000
+6.40000
+4.95000
+12.2400
+29.4200
+6.91000
+6.76000
+20.7700
+14.0500
+21.3600
+3.96000
+8.48000
+2.50000
+2.75000
+39.8900
+6.25000
+5.23000
+6.22000
+10.4900
+13.8200
+0.600000
+13.2500
+1.07000
+3.03000
+11.0100
+34.5500
+14.1000
+4.85000
+4.97000
+35.3000
+2.50000
+2.50000
+35.6600
+14.3000
+4.08000

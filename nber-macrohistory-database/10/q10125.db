@@ -1,0 +1,80 @@
+"c           VAR 0007      10125 FUNDTOT 2S 952-965               MD= 1E-37   "
+"c           REF 0007         LOC   24 WIDTH  9             DK   1 COL 26-34  "
+"c                                                                            "
+"c                                                                            "
+"c              TOTAL FUNDS RAISED, DOMESTIC NONFINANCIAL SECTORS, FLOW OF    "
+"c              FUNDS ACCOUNTS, SEASONALLY ADJUSTED                           "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  10125                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS AT ANNUAL RATE                    "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST,1952 - THIRD,1965                  "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY SOURCE           "
+"c              SOURCE:  U.S. BUREAU OF THE CENSUS, BUSINESS CYCLE            "
+"c              DEVELOPMENTS, NOVEMBER 1965                                   "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1952.1
+1965.4
+26104.0
+25164.0
+25352.0
+28488.0
+24196.0
+23236.0
+20976.0
+16620.0
+17684.0
+20112.0
+23432.0
+25248.0
+32716.0
+34236.0
+36420.0
+39156.0
+36156.0
+32424.0
+30464.0
+31264.0
+33928.0
+34108.0
+28944.0
+25580.0
+25232.0
+23564.0
+28028.0
+37440.0
+37396.0
+47780.0
+444424.
+33896.0
+39656.0
+34116.0
+30204.0
+28176.0
+25592.0
+35336.0
+36420.0
+38348.0
+40120.0
+47664.0
+45340.0
+43756.0
+43104.0
+51508.0
+51040.0
+53892.0
+47212.0
+64640.0
+52664.0
+58460.0
+63864.0
+67812.0
+63132.0
+NA

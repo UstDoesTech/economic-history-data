@@ -1,0 +1,118 @@
+"c           VAR 0147      06103 FAT PRO 3S 948-954               MD= 1E-37   "
+"c           REF 0147         LOC 1284 WIDTH  9             DK  21 COL 26-34  "
+"c                                                                            "
+"c                                                                            "
+"c              MANUFACTURERS' SALES OF PRODUCERS' DURABLE EQUIPMENT, VALUE,  "
+"c              SEASONALLY ADJUSTED                                           "
+"c              ------------------------------------------------------------  "
+"c                                                                            "
+"c              NBER SERIES:  06103                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1948-12/1954                            "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY SOURCE           "
+"c              SOURCE:  U.S. DEPARTMENT OF COMMERCE, BUREAU OF THE CENSUS    "
+"c              AND OFFICE OF BUSINESS ECONOMICS, PHOTOSTAT OF A TABLE        "
+"c              COMPILED BY V. ZARNOWITZ FROM UNPUBLISHED DATA                "
+"c                                                                            "
+"c              NOTES:  SERIES 06103 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--SEASONALLY ADJUSTED DATA, 1948-1954           "
+"c              (2)--ORIGINAL DATA, 1953-1968.                                "
+"c                   THE COMPONENTS INCLUDED IN THESE ESTIMATES ARE:          "
+"c              ELECTRICAL GENERATING APPARATUS, OTHER ELECTRICAL EQUIPMENT,  "
+"c              METAL WORKING MACHINERY, GENERAL MACHINERY, ENGINES AND       "
+"c              TURBINES, CONSTRUCTION MACHINERY, OFFICE AND STORE            "
+"c              MACHINERY, OTHER NON-ELECTRICAL MACHINERY, AND                "
+"c              NON-AUTOMOTIVE EQUIPMENT.                                     "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+-12
+1948.01
+1954.12
+1577.00
+1585.00
+1588.00
+1615.00
+1549.00
+1607.00
+1583.00
+1562.00
+1648.00
+1592.00
+1646.00
+1686.00
+1579.00
+1538.00
+1518.00
+1475.00
+1442.00
+1407.00
+1367.00
+1384.00
+1391.00
+1293.00
+1315.00
+1247.00
+1280.00
+1272.00
+1374.00
+1339.00
+1517.00
+1543.00
+1630.00
+1787.00
+1753.00
+1817.00
+1866.00
+1969.00
+1964.00
+1939.00
+2060.00
+2078.00
+2150.00
+2150.00
+2115.00
+1958.00
+2116.00
+2288.00
+2315.00
+2206.00
+2334.00
+2371.00
+2270.00
+2379.00
+2376.00
+2348.00
+2391.00
+2384.00
+2468.00
+2549.00
+2476.00
+2648.00
+2586.00
+2599.00
+2608.00
+2653.00
+2611.00
+2611.00
+2663.00
+2475.00
+2566.00
+2536.00
+2442.00
+2473.00
+2433.00
+2431.00
+2452.00
+2392.00
+2287.00
+2347.00
+2407.00
+2367.00
+2373.00
+2190.00
+2371.00
+2386.00

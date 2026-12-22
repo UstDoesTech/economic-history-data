@@ -1,0 +1,68 @@
+"c           VAR 0063      01282 TO CROP 1R 910-951               MD= 1E-37   "
+"c           REF 0063         LOC  528 WIDTH  9             DK   9 COL 26-34  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              TOTAL ACRES OF CROPLAND                                       "
+"c              -----------------------                                       "
+"c                                                                            "
+"c              NBER SERIES:  01282                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF ACRES                                     "
+"c              ANNUAL COVERAGE:  1910-1951                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. DEPARTMENT OF AGRICULTURAL, DIRECT FROM THE     "
+"c              BUREAU OF AGRICULTURAL ECONOMICS, AUGUST 1951 AND JUNE 1952.  "
+"c                                                                            "
+"c              NOTES:  DATA ARE ESTIMATES BY BAE, DIVISION OF FARM           "
+"c              MANAGEMENT AND COSTS.                                         "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c                                                                            "
+-1
+1910.
+1951.
+330.400
+336.700
+336.800
+339.800
+342.200
+347.600
+348.100
+356.900
+370.200
+374.100
+368.400
+368.600
+365.000
+365.200
+365.400
+369.700
+371.800
+372.900
+375.700
+378.500
+381.900
+383.600
+384.300
+378.000
+374.900
+377.500
+375.000
+378.800
+372.200
+363.600
+366.600
+365.400
+369.300
+377.300
+377.900
+373.000
+369.200
+371.700
+378.400
+385.200
+370.900
+376.100

@@ -1,0 +1,115 @@
+"c           VAR 0866      02141 BLD PMTS R 919-925               MD= 1E-37   "
+"c           REF 0866         LOC 2716 WIDTH  9             DK  44 COL 17-25  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              VALUE PER SQUARE FOOT OF FLOOR SPACE OF CONTRACTS FOR ONE-    "
+"c              AND TWO- FAMILY DWELLINGS, ORIGINAL DATA                      "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES: 02141                                            "
+"c              AREA COVERED: UNITED STATES                                   "
+"c              UNITS: DOLLARS                                                "
+"c              ANNUAL COVERAGE: NONE                                         "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: 1/1919 -12/1925                             "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: SEE SERIES 02014. COMPUTED BY NBER BY DIVIDING 02014  "
+"c              BY CORRESPONDING DATA FOR FLOOR SPACE FROM DODGE. DATA FOR    "
+"c              NEW BUILDINGS ONLY (37 STATES); SAME METHOD AS FOR 02139.     "
+"c              FIRST THREE SEGMENTS HAVE SAME COVERAGE AS IN 02139.          "
+"c                                                                            "
+"c              NOTES: SERIES 02141 HAS BEEN SUBDIVIDED INTO 4 VARIABLES:     "
+"c              (1) V866 -- ORIGINAL DATA, 1919-1925; (2) V867 -- ORIGINAL    "
+"c              DATA, 1923-1928; (3) V868 -- ORIGINAL DATA, 1925-1943; (4)    "
+"c              V869 -- ORIGINAL DATA, 1932-1949.                             "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1919.01
+1925.12
+2.84000
+2.69000
+3.02000
+3.04000
+3.31000
+3.25000
+3.30000
+3.71000
+3.54000
+3.77000
+3.65000
+3.74000
+3.63000
+3.77000
+3.63000
+4.40000
+3.51000
+3.82000
+4.20000
+3.63000
+4.09000
+3.53000
+3.94000
+4.10000
+3.94000
+3.97000
+3.90000
+3.97000
+4.09000
+3.86000
+3.83000
+4.07000
+3.86000
+3.81000
+3.76000
+3.93000
+3.80000
+3.91000
+3.83000
+3.87000
+4.05000
+4.00000
+4.09000
+4.03000
+4.16000
+3.92000
+3.99000
+4.13000
+4.19000
+4.16000
+4.08000
+3.94000
+4.19000
+4.54000
+4.40000
+4.58000
+4.33000
+4.32000
+4.28000
+4.35000
+3.98000
+4.50000
+4.54000
+4.69000
+4.63000
+4.48000
+4.91000
+4.94000
+4.85000
+4.77000
+4.86000
+4.62000
+4.42000
+4.81000
+4.72000
+4.78000
+4.79000
+4.67000
+4.60000
+4.59000
+4.71000
+4.49000
+4.48000
+4.56000

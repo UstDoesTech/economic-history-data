@@ -1,0 +1,150 @@
+"c           VAR 0753      02198 HWY CNST R 915-946               MD= 1E-37   "
+"c           REF 0753         LOC 1699 WIDTH  9             DK  27 COL 71-79  "
+"c                                                                            "
+"c                                                                            "
+"c              PUBLIC NEW CONSTRUCTION ACTIVITY, HIGHWAYS, VALUE IN          "
+"c              CONSTANT PRICES, BLS-DEPARTMENT OF COMMERCE                   "
+"c              ----------------------------------------------------          "
+"c                                                                            "
+"c              NBER SERIES: 02198                                            "
+"c              AREA COVERED: U.S.                                            "
+"c              UNITS: MILLION 1947-49 DOLLARS                                "
+"c              ANNUAL COVERAGE: 1915-46                                      "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: 01/1939-12/1946                             "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: SEE INTRODUCTORY NOTES ON BLS-DEPT. OF COMMERCE       "
+"c              DATA.                                                         "
+"c                                                                            "
+"c              NOTES: SERIES 02198 IS PRESENTED HERE AS 3 VARIABLES: (1)     "
+"c              ORIGINAL DATA, 1939-46; (2) SEASONALLY ADJUSTED DATA,         " 
+"c              1946-63; (4) ANNUAL DATA ONLY, 1946-63.                       "
+"c                  THIS SERIES COVERS PUBLIC CONSTRUCTION OF STREETS,        "
+"c              ROADS, ALLEYS, BRIDGES, VEHICULAR TUNNELS, VIADUCTS,          "
+"c              SIDEWALKS, CURBS, AND GUTTERS; NEW CULVERTS AND EXTENSIONS    "
+"c              OF OLD ONES; RIGHT-OF-WAY DRAINAGE, EROSION CONTROL,          "
+"c              LIGHTING, AND GUARD RAILS; AND EARTHWORK PROTECTIVE           "
+"c              STRUCTURES IN CONNECTION WITH ROAD IMPROVEMENTS.              "
+"c                  THE ANNUAL VALUE-PUT-IN-PLACE DATA REPRESENT ANNUAL       "
+"c              EXPENDITURE ESTIMATES PREPARED BY THE BUREAU OF PUBLIC        "
+"c              ROADS. MONTHLY DATA ON VALUE PUT IN PLACE FOR FEDERAL-AID     "
+"c              HIGHWAYS (INTERSTATE AND STATE) ARE BASED ON BPR MONTHLY      "
+"c              ESTIMATES, ADJUSTED TO THE LEVEL OF THE ANNUAL EXPENDITURE    "
+"c              ESTIMATES FOR THIS CATEGORY OF HIGHWAYS. MONTHLY DATA FOR     "
+"c              ALL OTHER HIGHWAYS ARE BASED ON THE ANNUAL EXPENDITURE        "
+"c              ESTIMATES, DISTRIBUTED MONTHLY BY APPLYING SEASONAL INDEXES   "
+"c              COMPUTED FROM FINAL DATA FOR FEDERALLY AIDED STATE HIGHWAYS.  "
+"c              THE FINAL BPR ANNUAL ESTIMATES DO NOT BECOME AVAILABLE UNTIL  "
+"c              TWO YEARS AFTER THE PERIOD REPORTED. DATA PUBLISHED BEFORE    "
+"c              THAT TIME ARE PRELIMINARY FIGURES BASED ON PROJECTIONS MADE   "
+"c              BY THE BPR. THE PROCEDURE FOR ESTIMATING VALUE OF HIGHWAY     "
+"c              CONSTRUCTION PUT IN PLACE WAS REVISED IN 1963. IN 1964 DATA   "
+"c              WERE REVISED BACK TO 1946. THE REVISED DATA ARE CONSIDERED    "
+"c              COMPARABLE WITH DATA FOR EARLIER PERIODS.                     "
+"c                  THE CONSTANT DOLLAR SERIES IS DERIVED FROM A QUARTERLY    "
+"c              COST INDEX OF THE BUREAU OF PUBLIC ROADS, INTERPOLATED        "
+"c              MONTHLY BY THE"ENGINEERING NEWS-RECORD" INDEX.                "
+"c                  FOR FURTHER INFORMATION SEE INTRODUCTORY NOTES ON         "
+"c              BLS-DEPT. OF COMMERCE DATA.                                   "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-12
+1939.01
+1946.12
+145.000
+120.000
+131.000
+154.000
+202.000
+252.000
+260.000
+269.000
+272.000
+268.000
+233.000
+172.000
+89.0000
+89.0000
+112.000
+158.000
+214.000
+240.000
+282.000
+296.000
+299.000
+281.000
+214.000
+135.000
+73.0000
+73.0000
+79.0000
+112.000
+161.000
+191.000
+202.000
+211.000
+204.000
+180.000
+152.000
+101.000
+60.0000
+52.0000
+58.0000
+79.0000
+96.0000
+100.000
+99.0000
+99.0000
+90.0000
+88.0000
+65.0000
+45.0000
+25.0000
+25.0000
+27.0000
+37.0000
+44.0000
+53.0000
+58.0000
+61.0000
+64.0000
+52.0000
+39.0000
+31.0000
+28.0000
+28.0000
+26.0000
+33.0000
+39.0000
+47.0000
+51.0000
+51.0000
+50.0000
+47.0000
+35.0000
+26.0000
+24.0000
+21.0000
+28.0000
+33.0000
+43.0000
+50.0000
+55.0000
+59.0000
+61.0000
+60.0000
+53.0000
+39.0000
+27.0000
+24.0000
+26.0000
+47.0000
+65.0000
+88.0000
+97.0000
+132.000
+130.000
+123.000
+98.0000
+59.0000

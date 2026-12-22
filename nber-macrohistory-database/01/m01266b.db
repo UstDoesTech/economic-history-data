@@ -1,0 +1,113 @@
+"c           VAR 0749      XXXXX LOCOMOT 3S 937-943               MD= 1E-37   "
+"c           REF 0749         LOC 2913 WIDTH  9             DK  47 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              AVERAGE NUMBER OF NON-SERVICEABLE LOCOMOTIVES IN PASSENGER    "
+"c              SERVICE, SEASONALLY ADJUSTED                                  "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  01266                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  LOCOMOTIVES                                           "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1937-07/1943                            "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY NBER             "
+"c              SOURCE:  COMPUTED BY NBER BY SUBTRACTING SERIES 1258          "
+"c              (SERVICEABLE PASSENGER LOCOMOTIVES) FROM SERIES 1257 (TOTAL   "
+"c              NUMBER OF LOCOMOTIVES ASSIGNED TO ROAD SERVICE).              "
+"c                                                                            "
+"c              NOTES:  SERIES 01266 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--SEASONALLY ADJUSTED DATA, 1921-1937           "
+"c              (2)--SEASONALLY ADJUSTED DATA, 1937-1943.                     "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1937.01
+1943.12
+1558.00
+1703.00
+1693.00
+1664.00
+1647.00
+1623.00
+1621.00
+1639.00
+1631.00
+1624.00
+1662.00
+1660.00
+1688.00
+1741.00
+1738.00
+1734.00
+1785.00
+1868.00
+1889.00
+1920.00
+1978.00
+1958.00
+1965.00
+1932.00
+1889.00
+1905.00
+1888.00
+1861.00
+1870.00
+1845.00
+1823.00
+1829.00
+1806.00
+1805.00
+1767.00
+1711.00
+1675.00
+1680.00
+1658.00
+1632.00
+1648.00
+1615.00
+1559.00
+1493.00
+1523.00
+1580.00
+1562.00
+1577.00
+1558.00
+1527.00
+1530.00
+1519.00
+1458.00
+1409.00
+1376.00
+1299.00
+1245.00
+1196.00
+1146.00
+1134.00
+1105.00
+1059.00
+1030.00
+1022.00
+975.000
+952.000
+940.000
+949.000
+945.000
+854.000
+813.000
+839.000
+816.000
+760.000
+745.000
+734.000
+743.000
+827.000
+845.000
+NA
+NA
+NA
+NA
+NA

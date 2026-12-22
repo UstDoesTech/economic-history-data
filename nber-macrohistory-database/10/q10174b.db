@@ -1,0 +1,121 @@
+"c           VAR 0211      10174 RAT SON 2S 946-967               MD= 1E-37   "
+"c           REF 0211         LOC 1860 WIDTH  9             DK  30 COL 35-43  "
+"c                                                 EXP DEC=  3                "
+"c                                                                            "
+"c              RATIO OF PERSONAL SAVING TO DISPOSABLE PERSONAL INCOME,       "
+"c              SEASONALLY ADJUSTED                                           "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES:  10174                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  RATIO                                                 "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST,1946 - SECOND,1967                 "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY SOURCE           "
+"c              SOURCE:  U.S. DEPARTMENT OF COMMERCE, DATA FOR 1946-1947:  A  "
+"c              SUPPLEMENT TO THE SURVEY OF CURRENT BUSINESS,"THE NATIONAL    "
+"c              INCOME AND PRODUCT ACCOUNTS OF THE UNITED STATES,             "
+"c              1929-1965," STATISTICAL TABLES, P. 34; DATA FOR 1948-1967:    "
+"c              BUSINESS CYCLE DEVELOPMENTS, JULY 1967                        "
+"c                                                                            "
+"c              NOTES:  SERIES 10174 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--SEASONALLY ADJUSTED DATA, 1939-1946           "
+"c              (2)--SEASONALLY ADJUSTED, 1946-1967.                          "
+"c                                                                            "
+"c                   RATIOS WERE DERIVED BY NBER FROM THE SOURCES.            "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1946.1
+1967.4
+0.117000
+0.106000
+0.820000E-01
+0.770000E-01
+0.620000E-01
+0.270000E-01
+0.470000E-01
+0.380000E-01
+0.500000E-01
+0.680000E-01
+0.840000E-01
+0.790000E-01
+0.600000E-01
+0.480000E-01
+0.490000E-01
+0.430000E-01
+0.880000E-01
+0.640000E-01
+0.320000E-01
+0.680000E-01
+0.470000E-01
+0.890000E-01
+0.850000E-01
+0.820000E-01
+0.780000E-01
+0.700000E-01
+0.860000E-01
+0.690000E-01
+0.670000E-01
+0.750000E-01
+0.730000E-01
+0.760000E-01
+0.730000E-01
+0.620000E-01
+0.590000E-01
+0.610000E-01
+0.510000E-01
+0.550000E-01
+0.600000E-01
+0.610000E-01
+0.650000E-01
+0.700000E-01
+0.720000E-01
+0.730000E-01
+0.670000E-01
+0.710000E-01
+0.690000E-01
+0.640000E-01
+0.680000E-01
+0.660000E-01
+0.720000E-01
+0.740000E-01
+0.620000E-01
+0.630000E-01
+0.470000E-01
+0.540000E-01
+0.520000E-01
+0.470000E-01
+0.520000E-01
+0.450000E-01
+0.520000E-01
+0.560000E-01
+0.600000E-01
+0.620000E-01
+0.590000E-01
+0.620000E-01
+0.540000E-01
+0.480000E-01
+0.490000E-01
+0.480000E-01
+0.460000E-01
+0.540000E-01
+0.520000E-01
+0.640000E-01
+0.580000E-01
+0.660000E-01
+0.540000E-01
+0.520000E-01
+0.640000E-01
+0.600000E-01
+0.530000E-01
+0.570000E-01
+0.570000E-01
+0.660000E-01
+0.730000E-01
+0.690000E-01
+NA
+NA

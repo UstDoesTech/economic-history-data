@@ -1,0 +1,46 @@
+"c           VAR 0122      01018 RYE GER 1A 933-944               MD= 1E-37   "
+"c           REF 0122         LOC 1059 WIDTH  9             DK  17 COL 53-61  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              RYE CROP                                                      "
+"c              --------                                                      "
+"c                                                                            "
+"c              NBER SERIES:  01018                                           "
+"c              AREA COVERED:  GERMANY                                        "
+"c              UNITS:  MILLIONS OF BUSHELS (FIFTY-SIX POUNDS)                "
+"c              ANNUAL COVERAGE:  1933-1944                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DATA FOR 1933-1935:  INTERNATIONAL INSTITUTE OF      "
+"c              AGRICULTURE, INTERNATIONAL YEARBOOK OF AGRICULTURAL           "
+"c              STATISTICS, 1939/1940, TABLE 74.  DATA FOR 1936-1944:         "
+"c              LEAGUE OF NATIONS, STATISTICAL YEARBOOK, 1938/1939, P. 92.    "
+"c                                                                            "
+"c              NOTES:  SERIES 01018 IS PRESENTED HERE AS FOUR                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1878-1898  (2)--ORIGINAL       "
+"c              DATA, 1893-1917  (3)--ORIGINAL DATA, 1911-1937                "
+"c              (4)--ORIGINAL DATA, 1933-1944.                                "
+"c                   DATA ARE CONVERTED BY NBER TO BUSHELS FOM ORIGINAL       "
+"c              UNITS OF METRIC TONS BY DIVIDING NUMBER OF METRIC TONS BY     "
+"c              39.368.                                                       "
+"c                   DATA INCLUDE THE SAARLAND.                               "
+"c                                                                            "
+"c              NOT CHECKED AGAINST ORIGINALS.                                " 
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1933.
+1944.
+344.900
+301.000
+295.300
+290.800
+272.300
+338.800
+330.800
+257.300
+288.200
+222.600
+304.900
+295.600

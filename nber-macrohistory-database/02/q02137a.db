@@ -1,0 +1,71 @@
+"c           VAR 0817      02137 PN LMBR  A 929-955               MD= 1E-37   "
+"c           REF 0817         LOC 2275 WIDTH  9             DK  37 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              SOUTHERN PINE LUMBER PRODUCTION, SEASONALLY ADJUSTED          "
+"c              ----------------------------------------------------          "
+"c                                                                            "
+"c              NBER SERIES: 02137                                            "
+"c              AREA COVERED: UNITED STATES                                   "
+"c              UNITS: MILLION BOARD FEET                                     "
+"c              ANNUAL COVERAGE: NONE                                         "
+"c              QUARTERLY COVERAGE: 1946 - 1955                               "
+"c              MONTHLY COVERAGE: 1/1929 - 9/1955                             "
+"c              SEASONAL ADJUSTMENT: BY NBER                                  "
+"c              SOURCE: SEE V137                                              "
+"c                                                                            "
+"c              NOTES: SERIES 02137 HAS BEEN SUBDIVIDED INTO TWO  VARIABLES:  "
+"c              (1) V814 -- ORIGINAL DATA, 1916-1934; (2) V815 -- ORIGINAL    "
+"c              DATA, 1929-1955.                                              "
+"c                  SEE V137                                                  "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c                                                                            "
+-4
+1945.1
+1955.4
+NA
+NA
+NA
+1690.00
+2193.00
+2305.00
+2369.00
+2513.00
+2500.00
+2394.00
+2372.00
+2206.00
+2116.00
+2412.00
+2348.00
+2208.00
+2026.00
+1942.00
+2114.00
+2188.00
+2384.00
+2456.00
+2567.00
+2531.00
+2287.00
+2185.00
+2033.00
+1982.00
+2144.00
+2110.00
+2153.00
+2169.00
+1907.00
+1938.00
+1884.00
+1846.00
+2008.00
+1951.00
+2006.00
+2045.00
+2087.00
+2203.00
+2217.00
+NA

@@ -1,0 +1,52 @@
+"c           VAR 0036      08169 AGGR PAY A 929-943               MD= 1E-37   "
+"c           REF 0036         LOC  285 WIDTH  9             DK   5 COL 35-43  "
+"c                                                                            "
+"c                                                                            "
+"c              AGGREGATE PAYMENTS INCLUDING ENTREPRENEURIAL SAVINGS          "
+"c              ----------------------------------------------------          "
+"c                                                                            "
+"c              NBER SERIES:  08169                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1929-1943                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DATA FOR 1929-1938: U.S. DEPARTMENT OF COMMERCE, A   "
+"c              MULTITITLED SHEET SENT BY CREAMER, JANUARY 12, 1943; FOR      "
+"c              1939-1943: SURVEY OF CURRENT BUSINESS, APRIL 1944, P. 16.     "
+"c                                                                            "
+"c              NOTES:  SERIES 08169 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1909-1919  (2)--ORIGINAL       "
+"c              DATA, 1919-1938  (3)--ORIGINAL DATA, 1929-1943.               "
+"c                   ALL THREE SERIES DIFFER FROM NATIONAL INCOME IN THAT     "
+"c              THEY EXCLUDE CORPORATE AND GOVERNMENT SAVINGS. ALSO THEY      "
+"c              EXCLUDE IMPUTED RENT ON OWNED HOMES, DATA WHICH ARE           "
+"c              AVAILABLE FOR THE KING AND KUZNETS' SERIES.                   "
+"c                   DATA FOR THIS VARIABLE REFER TO TOTAL SHARES             "
+"c              TRANSFERRED BY BUSINESS ENTERPRISES. THE DIFFERENCE IN        "
+"c              COVERAGE BETWEEN THIS AND THE KUZNETS SERIES, NOT CORRECTED   "
+"c              FOR, IS SHOWN IN NATIONAL INCOME AND ITS COMPOSITION, TABLE   "
+"c              81, LINES 2 AND 3.                                            "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1929.
+1943.
+82587.0
+73346.0
+72013.0
+47414.0
+46271.0
+52916.0
+58563.0
+68055.0
+72351.0
+66166.0
+70829.0
+76237.0
+92732.0
+116639.
+143270.

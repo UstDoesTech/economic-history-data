@@ -1,0 +1,132 @@
+"c           VAR 0641      02087ARR MLG     837-935               MD= 1E-37   "
+"c           REF 0641         LOC  691 WIDTH  9             DK  11 COL 71-79  "
+"c                                                                            "
+"c                                                                            "
+"c              GERMANY: INCREASES IN RAILROAD MILEAGE OPERATED,              "
+"c              REICH-EISENBAHNAMT                                            "
+"c              ------------------------------------------------              "
+"c                                                                            "
+"c              NBER SERIES: 02087A                                           "
+"c              AREA COVERED: GERMANY                                         "
+"c              UNITS: KILOMETERS                                             "
+"c              ANNUAL COVERAGE: 1837-1935                                    "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: REICHS-EISENBAHNAMT (1927 ON, DIE DEUTSCHE            "
+"c              REICHSBAHN GESELLSCHAFT),"STATISTIK DES IM BETRIEBE           "
+"c              BEFINDLICHEN EISENBAHNEN DEUTSCHLANDS," 1898, ANHANG III AND  "
+"c              PP.2-32 AND ANNUAL ISSUES, 1899-1935                          "
+"c                                                                            "
+"c              NOTES: CONTENT: STANDARD GAUGE ONLY. CALENDAR YEAR WAS USED   "
+"c              BY ALL RAILROADS REPORTING IN 1837-98 AND 1929-35 AND BY      "
+"c              PRACTICALLY ALL ROADS IN 1925-28; IN 1899-1924, SOME ROADS    "
+"c              USED CALENDAR YEAR AND OTHERS, YEAR ENDING FOLLOWING MARCH    "
+"c              31. DATA ADJUSTED FOR TRANSFER OF ALSACE-LORRAINE IN 1870     "
+"c              AND 1918 AND OTHER AREAS IN 1919                              "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 1/10/94.                          "
+"c              ----                                                          "
+"c           ...............................................................  "
+-1
+1837.
+1935.
+15.0000
+118.000
+118.000
+282.000
+283.000
+248.000
+395.000
+446.000
+393.000
+1115.00
+1022.00
+702.000
+535.000
+333.000
+407.000
+509.000
+648.000
+371.000
+344.000
+836.000
+323.000
+667.000
+940.000
+502.000
+432.000
+564.000
+681.000
+578.000
+751.000
+980.000
+902.000
+764.000
+895.000
+797.000
+1582.00
+1260.00
+1276.00
+1677.00
+2563.00
+1057.00
+1223.00
+1059.00
+1658.00
+548.000
+476.000
+648.000
+921.000
+812.000
+724.000
+769.000
+1062.00
+980.000
+930.000
+928.000
+389.000
+696.000
+562.000
+616.000
+1133.00
+917.000
+723.000
+1282.00
+755.000
+906.000
+1169.00
+915.000
+838.000
+1010.00
+862.000
+843.000
+679.000
+926.000
+1099.00
+819.000
+737.000
+759.000
+653.000
+593.000
+345.000
+255.000
+96.0000
+60.0000
+-88.0000
+376.000
+217.000
+205.000
+-42.0000
+275.000
+280.000
+181.000
+119.000
+235.000
+70.0000
+-0.20000
+27.0000
+60.0000
+-24.0000
+104.000
+427.000

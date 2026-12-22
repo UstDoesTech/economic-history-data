@@ -1,0 +1,190 @@
+"c           VAR 0149      02255 TTL BLD  R 942-954               MD= 1E-37   "
+"c           REF 0149         LOC 1321 WIDTH  9             DK  21 COL 71-79  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              TOTAL BUILDING AUTHORIZED BY BUILDING PERMITS, BLS-BUREAU     "
+"c              OF THE CENSUS                                                 "
+"c              ---------------------------------------------------------     "
+"c                                                                            "
+"c              NBER SERIES:  02255                                           "
+"c              AREA COVERED:  U.S. (SEE NOTE)                                "
+"c              UNITS:  MILLION CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE:   NONE                                       "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1942-06/1954                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  JANUARY 1942-JUNE 1954 (URBAN BUILDING), U.S.        "
+"c              BUREAU OF LABOR STATISTICS, SPECIAL TABULATION, "URBAN        "
+"c              BUILDING AUTHORIZED, BY PRINCIPAL  CLASS OF CONSTRUCTION AND  "
+"c              TYPE OF BUILDING."                                            "
+"c                                                                            "
+"c              NOTES:  SERIES 02255 IS PRESENTED HERE AS 3 VARIABLES:  (1)   "
+"c              ORIGINAL DATA, URBAN PLACES, 1942-54; (2)  ORIGINAL DATA,     "
+"c              6,600 PERMIT-ISSUING PLACES, 1954-60; (3) ORIGINAL DATA,      "
+"c              10,000 PERMIT-ISSUING PLACES, 1959-63.                        "
+"c                  THIS SERIES REPRESENTS VOLUME OF CONSTRUCTION             "
+"c              AUTHORIZED, RATHER THAN ACTUAL CONSTRUCTION ACTIVITY. FOR     "
+"c              DETAILS, SEE INTRODUCTORY NOTES ON BLS-BUREAU OF CENSUS DATA, "
+"c              AND LIPSEY & PRESTON, PP. 242-45.                             "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-12
+1942.01
+1954.12
+213.400
+332.400
+281.800
+332.200
+327.400
+220.600
+304.500
+149.000
+175.500
+157.800
+94.0000
+119.000
+121.200
+106.800
+103.400
+99.8000
+102.400
+101.300
+106.100
+103.700
+100.600
+110.700
+105.100
+101.100
+87.8000
+73.6000
+91.8000
+88.7000
+107.300
+116.100
+97.8000
+86.3000
+86.2000
+99.8000
+91.5000
+74.4000
+65.7000
+83.0000
+110.200
+110.400
+131.500
+143.000
+165.000
+167.500
+185.200
+251.700
+249.900
+303.800
+323.600
+373.000
+745.400
+436.800
+416.200
+412.500
+423.800
+424.800
+347.100
+337.600
+272.800
+229.900
+269.700
+279.200
+385.200
+446.900
+428.400
+489.300
+537.800
+568.400
+562.300
+609.900
+505.200
+481.200
+429.700
+416.600
+630.900
+716.000
+655.800
+707.600
+658.300
+654.000
+591.600
+596.400
+479.400
+436.600
+423.700
+418.500
+589.300
+642.500
+672.000
+763.500
+604.400
+689.300
+728.300
+681.400
+620.800
+564.400
+580.100
+578.400
+857.300
+923.200
+1058.60
+1048.70
+1066.90
+1102.70
+850.800
+868.600
+730.700
+814.400
+801.100
+627.600
+823.700
+802.800
+847.900
+1027.70
+734.800
+782.800
+841.600
+653.700
+543.000
+431.400
+528.200
+611.100
+783.800
+859.200
+828.300
+887.500
+806.200
+751.700
+797.700
+822.800
+643.700
+598.800
+598.700
+684.400
+942.000
+1018.00
+919.600
+896.500
+875.800
+802.300
+800.900
+785.100
+672.600
+608.100
+617.200
+649.500
+895.600
+950.100
+904.900
+1060.20
+NA
+NA
+NA
+NA
+NA
+NA

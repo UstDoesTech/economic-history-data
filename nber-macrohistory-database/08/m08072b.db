@@ -1,0 +1,125 @@
+"c           VAR 0199      08072 IP PAPER R 947-954               MD= 1E-37   "
+"c           REF 0199         LOC 1752 WIDTH  9             DK  28 COL 53-61  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              INDEX OF FACTORY PAYROLLS, PAPER AND PRINTING                 "
+"c              ---------------------------------------------                 "
+"c                                                                            "
+"c              NBER SERIES:  08072                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  1923-1925=100                                         "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1947-03/1954                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DERIVED FROM BUREAU OF LABOR STATISTICS DATA BY      "
+"c              ADDING PRODUCTION WORKER PAYROLLS IN THE"PAPER AND ALLIED     "
+"c              PRODUCTS" SUBDIVISION, AND THE"PRINTING, PUBLISHING, AND      "
+"c              ALLIED INDUSTRIES" SUBDIVISION.  SEE WORKSHEETS FOR           "
+"c              COMPUTATION OF PAYROLL FIGURES.                               "
+"c                                                                            "
+"c              NOTES:  SERIES 08072 IS PRESENTED HERE AS TWO VARIABLES--     "
+"c              (1)--ORIGINAL DATA, 1919-1942 (2)--ORIGINAL DATA, 1947-1954.  "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1947.01
+1954.12
+46.6900
+47.1500
+47.9700
+48.2600
+48.8100
+49.4800
+49.4300
+49.7400
+51.3700
+51.8500
+53.0300
+54.1200
+52.9800
+53.2600
+53.5300
+53.3500
+54.1200
+54.9200
+54.7400
+55.8400
+57.1500
+57.2600
+57.8700
+58.0500
+55.5600
+55.0500
+55.1400
+54.1300
+54.4200
+54.6700
+54.3300
+55.1600
+57.4500
+58.1700
+58.0400
+58.5200
+56.6500
+57.0500
+58.1500
+58.4000
+58.6300
+60.2000
+60.2900
+62.4600
+64.1400
+64.7200
+66.0500
+68.0400
+65.8400
+65.4800
+66.7200
+66.9900
+66.5900
+66.9600
+65.9100
+65.8000
+67.3000
+66.7800
+67.4100
+68.6400
+66.5700
+66.5700
+67.3600
+65.9000
+67.3300
+68.5800
+67.9600
+69.8900
+71.7400
+72.9000
+73.3900
+74.9100
+72.6400
+72.9200
+74.2700
+74.0200
+74.6000
+75.1400
+74.5800
+76.0200
+77.9700
+77.9300
+77.1400
+78.3100
+75.2200
+74.7000
+75.2000
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

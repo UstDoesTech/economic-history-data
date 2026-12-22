@@ -1,0 +1,131 @@
+"c           VAR 0113      10130 MOR DEB 3R 959-966               MD= 1E-37   "
+"c           REF 0113         LOC  978 WIDTH  9             DK  16 COL 35-43  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              MORTGAGE DEBT HELD BY FINANCIAL INSTITUTIONS AND LIFE         "
+"c              INSURANCE COMPANIES, END OF MONTH                             "
+"c              -----------------------------------------------------         "
+"c                                                                            "
+"c              NBER SERIES:  10130                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1959-06/1966                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DATA DERIVED BY NBER FROM THE FOLLOWING SOURCES:     "
+"c              FEDERAL RESERVE BULLETINS; FHLB"SELECTED BALANCE SHEET        "
+"c              DATA, ALL OPERATING SAVINGS AND LOAN ASSOCIATIONS"; SAVINGS   "
+"c              BANK JOURNAL; STATISTICAL BULLETIN, NATIONAL ASSOCIATION OF   "
+"c              MUTUAL SAVINGS BANKS;"TRENDS IN SAVINGS AND LENDING AT        "
+"c              SAVINGS AND LOAD ASSOCIATIONS";"THE LIFE INSURANCE TALLY"     "
+"c                                                                            "
+"c              NOTES:  SERIES 10130 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1955-1959 (2)--ORIGINAL DATA,  "
+"c              1959-1966  (3)--ORIGINAL DATA, 1965-1968.                     "
+"c                   THE FIGURES FOR JANUARY-JUNE, 1959 INCLUDE MEMBER BANK   "
+"c              HOLDINGS ADJUSTED TO REFLECT NEW COVERAGE; FROM JULY 1959     "
+"c              ON, MEMBER BANK HOLDINGS REPRESENT REVISED FIGURES.           "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1959.01
+1966.12
+121.890
+122.840
+123.970
+125.270
+126.600
+128.070
+129.880
+131.160
+132.450
+133.650
+134.580
+135.650
+136.420
+137.210
+138.200
+139.210
+140.230
+141.340
+142.270
+143.540
+144.620
+145.640
+146.560
+147.550
+148.260
+148.910
+149.870
+150.830
+152.000
+153.390
+154.540
+156.010
+157.260
+158.640
+159.990
+161.480
+162.500
+163.540
+164.800
+166.160
+167.770
+169.400
+170.900
+172.620
+174.080
+175.900
+177.490
+179.210
+180.580
+181.730
+183.180
+184.860
+186.770
+188.650
+190.570
+192.600
+194.370
+196.410
+198.000
+200.080
+201.410
+202.850
+204.550
+206.320
+208.140
+210.090
+212.090
+213.890
+215.720
+217.560
+219.200
+221.280
+222.640
+223.810
+225.510
+227.200
+228.890
+230.930
+232.740
+234.660
+236.500
+238.230
+239.930
+242.070
+243.620
+245.100
+246.950
+248.680
+250.160
+251.520
+NA
+NA
+NA
+NA
+NA
+NA

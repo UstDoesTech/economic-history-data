@@ -1,0 +1,65 @@
+"c           VAR 0642      02087DRR MLG     881-915               MD= 1E-37   "
+"c           REF 0642         LOC  700 WIDTH  9             DK  12 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              GERMANY: INCREASES IN RAILROAD TRACKAGE INCLUDING SIDINGS,    "
+"c              NATIONAL BUREAU OF ECONOMIC RESEARCH                          "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES: 02087D                                           "
+"c              AREA COVERED: GERMANY                                         "
+"c              UNITS: KILOMETERS                                             "
+"c              ANNUAL COVERAGE: 1881-1915                                    "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: REICHS-EISENBAHNAMT,"STATISTIK DES IM BETRIEBE        "
+"c              BEFINDLICHEN EISENBAHNEN DEUTSCHLANDS,"ANNUAL ISSUES          "
+"c                                                                            "
+"c              NOTES: THIS SERIES, COMPUTED FROM TOTAL TRACKAGE FIGURES BY   "
+"c              THE NBER, IS PRESENTED HERE AS 2 VARIABLES: (1) ANNUAL DATA   "
+"c              ONLY, 1881-1915; (2) ANNUAL DATA ONLY, 1925-35.               "
+"c                  TOTAL TRACKAGE WAS COMPUTED BY SUMMING DATA FOR           "
+"c              REICHBAHN AND PRIVATE EISENBAHN.                              "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1881.
+1915.
+1020.00
+1251.00
+1481.00
+1321.00
+1272.00
+1237.00
+1695.00
+1898.00
+2045.00
+1791.00
+1798.00
+2033.00
+1776.00
+1556.00
+2444.00
+2347.00
+1984.00
+2744.00
+1980.00
+2247.00
+2465.00
+2173.00
+2446.00
+2289.00
+2361.00
+2428.00
+3162.00
+2945.00
+2805.00
+2336.00
+2464.00
+2453.00
+3332.00
+2559.00
+1754.00

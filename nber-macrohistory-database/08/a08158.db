@@ -1,0 +1,61 @@
+"c           VAR 0051      08158 FRM OPER A 910-942               MD= 1E-37   "
+"c           REF 0051         LOC  420 WIDTH  9             DK   7 COL 44-52  "
+"c                                                                            "
+"c                                                                            "
+"c              NET INCOME OF FARM OPERATORS FROM FARMING                     "
+"c              -----------------------------------------                     "
+"c                                                                            "
+"c              NBER SERIES:  08158                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1910-1941                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. DEPARTMENT OF AGRICULTURE, BUREAU OF            "
+"c              AGRICULTURAL ECONOMICS, AGRICULTURAL STATISTICS, 1942, P.     "
+"c              662.                                                          "
+"c                                                                            "
+"c              NOTES:  THESE DATA REPRESENT GROSS FARM INCOME MINUS TOTAL    "
+"c              EXPENSES OF AGRICULTURAL PRODUCTION PLUS A CORRECTION FOR     "
+"c              INVENTORY DIFFERENCES.                                        "
+"c                   DATA FOR 1940 AND 1941 ARE PRELIMINARY.                  "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1910.
+1941.
+3904.00
+3368.00
+3767.00
+3812.00
+3944.00
+3818.00
+4421.00
+7532.00
+8713.00
+8799.00
+7126.00
+2990.00
+4075.00
+4767.00
+4716.00
+6010.00
+5724.00
+5447.00
+5831.00
+5878.00
+4340.00
+2894.00
+1872.00
+2614.00
+3083.00
+4507.00
+4710.00
+5333.00
+4287.00
+4478.00
+4675.00
+6748.00

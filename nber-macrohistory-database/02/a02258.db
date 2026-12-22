@@ -1,0 +1,42 @@
+"c           VAR 0724      02258 PTRL&GAS   946-963               MD= 1E-37   "
+"c           REF 0724         LOC 1438 WIDTH  9             DK  23 COL 62-70  "
+"c                                                                            "
+"c                                                                            "
+"c              EXPENDITURES FOR PETROLEUM AND NATURAL GAS WELL DRILLING,     "
+"c              CONSTANT DOLLARS, DEPARTMENT OF COMMERCE                      "
+"c              ---------------------------------------------------------     "
+"c                                                                            "
+"c              NBER SERIES: 02258                                            "
+"c              AREA COVERED: U.S.                                            "
+"c              UNITS: MILLION 1954 DOLLARS                                   "
+"c              ANNUAL COVERAGE: 1946-63                                      "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: 1946-56, DEPT. OF COMMERCE,"U.S. INCOME AND           "
+"c              OUTPUT," SUPPLEMENT TO"SURVEY OF CURRENT BUSINESS," 1958;     "
+"c              1957-63,"SURVEY OF CURRENT BUSINESS," JULY 1962, 1964.        "
+"c                                                                            "
+"c              NOTES: SEE V258.                                              "
+"c           ...............................................................  "
+-1
+1946.
+1963.
+960.000
+1071.00
+1322.00
+1340.00
+1545.00
+1709.00
+1822.00
+1919.00
+2043.00
+2210.00
+2276.00
+2136.00
+1783.00
+1936.00
+1896.00
+1861.00
+1916.00
+1795.00

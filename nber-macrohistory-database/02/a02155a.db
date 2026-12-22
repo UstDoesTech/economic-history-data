@@ -1,0 +1,60 @@
+"c           VAR 0049      02155 PVT STRC   921-939               MD= 1E-37   "
+"c           REF 0049         LOC  421 WIDTH  9             DK   7 COL 53-61  "
+"c                                                 EXP DEC=  3                "
+"c                                                                            "
+"c              GROSS PRIVATE DOMESTIC INVESTMENT IN STRUCTURES, BARGER &     "
+"c              KLEIN                                                         "
+"c              ---------------------------------------------------------     "
+"c                                                                            "
+"c              NBER SERIES:  02155                                           "
+"c              AREA COVERED:  U.S. (SEE NOTE)                                "
+"c              UNITS:  BILLION CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE:  1921-39                                     "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  UNPUBLISHED ESTIMATES DEVELOPED BY HAROLD BURGER &   "
+"c              LAWRENCE R. KLEIN FOR THEIR ARTICLE,"A QUARTERLY MODEL FOR    "
+"c              THE UNITED STATES ECONOMY." (JOURNAL OF THE AMERICAN          "
+"c              STATISTICAL ASSOCIATION, SEPT. 1954)                          "
+"c                                                                            "
+"c              NOTES:  SERIES 02155 IS PRESENTED HERE AS 5 VARIABLES:  (1)   "
+"c              ORIGINAL DATA, QUARTERLY, 1939-46; (2) ORIGINAL DATA,         "
+"c              QUARTERLY, 1946-67; (3) SEASONALLY ADJUSTED DATA, QUARTERLY,  "
+"c              1921-39; (4)  ANNUAL DATA, 1921-39; (5) ANNUAL DATA, 1929-63. "
+"c                  THIS SERIES REPRESENTS THE INVESTMENT-IN-STRUCTURES       "
+"c              STRUCTURES COMPONENT OF GROSS PRIVATE DOMESTIC INVESTMENT     "
+"c              INCLUDED IN THE NATIONAL INCOME AND PRODUCT ACCOUNTS,         "
+"c              PREPARED BY THE NATIONAL INCOME DIVISION, OFFICE OF BUSINESS  "
+"c              ECONOMICS, U.S. DEPT. OF COMMERCE.                            "
+"c                  FOR FURTHER INFORMATION, CONSULT LIPSEY & PRESTON, PP.    "
+"c              272-273.                                                      "
+"c                  THE ESTIMATES PRESENTED IN THIS VARIABLE WERE DERIVED BY  "
+"c              BARGER & KLEIN AND REVISED TO  CONFORM TO THE LEVEL OF THE    "
+"c              OLD (PRE-1965 ADJUSTMENTS) OBE SERIES.                        "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1921.
+1939.
+3.98700
+5.54000
+6.75800
+7.59700
+8.39900
+9.01000
+8.66500
+8.45400
+7.78100
+5.60400
+3.55700
+1.67100
+1.15200
+1.41100
+1.87400
+2.78900
+3.71200
+3.29300
+4.00000

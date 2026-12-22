@@ -1,0 +1,47 @@
+"c           VAR 0101      02267 UTL CNST   946-963               MD= 1E-37   "
+"c           REF 0101         LOC  889 WIDTH  9             DK  15 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              PRIVATE COMMERCIAL, INDUSTRIAL, AND PUBLIC UTILITY            "
+"c              CONSTRUCTION, BLS-DEPT. OF COMMERCE (CONSTANT DOLLARS)        "
+"c              ------------------------------------------------------        "
+"c                                                                            "
+"c              NBER SERIES:  02267                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLION 1957-59 DOLLARS                               "
+"c              ANNUAL COVERAGE:  1946-63                                     "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUREAU OF THE CENSUS (SEE V98)                       "
+"c                                                                            "
+"c              NOTES: SERIES 02267 IS PRESENTED HERE AS 4 VARIABLES:  (1)    "
+"c              ORIGINAL DATA, 1920-46; (2) ORIGINAL DATA, 1939-46;           "
+"c              (3) SEASONALLY ADJUSTED DATA, 1946-63; (4) ORIGINAL           "
+"c              DATA, ANNUAL ONLY, 1946-63.                                   "
+"c                  SEE V267                                                  "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             " 
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1946.
+1963.
+7863.00
+7653.00
+8125.00
+7559.00
+7847.00
+9009.00
+8728.00
+9677.00
+9418.00
+10814.0
+11912.0
+12286.0
+10662.0
+10286.0
+11220.0
+11213.0
+11396.0
+11482.0

@@ -1,0 +1,46 @@
+"c           VAR 0285      05079 MET PRO 1R 918-934               MD= 1E-37   "
+"c           REF 0285         LOC 2526 WIDTH  9             DK  40 COL 71-79  "
+"c                                                                            "
+"c                                                                            "
+"c              INVENTORY HOLDINGS ON DECEMBER 31 IN CURRENT VALUATION,       "
+"c              METAL PRODUCTS AND PROCESSES COMPANIES                        "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES:  05079                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1918-1934                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  COMPILED BY MOSES ABRAMOVITZ;  SEE HIS INVENTORIES   "
+"c              AND BUSINESS CYCLES, WITH SPECIAL REFERENCE TO                "
+"c              MANUFACTURERS' INVENTORIES                                    "
+"c                                                                            "
+"c              NOTES:  SERIES 05079 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1918-1934 (2)--ORIGINAL DATA,  "
+"c              1934-1941.                                                    "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 2/26/94.                          "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1918.
+1934.
+2915.00
+3367.00
+3901.00
+3092.00
+2918.00
+4045.00
+4358.00
+4733.00
+4192.00
+4028.00
+3931.00
+4323.00
+3853.00
+3136.00
+2512.00
+2650.00
+2874.00

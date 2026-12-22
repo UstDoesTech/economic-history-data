@@ -1,0 +1,97 @@
+"c           VAR 0841      02072 BRCK PRD   785-849               MD= 1E-37   "
+"c           REF 0841         LOC 2491 WIDTH  9             DK  40 COL 44-52  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              BRICK PRODUCTION, ANNUAL DATA ONLY                            "
+"c              ----------------------------------                            "
+"c                                                                            "
+"c              NBER SERIES: 02072                                            "
+"c              AREA COVERED: GREAT BRITAIN - ENGLAND AND WALES               "
+"c              UNITS: MILLIONS OF BRICKS                                     "
+"c              ANNUAL COVERAGE: 1785 - 1849                                  "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: H.A.SHANNON,"BRICKS--A TRADE INDEX, 1785-1849,"       "
+"c              SOURCES (MANUSCRIPT RECORDS IN THE CUSTOMS HOUSE TO 1840 AND  "
+"c              G.R.PORTER, THE PROGRESS OF THE NATION (ED. 1851), P. 538)    "
+"c              SHOW DATA FOR YEARS ENDING JULY 5TH FOR 1785-1815 AND         "
+"c              JANUARY 5TH THEREAFTER.                                       "
+"c                                                                            "
+"c              NOTES: SHANNON ADJUSTED THE DATA FOR YEARS ENDING JULY 5      "
+"c              (E.G., 1814) TO THE CORRESPONDING CALENDAR YEARS BY TAKING    "
+"c              HALF OF YEAR ENDING JULY 5, 1814 AND ADDING IT TO HALF OF     "
+"c              YEAR ENDING JULY 5, 1815. HE CALLED YEAR ENDING JAN. 5,       "
+"c              1850, CALENDAR YEAR 1949.                                     "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1785.
+1849.
+463.100
+565.600
+651.900
+629.200
+650.700
+730.500
+778.900
+858.400
+848.200
+673.400
+596.100
+575.300
+517.200
+469.000
+482.100
+608.800
+686.600
+770.300
+818.800
+820.600
+889.400
+882.200
+836.400
+810.400
+826.800
+912.500
+945.100
+925.800
+835.100
+768.300
+778.000
+673.000
+701.700
+952.100
+1101.60
+949.200
+899.200
+1019.50
+1244.70
+1463.20
+1948.80
+1350.20
+1103.30
+1078.80
+1109.60
+1091.30
+1125.40
+971.900
+1011.30
+1152.40
+1349.30
+1606.10
+1478.20
+1427.00
+1568.70
+1677.80
+1423.80
+1271.90
+1158.90
+1420.70
+1820.70
+2039.70
+2193.80
+1461.00
+1462.70

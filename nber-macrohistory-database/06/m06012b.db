@@ -1,0 +1,116 @@
+"c           VAR 0171      06012 NIN LIN 3S 923-929               MD= 1E-37   "
+"c           REF 0171         LOC 1500 WIDTH  9             DK  24 COL 53-61  "
+"c                                                                            "
+"c                                                                            "
+"c              WHOLESALE TOTAL SALES, EIGHT LINES, SEASONALLY ADJUSTED       "
+"c              ------------------------------------------------------        "
+"c                                                                            "
+"c              NBER SERIES:  06012                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  1923-1925=100                                         "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1923-12/1929                            "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY THE FEDERAL      "
+"c              RESERVE BOARD                                                 "
+"c              SOURCE:  FEDERAL RESERVE BOARD BULLETIN JUNE, 1929, P.377     "
+"c              AND SUCCESSIVE BULLETINS.                                     "
+"c                                                                            "
+"c              NOTES:  SERIES 06012 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1919-1928  (2)--SEASONALLY     " 
+"c              ADJUSTED DATA, 1923-1929.                                     "
+"c                   THE EIGHT LINES ARE:  (1)--DRUGS (2)--FURNITURE          "
+"c              (3)--MEN'S CLOTHING (4)--GROCERIES (5)--DRY GOODS             "
+"c              (6)--HARDWARE (7)--BOOTS AND SHOES (8)--MEATS.                "
+"c                   WOMEN'S CLOTHING IS NOT INCLUDED IN THIS VARIABLE.       "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 3/3/94.                           "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1923.01
+1929.12
+101.000
+99.0000
+103.000
+100.000
+103.000
+102.000
+99.0000
+102.000
+98.0000
+102.000
+100.000
+93.0000
+103.000
+102.000
+94.0000
+98.0000
+95.0000
+90.0000
+95.0000
+95.0000
+100.000
+100.000
+99.0000
+102.000
+102.000
+102.000
+100.000
+100.000
+99.0000
+100.000
+102.000
+102.000
+102.000
+106.000
+102.000
+98.0000
+104.000
+103.000
+101.000
+99.0000
+101.000
+100.000
+100.000
+101.000
+103.000
+96.0000
+101.000
+98.0000
+95.0000
+97.0000
+98.0000
+95.0000
+97.0000
+96.0000
+96.0000
+102.000
+98.0000
+94.0000
+97.0000
+95.0000
+96.0000
+99.0000
+96.0000
+92.0000
+99.0000
+92.0000
+94.0000
+101.000
+96.0000
+97.0000
+99.0000
+95.0000
+101.000
+96.0000
+97.0000
+100.000
+102.000
+96.0000
+100.000
+104.000
+99.0000
+100.000
+96.0000
+89.0000

@@ -1,0 +1,79 @@
+"c           VAR 0275      06058 AD SING 3S 943-946               MD= 1E-37   "
+"c           REF 0275         LOC 2436 WIDTH  9             DK  39 COL 44-52  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              INDEX OF TOTAL ADVERTISING, SEASONALLY ADJUSTED               "
+"c              -----------------------------------------------               "
+"c                                                                            "
+"c              NBER SERIES:  06058                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  1935-1939=100                                         "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1943-12/1946                            "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY SOURCE           "
+"c              SOURCE:  SURVEY OF CURRENT BUSINESS                           "
+"c                                                                            "
+"c              NOTES:  SERIES 06058 IS PRESENTED HERE AS FOUR                "
+"c              VARIABLES--(1)--SEASONALLY ADJUSTED, 1914-1943                "
+"c              (2)--SEASONALLY ADJUSTED, 1943-1946 (3)--SEASONALLY           "
+"c              ADJUSTED, 1944-1953 (4)--SEASONALLY ADJUSTED, 1953-1958.      "
+"c                   INDEXES OF ADVERTISING FROM"PRINTERS' INK" HAVE BEEN     "
+"c              CHANGED TO A 1935-1939 BASE AND THE SEASONAL CORRECTION       "
+"c              FACTORS REVISED.  THE AVERAGE INDEX FOR 1942 IS 104.5         "
+"c              (SURVEY OF CURRENT BUSINESS, APRIL AND MAY, 1944).            "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1943.01
+1946.12
+111.100
+113.600
+109.400
+117.400
+114.100
+123.100
+133.500
+137.700
+137.200
+123.500
+125.600
+125.800
+130.300
+128.200
+125.100
+122.300
+124.700
+131.700
+137.100
+143.500
+135.600
+128.900
+133.600
+127.000
+136.300
+132.100
+128.100
+122.200
+127.900
+131.000
+144.900
+151.700
+144.100
+141.300
+149.100
+139.400
+157.700
+151.900
+152.600
+151.600
+154.200
+156.800
+177.100
+184.500
+171.900
+163.500
+167.200
+160.600

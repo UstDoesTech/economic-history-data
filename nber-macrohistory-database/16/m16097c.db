@@ -1,0 +1,166 @@
+"c           VAR 0114      16097 PRO PAN 3S 948-958               MD= 1E-37   "
+"c           REF 0114         LOC  987 WIDTH  9             DK  16 COL 44-52  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              DIFFUSION INDEX, INDUSTRIAL PRODUCTION, ONE MONTH SPAN,       "
+"c              15-26 INDUSTRIES, SEASONALLY ADJUSTED                         "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES:  16097                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  PER CENT EXPANDING                                    "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  04/1948-12/1958                            "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY NBER             "
+"c              SOURCE:  G.H. MOORE, BUSINESS CYCLE INDICATORS, VOL. 2,       "
+"c              NBER, P.165 (FEDERAL RESERVE BOARD AND THE BUREAU OF THE      "
+"c              CENSUS DATA)                                                  "
+"c                                                                            "
+"c              NOTES:  SERIES 16097 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--SEASONALLY ADJUSTED, 1919-1923                "
+"c              (2)--SEASONALLY ADJUSTED, 1923-1939 (3)--SEASONALLY           "
+"c              ADJUSTED, 1948-1958.                                          "
+"c                   DATA FOR THIS VARIABLE COVER 26 INDUSTRIES.              "
+"c                   THESE DATA ARE BASED ON 26 MINING AND MANUFACTURING      "
+"c              COMPONENTS OF AN INDEX OF INDUSTRIAL PRODUCTION AS REVISED    "
+"c              IN THE FEDERAL RESERVE BOARD BULLETIN OF DECEMBER 1953.       "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "               
+"c                                                                            "
+"c                                                                            "
+-12
+1948.01
+1958.12
+NA
+NA
+NA
+53.9000
+69.2000
+59.6000
+51.9000
+59.6000
+30.8000
+57.7000
+34.6000
+30.8000
+23.1000
+21.2000
+26.9000
+26.9000
+42.3000
+44.2000
+50.0000
+59.6000
+75.0000
+50.0000
+59.6000
+63.5000
+69.2000
+67.3000
+75.0000
+84.6000
+84.6000
+86.5000
+88.5000
+94.2000
+50.0000
+71.2000
+42.3000
+69.2000
+59.6000
+42.3000
+53.9000
+61.5000
+48.1000
+42.3000
+19.2000
+40.4000
+44.2000
+44.2000
+51.9000
+63.5000
+73.1000
+63.5000
+48.1000
+40.4000
+61.5000
+59.6000
+40.4000
+78.9000
+90.4000
+75.0000
+78.9000
+53.9000
+51.9000
+69.2000
+61.5000
+63.5000
+67.3000
+32.7000
+61.5000
+36.5000
+21.2000
+32.7000
+19.2000
+30.8000
+46.2000
+46.2000
+32.7000
+42.3000
+69.2000
+61.5000
+48.1000
+48.1000
+57.7000
+59.6000
+63.5000
+75.0000
+69.2000
+69.2000
+78.9000
+65.4000
+67.3000
+82.7000
+34.6000
+61.5000
+78.9000
+71.2000
+55.8000
+61.5000
+50.0000
+34.6000
+32.7000
+76.9000
+32.7000
+44.2000
+51.9000
+71.2000
+61.5000
+63.5000
+50.0000
+50.0000
+42.3000
+59.6000
+44.2000
+30.8000
+65.4000
+69.2000
+51.9000
+69.2000
+21.2000
+5.80000
+15.4000
+25.0000
+30.8000
+11.5000
+32.7000
+40.4000
+69.2000
+100.000
+75.0000
+71.2000
+76.9000
+63.5000
+75.0000
+48.1000

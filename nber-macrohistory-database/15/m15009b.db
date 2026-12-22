@@ -1,0 +1,90 @@
+"c           VAR 0085      15009 INC FEE 3R 919-923               MD= 1E-37   "
+"c           REF 0085         LOC  726 WIDTH  9             DK  12 COL 35-43  "
+"c                                                                            "
+"c                                                                            "
+"c              INCORPORATION FEES                                            "
+"c              ------------------                                            "
+"c                                                                            "
+"c              NBER SERIES:  15009                                           "
+"c              AREA COVERED:  GERMANY                                        "
+"c              UNITS:  DEUTSCHE MARKS                                        "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  04/1919-01/1923                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  REICHSAMT DES INNERN, CENTRAL BLATT FUER DAS         "
+"c              DEUTSCHE REICH                                                "
+"c                                                                            "
+"c              NOTES:  SERIES 15009 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1892-1914  (2)--ORIGINAL       "
+"c              DATA, 1919-1923.                                              "
+"c                   THE SOURCE WAS DISCONTINUED AFTER MARCH 1923.  THIS      "
+"c              SERIES IS BASED ON A STAMP TAX WHICH MAY HAVE BEEN            "
+"c              ABOLISHED.                                                    "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1919.01
+1923.12
+NA
+NA
+NA
+0.192616E+07
+0.258906E+07
+0.211877E+07
+0.372021E+07
+0.418580E+07
+0.290650E+07
+0.369829E+07
+0.472531E+07
+0.204511E+07
+0.177851E+07
+0.354691E+07
+0.650510E+07
+0.304752E+07
+0.713663E+07
+0.861615E+07
+0.107001E+08
+0.651689E+07
+0.106590E+08
+0.676739E+07
+0.122823E+08
+0.117408E+08
+0.908113E+07
+0.149454E+08
+0.194354E+08
+0.611743E+07
+0.557641E+07
+0.131423E+08
+0.111427E+08
+0.205061E+08
+0.280292E+07
+0.200570E+08
+0.649550E+07
+0.133519E+08
+0.155671E+08
+0.103069E+08
+0.161368E+08
+0.863190E+07
+0.231309E+08
+0.158551E+08
+0.219175E+08
+0.183146E+08
+0.227018E+08
+0.315366E+08
+0.249999E+08
+0.357600E+08
+0.443478E+08
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

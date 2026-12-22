@@ -1,0 +1,67 @@
+"c           VAR 0011      09081 RATIO   2R 961-969               MD= 1E-37   "
+"c           REF 0011         LOC   60 WIDTH  9             DK   1 COL 62-70  "
+"c                                                                            "
+"c                                                                            "
+"c              CURRENT RATIO, NONFINANCIAL CORPORATIONS, BY QUARTERS         "
+"c              -----------------------------------------------------         "
+"c                                                                            "
+"c              NBER SERIES:  09081                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  PERCENTAGE                                            "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FOURTH, 1961 - FIRST, 1969               "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  CALCULATED FROM"WORKING CAPITAL OF U.S.              "
+"c              CORPORATIONS,"  SECURITIES AND EXCHANGE COMMISSION.           "
+"c                                                                            "
+"c              NOTES:  SERIES 09081 IS PRESENTED  HERE A 2 VARIABLES--       "
+"c              (1)--ORIGINAL DATA, 1946-1961  (2)--ORIGINAL DATA, 1961-1969  "
+"c                   INCLUDES ALL CORPORATIONS, EXCLUDING BANKS, SAVINGS AND  "
+"c              LOAD ASSOCIATIONS, AND INSURANCE AND INVESTMENT COMPANIES.    "
+"c              THE BREAK IN CONTINUITY IS DUE TO THE REVISED METHOD OF       "
+"c              ESTIMATES.  FOR FURTHER DETAILS, SEE E. FIEDLER,"MEASURES     "
+"c              OF CREDIT RISK AND EXPERIENCE," (NBER, 1971), P. 213.         "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 11/24/93.                         "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1961.1
+1969.4
+NA
+NA
+NA
+195.600
+195.700
+194.700
+191.500
+191.000
+190.600
+188.600
+188.400
+186.900
+188.500
+187.500
+186.200
+184.100
+183.800
+182.600
+181.400
+178.700
+179.000
+179.200
+177.300
+175.100
+176.600
+177.200
+177.300
+176.500
+177.600
+177.100
+175.000
+173.300
+172.300
+NA
+NA
+NA

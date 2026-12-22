@@ -1,0 +1,96 @@
+"c           VAR 0065      13049 EAR ALL 1R 871-938               MD= 1E-37   "
+"c           REF 0065         LOC  546 WIDTH  9             DK   9 COL 44-52  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              EARNINGS YIELD OF ALL COMMON STOCKS ON THE NEW YORK STOCK     "
+"c              EXCHANGE                                                      "
+"c              ---------------------------------------------------------     "
+"c                                                                            "
+"c              NBER SERIES:  13049                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  PERCENT                                               "
+"c              ANNUAL COVERAGE:  1871-1938                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  COWLES COMMISSION FOR RESEARCH IN ECONOMICS,         "
+"c              MONOGRAPH NO. 3, COMMON STOCK INDEXES, 1939, TABLE R-1, P.    "
+"c              404-405.                                                      "
+"c                                                                            "
+"c              NOTES:  EARNINGS IS REFERED TO AS EARNINGS PRICE RATIO        "
+"c              IN THE SOURCE.                                                "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1871.
+1938.
+8.61000
+8.62000
+9.52000
+10.0200
+8.15000
+6.91000
+9.55000
+9.22000
+9.13000
+9.42000
+7.11000
+7.25000
+7.04000
+6.48000
+5.87000
+6.14000
+6.54000
+5.01000
+5.58000
+5.42000
+6.68000
+6.59000
+5.53000
+3.70000
+5.41000
+4.98000
+6.88000
+6.90000
+7.66000
+7.74000
+6.35000
+7.48000
+7.42000
+6.91000
+7.47000
+7.91000
+8.46000
+7.43000
+7.87000
+7.78000
+6.40000
+7.37000
+7.44000
+6.41000
+10.5700
+16.1700
+15.1100
+13.1500
+10.6300
+10.0800
+4.22000
+8.25000
+11.3800
+10.2700
+11.1900
+10.0500
+7.57000
+7.30000
+6.23000
+4.74000
+2.97000
+0.720000
+3.38000
+3.89000
+5.20000
+5.86000
+6.19000
+3.86000

@@ -1,0 +1,117 @@
+"c           VAR 0727      02089 RDS&BRDG R 919-925               MD= 1E-37   "
+"c           REF 0727         LOC 1465 WIDTH  9             DK  24 COL 26-34  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              CONTRACTS FOR STREETS, ROADS, AND BRIDGES, VALUE, F. W.       "
+"c              DODGE CORP.                                                   "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES: 02089                                            "
+"c              AREA COVERED: U.S., 27 STATES                                 "
+"c              UNITS: MILLION CURRENT DOLLARS                                "
+"c              ANNUAL COVERAGE: NONE                                         "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: 01/1919-12/1925                             "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: F. W. DODGE CORP. FILES                               "
+"c                                                                            "
+"c              NOTES: SERIES 02089 IS PRESENTED HERE AS 4 VARIABLES; (1)     "
+"c              ORIGINAL DATA, 1919-25; (2) ORIGINAL DATA, 36 STATES,         "
+"c              1923-28; (3) ORIGINAL DATA, 37 STATES, 1925-56; (4) ORIGINAL  "
+"c              DATA, 48 STATES, 1956-63.                                     "
+"c                  CONTENT IS (1) STREETS, HIGHWAYS, ALLEYS, VEHICULAR       "
+"c              TUNNELS; (2) BRIDGES EXCEPT THOSE BUILT BY RAILROADS OR       "
+"c              OTHER PRIVATE CORPORATIONS.                                   "
+"c                  FOR FURTHER INFORMATION AND DETAILS ON THE RAISING        "
+"c              RATIOS APPLIED TO PRODUCE THE 1919-63 SEASONALLY ADJUSTED     "
+"c              SEGMENT, SEE INTRODUCTORY NOTES ON F. W. DODGE CORP. DATA.    "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-12
+1919.01
+1925.12
+2.50000
+5.60000
+20.6000
+30.4000
+39.3000
+39.7000
+41.5000
+36.5000
+25.8000
+26.0000
+9.00000
+15.0000
+13.8000
+25.1000
+33.6000
+35.5000
+35.2000
+30.7000
+27.9000
+28.1000
+24.6000
+18.4000
+11.2000
+11.8000
+14.0000
+10.1000
+23.9000
+37.2000
+49.2000
+42.7000
+36.4000
+32.1000
+24.8000
+25.0000
+18.2000
+16.3000
+13.5000
+14.4000
+36.6000
+38.0000
+43.2000
+42.3000
+54.8000
+34.9000
+33.2000
+24.4000
+14.2000
+15.1000
+22.9000
+19.0000
+30.2000
+35.4000
+44.7000
+37.2000
+36.7000
+29.0000
+24.9000
+30.6000
+15.7000
+19.7000
+8.20000
+9.10000
+27.4000
+52.6000
+42.7000
+39.9000
+42.3000
+33.9000
+26.4000
+28.8000
+10.8000
+13.3000
+11.3000
+20.8000
+39.6000
+54.7000
+42.8000
+42.6000
+36.4000
+45.5000
+29.7000
+25.7000
+19.1000
+9.80000

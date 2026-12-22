@@ -1,0 +1,89 @@
+"c           VAR 0658      02087BRR CNST    881-935               MD= 1E-37   "
+"c           REF 0658         LOC  844 WIDTH  9             DK  14 COL 35-43  "
+"c                                                                            "
+"c                                                                            "
+"c              GERMANY: COST OF RAILROAD CONSTRUCTION, TOTAL, DEUTSCHE       "
+"c              REICHSBAHN GESELLSCHAFT                                       "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES: 02087B                                           "
+"c              AREA COVERED: GERMANY                                         "
+"c              UNITS: MILLION CURRENT MARKS (SEE NOTE)                       "
+"c              ANNUAL COVERAGE: 1881-1921, 1926-35                           "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: REICHS-EISENBAHNAMT,"STATISTIK DES IM BETRIEBE        "
+"c              BEFINDLICHEN EISENBAHNEN DEUTSCHLANDS", ANNUAL ISSUES;        "
+"c              COMPUTED BY NBER BY TAKING FIRST DIFFERENCES OF CUMULUTIVE    "
+"c              ANNUAL TOTALS.                                                "
+"c                                                                            "
+"c              NOTES: CONTENT: 1881-1921: IN MILLIONS OF PAPER MARKS;        "
+"c              1926-35: IN MILLIONS OF GOLD MARKS. STANDARD GAUGE ONLY       "
+"c              EXCEPT FOR 1934 WHEN NARROW GAUGE OF PRIVATE LINES COULD NOT  "
+"c              BE SUBTRACTED OUT. 1881-1921: MIXTURE OF CALENDAR YEAR AND    "
+"c              YEAR ENDING MARCH 31; 1926-28: PRACTICALLY ALL CALENDAR       "
+"c              YEAR; 1929-35: ALL CALENDAR YEAR DATA. 1918 DATA ADJUSTED     "
+"c              FOR LOSS OF ALSACE-LORRAINE.                                  "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1881.
+1935.
+208.000
+141.000
+123.000
+159.000
+110.000
+111.000
+128.000
+202.000
+193.000
+264.000
+226.000
+266.000
+192.000
+175.000
+262.000
+214.000
+265.000
+308.000
+292.000
+364.000
+398.000
+345.000
+373.000
+409.000
+398.000
+528.000
+641.000
+676.000
+639.000
+523.000
+557.000
+685.000
+809.000
+621.000
+554.000
+481.000
+451.000
+761.000
+1205.00
+1404.00
+6343.00
+NA
+NA
+NA
+NA
+378.000
+419.000
+326.000
+209.000
+294.000
+84.0000
+55.0000
+152.000
+321.000
+444.000

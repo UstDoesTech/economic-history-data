@@ -1,0 +1,63 @@
+"c           VAR 0098      02267 UTL CNST R 920-946               MD= 1E-37   "
+"c           REF 0098         LOC  862 WIDTH  9             DK  14 COL 53-61  "
+"c                                                                            "
+"c                                                                            "
+"c              PRIVATE COMMERCIAL, INDUSTRIAL, AND PUBLIC UTILITY            "
+"c              CONSTRUCTION, BLS-DEPT. OF COMMERCE (CONSTANT DOLLARS)        "
+"c              ------------------------------------------------------        "
+"c                                                                            "
+"c              NBER SERIES:  02267                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLION 1947-49 DOLLARS                               "
+"c              ANNUAL COVERAGE:  1920-46                                     "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1939-12/1946                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUSINESS AND DEFENSE SERVICES ADMINISTRATION AND     "
+"c              BUREAU OF LABOR STATISTICS (SEE NOTE)                         "
+"c                                                                            "
+"c              NOTES: SERIES 02267 IS PRESENTED HERE AS 4 VARIABLES:  (1)    "
+"c              ORIGINAL DATA, 1920-46; (2) ORIGINAL DATA, 1939-46;           "
+"c              (3) SEASONALLY ADJUSTED DATA, 1946-63; (4) ORIGINAL           "
+"c              DATA, ANNUAL ONLY, 1946-63.                                   "
+"c                      THIS SERIES HAS BEEN COMPILED BY THE NBER AS THE SUM  "
+"c              OF COMMERCIAL BUILDINGS (NBER 02188), PRIVATE INDUSTRIAL      "
+"c              BUILDINGS (NBER 02186), AND PRIVATE PUBLIC UTILITY            "
+"c              CONSTRUCTION (NBER 02192). (CONSTANT DOLLAR SERIES).          "
+"c                  FOR DEFINITIONS AND DERIVATION OF ESTIMATES, SEE          "
+"c              DESCRIPTIONS UNDER COMPONENT SERIES, THE INTRODUCTORY NOTES   "
+"c              BLS-DEPT. OF COMMERCE DATA, AND LIPSEY & PRESTON, P. 266.     "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             " 
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1920.
+1946.
+3956.00
+3428.00
+3889.00
+4613.00
+4747.00
+5251.00
+6223.00
+6388.00
+6411.00
+7031.00
+5860.00
+3462.00
+1794.00
+1432.00
+1584.00
+1665.00
+2366.00
+3151.00
+2210.00
+2439.00
+3035.00
+3790.00
+2078.00
+1146.00
+1509.00
+2514.00
+5488.00

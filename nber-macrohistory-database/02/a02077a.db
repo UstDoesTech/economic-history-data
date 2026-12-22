@@ -1,0 +1,70 @@
+"c           VAR 0214      02077 BLD CNST   892-930               MD= 1E-37   "
+"c           REF 0214         LOC 1906 WIDTH  9             DK  31 COL 26-34  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              FRANCE:  NUMBER OF NEW BUILDINGS CONSTRUCTED                  "
+"c              --------------------------------------------                  "
+"c                                                                            "
+"c              NBER SERIES:  02077                                           "
+"c              AREA COVERED:  FRANCE                                         "
+"c              UNITS:  THOUSAND BUILDINGS                                    "
+"c              ANNUAL COVERAGE:  1892-1930                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DIRECTION GENERAL DES CONTRIBUTIONS DIRECTES,        "
+"c             "RENSEIGNEMENTS STATISTIQUES RELATIFS AUX CONTRIBUTIONS        "
+"c              DIRECTES ET AUX TAXES ASSIMILEES,"  1893 AND FOLLOWING        "
+"c              ISSUES                                                        "
+"c                                                                            "
+"c              NOTES:  THIS SERIES INCLUDES HOUSES AND FACTORIES.            "
+"c              ADDITIONS TO EXISTING STRUCTURES ARE EXCLUDED; DATA REFER TO  "
+"c              BUILDINGS BUILT IN ENTIRETY.                                  "
+"c                  INVADED TERRITORY IS EXCLUDED FROM 1915 TO THE END OF     "
+"c              WORLD WAR I.                                                  "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1892.
+1930.
+66.0000
+74.7000
+71.5000
+64.8000
+66.7000
+67.3000
+67.5000
+72.3000
+71.9000
+126.800
+74.2000
+69.9000
+70.4000
+73.2000
+78.3000
+76.8000
+108.800
+72.6000
+84.3000
+94.5000
+77.8000
+77.7000
+90.8000
+70.5000
+51.1000
+39.1000
+20.7000
+21.5000
+23.4000
+31.8000
+35.9000
+74.5000
+95.8000
+90.1000
+245.800
+78.7000
+82.6000
+70.7000
+61.2000

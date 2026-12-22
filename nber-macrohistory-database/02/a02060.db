@@ -1,0 +1,74 @@
+"c           VAR 0254      02060 ADD&ALT    890-935               MD= 1E-37   "
+"c           REF 0254         LOC  142 WIDTH  9             DK   3 COL 26-34  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              VALUE OF PERMITS FOR ADDITIONS AND ALTERATIONS, PHILADELPHIA  "
+"c              ------------------------------------------------------------  "
+"c                                                                            "
+"c              NBER SERIES:  02060                                           "
+"c              AREA COVERED:  PHILADELPHIA                                   "
+"c              UNITS:  MILLION CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE:  1890-1935                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  1890-95: "ANNUAL REPORTS OF THE BUREAU OF BUILDING   "
+"c              INSPECTION,"  PHILADELPHIA; 1896-1935:  RECORDS OF BUR. OF    "
+"c              BUILD. INSP.                                                  "
+"c                                                                            "
+"c              NOTES:  SERIES 02060 IS SUM OF DATA FOR A) ADDITIONS, B)      "
+"c              ALTERATIONS AND REPAIRS, C) HEATERS, D) FIRE ESCAPES, E)      "
+"c              ELEVATORS, F) OIL BURNERS, AND G) FIREPROOFING.               "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1890.
+1935.
+2.26000
+1.96000
+1.85000
+2.09000
+2.26000
+2.61000
+2.60000
+2.89000
+2.96000
+4.05000
+5.43000
+6.64000
+4.26000
+5.05000
+5.60000
+4.96000
+6.54000
+6.50000
+4.65000
+6.80000
+6.14000
+6.49000
+9.59000
+7.96000
+5.92000
+6.48000
+7.96000
+7.66000
+5.63000
+11.1700
+18.7500
+14.4900
+15.5300
+19.6600
+18.2200
+16.7600
+14.2200
+13.9000
+10.6200
+9.30000
+9.43000
+3.78000
+2.25000
+2.94000
+2.73000
+3.00000

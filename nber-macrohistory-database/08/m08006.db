@@ -1,0 +1,231 @@
+"c           VAR 0420      08006 EMP TU   R 901-916               MD= 1E-37   "
+"c           REF 0420         LOC 1014 WIDTH  9             DK  17 COL 26-34  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              EMPLOYMENT OF REPRESENTATIVE TRADE UNION MEMBERS              "
+"c              ------------------------------------------------              "
+"c                                                                            "
+"c              NBER SERIES:  08006                                           "
+"c              AREA COVERED:  NEW YORK STATE (U.S.)                          "
+"c              UNITS:  PER CENT                                              "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  12/1901-06/1916                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  COMPUTED BY NBER FROM UNEMPLOYMENT DATA IN NEW YORK  "
+"c              STATE DEPARTMENT OF LABOR, ANNUAL REPORT 1902, P.382;         "
+"c              SPECIAL BULLETIN NO69, P.4 AND SPECIAL BULLETIN NO85, P.50.   "
+"c                                                                            "
+"c              NOTES:  THIS VARIABLE IS THE COMPLEMENT OF THE NBER           "
+"c              UNEMPLOYMENT SERIES.  THE ENTIRE WORK FORCE (100%) MINUS THE  "
+"c              PERCENTAGE UNEMPLOYED EQUALS THE PERCENTAGE EMPLOYED.         "
+"c                   IN JANUARY, 1910 TEXTILE INDUSTRY DATA WERE EXTENDED TO  "
+"c              INCLUDE ALL CLASSES OF LABOR, RATHER THAN ONLY HIGHLY         "
+"c              SKILLED ONE AS HERETOFORE.                                    "
+"c                   THE CLOAKMAKERS STRIKE IN NEW YORK CITY INVOLVED NEARLY  "
+"c              10% OF ALL WORKERS REPORTING. THE FIGURES FOR JULY AND        "
+"c              AUGUST ARE GIVEN EXCLUDING THEM.                              "
+"c                   BEGINNING IN JANUARY 1912, LAKE SEAMEN, WHO HAVE A VERY  "
+"c              HIGH RATE OF UNEMPLOYMENT DURING THE WINTER MONTHS, ARE NOT   "
+"c              INCLUDED.                                                     "
+"c                   BEGINNING IN JUNE, 1915 THE DATE WAS CHANGED FROM THE    "
+"c              LAST OF THE MONTH TO THE 15TH.                                "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 2/21/94.                          "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1901.01
+1916.12
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+80.9000
+79.1000
+81.3000
+82.7000
+84.7000
+86.0000
+85.5000
+84.4000
+92.9000
+93.7000
+88.8000
+85.7000
+77.8000
+79.5000
+82.2000
+82.4000
+82.7000
+79.8000
+76.9000
+82.2000
+84.6000
+90.6000
+88.3000
+83.6000
+76.9000
+74.2000
+78.4000
+72.9000
+83.0000
+84.1000
+86.3000
+85.2000
+86.3000
+88.0000
+89.2000
+88.9000
+80.4000
+77.5000
+80.6000
+80.8000
+88.2000
+91.7000
+90.9000
+92.0000
+92.8000
+94.1000
+94.4000
+93.9000
+88.9000
+85.0000
+84.7000
+88.4000
+92.7000
+93.0000
+93.7000
+92.4000
+94.2000
+93.7000
+93.1000
+92.4000
+84.6000
+78.5000
+79.9000
+81.7000
+89.9000
+89.5000
+91.9000
+91.5000
+87.9000
+87.7000
+81.5000
+78.0000
+67.3000
+63.1000
+32.5000
+62.5000
+66.1000
+67.8000
+69.8000
+73.2000
+75.4000
+75.4000
+76.9000
+78.5000
+72.0000
+70.7000
+73.5000
+77.0000
+79.7000
+82.9000
+82.6000
+86.1000
+88.1000
+85.5000
+86.3000
+86.7000
+79.4000
+75.5000
+77.6000
+77.4000
+84.0000
+85.5000
+84.6000
+88.0000
+89.0000
+87.5000
+85.0000
+82.5000
+72.7000
+73.3000
+75.2000
+74.4000
+78.7000
+72.8000
+77.1000
+84.5000
+88.3000
+88.8000
+88.4000
+80.0000
+65.8000
+74.2000
+82.4000
+81.2000
+86.7000
+79.9000
+77.2000
+78.9000
+90.9000
+94.1000
+92.6000
+84.7000
+69.9000
+61.8000
+66.6000
+78.2000
+78.3000
+77.1000
+77.8000
+79.2000
+80.4000
+83.8000
+80.7000
+72.2000
+60.0000
+67.7000
+69.3000
+71.7000
+76.4000
+77.3000
+74.5000
+67.5000
+69.7000
+75.7000
+75.1000
+64.2000
+64.3000
+59.9000
+67.8000
+72.6000
+73.6000
+68.2000
+74.5000
+74.0000
+80.7000
+85.1000
+87.3000
+82.4000
+78.1000
+69.1000
+83.0000
+83.6000
+86.8000
+85.4000
+79.6000
+NA
+NA
+NA
+NA
+NA
+NA

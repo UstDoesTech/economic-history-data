@@ -1,0 +1,136 @@
+"c           VAR 0427      04018 P SILVER A 833-933               MD= 1E-37   "
+"c           REF 0427         LOC 1977 WIDTH  9             DK  32 COL 26-34  "
+"c                                                 EXP DEC=  3                "
+"c                                                                            "
+"c              PRICE OF BAR SILVER                                           "
+"c              -------------------                                           "
+"c                                                                            "
+"c              NBER SERIES:  04018                                           "
+"c              AREA COVERED:  LONDON                                         "
+"c              UNITS:  DOLLARS PER FINE OUNCE                                "
+"c              ANNUAL COVERAGE:  1833-1933                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  ANNUAL REPORT OF THE DIRECTORS OF THE MINT, 1933,    "
+"c              PP.86-87.                                                     "
+"c                                                                            "
+"c              NOTES:  DATA ARE VALUES OF A FINE OUNCE AT THE AVERAGE        "
+"c              QUOTATION.                                                    "
+"c                   THE PRICES ARE THE AVERAGE OF BAR SILVER IN LONDON, PER  "
+"c              OUNCE BRITISH STANDARD (.925 FINE), IN EQUIVALENT UNITED      "
+"c              STATES GOLD COIN, OF AN OUNCE 1.000 FINE, TAKEN AT THE        "
+"c              AVERAGE PRICE AND PAR OF EXCHANGE.                            "
+"c                   THE LONDON PRICE IS GIVEN IN DEPRECIATED CURRENCY AFTER  "
+"c              SEPTEMBER 21, 1931.                                           "
+"c                   THE UNITED STATES WAS OFF THE GOLD STANDARD ON AND       "
+"c              AFTER APRIL 19, 1933.  FIGURE FOR 1933 IS FOR THE 1932-33     "
+"c              FISCAL YEAR.                                                  "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1833.
+1933.
+1.29700
+1.31300
+1.30800
+1.31500
+1.30500
+1.30400
+1.32300
+1.32300
+1.31600
+1.30300
+1.29700
+1.30400
+1.29800
+1.30000
+1.30800
+1.30400
+1.30900
+1.31600
+1.33700
+1.32600
+1.34800
+1.34800
+1.34400
+1.34400
+1.35300
+1.34400
+1.36000
+1.35200
+1.33300
+1.34600
+1.34500
+1.34500
+1.33800
+1.33900
+1.32800
+1.32600
+1.32500
+1.32800
+1.32600
+1.32200
+1.29800
+1.27900
+1.24200
+1.16400
+1.20200
+1.15400
+1.12400
+1.14500
+1.13200
+1.13600
+1.10900
+1.11100
+1.06500
+0.995000
+0.979000
+0.940000
+0.935000
+1.04600
+0.988000
+0.871000
+0.780000
+0.635000
+0.654000
+0.676000
+0.604000
+0.590000
+0.602000
+0.620000
+0.596000
+0.528000
+0.543000
+0.579000
+0.610000
+0.677000
+0.662000
+0.535000
+0.520000
+0.541000
+0.539000
+0.615000
+0.605000
+0.553000
+0.519000
+0.686000
+0.895000
+1.04200
+1.25000
+1.34600
+0.805000
+0.754000
+0.700000
+0.745000
+0.703000
+0.629000
+0.571000
+0.586000
+0.536000
+0.387000
+0.320000
+0.391000
+0.391000

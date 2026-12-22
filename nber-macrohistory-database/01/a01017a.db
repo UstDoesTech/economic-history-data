@@ -1,0 +1,137 @@
+"c           VAR 0146      01017 POTATO  1A 815-919               MD= 1E-37   "
+"c           REF 0146         LOC 1275 WIDTH  9             DK  21 COL 17-25  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              POTATO CROP                                                   "
+"c              -----------                                                   "
+"c                                                                            "
+"c              NBER SERIES:  01017                                           "
+"c              AREA COVERED:  FRANCE                                         "
+"c              UNITS:  MILLIONS OF BUSHELS                                   "
+"c              ANNUAL COVERAGE:  1815-1824, 1829-1919                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DATA FOR 1815-1869:  ANNUAIRE STATISTIQUE, 1946,     "
+"c              1947.  DATA FOR 1870-1881:  STATISTIQUE DE LA FRANCE, ANNUAL  "
+"c              VOLUMES.  DATA FOR 1882-1919:  STATISTIQUE AGRICOLE ANNUELE.  "
+"c                                                                            "
+"c              NOTES:  SERIES 01017 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1815-1919  (2)--ORIGINAL       "
+"c              DATA, 1914-1938  (3)--ORIGINAL DATA, 1933-1944.               "
+"c                   DATA PUBLISHED IN QUINTALS.  CONVERTED TO BUSHELS BY     "
+"c              NBER BY MULTIPLYING QUINTALS BY 3.6744.                       "
+"c                   DATA FOR 1871 ON EXCLUDE ALSACE-LORRAINE.                "
+"c                   DATA FOR 1914-1918 EXCLUDE INVADED TERRITORY.            "
+"c                                                                            "
+"c              NOT CHECKED AGAINST ORIGINALS.                                "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1815.
+1919.
+59.9000
+72.0000
+132.600
+81.6000
+106.600
+113.500
+119.800
+115.400
+124.900
+130.100
+NA
+NA
+NA
+NA
+151.700
+153.200
+191.400
+139.600
+208.000
+212.400
+201.000
+226.300
+212.000
+256.500
+237.400
+254.300
+328.100
+260.500
+289.200
+328.900
+217.500
+219.400
+279.300
+244.000
+248.000
+206.500
+194.700
+153.200
+172.000
+192.900
+264.900
+225.200
+282.900
+305.300
+257.200
+245.800
+259.000
+377.400
+327.400
+310.100
+337.700
+270.400
+295.400
+397.600
+346.500
+NA
+311.200
+307.900
+336.200
+413.000
+346.900
+317.800
+332.900
+309.000
+284.400
+384.700
+372.200
+314.200
+379.900
+392.400
+413.400
+414.800
+430.300
+380.300
+393.200
+405.700
+410.400
+497.500
+435.000
+471.100
+474.700
+475.800
+415.900
+434.700
+453.800
+450.100
+441.700
+411.200
+426.600
+451.200
+524.000
+372.200
+512.200
+625.000
+612.900
+313.100
+469.200
+552.300
+499.400
+440.600
+345.400
+322.600
+382.500
+239.600
+284.000

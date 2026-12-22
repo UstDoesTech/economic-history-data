@@ -1,0 +1,62 @@
+"c           VAR 0458      02174 BUS.CNST R 920-946               MD= 1E-37   "
+"c           REF 0458         LOC 1978 WIDTH  9             DK  32 COL 35-43  "
+"c                                                                            "
+"c                                                                            "
+"c              PRIVATE NEW CONSTRUCTION ACTIVITY, BUSINESS, VALUE IN         "
+"c              CURRENT PRICES, DEPARTMENT OF COMMERCE                        "
+"c              -----------------------------------------------------         "
+"c                                                                            "
+"c              NBER SERIES: 02174                                            "
+"c              AREA COVERED: U.S.                                            "
+"c              UNITS: MILLION CURRENT DOLLARS                                "
+"c              ANNUAL COVERAGE: 1920-46                                      "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: 01/1939-12/1946                             "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: DEPT. OF COMMERCE:"CONSTRUCTION VOLUME AND COSTS";    "
+"c             "CONSTRUCTION REPORTS, CONSTRUCTION ACTIVITY" (SEE             "
+"c              INTRODUCTORY NOTES ON BLS-DEPT. OF COMMERCE DATA)             "
+"c                                                                            "
+"c              NOTES: SERIES 02174 IS PRESENTED HERE AS 4 VARIABLES: (1)     "
+"c              ORIGINAL DATA, 1920-46; (2) ORIGINAL DATA, 1946-67; (3)       "
+"c              SEASONALLY ADJUSTED DATA, 1939-46; (4) SEASONALLY ADJUSTED    "
+"c              DATA, 1946-67.                                                "
+"c                  THIS SERIES IS THE SUM OF 02187 (COMMERCIAL BUILDING)     "
+"c              AND 02185, (INDUSTRIAL BUILDING).                             "
+"c                  FOR FURTHER INFORMATION SEE INTRODUCTORY NOTES ON         "
+"c              BLS-DEPT. OF COMMERCE DATA.                                   "
+"c                  1946 BREAK RESULTS FROM CENSUS REVISIONS.                 "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1920.
+1946.
+2495.00
+1748.00
+1867.00
+2456.00
+2556.00
+2755.00
+3249.00
+3291.00
+3295.00
+3662.00
+2952.00
+1621.00
+764.000
+567.000
+690.000
+732.000
+1074.00
+1584.00
+1122.00
+1229.00
+1561.00
+2082.00
+1287.00
+759.000
+989.000
+1672.00
+4216.00

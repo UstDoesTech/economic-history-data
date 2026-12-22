@@ -1,0 +1,51 @@
+"c           VAR 0061      03010D IL CAR 1R 916-935               MD= 1E-37   "
+"c           REF 0061         LOC  510 WIDTH  9             DK   8 COL 71-79  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              RAILROAD PASSENGERS CARRIED ONE MILE                          "
+"c              ------------------------------------                          "
+"c                                                                            "
+"c              NBER SERIES:  03010D                                          "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF PASSENGER-MILES                           "
+"c              ANNUAL COVERAGE:  1916-1935                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  INTERSTATE COMMERCE COMMISSION, STATISTICS OF        "
+"c              RAILWAYS, 1935, STATEMENTS NO. 53                             "
+"c                                                                            "
+"c              NOTES:  SERIES 03010D IS PRESENTED HERE AS TWO                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1889-1916  (2)--ORIGINAL       "
+"c              DATA, 1916-1935.                                              "
+"c                   BEGINNING IN 1916, THE YEAR ENDED ON DECEMBER 31.  DATA  "
+"c              COVER FIGURES FOR RAILROAD CLASSES I, II, AND III, EXCLUDING  "
+"c              SWITCHING AND TERMINAL COMPANIES.  DATA WERE CHECKED WITH     "
+"c             "PRODUCTION TRENDS."                                           "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1916.
+1935.
+35.2000
+40.1000
+43.2000
+46.8000
+47.4000
+37.7000
+35.8000
+38.3000
+36.4000
+36.2000
+35.7000
+33.8000
+31.7000
+31.2000
+26.9000
+21.9000
+17.0000
+16.4000
+18.1000
+18.5000

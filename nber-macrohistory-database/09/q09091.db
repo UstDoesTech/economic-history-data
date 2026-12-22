@@ -1,0 +1,121 @@
+"c           VAR 0038      09091 NETWORK 3R 947-966               MD= 1E-37   "
+"c           REF 0038         LOC  303 WIDTH  9             DK   5 COL 53-61  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              RATIO : NET WORKING CAPITAL TO TOTAL ASSETS, ALL              "
+"c              MANUFACTURING CORPORATIONS, FTC-SEC                           "
+"c              ------------------------------------------------              "
+"c                                                                            "
+"c              NBER SERIES:  09091                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  PERCENTAGE                                            "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1947 - FIRST, 1969                "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  COMPUTED BY ELIZABETH JENKS OF NBER WITH DATA        "
+"c              FURNISHED BY THE QUARTERLY FINANCIAL REPORT FOR               "
+"c              MANUFACTURING CORPORATIONS OF THE FEDERAL TRADE COMMISSION    "
+"c              AND SECURITIES EXCHANGE COMMISSION.                           "
+"c                                                                            "
+"c              NOTES:  EXCESS OF CURRENT ASSETS OVER CURRENT LIABILITIES     "
+"c              THEN AS PER CENT OF TOTAL ASSETS.                             "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 11/24/93.                         "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1947.1
+1969.4
+39.6000
+39.0000
+38.5000
+37.1000
+37.8000
+37.3000
+37.1000
+35.8000
+36.6000
+37.0000
+37.6000
+37.2000
+37.6000
+37.8000
+37.5000
+35.5000
+35.2000
+34.9000
+34.4000
+33.0000
+33.4000
+33.8000
+33.4000
+32.9000
+33.3000
+33.3000
+33.1000
+32.6000
+33.3000
+34.0000
+33.8000
+33.0000
+33.7000
+34.3000
+34.0000
+33.2000
+33.7000
+33.7000
+32.9000
+32.1000
+32.2000
+32.2000
+31.9000
+31.7000
+31.9000
+32.1000
+32.4000
+32.7000
+32.7000
+32.6000
+32.6000
+32.2000
+32.1000
+31.9000
+31.8000
+31.5000
+31.6000
+31.8000
+31.7000
+31.4000
+31.4000
+31.3000
+31.2000
+31.5000
+31.6000
+31.7000
+31.9000
+31.9000
+32.1000
+31.7000
+31.5000
+31.0000
+30.9000
+30.6000
+30.5000
+29.6000
+29.5000
+29.5000
+29.1000
+28.3000
+28.2000
+28.3000
+28.3000
+28.1000
+28.1000
+27.9000
+27.7000
+27.3000
+27.0000
+NA
+NA
+NA

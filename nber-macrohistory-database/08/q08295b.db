@@ -1,0 +1,67 @@
+"c           VAR 0016      08925 FIN PUCH R 939-946               MD= 1E-37   "
+"c           REF 0016         LOC  105 WIDTH  9             DK   2 COL 44-52  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              TOTAL FINAL SALES OR PURCHASES                                "
+"c              ------------------------------                                "
+"c                                                                            "
+"c              NBER SERIES:  08295                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS AT ANNUAL RATE                    "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1939 - FOURTH, 1946               "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  SURVEY OF CURRENT BUSINESS, FOR 1939-1945: 1954      "
+"c              SUPPLEMENT, NATIONAL INCOME; FOR 1946: NOVEMBER 1958          "
+"c              SUPPLEMENT, UNITED STATES INCOME AND OUTPUT; SURVEY OF        "
+"c              CURRENT BUSINESS JULY ISSUES FROM 1958 TO 1963; QUARTERLY     "
+"c              TABLES THEREAFTER (DERIVED FROM THE BUREAU OF CENSUS, SERIES  "
+"c              08260 AND 05103).                                             "
+"c                                                                            "
+"c              NOTES:  SERIES 08295 IS PRESENTED AS THREE                    "
+"c              VARIABLES--(1)--SEASONALLY ADJUSTED DATA, 1921-1939           "
+"c              (2)--ORIGINAL DATA, 1939-1946 (3)--SEASONALLY ADJUSTED DATA,  "
+"c              1946-1967.                                                    "
+"c                   DATA REFER TO GROSS NATIONAL PRODUCT EXCLUDING TOTAL     "
+"c              INVENTORY CHANGE.                                             "
+"c                   THE DATA HAVE BEEN MULTIPLIED BY 4.                      "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1939.1
+1946.4
+83.6000
+90.4000
+89.2000
+99.6000
+91.2000
+97.6000
+96.0000
+108.800
+104.800
+118.400
+123.200
+139.200
+131.600
+149.200
+163.200
+184.800
+180.800
+191.200
+192.000
+208.400
+200.000
+209.200
+211.600
+228.800
+217.200
+221.600
+210.000
+209.200
+182.800
+197.600
+206.400
+230.800

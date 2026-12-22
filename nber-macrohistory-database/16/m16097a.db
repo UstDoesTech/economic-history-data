@@ -1,0 +1,91 @@
+"c           VAR 0112      16097 PRO PAN 3S 919-923               MD= 1E-37   "
+"c           REF 0112         LOC  969 WIDTH  9             DK  16 COL 26-34  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              DIFFUSION INDEX, INDUSTRIAL PRODUCTION, ONE MONTH SPAN,       "
+"c              15-26 INDUSTRIES, SEASONALLY ADJUSTED                         "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES:  16097                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  PER CENT EXPANDING                                    "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  02/1919-12/1923                            "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY NBER             "
+"c              SOURCE:  G.H. MOORE, BUSINESS CYCLE INDICATORS, VOL. 2,       "
+"c              NBER, P.165 (FEDERAL RESERVE BOARD AND THE BUREAU OF THE      "
+"c              CENSUS DATA)                                                  "
+"c                                                                            "
+"c              NOTES:  SERIES 16097 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--SEASONALLY ADJUSTED, 1919-1923                "
+"c              (2)--SEASONALLY ADJUSTED, 1923-1939 (3)--SEASONALLY           "
+"c              ADJUSTED, 1948-1958.                                          "
+"c                   DATA FOR THIS VARIABLE COVER 15 INDUSTRIES.              "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1919.01
+1923.12
+NA
+40.0000
+33.3000
+70.0000
+66.7000
+70.0000
+86.7000
+76.7000
+63.3000
+53.3000
+73.3000
+40.0000
+76.7000
+43.3000
+46.7000
+23.3000
+60.0000
+56.7000
+36.7000
+60.0000
+20.0000
+40.0000
+33.3000
+33.3000
+30.0000
+60.0000
+53.3000
+63.3000
+63.3000
+43.3000
+46.7000
+66.7000
+46.7000
+80.0000
+50.0000
+43.3000
+73.3000
+66.7000
+80.0000
+56.7000
+80.0000
+93.3000
+63.3000
+53.3000
+76.7000
+73.3000
+90.0000
+80.0000
+56.7000
+70.0000
+73.3000
+83.3000
+53.3000
+40.0000
+50.0000
+16.7000
+46.7000
+36.7000
+53.3000
+36.7000

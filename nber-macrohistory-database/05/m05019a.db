@@ -1,0 +1,271 @@
+"c           VAR 0289      05019 PIG END 3R 878-896               MD= 1E-37   "
+"c           REF 0289         LOC 2562 WIDTH  9             DK  41 COL 44-52  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              STOCKS, CLEVELAND PIG IRON, END OF MONTH                      "
+"c              ----------------------------------------                      "
+"c                                                                            "
+"c              NBER SERIES:  05019                                           "
+"c              AREA COVERED:  GREAT BRITAIN - CLEVELAND OR MIDDLESBOROUGH    "
+"c              DISTRICT                                                      "
+"c              UNITS:  THOUSANDS OF LONG TONS                                "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  11/1878-03/1884; 05/1884-09/1896           "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DATA FOR 1879-NOVEMBER 1881:  THE COLLIERY           "
+"c              GUARDIAN; DATA FOR DECEMBER 1881-1896:  THE LONDON            "
+"c              ECONOMIST, MONTHLY TRADE SUPPLEMENTS                          "
+"c                                                                            "
+"c              NOTES:  SERIES 05019 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1879-1896 (2)--ORIGINAL DATA,  " 
+"c              1895-1916.                                                    "
+"c                   DATA FROM 1882-SEPTEMBER 1896 INCLUDE MAKERS' STORES     "
+"c              AND STOCKS IN PUBLIC WAREHOUSES.  THEREAFTER, THEY REPRESENT  "
+"c              STOCKS IN CONNAL'S STORE ONLY, MAKERS' STOCKS NO LONGER       "
+"c              BEING PUBLISHED.                                              "
+"c                   WHEN IN THE SOURCE, GAPS OCCURRED OR OBVIOUS MISPRINTS   "
+"c              WERE GIVEN, DATA WERE TAKEN FROM THE IRON AND COAL TRADES     "
+"c              REVIEW, THOUGH NOT ABSOLUTELY COMPARABLE, BUT PRACTICALLY     "
+"c              SO.  THE IRON AND COAL TRADES REVIEW GAVE FIGURES FOR THE     "
+"c              END OF THE WEEK (THE LAST WEEK IN THE MONTH IS TAKEN HERE),   "
+"c              WHILE THE ECONOMIST DATA ARE FOR THE LAST DAY OF THE MONTH.   "
+"c                   IN THE 1893 ISSUE THE FIGURES WERE ENTIRELY DIFFERENT,   "
+"c              BUT THE FIGURES REPORTED HERE SEEM MORE ACCURATE.             "
+"c                   A STRIKE IN 1892 ACCOUNTS FOR THE DECREASE IN SEPTEMBER  "
+"c              OF THAT YEAR.                                                 "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1878.01
+1896.12
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+306.100
+337.300
+369.700
+369.200
+366.900
+352.500
+301.100
+295.500
+305.900
+319.400
+290.700
+272.000
+282.500
+282.900
+274.700
+264.600
+257.500
+243.900
+251.400
+253.700
+257.200
+273.500
+283.700
+298.900
+312.100
+331.100
+379.600
+401.300
+406.400
+412.000
+425.900
+431.300
+436.600
+437.200
+434.400
+412.400
+379.300
+378.200
+371.600
+364.800
+334.800
+320.800
+346.900
+338.600
+331.300
+309.500
+269.300
+239.100
+237.400
+266.200
+293.000
+307.700
+307.200
+290.900
+287.800
+275.100
+270.200
+275.200
+261.900
+242.100
+220.300
+253.100
+286.300
+296.900
+291.700
+NA
+266.200
+269.900
+277.500
+292.600
+288.200
+288.000
+301.500
+301.600
+371.400
+377.700
+389.300
+388.400
+398.300
+406.100
+416.000
+430.200
+429.400
+443.600
+470.500
+517.500
+573.800
+612.300
+641.600
+651.900
+669.800
+689.200
+706.700
+728.100
+721.000
+690.700
+667.700
+652.400
+651.500
+651.400
+636.400
+619.800
+619.100
+614.900
+624.500
+627.400
+629.500
+628.200
+630.000
+637.700
+644.300
+628.000
+610.700
+586.500
+548.800
+531.300
+504.900
+482.700
+460.300
+452.300
+452.300
+472.600
+466.100
+459.100
+432.900
+391.300
+369.400
+354.600
+326.900
+317.700
+304.900
+254.300
+239.900
+262.400
+271.900
+279.000
+278.500
+274.000
+261.700
+250.700
+246.600
+254.600
+242.000
+228.800
+225.400
+256.400
+290.300
+279.000
+290.000
+271.200
+267.800
+256.300
+273.100
+277.700
+261.400
+254.300
+248.200
+262.900
+283.500
+286.800
+243.200
+168.200
+88.0000
+48.5000
+51.0000
+46.1000
+53.3000
+70.2000
+74.2000
+114.300
+155.800
+184.300
+194.400
+196.100
+193.600
+192.800
+206.000
+201.700
+197.000
+196.200
+164.400
+162.800
+171.500
+160.700
+153.200
+143.300
+154.500
+163.700
+173.400
+186.700
+192.200
+196.900
+200.600
+216.500
+269.400
+305.200
+302.500
+301.900
+301.000
+300.300
+296.000
+285.000
+279.100
+267.300
+271.300
+305.700
+332.200
+351.900
+355.600
+350.000
+353.300
+345.500
+348.700
+340.700
+294.300
+NA
+NA
+NA

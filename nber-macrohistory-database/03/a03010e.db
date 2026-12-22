@@ -1,0 +1,59 @@
+"c           VAR 0201      03010E GER MI 1R 882-911               MD= 1E-37   "
+"c           REF 0201         LOC 1770 WIDTH  9             DK  28 COL 71-79  "
+"c                                                 EXP DEC=  3                "
+"c                                                                            "
+"c              REVENUE PER PASSENGER-MILE, ALL RAILROADS                     "
+"c              -----------------------------------------                     "
+"c                                                                            "
+"c              NBER SERIES:  03010E                                          "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  CENTS                                                 "
+"c              ANNUAL COVERAGE:  1882-1911                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  POOR'S MANUAL OF RAILROADS, 1890, P. XIII-XIV;       "
+"c              1891, P. XIII; 1900, P. 1; 1905, P. II; 1910, PP. CVII-CIX;   "
+"c              1912, PP. CXXXIV-CXLVIII.                                     "
+"c                                                                            "
+"c              NOTES:  DATA WERE CHECKED BY DIVIDING PASSENGER EARNINGS BY   "
+"c              PASSENGER-MILES.                                              "
+"c                   THE FIGURE FOR 1892 WAS GIVEN AS 2.168, WHICH DOES NOT   "
+"c              CHECK; THEREFORE IT WAS CORRECTED BY NBER TO 2.161.           "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1882.
+1911.
+2.51400
+2.42200
+2.35600
+2.19900
+2.19400
+2.27600
+2.24600
+2.16900
+2.17400
+2.18400
+2.16100
+2.07200
+2.02500
+2.06900
+2.03200
+2.02900
+1.99400
+2.00200
+2.03100
+2.02800
+2.01200
+2.05200
+2.05800
+2.02800
+2.01100
+2.04000
+1.96400
+1.93400
+1.97800
+2.01100

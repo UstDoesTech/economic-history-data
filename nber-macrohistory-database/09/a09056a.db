@@ -1,0 +1,40 @@
+"c           VAR 0020      09056 OTHERAS 1A 915-922               MD= 1E-37   "
+"c           REF 0020         LOC  141 WIDTH  9             DK   3 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              CHANGES IN"OTHER" ASSETS, LARGE MANUFACTURING CORPORATIONS,   "
+"c              NBER                                                          "
+"c              ------------------------------------------------------------  "
+"c                                                                            "
+"c              NBER SERIES:  09056                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1915-1922                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FRIEDRICH A. LUTZ, CORPORATE CASH BALANCES           "
+"c              1914-1943, MANUFACTURING AND TRADE (1945), PP.117-118,        "
+"c              COLUMNS 33 AND 22.                                            "
+"c                                                                            "
+"c              NOTES:  SERIES 09056 IS PRESENTED  HERE AS TWO                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1915-1922  (2)--ORIGINAL       "
+"c              DATA, 1921-1943                                               "
+"c                  "OTHER" ASSETS INCLUDE INVESTMENTS: POSITIVE ITEMS        "
+"c              WOULD INCLUDE ABSORPTION OF FUNDS WHILE NEGATIVE ITEMS WOULD  "
+"c              INCLUDE RELEASE OF FUNDS.                                     "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1915.
+1922.
+42.0000
+17.0000
+27.0000
+60.0000
+102.000
+48.0000
+28.0000
+5.00000

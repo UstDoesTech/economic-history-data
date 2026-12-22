@@ -1,0 +1,58 @@
+"c           VAR 0104      01291 WEETPRO 1R 918-950               MD= 1E-37   "
+"c           REF 0104         LOC  897 WIDTH  9             DK  15 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              SWEET CORN CROP FOR PROCESSING                                "
+"c              ------------------------------                                "
+"c                                                                            "
+"c              NBER SERIES:  01291                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  THOUSANDS OF SHORT TONS                               "
+"c              ANNUAL COVERAGE:  1918-1950                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. DEPARTMENT OF AGRICULTURE,"AGRICULTURAL         "
+"c              STATISTICS", 1942, 1950, 1951.                                "
+"c                                                                            "
+"c              NOTES:  DATA ARE FOR"PRODUCTION IN HUSK".                     "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1918.
+1950.
+536.000
+588.000
+595.000
+361.000
+475.000
+603.000
+528.000
+1014.00
+810.000
+416.000
+600.000
+707.000
+661.000
+785.000
+387.000
+394.000
+498.000
+860.000
+608.000
+978.000
+883.000
+661.000
+732.000
+1136.00
+1282.00
+1171.00
+1044.00
+1132.00
+1242.00
+1092.00
+1262.00
+1406.00
+951.000

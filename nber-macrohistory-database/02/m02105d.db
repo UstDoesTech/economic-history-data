@@ -1,0 +1,126 @@
+"c           VAR 0035      02105 TTL CNST R 956-963               MD= 1E-37   "
+"c           REF 0035         LOC  295 WIDTH  9             DK   5 COL 53-61  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              TOTAL CONSTRUCTION, VALUE, F. W. DODGE CORP.                  "
+"c              --------------------------------------------                  "
+"c                                                                            "
+"c              NBER SERIES:  02105                                           "
+"c              AREA COVERED:  U.S., 48 STATES                                "
+"c              UNITS:  MILLION CURRENT DOLLARS.                              "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1956-12/1963                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  1956,"RECORD OF CONSTRUCTION CONTRACTS, 48           "
+"c              STATES," 1956 SUMMARY (DODGE CORP.); 1957-63,"CONSTRUCTION    "
+"c              CONTRACTS, UNITED STATES SUMMARY," (DODGE CORP.)              "
+"c                                                                            "
+"c              NOTES:  SERIES 02105 HAS BEEN DECOMPOSED INTO 4 VARIABLES:    "
+"c              (1) ORIGINAL DATA, 27 STATES, 1910-26; (2) ORIGINAL DATA, 36  "
+"c              STATES, 1923-29; (3) ORIGINAL DATA, 37 STATES, 1925-56; (4)   "
+"c              ORIGINAL DATA, 48 STATES, 1956-63.                            "
+"c                  FOR NOTES ON CONTENT, COVERAGE, AND COLLECTION            "
+"c              PROCEDURES, SEE INTRODUCTORY NOTES ON F. W. DODGE DATA.       "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-12
+1956.01
+1963.12
+2221.10
+2229.50
+2769.50
+3045.50
+2980.20
+2947.50
+3013.00
+2953.30
+2575.10
+2443.00
+2377.30
+2057.20
+2299.60
+2161.00
+3078.00
+2777.60
+3398.30
+3223.50
+2900.70
+2818.00
+2549.90
+2613.80
+2370.70
+1982.30
+2071.20
+1962.50
+2728.20
+2890.50
+3405.00
+3826.20
+3613.80
+3473.30
+3224.70
+3317.00
+2601.50
+2290.60
+2319.20
+2307.00
+3339.90
+3778.40
+3541.90
+3659.00
+3656.50
+3083.60
+3058.10
+3134.50
+2372.80
+2224.10
+2192.90
+2239.50
+3046.30
+3359.80
+3336.70
+3472.30
+3596.90
+3295.20
+3118.80
+3319.10
+2886.10
+2717.70
+2485.00
+2235.40
+3165.80
+3297.70
+3501.30
+3602.20
+3528.60
+3542.60
+3004.00
+3290.70
+3008.20
+2712.10
+2657.60
+2748.80
+3985.50
+3860.50
+4008.70
+3899.60
+3746.60
+3630.60
+3273.10
+3425.10
+3187.60
+3198.40
+2779.50
+2917.30
+3583.40
+3982.60
+4850.50
+4402.20
+4124.70
+4061.50
+3706.60
+4313.40
+3748.80
+3412.50

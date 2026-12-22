@@ -1,0 +1,94 @@
+"c           VAR 0119      05104 MAN VEN 3S 939-969               MD= 1E-37   "
+"c           REF 0119         LOC 1032 WIDTH  9             DK  17 COL 26-34  "
+"c                                                                            "
+"c                                                                            "
+"c              MANUFACTURERS' INVENTORIES, TOTAL, SEASONALLY ADJUSTED        "
+"c              ------------------------------------------------------        "
+"c                                                                            "
+"c              NBER SERIES:  05104                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST,1926 - FOURTH,1938                 "
+"c              MONTHLY COVERAGE:  01/1939-03/1969                            "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY SOURCE           "
+"c              SOURCE:  U.S. DEPARTMENT OF COMMERCE, FOR 1926-1938           "
+"c              QUARTERLY DATA:  SURVEY OF CURRENT BUSINESS, APRIL 1949;      "
+"c              DATA FOR 1939-1945:  OFFICE OF BUSINESS ECONOMICS, UNDATED    "
+"c              RELEASE; DATA FOR 1946-1947:  SCB, JANUARY 1954; DATA FOR     "
+"c              1948-1952:  SCB, MAY 1955; DATA FOR 1953-1960:  U.S. BUREAU   "
+"c              OF THE CENSUS,"MANUFACTURERS' SHIPMENTS, INVENTORIES, AND     "
+"c              ORDERS: 1947-1963 REVISED," SERIES M3-1; FOR 1961-JUNE 1968:  "
+"c              BUREAU OF THE CENSUS,"MANUFACTURERS' SHIPMENTS, INVENTORIES   "
+"c              AND ORDERS: 1961-1968," SERIES M3-1.1; FOR JULY 1968-1969:    "
+"c              CURRENT INDUSTRIAL REPORTS, CENSUS SERIES M3-1, MONTHLY,      "
+"c              SAME TITLE                                                    "
+"c                                                                            "
+"c              NOTES:  SERIES 05104 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--SEASONALLY ADJUSTED DATA, 1929-1944           "
+"c              (2)--ORIGINAL DATA, 1939-1969 (3)--SEASONALLY ADJUSTED DATA,  "
+"c              1926-1969.                                                    "
+"c                   QUARTERLY DATA REPRESENT BOOK VALUES AT THE END OF THE   "
+"c              QUARTER.  ACCORDING TO THE OBE LETTER OF AUGUST 14, 1951,     "
+"c              UNADJUSTED FIGURES ARE ARE NOT AVAILABLE.  MONTHLY FIGURES    "
+"c              ARE AVAILABLE BEGINNING IN 1939 AND REPRESENT END OF MONTH    "
+"c              VALUES.                                                       "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1926.1
+1938.4
+12414.0
+12709.0
+12419.0
+12466.0
+11897.0
+11989.0
+12300.0
+12089.0
+12561.0
+12177.0
+12070.0
+12206.0
+12155.0
+12228.0
+12681.0
+12775.0
+12976.0
+12809.0
+12665.0
+11265.0
+10567.0
+9978.00
+9719.00
+9105.00
+8806.00
+8513.00
+7951.00
+7332.00
+7086.00
+6809.00
+7407.00
+8146.00
+8553.00
+9015.00
+8949.00
+8718.00
+8804.00
+8769.00
+8753.00
+9098.00
+9198.00
+9516.00
+9856.00
+10676.0
+11230.0
+12168.0
+12774.0
+12012.0
+11573.0
+11069.0
+10767.0
+10750.0

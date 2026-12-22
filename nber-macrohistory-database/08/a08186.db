@@ -1,0 +1,48 @@
+"c           VAR 0081      08186 INT RECV A 919-939               MD= 1E-37   "
+"c           REF 0081         LOC  690 WIDTH  9             DK  11 COL 62-70  "
+"c                                                                            "
+"c                                                                            "
+"c              INTEREST RECEIVED BY INDIVIDUALS                              "
+"c              --------------------------------                              "
+"c                                                                            "
+"c              NBER SERIES:  08186                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1919-1939                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  SIMON KUZNETS, NATIONAL INCOME AND ITS COMPOSITION,  "
+"c              1919-1938, (NBER NO. 40) 1941, VOLUME I, TABLE 57, PP.        "
+"c              322-323.                                                      "
+"c                                                                            "
+"c              NOTES:  TWO FIGURES ARE GIVEN FOR 1934 -- 4915 AND 4780. SEE  "
+"c              PAGE 309 OF THE SOURCE.                                       "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1919.
+1939.
+3228.00
+3652.00
+3872.00
+3979.00
+4206.00
+4374.00
+4579.00
+4698.00
+4935.00
+5272.00
+5604.00
+5720.00
+5712.00
+5515.00
+4999.00
+4915.00
+4648.00
+4608.00
+4688.00
+4593.00
+4630.00

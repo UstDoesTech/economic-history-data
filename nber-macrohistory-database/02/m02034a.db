@@ -1,0 +1,123 @@
+"c           VAR 0589      02034 PUB BLD  R 919-925               MD= 1E-37   "
+"c           REF 0589         LOC  223 WIDTH  9             DK   4 COL 44-52  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              CONTRACTS FOR PUBLIC BUILDINGS, VALUE F. W. DODGE CORP.       "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES: 02034                                            "
+"c              AREA COVERED: U.S., 27 STATES                                 "
+"c              UNITS: MILLION CURRENT DOLLARS                                "
+"c              ANNUAL COVERAGE: NONE                                         "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: 01/1919-12/1925                             "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: F. W. DODGE CORP. FILES                               "
+"c                                                                            "
+"c              NOTES: SERIES 02034 IS PRESENTED HERE AS 4 VARIABLES: (1)     "
+"c              ORIGINAL DATA, 27 STATES, 1919-25; (2) ORIGINAL DATA, 36      "
+"c              STATES, 1923-28; (3) ORIGINAL DATA, 37 STATES, 1925-56; (4)   "
+"c              ORIGINAL DATA, 48 STATES, 1956-63.                            "
+"c                  CONTENT: EDUCATIONAL AND COMMERCIAL LABORATORIES,         "
+"c              SCIENCE BUILDINGS, OBSERVATORIES, PLANETARIUMS; PRIVATE AND   "
+"c              PUBLIC LIBRARIES, MUSEUMS, AND FINE ARTS BUILDINGS; ALL       "
+"c              PUBLIC AND PRIVATE SCHOOL AND COLLEGE BUILDINGS; HOSPITALS,   "
+"c              CLINICS, AND OTHER INSTITUTIONAL BUILDINGS; PUBLIC            "
+"c              ADMINISTRATION BUILDINGS, POST OFFICES, ARMORIES, ARSENALS,   "
+"c              JAILS, PENITENTIARIES; COMFORT STATIONS, FIRE STATIONS, ZOO   "
+"c              BUILDINGS AND OTHER MISCELLANEOUS PUBLIC BUILDINGS; MILITARY  "
+"c              AND NAVAL BUILDINGS. GYMNASIUM AND ATHLETIC BUILDINGS ARE     "
+"c              INCLUDED ONLY FROM 1938 TO 1956 AND ONLY FOR THE 37-STATE     "
+"c              SEGMENT.                                                      "
+"c                  FOR FURTHER INFORMATION SEE INTRODUCTORY NOTES ON F. W.   "
+"c              DODGE CORP. DATA AND LIPSEY AND PRESTON, PP.235-236.          "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-12
+1919.01
+1925.12
+6.40000
+3.50000
+8.00000
+8.80000
+15.7000
+22.1000
+27.3000
+25.9000
+19.6000
+22.2000
+12.8000
+16.4000
+15.8000
+14.8000
+22.8000
+25.4000
+26.6000
+31.6000
+31.7000
+26.2000
+20.6000
+22.5000
+11.8000
+12.7000
+14.2000
+11.4000
+24.1000
+35.1000
+29.0000
+38.0000
+38.6000
+34.6000
+43.5000
+29.5000
+22.2000
+23.7000
+18.7000
+21.8000
+33.0000
+44.8000
+44.2000
+52.8000
+65.8000
+44.5000
+27.1000
+27.3000
+24.9000
+20.0000
+18.4000
+28.2000
+30.1000
+42.2000
+30.1000
+31.4000
+33.9000
+27.9000
+22.7000
+31.4000
+27.8000
+31.4000
+21.9000
+36.0000
+43.2000
+38.4000
+49.5000
+39.1000
+48.2000
+43.0000
+37.2000
+32.2000
+22.3000
+34.5000
+19.7000
+25.8000
+51.9000
+40.8000
+37.7000
+71.1000
+55.6000
+46.9000
+53.4000
+33.1000
+27.1000
+43.7000

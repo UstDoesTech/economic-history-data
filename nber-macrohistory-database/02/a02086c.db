@@ -1,0 +1,85 @@
+"c           VAR 0645      02086CRR MLG     863-913               MD= 1E-37   "
+"c           REF 0645         LOC  727 WIDTH  9             DK  12 COL 44-52  "
+"c                                                                            "
+"c                                                                            "
+"c              FRANCE: RAILROAD MILEAGE INITIATED, ALL RAILROADS, NATIONAL   "
+"c              BUREAU OF ECONOMIC RESEARCH                                   "
+"c              -----------------------------------------------------------   "
+"c                                                                            "
+"c              NBER SERIES: 02086C                                           "
+"c              AREA COVERED: FRANCE                                          "
+"c              UNITS: KILOMETERS                                             "
+"c              ANNUAL COVERAGE: 1863-1913                                    "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: MINISTERE DES TRAVAUX PUBLICS, DIRECTION DES CHEMINS  "
+"c              DE FER,"STATISTIQUE DES CHEMINS DE FER FRANCAIS" UNDER        "
+"c              HEADING: SITUATION FOR 1862-86; DOCUMENTS PRINCIPAUX FOR      "
+"c              1887-1905; INTERET GENERAL FOR 1906-13 (DATA ALSO SHOWN       "
+"c              UNDER LATTER HEADING FOR 1921-35 AND POSSIBLY LATER.) DATA    "
+"c              FOR 1862-77 COMPILED BY NBER BY ADDING FIGURES FOR            "
+"c              INDIVIDUAL RAILROADS.                                         "
+"c                                                                            "
+"c              NOTES: MILEAGE INITIATED COMPUTED BY NBER BY SUBTRACTING      "
+"c              MILEAGE UNDER CONSTRUCTION ON DEC. 31 OF PREVIOUS YEAR FROM   "
+"c              CORRESPONDING DATA FOR DEC. 31 OF GIVEN YEAR AND ADDING       "
+"c              MILEAGE COMPLETED IN GIVEN YEAR.                              "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1863.
+1913.
+862.000
+536.000
+267.000
+585.000
+738.000
+968.000
+876.000
+1292.00
+-46.0000
+1098.00
+926.000
+1152.00
+1335.00
+707.000
+1838.00
+1240.00
+1581.00
+1919.00
+1179.00
+1256.00
+645.000
+469.000
+713.000
+1125.00
+124.000
+787.000
+636.000
+942.000
+449.000
+1163.00
+1001.00
+551.000
+143.000
+599.000
+291.000
+895.000
+1083.00
+727.000
+797.000
+656.000
+387.000
+463.000
+578.000
+891.000
+1043.00
+1085.00
+622.000
+456.000
+178.000
+982.000
+432.000

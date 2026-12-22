@@ -1,0 +1,112 @@
+"c           VAR 0454      08010 I FACEMP R 914-920               MD= 1E-37   "
+"c           REF 0454         LOC 1320 WIDTH  9             DK  22 COL 17-25  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              INDEX OF FACTORY EMPLOYMENT, TOTAL                            "
+"c              ----------------------------------                            "
+"c                                                                            "
+"c              NBER SERIES:  08010                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  1923=100                                              "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  06/1914-05/1920                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUREAU OF LABOR STAISTICS, MONTHLY LABOR REVIEW,     "
+"c              DECEMBER 1925, P.121.                                         "
+"c                                                                            "
+"c              NOTES:  SERIES 08010 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1914-1920 (2)--ORIGINAL DATA,  "
+"c              1919-1969.                                                    "
+"c                   FIGURES ARE BASED ON INFORMATION FOR 13 INDUSTRIES.      "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1914.01
+1920.12
+NA
+NA
+NA
+NA
+NA
+98.9000
+95.9000
+92.9000
+94.9000
+94.9000
+93.9000
+92.9000
+91.9000
+92.9000
+93.9000
+93.9000
+94.9000
+95.9000
+94.9000
+95.9000
+98.9000
+100.800
+103.800
+105.900
+104.600
+107.400
+109.600
+109.000
+109.500
+110.000
+110.300
+110.000
+111.400
+112.900
+114.500
+115.100
+117.000
+117.500
+117.400
+115.000
+115.100
+114.800
+114.200
+112.700
+110.700
+113.200
+115.600
+117.200
+115.500
+114.700
+116.500
+115.000
+114.000
+113.400
+114.600
+114.500
+114.200
+111.500
+113.400
+113.500
+110.100
+103.200
+104.000
+103.600
+106.300
+108.700
+110.700
+109.900
+112.100
+106.800
+110.000
+113.200
+116.100
+115.600
+116.900
+117.100
+117.400
+NA
+NA
+NA
+NA
+NA
+NA
+NA

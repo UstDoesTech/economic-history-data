@@ -1,0 +1,155 @@
+"c           VAR 0300      05020 REF COP 3R 937-946               MD= 1E-37   "
+"c           REF 0300         LOC 2661 WIDTH  9             DK  43 COL 17-25  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              REFINED COPPER STOCKS, END OF THE MONTH                       "
+"c              ---------------------------------------                       "
+"c                                                                            "
+"c              NBER SERIES:  05020                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  THOUSANDS OF SHORT TONS                               "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  12/1937; 12/1938; 01/1939-12/1946          "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  THE AMERICAN BUREAU OF METAL STATISTICS YEARBOOK;    "
+"c             "METAL STATISTICS," ANNUAL PUBLICATION OF THE AMERICAN METAL   "
+"c              MARKET; SURVEY OF CURRENT BUSINESS, U.S. DEPARTMENT OF        "
+"c              COMMERCE, ANNUAL SUPPLEMENTS AND MONTHLY ISSUES               "
+"c                                                                            "
+"c              NOTES:  SERIES 05020 IS PRESENTED HERE AS FOUR                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1909-1914 (2)--ORIGINAL DATA,  "
+"c              1919-1938 (3)--ORIGINAL, 1937-1946 (4)--ORIGINAL, 1933-1957.  "
+"c                   ONLY DECEMBER FIGURES ARE AVAILABLE FOR 1937 AND 1938.   "
+"c              THEREAFTER, THE DATA REPRESENT ONLY U.S. STOCKS OF OUTPUT BY  "
+"c              PRIMARY REFINERIES FROM DOMESTIC AND FOREIGN MATERIAL         "
+"c              INCLUDING SECONDARY REFINED BY PRIMARY REFINERS.              "
+"c                   COVERAGE ENDS ON A MONTHLY BASIS AFTER 1946; STOCKS AS   "
+"c              OF THE END OF DECEMBER WERE PUBLISHED ANNUALLY THEREAFTER.    "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1937.01
+1946.12
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+203.700
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+228.700
+245.400
+256.000
+261.600
+273.600
+274.400
+269.900
+244.800
+206.800
+172.500
+137.000
+123.600
+113.200
+100.000
+117.000
+132.200
+153.500
+162.800
+182.300
+194.000
+165.900
+149.600
+125.000
+113.000
+105.900
+98.6000
+110.300
+101.200
+108.400
+113.300
+110.300
+106.200
+98.8000
+90.9000
+97.9000
+102.800
+93.4000
+99.4000
+104.300
+109.800
+123.800
+113.600
+104.400
+99.0000
+94.2000
+95.0000
+100.100
+97.4000
+96.6000
+77.0000
+75.0000
+94.6000
+92.3000
+86.4000
+87.4000
+86.7000
+84.2000
+82.2000
+86.6000
+85.3000
+98.0000
+108.400
+103.700
+105.000
+106.200
+108.400
+116.800
+128.400
+138.000
+146.800
+144.400
+149.200
+152.600
+144.600
+138.500
+120.800
+116.800
+124.100
+144.800
+166.300
+177.300
+187.600
+189.400
+193.800
+198.100
+182.700
+186.000
+182.000
+180.600
+179.300
+175.100
+176.900
+169.600
+167.900
+155.900
+141.500
+114.700

@@ -1,0 +1,51 @@
+"c           VAR 0031      09052 OUTSIDE 1A 921-943               MD= 1E-37   "
+"c           REF 0031         LOC  240 WIDTH  9             DK   4 COL 53-61  "
+"c                                                                            "
+"c                                                                            "
+"c              CHANGES IN FUNDS FROM OUTSIDE, LARGE MANUFACTURING            "
+"c              CORPORATION, NBER                                             "
+"c              --------------------------------------------------            "
+"c                                                                            "
+"c              NBER SERIES:  09052                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1921-1943                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  FRIEDRICH A. LUTZ, CORPORATE CASH BALANCES           "
+"c              1914-1943, MANUFACTURING AND TRADE (1945), PP. 116 AND 118.   "
+"c                                                                            "
+"c              NOTES:  SERIES 09052 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1915-1922  (2)--ORIGINAL       "
+"c              DATA, 1921-1943.                                              "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1921.
+1943.
+-330.000
+-33.0000
+314.000
+-45.0000
+80.0000
+175.000
+-111.000
+109.000
+-18.0000
+-31.0000
+-304.000
+-76.0000
+44.0000
+94.0000
+64.0000
+136.000
+467.000
+18.0000
+169.000
+444.000
+1184.00
+1087.00
+660.000

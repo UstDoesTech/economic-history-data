@@ -1,0 +1,100 @@
+"c           VAR 0271      02011 RES BLD  R 923-928               MD= 1E-37   "
+"c           REF 0271         LOC  295 WIDTH  9             DK   5 COL 53-61  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              TOTAL RESIDENTIAL BUILDING CONTRACTS, VALUE, F.W. DODGE       "
+"c              CORPORATION                                                   "
+"c              -------------------------------------------------------       "
+"c                                                                            "
+"c              NBER SERIES:  02011                                           "
+"c              AREA COVERED:  U.S., 36 STATES                                "
+"c              UNITS:  MILLION CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1923-12/1928                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  F.W. DODGE CORP. FILES                               "
+"c                                                                            "
+"c              NOTES: SERIES 02011 IS PRESENTED HERE AS 4 VARIABLES:  (1)    "
+"c              ORIGINAL DATA, 27 STATES, 1915-26; (2) ORIGINAL DATA, 36      "
+"c              STATES, 1923-28; (3) ORIGINAL DATA, 37 STATES, 1925-56; (4)   "
+"c              ORIGINAL DATA, 48 STATES, 1956-63.                            "
+"c                   SEE V011                                                 "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-12
+1923.01
+1928.12
+122.700
+113.900
+177.200
+175.100
+167.900
+136.200
+124.200
+126.800
+111.900
+173.100
+159.000
+147.700
+169.800
+142.000
+227.500
+222.100
+185.400
+161.400
+128.100
+148.200
+143.700
+166.200
+190.400
+166.800
+127.200
+136.000
+220.900
+256.400
+231.200
+208.600
+224.600
+263.500
+250.400
+262.700
+240.300
+250.000
+183.200
+171.300
+252.400
+257.900
+236.600
+221.700
+177.500
+213.600
+219.900
+219.000
+223.300
+199.500
+160.100
+158.000
+240.300
+259.800
+212.500
+233.200
+180.800
+201.800
+196.500
+236.900
+207.400
+202.500
+186.900
+232.600
+266.100
+269.300
+280.300
+250.800
+221.300
+207.500
+190.800
+234.700
+194.000
+174.700

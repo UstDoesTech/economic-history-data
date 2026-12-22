@@ -1,0 +1,57 @@
+"c           VAR 0693      01158 COTTON  1A 913-938               MD= 1E-37   "
+"c           REF 0693         LOC 2409 WIDTH  9             DK  39 COL 17-25  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              COTTON SPINDLES IN PLACE AT THE END OF THE CROP YEAR          "
+"c              ----------------------------------------------------          "
+"c                                                                            "
+"c              NBER SERIES:  01158                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS                                              "
+"c              ANNUAL COVERAGE:  1913-1938                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DATA FOR 1913-1921:  NOURSE, AMERICAN'S CAPACITY TO  "
+"c              PRODUCE, P. 578.  DATA FOR 1922-1938:  BUREAU OF THE CENSUS,  "
+"c              COTTON PRODUCTION AND DISTRIBUTION, CENSUS BULLETINS 170,     "
+"c              175, P. 34.                                                   "
+"c                                                                            "
+"c              NOTES:  CROP YEAR ENDS AUGUST 31, FOR DATA THROUGH 1914;      "
+"c              CROP YEAR ENDS JULY 31 BEGINNING 1915.                        "
+"c                   DATA COVERS NON-COTTON GROWING STATES ONLY.              "
+"c                   DATA WERE COMPUTED BY NBER BY ADDING TOGETHER NEW        "
+"c              ENGLAND AND ALL OTHER (NON-COTTON GROWING) STATES.            "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c                                                                            "
+-1
+1913.
+1938.
+19.6000
+19.7000
+19.6000
+19.8000
+20.0000
+20.3000
+20.5000
+20.6000
+20.8000
+20.9000
+21.0000
+20.6000
+20.3000
+19.7000
+18.5000
+17.0000
+16.0000
+14.9000
+13.6000
+12.6000
+11.8000
+11.6000
+10.8000
+9.10000
+8.10000
+7.60000

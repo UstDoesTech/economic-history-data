@@ -1,0 +1,225 @@
+"c           VAR 0197      05037 RAW MAN 3R 921-935               MD= 1E-37   "
+"c           REF 0197         LOC 1734 WIDTH  9             DK  28 COL 35-43  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              RAW SILK STOCKS AT MANUFACTURERS, END OF THE MONTH            "
+"c              --------------------------------------------------            "
+"c                                                                            "
+"c              NBER SERIES:  05037                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  THOUSANDS OF PICUL BALES (APPROXIMATELY 132.25 LBS)   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1921-01/1935                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. DEPARTMENT OF COMMERCE, SURVEY OF CURRENT       "
+"c              BUSINESS, DATA FOR 1921-1922:  ISSUE OF MARCH 1925, P. 27;    "
+"c              DATA FOR 1923-1935:  1932 ANNUAL SUPPLEMENT, PP. 266-267 AND  "
+"c              FOLLOWING ISSUES; ALSO SEE:  THE COMMODITY EXCHANGE, INC.,    "
+"c              MONTHLY STATISTICAL SUPPLEMENT TO THE DAILY MARKET REPORT,    "
+"c             "RAW SILK"                                                     "
+"c                                                                            "
+"c              NOTES:  DATA WERE COMPUTED FROM DATA REPORTED BY THE SILK     "
+"c              ASSOCIATION OF AMERICA COVERING FROM 35 TO 60 PER CENT OF     "
+"c              THE SILK MANUFACTURERS AND THROWSTERS, AVERAGING ABOUT 45     "
+"c              PER CENT FOR MOST OF THE YEAR 1924.  OWING TO THE VARYING     "
+"c              NUMBER OF MILLS REPORTING, THE ORIGINAL FIGURES HAVE BEEN     "
+"c              PRORATED UP TO 100 PER CENT BY DIVIDING THE STOCKS REPORTED   "
+"c              BY THE PERCENTAGE OF THE TRADE WHICH THEY ARE ESTIMATED TO    "
+"c              REPRESENT.                                                    "
+"c                   THE COMMODITY EXCHANGE QUOTES THE SILKWORM AS THE        "
+"c              SOURCE ON JULY 1933.  THE SILK ASSOCIATION OF AMERICA WAS     "
+"c              THEN SUCCEEDED BY THE NATIONAL FEDERATION OF TEXTILES WHICH   "
+"c              WAS QUOTED AS THE SOURCE BEGINNING IN NOVEMBER 1934.          "
+"c                  THE FIGURE FOR NOVEMBER 1929 WAS MISPRINTED IN THE SCB    "
+"c              AS 525.9, WHICH IS THE FIGURE FOR THE ACTUAL MILLS            "
+"c              REPORTING.  IT WAS ADJUSTED TO 100% OF THE INDUSTRY (29.7)    "
+"c              AND THEN IT CHECKED WITH COMMODITY EXCHANGE, INC., THE        "
+"c              SOURCE.                                                       "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1921.01
+1935.12
+13.8000
+12.4000
+11.3000
+13.5000
+16.3000
+17.3000
+20.4000
+18.0000
+15.5000
+13.7000
+15.7000
+15.4000
+18.4000
+14.1000
+14.9000
+15.2000
+13.0000
+12.3000
+12.7000
+12.6000
+14.2000
+17.3000
+17.9000
+19.5000
+20.5000
+20.8000
+20.7000
+20.1000
+17.8000
+15.3000
+16.3000
+16.1000
+19.0000
+18.2000
+19.1000
+17.8000
+20.5000
+20.3000
+17.8000
+19.6000
+18.1000
+16.8000
+17.4000
+19.0000
+21.5000
+22.7000
+25.0000
+21.9000
+25.1000
+24.3000
+27.8000
+26.5000
+27.1000
+28.2000
+26.5000
+28.2000
+28.2000
+30.1000
+30.6000
+30.3000
+32.1000
+31.1000
+28.5000
+25.9000
+25.3000
+20.3000
+18.7000
+19.3000
+18.5000
+22.8000
+22.8000
+23.3000
+24.9000
+22.1000
+21.2000
+22.6000
+19.0000
+18.1000
+16.0000
+22.2000
+22.1000
+26.0000
+26.5000
+24.3000
+26.7000
+27.6000
+23.1000
+24.4000
+23.5000
+24.7000
+22.2000
+24.4000
+22.8000
+26.7000
+25.4000
+22.8000
+25.8000
+25.0000
+25.9000
+23.1000
+24.6000
+23.2000
+21.0000
+25.9000
+29.6000
+28.2000
+29.7000
+23.6000
+25.4000
+21.4000
+21.5000
+22.1000
+20.3000
+19.8000
+18.0000
+20.5000
+21.2000
+23.0000
+24.9000
+24.2000
+22.2000
+23.1000
+22.2000
+20.4000
+18.2000
+18.7000
+17.0000
+21.1000
+20.0000
+23.2000
+23.4000
+24.7000
+25.2000
+20.5000
+27.2000
+26.3000
+26.0000
+25.5000
+20.0000
+25.0000
+22.2000
+22.8000
+24.3000
+22.4000
+23.4000
+22.1000
+20.2000
+21.2000
+20.2000
+22.2000
+21.5000
+23.1000
+24.5000
+23.1000
+23.2000
+24.8000
+23.1000
+22.4000
+22.6000
+21.9000
+21.7000
+20.4000
+19.5000
+18.5000
+20.0000
+20.8000
+20.4000
+21.4000
+17.6000
+NA
+NA
+NA
+NA
+NA
+-0.100000E+07
+NA
+NA
+NA
+NA
+NA

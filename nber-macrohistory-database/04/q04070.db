@@ -1,0 +1,120 @@
+"c           VAR 0032      04070 WP R MAT R 913-939               MD= 1E-37   "
+"c           REF 0032         LOC  249 WIDTH  9             DK   4 COL 62-70  "
+"c                                                                            "
+"c                                                                            "
+"c              WHOLESALE PRICE, RAW MATERIALS                                "
+"c              ------------------------------                                "
+"c                                                                            "
+"c              NBER SERIES:  04070                                           "
+"c              AREA COVERED:  FRANCE                                         "
+"c              UNITS:  JULY, 1914=100                                        "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1913-SECOND, 1934                 "
+"c              MONTHLY COVERAGE:  01/1913-08/1939                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DATA FOR 1913-1930 ARE FROM INDICES GENERAUX DU      "
+"c              MOVEMENT ECONOMIQUE EN FRANCE, 1901-1931, PP. 120-123.  DATA  "
+"c              FOR 1930-1939 ARE FROM BULLETIN DE LA STATISTIQUE GENERALE    "
+"c              DE LA FRANCE.                                                 "
+"c                                                                            "
+"c              NOTES:  SOURCE IS CALLED MATIERES INDUSTRIELLES, ENSEMBLE.    "
+"c              DATA ARE FOR 25 ARTICLES.                                     "
+"c                   FIGURE FOR JUNE, 1926 IS GIVEN IN THE BULLETIN AS 848    "
+"c              BUT HAS BEEN CORRECTED BY NBER TO 846.  FIGURE FOR APRIL,     "
+"c              1928 IS GIVEN IN THE BULLETIN AS 678 BUT HAS BEEN CORRECTED   "
+"c              TO 680.                                                       "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 2/26/94.                          "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1913.1
+1934.4
+316.000
+316.000
+316.000
+313.000
+311.000
+303.000
+314.000
+345.000
+405.000
+443.000
+474.000
+540.000
+611.000
+652.000
+651.000
+703.000
+801.000
+879.000
+950.000
+1066.00
+1167.00
+1205.00
+1259.00
+1275.00
+1134.00
+1060.00
+1170.00
+1369.00
+1784.00
+1912.00
+1759.00
+1533.00
+1214.00
+991.000
+1007.00
+1075.00
+989.000
+966.000
+1054.00
+1163.00
+1363.00
+1357.00
+1375.00
+1470.00
+1735.00
+1515.00
+1620.00
+1715.00
+1763.00
+1787.00
+1912.00
+2148.00
+2237.00
+2393.00
+2759.00
+2257.00
+2011.00
+1999.00
+2031.00
+2016.00
+2023.00
+2029.00
+2022.00
+2029.00
+2061.00
+1981.00
+1957.00
+1898.00
+1838.00
+1738.00
+1634.00
+1484.00
+1376.00
+1315.00
+1235.00
+1145.00
+1096.00
+1061.00
+1067.00
+1063.00
+1065.00
+1110.00
+1119.00
+1096.00
+1082.00
+1039.00
+NA
+NA

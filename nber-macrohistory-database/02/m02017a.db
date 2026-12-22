@@ -1,0 +1,114 @@
+"c           VAR 0437      02017 CMR&NDST R 919-925               MD= 1E-37   "
+"c           REF 0437         LOC 1789 WIDTH  9             DK  29 COL 35-43  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              TOTAL CONTRACTS AWARDED FOR COMMERCIAL AND INDUSTRIAL         "
+"c              BUILDINGS, VALUE, F.W. DODGE CORP.                            "
+"c              -----------------------------------------------------         "
+"c                                                                            "
+"c              NBER SERIES: 02017                                            "
+"c              AREA COVERED: U.S., 27 STATES                                 "
+"c              UNITS: MILLION CURRENT DOLLARS                                "
+"c              ANNUAL COVERAGE: NONE                                         "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: 01/1919-12/1925                             "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: F.W. DODGE CORP. FILES                                "
+"c                                                                            "
+"c              NOTES: SERIES 02017 IS PRESENTED HERE AS 4 VARIABLES: (1)     "
+"c              ORIGINAL DATA, 1919-25; (2) ORIGINAL DATA, 1923-28; (3)       "
+"c              ORIGINAL DATA, 1925-56; (4) ORIGINAL DATA, 1956-63.           "
+"c                  CONTENT IS COMMERCIAL, INDUSTRIAL, AND THEATER BUILDINGS  "
+"c              FOR 1919-56; THEATER BUILDINGS ARE EXCLUDED IN THE 1956-63    "
+"c              SEGMENTS. SEE INTRODUCTORY NOTES ON F. W. DODGE CORP. DATA    "
+"c              AND LIPSEY AND PRESTON, P. 234.                               "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-12
+1919.01
+1925.12
+26.0000
+23.6000
+36.9000
+55.1000
+73.9000
+95.5000
+103.200
+109.900
+73.3000
+127.000
+111.000
+112.100
+126.000
+107.700
+150.300
+113.700
+106.600
+94.7000
+72.1000
+63.5000
+74.1000
+54.7000
+52.7000
+32.5000
+37.9000
+29.3000
+38.0000
+49.4000
+53.3000
+41.2000
+47.9000
+48.8000
+55.5000
+56.4000
+42.8000
+36.0000
+40.1000
+49.9000
+69.8000
+81.0000
+84.3000
+70.9000
+71.1000
+97.4000
+70.1000
+59.2000
+57.6000
+44.5000
+46.9000
+52.8000
+76.3000
+74.3000
+93.1000
+61.9000
+53.8000
+41.7000
+56.6000
+52.9000
+55.3000
+59.7000
+45.4000
+56.3000
+77.6000
+60.1000
+65.3000
+69.5000
+53.8000
+50.5000
+58.8000
+67.2000
+72.0000
+63.3000
+80.7000
+44.7000
+76.6000
+101.200
+95.4000
+106.500
+82.4000
+121.900
+115.100
+84.4000
+93.4000
+85.3000

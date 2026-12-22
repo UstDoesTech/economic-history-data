@@ -1,0 +1,225 @@
+"c           VAR 0081      05048 RAW CAT 3R 918-932               MD= 1E-37   "
+"c           REF 0081         LOC  690 WIDTH  9             DK  11 COL 62-70  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              RAW CATTLE HIDE STOCKS IN ALL HANDS, END OF MONTH             "
+"c              -------------------------------------------------             "
+"c                                                                            "
+"c              NBER SERIES:  05048                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF HIDES                                     "
+"c              ANNUAL COVERAGE:  1919-1932                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  12/1918-06/1920, 09/1920-12/1932           "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DATA FOR DECEMBER 1918-JUNE 1920:  MERCHANTS'        "
+"c              NATIONAL BANK OF BOSTON, MONTHLY STATISTICAL SUMMARY ON THE   "
+"c              HIDE AND LEATHER INDUSTRY, 1920-1921, SEE MONTHLY CHARTS ON   "
+"c             "STOCKS OF CATTLE HIDES IN U.S."; DATA FOR SEPTEMBER           "
+"c              1920-1921:  U.S. DEPARTMENT OF AGRICULTURE, STATISTICAL       "
+"c              BULLETIN NO. 20, P. 291; DATA FOR 1922-APRIL 1932:  SURVEY    "
+"c              OF CURRENT BUSINESS, JANUARY 1935, P. 19, AND 1938            "
+"c              SUPPLEMENT, P. 124; DATA FOR MAY-DECEMBER 1932:  TANNERS'     "
+"c              COUNCIL OF AMERICA; ALTERNATE SOURCE FOR 1932:  COMMODITY     "
+"c              EXCHANGE INC.,"HIDES", JANUARY 1939                           "
+"c                                                                            "
+"c              NOTES:  SERIES 05048 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1918-1932  (2)--ORIGINAL DATA, "
+"c              1933-1945.                                                    "
+"c                   DATA REPRESENT STOCKS HELD BY PACKERS AND BUTCHERS,      "
+"c              TANNERS, DEALERS AND IMPORTERS (OR IN TRANSIT TO THEM.)       "
+"c              DATA DO NOT INCLUDE FOREIGN TANNED HIDES.                     "
+"c                   DATA FOR JULY 1921-APRIL 1932 WERE CHECKED MONTH BY      "
+"c              MONTH WITH THE MONTHLY"REPORT ON HIDES, SKINS, AND LEATHER"   "
+"c              OF THE U.S. DEPARTMENT OF COMMERCE.                           "
+"c                   DATA BEGINNING MAY 1932, FROM THE TANNERS' COUNCIL OF    "
+"c              AMERICA, ARE SLIGHTLY DIFFERENT FROM THE U.S. CENSUS BUREAU   "
+"c              DATA IN COVERAGE, AS BUTCHERS' STOCKS ARE OMITTED.  FIGURES,  "
+"c              HOWEVER, WERE RAISED TO THE LEVEL OF THE CENSUS FIGURES.      "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1918.01
+1932.12
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+6.47000
+5.92000
+5.79000
+5.11000
+5.26000
+4.55000
+4.70000
+4.97000
+5.50000
+6.16000
+6.44000
+6.92000
+7.35000
+6.77000
+6.56000
+6.56000
+6.07000
+5.85000
+6.21000
+NA
+NA
+5.92000
+6.77000
+7.16000
+7.79000
+7.90000
+7.94000
+7.81000
+7.41000
+7.44000
+7.06000
+6.45000
+6.49000
+6.09000
+5.99000
+5.90000
+5.82000
+6.05000
+5.76000
+5.66000
+5.55000
+5.36000
+5.35000
+5.37000
+5.34000
+5.52000
+5.84000
+6.16000
+6.35000
+6.38000
+6.65000
+6.50000
+6.23000
+6.35000
+6.09000
+5.93000
+5.64000
+5.49000
+5.28000
+5.23000
+5.09000
+4.94000
+4.83000
+4.69000
+4.28000
+4.12000
+3.96000
+3.77000
+3.76000
+3.78000
+4.06000
+4.26000
+4.58000
+4.75000
+4.75000
+4.50000
+4.24000
+3.94000
+3.71000
+3.73000
+3.64000
+3.56000
+3.76000
+4.05000
+4.25000
+4.51000
+4.53000
+4.24000
+4.28000
+4.31000
+4.43000
+4.27000
+4.12000
+4.12000
+4.12000
+4.10000
+3.88000
+3.88000
+3.61000
+3.47000
+3.16000
+3.23000
+3.14000
+3.22000
+3.38000
+3.52000
+3.73000
+3.78000
+3.68000
+3.71000
+3.65000
+3.54000
+3.46000
+3.60000
+3.57000
+3.54000
+3.58000
+3.70000
+3.82000
+3.92000
+4.03000
+3.99000
+3.83000
+3.71000
+3.75000
+3.66000
+3.57000
+3.54000
+3.68000
+3.70000
+3.80000
+4.01000
+4.01000
+4.03000
+3.93000
+3.97000
+3.97000
+4.06000
+4.08000
+3.95000
+3.87000
+3.97000
+4.13000
+4.14000
+4.32000
+4.28000
+4.10000
+4.06000
+4.02000
+3.94000
+3.81000
+3.75000
+3.86000
+4.02000
+3.95000
+4.03000
+4.31000
+4.46000
+4.33000
+4.33000
+4.23000
+4.29000
+4.23000
+4.21000
+4.21000
+4.20000
+4.13000
+4.04000
+4.01000

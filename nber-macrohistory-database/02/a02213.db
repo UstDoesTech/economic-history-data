@@ -1,0 +1,108 @@
+"c           VAR 0116      02213 PUB CNST   889-955               MD= 1E-37   "
+"c           REF 0116         LOC 1024 WIDTH  9             DK  17 COL 26-34  "
+"c                                                                            "
+"c                                                                            "
+"c              NET PUBLIC CONSTRUCTION, EXCLUDING MILITARY, KUZNETS          "
+"c              (CURRENT DOLLARS)                                             "
+"c              ----------------------------------------------------          "
+"c                                                                            "
+"c              NBER SERIES:  02213                                           "
+"c              AREA COVERED:  U.S. (SEE NOTE)                                "
+"c              UNITS:  MILLION CURRENT DOLLARS                               "
+"c              ANNUAL COVERAGE:  1889-1955                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  SIMON KUZNETS,"CAPITAL IN THE AMERICAN ECONOMY:      "
+"c              ITS FORMATION AND FINANCING," (PRINCETON UNIVERSITY PRESS     "
+"c              FOR NBER, 1961)                                               "
+"c                                                                            "
+"c              NOTES:    THIS SERIES WAS DERIVED BY SUBTRACTING              "
+"c              DEPRECIATION FROM"GROSS PUBLIC CONSTRUCTION, EXCLUDING        "
+"c              MILITARY," CURRENT DOLLARS, SERIES 02151.  THE DEPRECIATION   "
+"c              FIGURES WERE DERIVED AS THE SUM OF SEPARATE ESTIMATES FOR     "
+"c              SEWER AND HIGHWAY CONSTRUCTION, ON THE ONE HAND, AND ALL      "
+"c              OTHER GOVERNMENT NONMILITARY CONSTRUCTION ON THE OTHER.  THE  "
+"c              LIFE FOR SEWERS AND HIGHWAYS WAS ASSUMED TO BE TWENTY-FIVE    "
+"c              YEARS, AND ALL OTHER GOVERNMENT CONSTRUCTION, FIFTY YEARS.    "
+"c                  DEPRECIATION IN CURRENT PRICES WAS DERIVED BY             "
+"c              MULTIPLYING THE DEPRECIATION SERIES IN 1929 PRICES BY THE     "
+"c              PRICE INDEX CALCULATED FOR THE GIVEN TYPE OF CONSTRUCTION,    "
+"c              DESCRIBED IN THE NOTES TO KUZNETS, TABLE R-30.                "
+"c                  FOR FURTHER INFORMATION SEE THE INTRODUCTORY              "
+"c              DOCUMENTATION, THE SOURCE WORK CITED ABOVE, AND LIPSEY &      "
+"c              PRESTON, P. 254.                                              "
+"c
+"c              ORIGINALS MISSING; NOT PROOFREAD.
+"c
+"c           ...............................................................  "
+-1
+1889.
+1955.
+63.0000
+66.0000
+68.0000
+71.0000
+74.0000
+75.0000
+74.0000
+75.0000
+78.0000
+84.0000
+96.0000
+110.000
+114.000
+123.000
+170.000
+210.000
+206.000
+208.000
+274.000
+324.000
+300.000
+317.000
+359.000
+327.000
+340.000
+388.000
+425.000
+353.000
+247.000
+161.000
+264.000
+376.000
+825.000
+985.000
+808.000
+1068.00
+1283.00
+1247.00
+1458.00
+1495.00
+1438.00
+1793.00
+1608.00
+932.000
+488.000
+847.000
+860.000
+2007.00
+1473.00
+1724.00
+2002.00
+1490.00
+2134.00
+3172.00
+1082.00
+-359.000
+-895.000
+-774.000
+-241.000
+675.000
+2248.00
+2662.00
+3847.00
+4460.00
+4765.00
+5353.00
+5074.00

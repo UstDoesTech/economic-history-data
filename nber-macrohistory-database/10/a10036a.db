@@ -1,0 +1,59 @@
+"c           VAR 0214      10036 NET RAN 1R 866-894               MD= 1E-37   "
+"c           REF 0214         LOC 1887 WIDTH  9             DK  30 COL 62-70  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              NET SAVINGS OF LIFE INSURANCE POLICY HOLDERS                  "
+"c              --------------------------------------------                  "
+"c                                                                            "
+"c              NBER SERIES:  10036                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1866-1894                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  COMPUTED BY NBER FROM THE INSURANCE YEARBOOK, LIFE   "
+"c              INSURANCE VOLUME, TABLES ON"AGGREGATES," 1895/1896            "
+"c                                                                            "
+"c              NOTES:  SERIES 10036 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1866-1894  (2)--ORIGINAL       "
+"c              DATA, 1888-1944.                                              "
+"c                   DATA FOR THIS PERIOD REFER TO COMPANIES REPORTING TO     "
+"c              THE NEW YORK INSURANCE DEPARTMENT; DATA FOR THE PERIOD        "
+"c              1888-1944 REFER TO ALL COMPANIES.                             "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1866.
+1894.
+15.9000
+21.8000
+25.5000
+32.4000
+36.1000
+36.5000
+37.7000
+38.1000
+37.4000
+36.4000
+27.8000
+20.6000
+12.8000
+16.2000
+13.8000
+17.3000
+20.7000
+21.7000
+20.4000
+25.0000
+35.8000
+38.5000
+44.3000
+54.0000
+61.6000
+67.1000
+69.1000
+65.0000
+75.5000

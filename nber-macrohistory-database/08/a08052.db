@@ -1,0 +1,60 @@
+"c           VAR 0335      08052 PLA MILL A 890-926               MD= 1E-37   "
+"c           REF 0335         LOC  249 WIDTH  9             DK   5 COL 17-25  "
+"c                                                 EXP DEC=  3                "
+"c                                                                            "
+"c              AVERAGE HOURLY EARNINGS IN PLANING MILLS                      "
+"c              ----------------------------------------                      "
+"c                                                                            "
+"c              NBER SERIES:  08052                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  DOLLARS                                               "
+"c              ANNUAL COVERAGE:  1890-1926                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  P.H. DOUGLAS,"REAL WAGES IN THE UNITED STATES,       "
+"c              1890-1926", P. 96.                                            "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1890.
+1926.
+0.293000
+0.296000
+0.296000
+0.295000
+0.287000
+0.290000
+0.295000
+0.296000
+0.300000
+0.306000
+0.313000
+0.321000
+0.332000
+0.345000
+0.348000
+0.352000
+0.363000
+0.375000
+0.369000
+0.370000
+0.382000
+0.387000
+0.393000
+0.397000
+0.404000
+0.409000
+0.428000
+0.458000
+0.509000
+0.604000
+0.875000
+0.953000
+0.875000
+0.943000
+1.02700
+1.02500
+1.02700

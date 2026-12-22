@@ -1,0 +1,116 @@
+"c           VAR 0415      01086 TOBACCO 3R 949-955               MD= 1E-37   "
+"c           REF 0415         LOC 3696 WIDTH  9             DK  59 COL 44-52  "
+"c                                                                            "
+"c                                                                            "
+"c              TOBACCO CONSUMPTION, LARGE CIGARS                             "
+"c              ---------------------------------                             "
+"c                                                                            "
+"c              NBER SERIES:  01086                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF CIGARS                                    "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1949-08/1955                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  1949 AND 1950 DATA (UNPUBLISHED) FURNISHED BY        "
+"c              OFFICE OF BUSINESS ECONOMICS, LETTER OF 12/1/1955; 1951-1955  "
+"c              DATA ARE FROM SUPPLEMENT TO THE SURVEY OF CURRENT BUSINESS,   "
+"c              1955 EDITION, AND MONTHLY ISSUES OF THE SCB.                  "
+"c                                                                            "
+"c              NOTES:  SERIES 01086 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA,1915-1951 (2)--ORIGINAL DATA,   "
+"c              1949-1955.                                                    "
+"c                   THE FIGURES ARE BASED ON THE NUMBER OF STAMPS USED BY    "
+"c              MANUFACTURERS AND COMPILED BY THE OFFICE OF BUSINESS          "
+"c              ECONOMICS, CURRENT BUSINESS ANALYSIS DIVISION.                "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1949.01
+1955.12
+401.000
+392.000
+441.000
+410.000
+451.000
+473.000
+395.000
+508.000
+498.000
+491.000
+520.000
+379.000
+393.000
+401.000
+432.000
+383.000
+436.000
+460.000
+414.000
+543.000
+474.000
+509.000
+530.000
+366.000
+442.000
+416.000
+407.000
+418.000
+484.000
+483.000
+423.000
+501.000
+455.000
+527.000
+562.000
+382.000
+450.000
+439.000
+439.000
+464.000
+483.000
+492.000
+468.000
+493.000
+499.000
+548.000
+528.000
+448.000
+431.000
+418.000
+469.000
+478.000
+508.000
+501.000
+464.000
+498.000
+519.000
+540.000
+548.000
+444.000
+402.000
+407.000
+477.000
+446.000
+484.000
+510.000
+435.000
+527.000
+503.000
+501.000
+573.000
+426.000
+408.000
+400.000
+468.000
+446.000
+516.000
+510.000
+414.000
+536.000
+NA
+NA
+NA
+NA

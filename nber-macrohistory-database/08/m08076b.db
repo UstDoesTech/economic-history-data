@@ -1,0 +1,129 @@
+"c           VAR 0231      08076 PA MCHRY R 947-954               MD= 1E-37   "
+"c           REF 0231         LOC 2040 WIDTH  9             DK  33 COL 26-34  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              FACTORY PAYROLLS, MACHINERY                                   "
+"c              ---------------------------                                   "
+"c                                                                            "
+"c              NBER SERIES:  08076                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLLIONS OF DOLLARS                                  "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:   01/1947-03/1954                           "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DERIVED FROM BUREA OF LABOR STATISTICS DATA BY       "
+"c              NBER, SEE THE FOLLOWING NOTE.                                 "
+"c                                                                            "
+"c              NOTES:  SERIES 08076 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1919-1942  (2)--ORIGINAL DATA, "
+"c              1947-1954.                                                    "
+"c                   DATA WERE DERIVED BY ADDING PRODUCTION WORKER PAYROLLS   "
+"c              IN MANUFACTURING OF MACHINERY, EXCEPT ELECTRICAL, TO          "
+"c              PRODUCTION WORKER PAYROLLS IN MANUFACTURING OF ELECTRICAL     "
+"c              MACHINERY. PAYROLLS IN BOTH SERIES REPRESENT THE NUMBER OF    "
+"c              PRODUC- TION WORKERS MULTIPLIED BY AVERAGE WEEKLY EARNINGS    "
+"c              (SEE SERIES 08018 AND 08076.)                                 "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1947.01
+1954.12
+100.400
+100.850
+102.210
+100.970
+101.760
+104.060
+100.640
+101.200
+105.280
+107.390
+108.420
+111.970
+110.230
+109.510
+109.530
+106.190
+105.640
+108.270
+105.710
+108.650
+109.990
+111.550
+111.040
+111.300
+106.710
+104.230
+100.420
+94.5400
+90.4700
+87.5200
+84.2500
+84.4100
+87.3700
+87.6300
+85.5400
+90.1700
+91.2700
+94.4900
+97.1900
+100.840
+104.050
+105.530
+107.160
+113.660
+116.220
+127.070
+131.060
+136.860
+137.310
+140.230
+144.030
+144.880
+144.570
+146.140
+140.780
+140.560
+146.030
+148.540
+150.880
+156.060
+157.140
+156.770
+157.580
+154.490
+153.440
+153.320
+142.760
+145.850
+154.050
+159.350
+163.650
+172.570
+173.450
+175.140
+179.000
+176.710
+173.560
+172.030
+166.270
+166.010
+166.600
+166.600
+163.350
+162.670
+156.940
+156.640
+153.200
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

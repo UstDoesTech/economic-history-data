@@ -1,0 +1,105 @@
+"c           VAR 0136      02246 TTL BLD    868-935               MD= 1E-37   "
+"c           REF 0136         LOC 1204 WIDTH  9             DK  20 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              INDEX OF VALUE OF TOTAL NEW BUILDING, LONG                    "
+"c              ------------------------------------------                    "
+"c                                                                            "
+"c              NBER SERIES:  02246                                           "
+"c              AREA COVERED:  U.S., 1 TO 17 CITIES                           "
+"c              UNITS:  1920-1930 = 100 (SEE BELOW)                           "
+"c              ANNUAL COVERAGE:  1868-1935                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  CLARENCE D. LONG, JR.,"BUILDING CYCLES AND THE       "
+"c              THEORY OF INVESTMENT,"  (PRINCETON UNIVERSITY PRESS, 1940)    "
+"c              APPENDIX B, SECTION 2                                         "
+"c                                                                            "
+"c              NOTES:  THIS SERIES AND SERIES 02247 AND 02248 ARE BASED ON   "
+"c              THE SAME LIST OF CITIES. (SEE INTRODUCTORY NOTES ON LONG      "
+"c              SERIES AND THE SOURCE WORK CITED ABOVE.)  THE COVERAGE        "
+"c              CONSISTED OF MANHATTAN ONLY THROUGH 1874, AND WAS INCREASED   "
+"c              GRADUALLY THEREAFTER UNTIL THE FULL COMPLEMENT OF             "
+"c              TWENTY-SEVEN CITIES WAS INCLUDED IN 1911.  VALUE OF           "
+"c              ALTERATIONS IN THESE CITIES IS SHOWN IN THE SOURCE AS A       "
+"c              SEPARATE SERIES. THE BASE IS THE ANNUAL AVERAGE IN 1920-1930  "
+"c              OF THE AGGREGATE VALUE OF BUILDING, IN THE RESPECTIVE         "
+"c              CATEGORIES, IN THE CITIES INCLUDED IN THE INDEX FOR THE       "
+"c              PARTICULAR YEAR BEING MEASURED.  SEE ALSO LONG'S INDEX OF     "
+"c              VALUE. TOTAL NEW BUILDING, ADJUSTED BY COLEAN AND NEWCOMB     "
+"c              (SERIES 02253).                                               "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c           ...............................................................  "
+-1
+1868.
+1935.
+10.0000
+11.0000
+10.0000
+12.0000
+8.00000
+7.00000
+5.00000
+6.00000
+5.00000
+4.00000
+4.00000
+6.00000
+8.00000
+11.0000
+12.0000
+12.0000
+11.0000
+12.0000
+16.0000
+17.0000
+15.0000
+19.0000
+21.0000
+16.0000
+18.0000
+16.0000
+14.0000
+20.0000
+17.0000
+19.0000
+14.0000
+22.0000
+13.0000
+21.0000
+19.0000
+19.0000
+24.0000
+36.0000
+34.0000
+28.0000
+24.0000
+36.0000
+34.0000
+33.0000
+36.0000
+30.0000
+27.0000
+30.0000
+38.0000
+23.0000
+11.0000
+46.0000
+46.0000
+60.0000
+94.0000
+113.000
+122.000
+144.000
+138.000
+117.000
+119.000
+92.0000
+54.0000
+42.0000
+15.0000
+8.00000
+9.00000
+18.0000

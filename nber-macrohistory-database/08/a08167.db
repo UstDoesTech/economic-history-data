@@ -1,0 +1,46 @@
+"c           VAR 0029      08167 INC CURR A 919-938               MD= 1E-37   "
+"c           REF 0029         LOC  222 WIDTH  9             DK   4 COL 35-43  "
+"c                                                                            "
+"c                                                                            "
+"c              NATIONAL INCOME IN CURRENT PRICES                             "
+"c              ---------------------------------                             "
+"c                                                                            "
+"c              NBER SERIES:  08167                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1919-1938                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  SIMON KUZNETS, NATIONAL INCOME AND ITS COMPOSITION,  "
+"c              1919-1938, VOLUME I, P. 322, TABLE 58.                        "
+"c                                                                            "
+"c              NOTES:  THE 1934 FIGURE IS AN AVERAGE OF TWO FIGURES. SEE P.  "
+"c              321 OF THE SOURCE FOR AN EXPLANATION.                         "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1919.
+1938.
+64203.0
+74232.0
+59412.0
+60707.0
+71626.0
+72095.0
+76047.0
+81551.0
+80051.0
+81678.0
+87234.0
+77319.0
+60300.0
+42932.0
+42183.0
+49548.0
+54406.0
+62864.0
+70494.0
+65461.0

@@ -1,0 +1,104 @@
+"c           VAR 0065      01037E FICROP 1R 866-941               MD= 1E-37   "
+"c           REF 0065         LOC  546 WIDTH  9             DK   9 COL 44-52  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              ACREAGE OF FIVE CROPS                                         "
+"c              ---------------------                                         "
+"c                                                                            "
+"c              NBER SERIES:  01037E                                          "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF ACRES HARVESTED                           "
+"c              ANNUAL COVERAGE:  1866-1941                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. DEPARTMENT OF AGRICULTURE,"AGRICULTURAL         "
+"c              STATISTICS", 1941, 1942, AND 1945; EXCEPT 1866-1910 DATA FOR  "
+"c              WHEAT ACREAGE, WHICH WAS TAKEN FROM THE FOOD RESEARCH         "
+"c              INSTITUTE,"WHEAT STUDIES", JUNE 1926.                         "
+"c                                                                            "
+"c              NOTES:  DATA ARE FOR WHEAT, OATS, COTTON, POTATOES, AND       "
+"c              CORN.                                                         "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c                                                                            "
+-1
+1866.
+1941.
+71.0000
+74.3000
+77.8000
+80.7000
+85.9000
+91.1000
+94.6000
+97.6000
+104.000
+112.300
+118.200
+124.700
+129.400
+134.500
+137.600
+139.400
+143.800
+148.000
+153.900
+157.100
+163.900
+167.100
+173.900
+177.100
+173.100
+181.600
+177.700
+179.700
+182.900
+192.400
+194.900
+198.200
+199.800
+207.400
+208.400
+210.600
+209.800
+209.500
+207.700
+209.700
+212.100
+209.700
+210.900
+214.700
+221.000
+226.800
+223.200
+228.100
+229.600
+233.100
+229.600
+235.300
+244.400
+247.600
+244.200
+245.600
+237.300
+237.200
+237.400
+245.100
+246.400
+239.900
+245.600
+245.600
+249.400
+247.000
+249.700
+224.600
+195.300
+218.400
+208.800
+230.300
+224.500
+201.100
+201.700
+204.700

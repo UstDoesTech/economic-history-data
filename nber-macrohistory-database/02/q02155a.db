@@ -1,0 +1,68 @@
+"c           VAR 0044      02155 PVT STRC R 939-946               MD= 1E-37   "
+"c           REF 0044         LOC  376 WIDTH  9             DK   6 COL 71-79  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              GROSS PRIVATE DOMESTIC INVESTMENT IN STRUCTURES, OFFICE OF    "
+"c              BUSINESS ECONOMICS                                            "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  02155                                           "
+"c              AREA COVERED:  U.S. (SEE NOTE)                                "
+"c              UNITS:  BILLION CURRENT DOLLARS, ANNUAL RATE                  "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  03/1939-12/1946                          "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  1939-45,"NATIONAL INCOME," A SUPPLEMENT TO "SURVEY   "
+"c              OF CURRENT BUSINESS," DEPT OF COMM., 1954; 1946,"SURVEY OF    "
+"c              CURRENT BUSINESS," JULY 1958.                                 "
+"c                                                                            "
+"c              NOTES:  SERIES 02155 IS PRESENTED HERE AS 4 VARIABLES:  (1)   "
+"c              ORIGINAL DATA, QUARTERLY, 1939-46; (2) ORIGINAL DATA,         "
+"c              QUARTERLY, 1946-67; (3) ANNUAL DATA, 1921-39; (7) ANNUAL DATA,"
+"c              1929-63.                                                      "
+"c                  THIS SERIES REPRESENTS THE INVESTMENT-IN-STRUCTURES       "
+"c              COMPONENT OF GROSS PRIVATE DOMESTIC INVESTMENT INCLUDED IN    "
+"c              THE NATIONAL INCOME AND PRODUCT ACCOUNTS, PREPARED BY THE     "
+"c              NATIONAL INCOME DIVISION, OFFICE OF BUSINESS ECONOMICS, U.S.  "
+"c              DEPT. OF COMMERCE.                                            "
+"c                  FOR FURTHER INFORMATION, CONSULT LIPSEY AND PRESTON,      "
+"c              PP. 272-273.                                                  "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "                    "
+"c           ...............................................................  "
+-4
+1939.1
+1946.4
+4.00000
+4.80000
+5.20000
+5.20000
+4.00000
+5.20000
+6.40000
+6.00000
+5.20000
+6.80000
+8.00000
+6.80000
+4.40000
+4.40000
+3.20000
+2.80000
+2.00000
+2.40000
+2.80000
+2.40000
+2.40000
+2.80000
+3.20000
+2.80000
+2.40000
+3.20000
+4.40000
+5.20000
+7.20000
+10.8000
+13.6000
+12.8000

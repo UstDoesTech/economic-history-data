@@ -1,0 +1,47 @@
+"c           VAR 0087      02184 NON-RES    946-963               MD= 1E-37   "
+"c           REF 0087         LOC  763 WIDTH  9             DK  13 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              PRIVATE NONFARM NONRESIDENTIAL BUILDING, BLS-DEPARTMENT OF    "
+"c              COMMERCE (CONSTANT DOLLARS)                                   "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  02184                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLION 1957-59 DOLLARS                               "
+"c              ANNUAL COVERAGE:  1946-63                                     "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUREAU OF THE CENSUS PUBLICATIONS (SEE V084)         "
+"c                                                                            "
+"c              NOTES: SERIES 02184 IS PRESENTED HERE AS 4 VARIABLES:  (1)    "
+"c              ORIGINAL DATA, 1915-46; (2) SEASONALLY ADJUSTED DATA,         "
+"c              1939-46; (3) SEASONALLY ADJUSTED DATA, 1946-63; (4) ORIGINAL  "
+"c              DATA, ANNUAL ONLY, 1946-63.                                   "
+"c                  SEE V184                                                  "
+"c                                                                            "
+"c              ORIGINALS MISSING; NOT PROOFREAD.                             "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1946.
+1963.
+6498.00
+4994.00
+5210.00
+4718.00
+5321.00
+6641.00
+6071.00
+6694.00
+7287.00
+8668.00
+9501.00
+9774.00
+8679.00
+8614.00
+9690.00
+10004.0
+10490.0
+10476.0

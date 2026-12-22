@@ -1,0 +1,53 @@
+"c           VAR 0142      01016 POTATO  1A 878-898               MD= 1E-37   "
+"c           REF 0142         LOC 1239 WIDTH  9             DK  20 COL 44-52  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              POTATO CROP                                                   "
+"c              -----------                                                   "
+"c                                                                            "
+"c              NBER SERIES:  01016                                           "
+"c              AREA COVERED:  GERMANY                                        "
+"c              UNITS:  MILLIONS OF BUSHELS                                   "
+"c              ANNUAL COVERAGE:  1878-1898                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:   DATA FOR 1878-1885:  STATISTICHES HANDBUCH, I,      "
+"c              1907, P. 148.  DATA FOR 1886-1898:  STATISTICHES JAHRBUCH.    "
+"c                                                                            "
+"c              NOTES:  SERIES 01016 IS PRESENTED HERE AS FOUR                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1878-1898  (2)--ORIGINAL       "
+"c              DATA, 1893-1917  (3)--ORIGINAL DATA, 1911-1934                "
+"c              (4)--ORIGINAL DATA, 1929-1938.                                "
+"c                   DATA CONVERTED BY NBER, TO BUSHELS FROM METRIC TONS.     "
+"c              ONE METRIC TON=36.743 AMERICAN BUSHELS OF 60 LBS.             "
+"c                   DATA REPRESENT ESTIMATES MADE BY COMMUNAL AUTHORITIES.   "
+"c                                                                            "
+"c              NOT CHECKED AGAINST ORIGINALS.                                "
+"c              START YEAR IN ANNUAL COVERAGE COMMENT LINE CHANGED FROM 1978  "
+"c              TO 1878 BY JROTH@NBER.ORG 5/11/2001                           "
+"c           ...............................................................  "
+-1
+1878.
+1898.
+868.600
+696.300
+717.000
+939.400
+665.900
+917.800
+884.600
+1029.40
+923.800
+928.600
+805.100
+977.500
+856.900
+681.900
+1028.40
+1186.00
+1067.30
+1167.90
+1075.80
+1095.00
+1168.10

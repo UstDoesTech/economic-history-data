@@ -1,0 +1,67 @@
+"c           VAR 0097      01283 PASTURE 1R 910-950               MD= 1E-37   "
+"c           REF 0097         LOC  834 WIDTH  9             DK  14 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              INDEX OF CROP PRODUCTION, ALL CROPS INCLUDING PASTURE         "
+"c              -----------------------------------------------------         "
+"c                                                                            "
+"c              NBER SERIES:  01283                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  1935-1939=100                                         "
+"c              ANNUAL COVERAGE:  1910-1950                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DATA FOR 1910-1947:  U.S. DEPARTMENT OF              "
+"c              AGRICULTURE, BUREAU OF AGRICULTURAL ECONOMICS, STATISTICAL    "
+"c              BULLETIN NO. 83,"FARM PRODUCTION, PRACTICES, COSTS, AND       "
+"c              RETURNS", OCTOBER 1949, TABLE 1.  DATA FOR 1948-1949:         "
+"c             "AGRICULTURAL STATISTICS".                                     "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1910.
+1950.
+87.0000
+85.0000
+97.0000
+86.0000
+95.0000
+98.0000
+88.0000
+95.0000
+95.0000
+95.0000
+104.000
+89.0000
+96.0000
+96.0000
+96.0000
+99.0000
+101.000
+99.0000
+103.000
+100.000
+96.0000
+106.000
+102.000
+92.0000
+76.0000
+97.0000
+83.0000
+110.000
+105.000
+105.000
+108.000
+111.000
+123.000
+116.000
+122.000
+120.000
+127.000
+120.000
+136.000
+132.000
+127.000

@@ -1,0 +1,214 @@
+"c           VAR 0783      08026 ILLINI  3R 920-934               MD= 1E-37   "
+"c           REF 0783         LOC 1608 WIDTH  9             DK  26 COL 35-43  "
+"c                                                                            "
+"c                                                                            "
+"c              POSITIONS OPEN, ILLINOIS FREE EMPLOYMENT OFFICES              "
+"c              ------------------------------------------------              "
+"c                                                                            "
+"c              NBER SERIES:  08026                                           "
+"c              AREA COVERED:  U.S.--ILLINOIS                                 "
+"c              UNITS:  NUMBER OF POSITIONS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  08/1920-12/1934                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  ILLINOIS DEPARTMENT OF LABOR, THE LABOR BULLETIN     "
+"c              (CALLED THE EMPLOYMENT BULLETIN BEFORE JULY, 1923), EXCEPT    "
+"c              DATA FOR 1933 WHICH WAS FURNISHED DIRECTLY FROM THE ILLINOIS  "
+"c              STATE EMPLOYMENT SERVICE, BECAUSE THE LABOR BULLETIN CEASED   "
+"c              PUBLICATION FROM FEBRUARY, 1933-DECEMBER, 1934.               "
+"c                                                                            "
+"c              NOTES:  DATA COVER MALES AND FEMALES. IN SEPTEMBER, 1932 THE  "
+"c              SERIES NAME IN THE SOURCE CHANGES FROM"HELP WANTED" TO        "
+"c             "POSITIONS OPEN". 1932 DATA INCLUDES "RELIEF" OPENINGS NOT     "
+"c              AVAILABLE SEPERATELY.                                         "
+"c                   THE VAST INCREASE IN DECEMBER, 1933 IS THE RESULT OF     "
+"c              THE OPENING OF CIVIL WORKS ADMINISTRATION AND OTHER           "
+"c              GOVERNMENT POSITIONS, WITH COOK COUNTY EXCLUDED.              "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1920.01
+1934.12
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+24635.0
+22891.0
+20375.0
+14540.0
+10096.0
+9286.00
+7954.00
+10829.0
+11311.0
+10035.0
+10947.0
+9640.00
+9704.00
+11025.0
+13034.0
+10500.0
+8649.00
+9732.00
+9413.00
+13340.0
+15854.0
+25019.0
+25662.0
+19801.0
+19346.0
+21411.0
+24869.0
+20131.0
+17053.0
+17356.0
+18313.0
+25649.0
+32199.0
+31189.0
+26831.0
+21025.0
+20285.0
+20858.0
+21863.0
+15967.0
+11018.0
+12030.0
+12057.0
+12725.0
+16965.0
+13773.0
+11825.0
+11697.0
+11557.0
+13844.0
+14171.0
+12686.0
+11813.0
+10985.0
+9629.00
+13012.0
+15763.0
+14549.0
+15259.0
+15153.0
+15378.0
+19779.0
+19767.0
+17724.0
+13034.0
+11459.0
+10264.0
+15739.0
+18733.0
+21325.0
+18799.0
+17997.0
+18785.0
+21971.0
+20686.0
+17273.0
+13214.0
+11363.0
+9794.00
+13997.0
+14555.0
+15249.0
+13556.0
+13540.0
+13795.0
+15930.0
+14054.0
+11551.0
+9807.00
+8901.00
+8054.00
+11305.0
+12388.0
+14457.0
+12053.0
+13509.0
+14905.0
+16035.0
+17451.0
+13019.0
+11829.0
+11855.0
+10308.0
+13733.0
+17365.0
+18336.0
+15656.0
+16820.0
+17239.0
+17309.0
+16373.0
+12569.0
+11723.0
+9620.00
+8153.00
+10474.0
+12096.0
+10953.0
+8960.00
+8265.00
+7733.00
+8843.00
+9540.00
+8723.00
+8818.00
+8407.00
+7401.00
+9213.00
+10005.0
+8587.00
+8612.00
+8796.00
+7484.00
+8966.00
+8282.00
+8022.00
+9189.00
+9394.00
+9889.00
+11173.0
+13315.0
+10100.0
+10412.0
+8634.00
+10036.0
+10419.0
+10151.0
+10361.0
+11374.0
+12086.0
+11900.0
+6697.00
+7280.00
+8188.00
+8768.00
+8194.00
+8858.00
+8415.00
+7454.00
+6818.00
+34177.0
+8703.00
+6069.00
+7774.00
+8179.00
+10448.0
+10308.0
+8599.00
+7626.00
+7309.00
+7835.00
+6531.00
+6546.00

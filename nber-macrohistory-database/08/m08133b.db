@@ -1,0 +1,127 @@
+"c           VAR 0188      08133 PAY FURN R 947-954               MD= 1E-37   "
+"c           REF 0188         LOC 1653 WIDTH  9             DK  27 COL 17-25  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              FACTORY PAYROLLS FURNITURE AND FIXTURES                       "
+"c              ---------------------------------------                       "
+"c                                                                            "
+"c              NBER SERIES:   08133                                          "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  1923-1925=100                                         "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1947-03/1954                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DERIVED BY MULTIPLYING EMPLOYMENT (SEE B.C. SERIES   "
+"c              8,109) WITH AVERAGE WEEKLY EARNINGS, SEE BUREAU OF LABOR      "
+"c              STATISTICS, EMPLOYMENT, HOURS, AND EARNINGS, MANUFACTURING    "
+"c              DIVISION, DURABLE GOODS SUBDIVISION, FURNITURE AND FIXTURES,  "
+"c              RELEASES LS53-2079 (2-53) AND (4-53) THROUGH 1952; MONTHLY    "
+"c              LABOR REVIEW, THEREAFTER.                                     "
+"c                                                                            "
+"c              NOTES:  SERIES 08133 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1919-1942 (2)--ORIGINAL DATA,  "
+"c              1947-1954.                                                    "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1947.01
+1954.12
+12.8500
+13.2900
+13.2000
+12.9500
+12.9800
+13.1800
+12.4900
+13.2600
+14.0700
+14.9400
+15.2600
+15.8400
+15.8000
+15.7200
+15.5000
+14.7500
+14.3500
+14.3200
+14.0300
+14.6400
+15.2500
+15.7900
+15.4100
+15.2800
+13.9200
+13.8200
+13.5900
+12.9500
+12.5600
+12.6700
+12.3500
+13.3200
+14.3500
+14.9600
+14.7100
+15.5900
+15.2400
+16.0000
+16.1700
+16.1200
+16.0700
+16.4300
+16.2900
+18.1600
+18.7900
+19.2400
+19.3400
+19.2500
+18.7600
+19.3800
+19.6900
+18.5600
+17.3700
+16.5200
+16.0700
+16.6500
+17.0200
+17.3400
+17.7300
+18.4200
+18.0700
+18.2400
+18.2900
+17.7400
+17.5100
+17.7900
+17.2200
+18.4300
+19.6900
+20.3900
+20.7100
+21.3300
+20.5700
+20.8100
+21.2000
+20.7900
+20.1500
+19.8900
+19.1800
+19.7100
+19.7800
+20.0100
+19.5500
+19.1900
+18.1000
+18.1400
+17.8500
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

@@ -1,0 +1,91 @@
+"c           VAR 0085      04006 WP COTTN R 954-958               MD= 1E-37   "
+"c           REF 0085         LOC  726 WIDTH  9             DK  12 COL 35-43  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              WHOLESALE PRICE OF COTTON, NEW YORK; 14 MARKETS               "
+"c              -----------------------------------------------               "
+"c                                                                            "
+"c              NBER SERIES:  04006                                           "
+"c              AREA COVERED:  U.S. --NEW YORK                                "
+"c              UNITS:  CENTS PER POUND                                       "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  08/1954-03/1958                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  THE COTTON SITUATION, NOS. CS-173 TO 175 (NOVEMBER,  "
+"c              1957 TO MARCH, 1958).                                         "
+"c                                                                            "
+"c              NOTES:  SERIES 04006 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)-- ORIGINAL DATA, 1870-1945 (2)--ORIGINAL DATA, "
+"c              1937-1955 (3)--ORIGINAL DATA, 1954-1958.                      "
+"c                   PRICES ARE FOR AMERICAN MIDDLING, 1 INCH, AVERAGE SPOT   "
+"c              PRICE IN FOURTEEN MARKETS.  (MIDDLING 15/16 INCH, AVERAGE     "
+"c              SPOT PRICE IS AVAILABLE FOR AUGUST, 1954-JULY 1956, BUT IS    "
+"c              NOT INCLUDED HERE.  SEE CS-173, NOVEMBER, 1957.)              "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c                                                                            "
+-12
+1954.01
+1958.12
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+34.9000
+35.3000
+35.2000
+34.7000
+35.0000
+35.1000
+35.2000
+34.6000
+34.6000
+35.1000
+35.3000
+35.1000
+35.0000
+34.3000
+34.2000
+34.8000
+34.8000
+35.2000
+36.2000
+36.5000
+36.4000
+36.4000
+NA
+35.3000
+33.0000
+33.1000
+33.2000
+33.2000
+33.2000
+33.4000
+33.8000
+33.8000
+33.9000
+33.9000
+34.0000
+34.0000
+33.6000
+33.2000
+33.5000
+34.3000
+34.9000
+34.8000
+34.6000
+34.5000
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

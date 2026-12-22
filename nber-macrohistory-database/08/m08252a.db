@@ -1,0 +1,180 @@
+"c           VAR 0799      08252 LAY RAT 3R 919-930               MD= 1E-37   "
+"c           REF 0799         LOC 1752 WIDTH  9             DK  28 COL 53-61  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              LABOR TURNOVER, LAYOFF RATE, MANUFACTURING                    "
+"c              ------------------------------------------                    "
+"c                                                                            "
+"c              NBER SERIES:  08252                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  NUMBER PER 100 EMPLOYEES                              "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1919-12/1930                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUREAU OF LABOR STATISTICS, MONTHLY LABOR REVIEW,    "
+"c              JULY, 1929 AND FEBRUARY, 1931.                                "
+"c                                                                            "
+"c              NOTES:  SERIES 08252 IS PRESENTED HERE AS TWO                 "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1919-1930  (2)--ORIGINAL DATA, " 
+"c              1930-1968.                                                    "
+"c                   DATA REPRESENT UNWEIGHTED MEDIANS OF RATES DERIVED FROM  "
+"c              REPORTS OF SAMPLE COMPANIES, THE RATES BEING COMPUTED ON THE  "
+"c              BASIS OF THE AVERAGE NUMBER OF EMPLOYEES ON THE PAYROLL. THE  "
+"c              ORIGINAL DATA ARE GIVEN ON AN EQUIVALENT ANNUAL BASIS. NBER   "
+"c              HAS RECONVERTED THEM INTO MONTHLY RATES BY DIVIDING BY        "
+"c              11.77; 12.17; 13.04; 12.62 RESPECTIVELY, DEPENDING ON         "
+"c              WHETHER THE NUMBER OF DAYS IN A GIVEN MONTH IS 31, 30, 28,    "
+"c              OR 29. RATES REFER TO WAGE EARNERS. CERTAIN SEASONAL          "
+"c              INDUSTRIES ARE EXCLUDED.                                      "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1919.01
+1930.12
+3.55000
+1.47000
+0.830000
+0.360000
+0.540000
+0.800000E-01
+0.190000
+0.170000
+0.000000
+0.000000
+0.000000
+0.000000
+0.140000
+0.600000E-01
+0.700000E-01
+0.000000
+0.500000E-01
+0.800000E-01
+0.220000
+0.320000
+0.210000
+1.31000
+3.02000
+4.23000
+3.86000
+2.10000
+2.62000
+1.79000
+1.26000
+1.38000
+1.38000
+1.60000
+2.45000
+1.00000
+0.810000
+1.27000
+0.760000
+0.540000
+0.590000
+0.480000
+0.320000
+0.230000
+0.190000
+0.270000
+0.330000
+0.320000
+0.260000
+0.150000
+0.300000
+0.120000
+0.800000E-01
+0.120000
+0.130000
+0.120000
+0.210000
+0.300000
+0.450000
+0.380000
+0.940000
+0.380000
+0.470000
+0.280000
+0.470000
+0.620000
+0.890000
+0.860000
+0.550000
+0.510000
+0.580000
+0.640000
+0.780000
+0.340000
+0.300000
+0.270000
+0.470000
+0.580000
+0.470000
+0.330000
+0.380000
+0.380000
+0.290000
+0.380000
+0.410000
+0.380000
+0.400000
+0.500000
+0.600000
+0.500000
+0.500000
+0.500000
+0.600000
+0.400000
+0.400000
+0.400000
+0.700000
+0.600000
+1.05000
+0.740000
+0.540000
+0.800000
+0.650000
+0.660000
+0.510000
+0.720000
+0.530000
+0.720000
+0.760000
+0.730000
+0.720000
+0.630000
+0.710000
+0.580000
+0.710000
+0.620000
+0.500000
+0.430000
+0.410000
+0.400000
+0.390000
+0.400000
+0.360000
+0.360000
+0.480000
+0.450000
+0.480000
+0.440000
+0.420000
+0.410000
+0.520000
+0.800000
+1.26000
+1.21000
+1.04000
+1.06000
+1.03000
+1.16000
+1.18000
+1.12000
+1.31000
+1.30000
+1.18000
+1.44000
+1.21000
+0.930000

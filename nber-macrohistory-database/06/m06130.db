@@ -1,0 +1,189 @@
+"c           VAR 0102      06130 SPORTME 3R 953-965               MD= 1E-37   "
+"c           REF 0102         LOC  879 WIDTH  9             DK  14 COL 62-70  "
+"c                                                                            "
+"c                                                                            "
+"c              MANUFACTURERS' NEW ORDERS, TRANSPORTATION EQUIPMENT           "
+"c              ---------------------------------------------------           "
+"c                                                                            "
+"c              NBER SERIES:  06130                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1953-12/1965                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  UNITED STATES DEPARTMENT OF COMMERCE,                "
+"c             "MANUFACTURERS' SHIPMENTS, INVENTORIES AND ORDERS:             "
+"c              1947-1963," REVISED (SERIES M3-1), PUBLISHED OCTOBER, 1963;   "
+"c             "BUSINESS STATISTICS, 1965," (BIENNIAL SUPPLEMENT TO THE       "
+"c              SURVEY OF CURRENT BUSINESS).  CURRENT ESTIMATES ARE IN THE    "
+"c              SURVEY OF CURRENT BUSINESS MONTHLY ISSUES.  THE LATEST MONTH  "
+"c              IS FROM THE U.S. BUREAU OF THE CENSUS, CURRENT STATISTICAL    "
+"c              REPORTS: "MANUFACTURERS' SHIPMENTS, INVENTORIES AND           "
+"c              ORDERS," SERIES M3-1, MONTHLY.                                "
+"c                                                                            "
+"c              NOTES:  DATA ARE ADJUSTED FOR TRADING-DAY AND CALENDAR-MONTH  "
+"c              VARIATIONS.  ORDERS ARE NET OF CANCELLATIONS.                 "
+"c                   REVISIONS FOR 1961-1970 DATA ARE IN SERIES M3-1.2.       "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+-12
+1953.01
+1965.12
+3802.00
+4142.00
+2917.00
+3154.00
+3165.00
+4168.00
+2083.00
+2030.00
+2192.00
+2589.00
+2431.00
+2708.00
+3109.00
+2605.00
+2409.00
+2831.00
+2219.00
+2729.00
+2504.00
+2133.00
+3196.00
+3708.00
+2197.00
+3771.00
+3721.00
+3760.00
+3687.00
+3518.00
+3576.00
+4084.00
+3452.00
+3374.00
+4222.00
+4427.00
+4529.00
+5771.00
+4454.00
+3317.00
+3612.00
+3604.00
+3146.00
+4077.00
+3241.00
+4562.00
+3369.00
+3090.00
+4242.00
+5343.00
+3955.00
+4099.00
+3695.00
+3367.00
+3479.00
+3339.00
+2698.00
+3069.00
+2763.00
+2679.00
+4455.00
+4357.00
+2805.00
+2761.00
+3808.00
+2567.00
+2672.00
+3612.00
+2937.00
+2464.00
+2327.00
+3350.00
+4476.00
+4024.00
+3567.00
+3827.00
+4263.00
+4471.00
+3839.00
+4665.00
+3684.00
+2823.00
+3416.00
+4120.00
+3294.00
+4078.00
+3999.00
+4291.00
+4642.00
+3955.00
+4103.00
+4529.00
+3585.00
+3767.00
+4095.00
+3774.00
+4230.00
+4383.00
+3056.00
+3787.00
+3549.00
+3788.00
+3645.00
+4083.00
+3598.00
+3339.00
+3498.00
+3971.00
+4423.00
+4444.00
+4078.00
+4640.00
+4427.00
+4766.00
+4470.00
+4638.00
+4143.00
+3434.00
+4000.00
+4695.00
+4696.00
+5823.00
+5048.00
+5069.00
+5515.00
+4845.00
+5040.00
+5004.00
+4830.00
+3987.00
+5055.00
+5198.00
+5136.00
+4911.00
+5209.00
+5315.00
+5335.00
+5673.00
+5386.00
+5645.00
+5403.00
+3503.00
+4610.00
+4600.00
+4627.00
+5868.00
+5449.00
+5943.00
+6523.00
+6603.00
+5716.00
+6190.00
+5711.00
+5018.00
+6082.00
+6896.00
+6405.00
+6437.00

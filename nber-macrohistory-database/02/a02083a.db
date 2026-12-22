@@ -1,0 +1,58 @@
+"c           VAR 0628      02083ARR MLG     891-916               MD= 1E-37   "
+"c           REF 0628         LOC  574 WIDTH  9             DK  10 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              INCREASES IN RAILROAD MILEAGE OWNED, INTERSTATE COMMERCE      "
+"c              COMMISSION                                                    "
+"c              --------------------------------------------------------      "
+"c                                                                            "
+"c              NBER SERIES: 02083A                                           "
+"c              AREA COVERED: U.S.                                            "
+"c              UNITS: MILES                                                  "
+"c              ANNUAL COVERAGE: 1891-1916                                    "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: INTERSTATE COMMERCE COMMISSION,"ANNUAL REPORT OF      "
+"c              THE STATISTICS OF RAILWAYS IN THE UNITED STATES", 1926,       "
+"c              P.XCVIII.                                                     "
+"c                                                                            "
+"c              NOTES: CONTENT: COMPUTED BY NBER BY SUCCESSIVE SUBTRACTION    "
+"c              OF MILEAGE OWNED (FIRST TRACK ONLY) ON JUNE 30 OF EACH YEAR.  "
+"c              COVERS CLASS I, II, AND III RAILROADS, NONOPERATING           "
+"c              SUBSIDIARIES, AND SOME RAILWAYS NOT FILING ANNUAL REPORTS.    "
+"c              UP THROUGH JUNE 30, 1908 INCREASES INCLUDE SWITCHING AND      "
+"c              TERMINAL COMPANIES; THEREAFTER, DO NOT.                       "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1891.
+1916.
+4806.00
+3161.00
+4897.00
+2248.00
+1948.00
+2120.00
+1651.00
+1968.00
+2899.00
+4051.00
+3891.00
+5235.00
+5505.00
+5927.00
+4197.00
+6262.00
+5588.00
+5141.00
+3366.00
+3459.00
+3686.00
+2798.00
+3000.00
+2328.00
+1684.00
+462.000

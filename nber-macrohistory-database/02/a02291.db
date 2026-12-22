@@ -1,0 +1,67 @@
+"c           VAR 0435      02291 MRTGS      880-920               MD= 1E-37   "
+"c           REF 0435         LOC 1771 WIDTH  9             DK  29 COL 17-25  "
+"c                                                                            "
+"c                                                                            "
+"c              NUMBER OF MORTGAGE INSTRUMENTS RECORDED,"TOWN LOT"            "
+"c              MORTGAGES, OHIO, MANUEL GOTTLIEB                              "
+"c              ---------------------------------------------------           "
+"c                                                                            "
+"c              NBER SERIES: 02291                                            "
+"c              AREA COVERED: U.S., OHIO                                      "
+"c              UNITS: NUMBER                                                 "
+"c              ANNUAL COVERAGE: 1880-1920                                    "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: MANUEL GOTTLIEB,"LONG SWINGS IN URBAN DEVELOPMENT,"   "
+"c              TABLE E-9                                                     "
+"c                                                                            "
+"c              NOTES: FOR FURTHER INFORMATION SEE SOURCE.                    "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1880.
+1920.
+23640.0
+28507.0
+32206.0
+33101.0
+33052.0
+32587.0
+33789.0
+38118.0
+39609.0
+44420.0
+49499.0
+52528.0
+52528.0
+54425.0
+47031.0
+52200.0
+52284.0
+45380.0
+49028.0
+52097.0
+52822.0
+55869.0
+60051.0
+63792.0
+61141.0
+65026.0
+71085.0
+74499.0
+66633.0
+68093.0
+76345.0
+80011.0
+81474.0
+85535.0
+90667.0
+85853.0
+108028.
+123575.
+99007.0
+110267.
+177632.

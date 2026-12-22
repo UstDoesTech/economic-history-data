@@ -1,0 +1,162 @@
+"c           VAR 0124      03083 FUEL BY 3R 921-935               MD= 1E-37   "
+"c           REF 0124         LOC 1077 WIDTH  9             DK  17 COL 71-79  "
+"c                                                 EXP DEC=  3                "
+"c                                                                            "
+"c              NET TON-MILES PER POUND OF FUEL CONSUMED BY STEAM             "
+"c              LOCOMOTIVES IN FREIGHT SERVICE                                "
+"c              -------------------------------------------------             "
+"c                                                                            "
+"c              NBER SERIES:  03083                                           "
+"c              AREA COVERED:  GREAT BRITAIN                                  "
+"c              UNITS:  NET TON-MILES PER POUND OF FUEL                       "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST,1931 - FOURTH,1935                 "
+"c              MONTHLY COVERAGE:  08/1921-12/1931                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  COMPUTED BY NBER BY DIVIDING SERIES 03005A (NET      "
+"c              TON-MILES) BY SERIES 03082 (AGGREGATE COAL CONSUMPTION BY     "
+"c              FREIGHT STEAM LOCOMOTIVE).                                    "
+"c                                                                            "
+"c              NOTES: DURING PROCESSING IT WAS DISCOVERED THAT MONTHLY AND   "
+"c              QUARTERLY FIGURES FOR 1931 AS PROVIDED BY NBER DO NOT AGREE,  "
+"c              BUT DATA HAVE NOT BEEN CHANGED.  THE ANNUAL FIGURE PROVIDED   "
+"c              HERE WAS COMPUTED FROM MONTHLY DATA.                          "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1921.01
+1931.12
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+1.26200
+1.29900
+1.31700
+1.26900
+1.19300
+1.18400
+1.23700
+1.23500
+1.19900
+1.25500
+1.25700
+1.32600
+1.33200
+1.30900
+1.29000
+1.26200
+1.20000
+1.25100
+1.24600
+1.27800
+1.26800
+1.26900
+1.32100
+1.31600
+1.29400
+1.33900
+1.31000
+1.23500
+1.16500
+1.21900
+1.21500
+1.22800
+1.22700
+1.27200
+1.28300
+1.31000
+1.28400
+1.31700
+1.29000
+1.25500
+1.19700
+1.18500
+1.21100
+1.21700
+1.22000
+1.27400
+1.27600
+1.38400
+1.24100
+1.28400
+1.27900
+1.23100
+1.14900
+1.19700
+1.24400
+1.23400
+1.27100
+1.11300
+1.07300
+1.06500
+1.07600
+1.13600
+1.16400
+1.11700
+1.08500
+1.14900
+1.16700
+1.21300
+1.21100
+1.27900
+1.30500
+1.32800
+1.30400
+1.31200
+1.26800
+1.22400
+1.15700
+1.16000
+1.18400
+1.23800
+1.23200
+1.26200
+1.29400
+1.30700
+1.33100
+1.35200
+1.28600
+1.24300
+1.20300
+1.19600
+1.17500
+1.24800
+1.24000
+1.29400
+1.34200
+1.36800
+1.36200
+1.38100
+1.31900
+1.28400
+1.20300
+1.22200
+1.24600
+1.24100
+1.24800
+1.28600
+1.28700
+1.33100
+1.31900
+1.33000
+1.32400
+1.28700
+1.22600
+1.18200
+1.19100
+1.18800
+1.23200
+1.24000
+1.31000
+1.31700
+1.28700
+1.30900
+1.36300
+1.25800
+1.22700

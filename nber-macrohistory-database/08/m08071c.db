@@ -1,0 +1,75 @@
+"c           VAR 0159      08071 PAYROL T R 951-954               MD= 1E-37   "
+"c           REF 0159         LOC 1392 WIDTH  9             DK  22 COL 71-79  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              FACTORY PAYROLLS, TEXTILES                                    "
+"c              --------------------------                                    "
+"c                                                                            "
+"c              NBER SERIES:  08071                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  01/1951-03/1954                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  MONTHLY LABOR REVIEW, EMPLOYMENT AND PAYROLLS,       "
+"c              HOURS AND EARNINGS, AND BUREAU OF LABOR STATISTICS PRESS      "
+"c              RELEASES THEREAFTER.                                          "
+"c                                                                            "
+"c              NOTES:  SERIES 08071 IS PRESENTED HERE AS THREE VARIABLES--   "
+"c              (1)--ORIGINAL DATA, 1919-1942 (2)--ORIGINAL DATA, 1947-1951   " 
+"c              (4)--ORIGINAL DATA, 1951-1954.                                "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 2/20/94.                          "
+"c                                                                            "
+-12
+1951.01
+1954.12
+120.340
+124.780
+118.990
+112.150
+106.500
+106.930
+103.550
+105.310
+104.690
+101.940
+104.370
+109.790
+108.530
+110.460
+108.700
+99.8000
+100.020
+101.590
+102.470
+112.050
+115.860
+116.270
+116.820
+118.490
+116.270
+119.130
+118.770
+112.080
+110.260
+111.780
+108.980
+113.610
+107.730
+109.830
+106.630
+106.790
+101.120
+104.760
+105.420
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

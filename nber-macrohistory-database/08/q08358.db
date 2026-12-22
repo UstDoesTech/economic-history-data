@@ -1,0 +1,122 @@
+"c           VAR 0083      08358 COMP EMP S 946-968               MD= 1E-37   "
+"c           REF 0083         LOC  708 WIDTH  9             DK  12 COL 17-25  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              COMPENSATION OF EMPLOYEES, SEASONALLY ADJUSTED                "
+"c              ----------------------------------------------                "
+"c                                                                            "
+"c              NBER SERIES:  08358                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1946 - THIRD, 1968                "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY NBER             "
+"c              SOURCE:  FOR 1946-1963 DATA: THE NATIONAL INCOME AND PRODUCT  "
+"c              ACCOUNTS OF THE UNITED STATES, 1929-1965 - STATISTICAL        "
+"c              TABLES; FOR 1965-1968 DATA: SURVEY OF CURRENT BUSINESS, JULY  "
+"c              1968  AND SUBSEQUENT ISSUES.                                  "
+"c                                                                            "
+"c              NOTES:  THE COMPENSATION OF EMPLOYEES IS A COMPONENT OF       "
+"c              NATIONAL INCOME AND INCLUDES WAGES AND SALARIES AS WELL AS    "
+"c              SUPPLEMENTS TO WAGES AND SALARIES.                            "
+"c                   DATA ARE ANNUAL RATES.                                   "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-4
+1946.1
+1968.4
+113.500
+115.400
+119.400
+123.000
+125.600
+127.500
+128.900
+133.500
+136.900
+138.700
+143.600
+145.100
+143.100
+140.900
+140.300
+139.900
+143.900
+149.900
+158.200
+166.200
+174.200
+179.800
+183.000
+185.700
+190.600
+192.000
+195.400
+203.200
+206.900
+210.200
+210.400
+208.800
+206.900
+206.500
+207.100
+211.400
+215.800
+222.400
+227.300
+232.300
+236.600
+241.200
+244.300
+250.100
+253.700
+255.500
+258.100
+256.600
+253.500
+253.100
+259.100
+265.400
+272.700
+280.100
+280.300
+283.300
+291.800
+295.000
+295.900
+294.200
+294.800
+299.500
+304.700
+311.500
+317.100
+322.900
+325.700
+328.800
+333.600
+338.100
+343.100
+349.200
+355.100
+362.000
+369.900
+375.800
+381.300
+388.600
+397.000
+408.500
+420.600
+430.800
+441.400
+449.700
+456.700
+461.800
+471.500
+482.700
+496.800
+507.100
+519.500
+NA

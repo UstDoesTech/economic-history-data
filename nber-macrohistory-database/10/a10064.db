@@ -1,0 +1,51 @@
+"c           VAR 0178      10064 RESIDEN 1R 919-946               MD= 1E-37   "
+"c           REF 0178         LOC 1563 WIDTH  9             DK  25 COL 53-61  "
+"c                                                 EXP DEC=  3                "
+"c                                                                            "
+"c              DEPRECIATION, CONSUMERS' CAPITAL, ALL RESIDENCES              "
+"c              ------------------------------------------------              "
+"c                                                                            "
+"c              NBER SERIES:  10064                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1919-1946                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  S. FABRICANT, CAPITAL CONSUMPTION AND ADJUSTMENT     "
+"c              (NBER), 1938, TABLE 29, P. 160                                "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1919.
+1946.
+0.928000
+0.977000
+0.948000
+1.01900
+1.12000
+1.23700
+1.37300
+1.50600
+1.63100
+1.74300
+1.83800
+1.88800
+1.89500
+1.89000
+1.88700
+1.88800
+1.88500
+1.90000
+1.94000
+1.94000
+1.98000
+2.04000
+2.15000
+2.27000
+2.42000
+2.56000
+2.71000
+2.92000

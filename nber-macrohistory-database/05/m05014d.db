@@ -1,0 +1,85 @@
+"c           VAR 0251      05014 GAS FIN 3R 950-953               MD= 1E-37   "
+"c           REF 0251         LOC 2220 WIDTH  9             DK  36 COL 17-25  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              FINISHED GASOLINE STOCKS, TOTAL, END OF THE MONTH             "
+"c              -------------------------------------------------             "
+"c                                                                            "
+"c              NBER SERIES:  05014                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF BARRELS OF 42 U.S. GALLONS                "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  12/1950-12/1953                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE: U.S. BUREAU OF MINES, BULLETINS"PETROLEUM REFINERY    "
+"c              STATISTICS"                                                   "
+"c                                                                            "
+"c              NOTES:  SERIES 05014 IS PRESENTED HERE AS FIVE                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1917-1924 (2)--ORIGINAL DATA,  "  
+"c              1923-1932 (3)--ORIGINAL, 1932-1951 (4)--ORIGINAL, 1950-1953   " 
+"c              (5)--ORIGINAL, 1952-1957.                                     "
+"c                   DATA COVER STOCKS AT REFINERIES AND BULK TERMINALS.      "
+"c              BEGINNING IN 1933, TRANSIT AND PIPE LINE STOCKS ARE ALSO      "
+"c              INCLUDED.                                                     "
+"c                   THIS VARIABLE, BEGINNING IN DECEMBER 1950, REFLECTS A    "
+"c              CHANGE IN STOCKS DUE TO A REVISED DEFINITION OF BULK          "
+"c              TERMINALS (SEE MONTHLY PETROLEUM STATEMENT, FEBRUARY 1952,    "
+"c              P. 18).  COVERAGE ENDS IN DECEMBER 1953 BECAUSE BEGINNING IN  "
+"c              JANUARY 1954, JET FUEL (FORMERLY INCLUDED WITH GASOLINE,      "
+"c              KEROSENE, AND DISTILLATE FUEL OIL) IS EXCLUDED.               "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1950.01
+1953.12
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+116.300
+128.100
+137.500
+141.700
+139.000
+133.200
+129.200
+123.200
+116.500
+116.900
+111.900
+115.800
+127.100
+136.200
+143.900
+152.600
+143.500
+116.000
+112.200
+108.700
+110.800
+113.700
+111.800
+121.600
+127.800
+141.700
+149.100
+153.300
+148.900
+147.400
+137.900
+135.700
+138.000
+136.200
+136.400
+142.500
+151.100

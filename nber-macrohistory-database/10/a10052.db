@@ -1,0 +1,48 @@
+"c           VAR 0173      10052 ION TAN 1R 919-943               MD= 1E-37   "
+"c           REF 0173         LOC 1518 WIDTH  9             DK  24 COL 71-79  "
+"c                                                 EXP DEC=  3                "
+"c                                                                            "
+"c              CAPITAL CONSUMPTION IN CONSTANT PRICES                        "
+"c              --------------------------------------                        "
+"c                                                                            "
+"c              NBER SERIES:  10052                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1919-1943                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  SIMON KUZNETS, NATIONAL PRODUCT SINCE 1869 (NBER),   "
+"c              1946, TABLE I-16, P. 53                                       "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c                                                                            "
+-1
+1919.
+1943.
+8.27300
+8.19500
+7.84000
+8.25300
+8.48400
+8.58600
+8.92600
+9.57100
+9.56500
+9.74500
+10.1690
+10.1370
+9.98700
+9.52600
+9.33600
+9.25800
+9.30000
+9.50500
+9.80400
+9.97300
+10.1390
+10.3800
+11.2950
+13.7300
+17.2570

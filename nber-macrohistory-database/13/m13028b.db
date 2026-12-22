@@ -1,0 +1,130 @@
+"c           VAR 0087      13028 YIELDS  3R 924-931               MD= 1E-37   "
+"c           REF 0087         LOC  744 WIDTH  9             DK  12 COL 53-61  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              BOND YIELDS                                                   "
+"c              -----------                                                   "
+"c                                                                            "
+"c              NBER SERIES:  13028                                           "
+"c              AREA COVERED:  GERMANY -- BERLIN                              "
+"c              UNITS:  PERCENT                                               "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  08/1924-01/1931                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  WIRTSCHAFT UND STATISTIK, 1925, P. 207, AND          "
+"c              FOLLOWING ISSUES.                                             "
+"c                                                                            "
+"c              NOTES:  SERIES 13028 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1870-1813  (2)--ORIGINAL       "
+"c              DATA, 1924-1931  (3)--ORIGINAL DATA, 1926-1935.               "
+"c                   DATA REFER TO SIMPLE AVERAGE YIELD OF GOLD MORTGAGE      "
+"c              BONDS WITH NOMINAL INTEREST RATES OF 5, 6, 7, 8, AND 10%.     "
+"c                   EACH GROUP IS AN AVERAGE OF TEN BONDS (EXCEPT IN 1926,   "
+"c              WHEN THE 6% GROUP IS AN AVERAGE OF FOUR BONDS, AND IN 1927,   "
+"c              WHEN THE 10% GROUP IS AN AVERAGE OF EIGHT BONDS).  SOMETIMES  "
+"c              FIGURES ARE PUBLISHED WITHOUT INDICATING THE NUMBER OF        "
+"c              BONDS.                                                        "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1924.01
+1931.12
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+10.2700
+9.28000
+9.59000
+9.44000
+9.21000
+8.76000
+8.57000
+8.55000
+8.69000
+8.75000
+9.07000
+9.25000
+9.30000
+9.22000
+9.21000
+9.32000
+9.25000
+8.83000
+8.32000
+7.99000
+7.65000
+7.67000
+7.64000
+7.58000
+7.53000
+7.53000
+7.52000
+7.49000
+7.29000
+7.15000
+7.10000
+7.14000
+7.15000
+7.20000
+7.30000
+7.33000
+7.36000
+7.41000
+7.52000
+7.65000
+7.62000
+7.57000
+7.61000
+7.66000
+7.69000
+7.72000
+7.75000
+7.77000
+7.81000
+7.84000
+7.87000
+7.88000
+7.88000
+7.86000
+7.87000
+7.89000
+7.93000
+8.03000
+8.05000
+8.05000
+8.07000
+8.11000
+8.15000
+8.17000
+8.17000
+8.13000
+8.02000
+7.98000
+7.85000
+7.72000
+7.66000
+7.61000
+7.61000
+7.65000
+7.77000
+7.77000
+7.77000
+7.73000
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

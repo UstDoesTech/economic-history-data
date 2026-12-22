@@ -1,0 +1,58 @@
+"c           VAR 0120      09020 RAT ADE 1R 916-940               MD= 1E-37   "
+"c           REF 0120         LOC 1041 WIDTH  9             DK  17 COL 35-43  "
+"c                                                                            "
+"c                                                                            "
+"c              CORPORATE NET INCOME TRADE                                    "
+"c              --------------------------                                    "
+"c                                                                            "
+"c              NBER SERIES:  09020                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1916-1940                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  BUREAU OF INTERNAL REVENUE:  STATISTICS OF INCOME,   "
+"c              1916 AND SUCCESSIVE YEARS.                                    "
+"c                                                                            "
+"c              NOTES:  THE DATA FOR 1916 WERE COMPUTED BY NBER BY ADDING     "
+"c              ITEMS FOR"DEPARTMENT STORES" AND "WHOLESALE JOBBERS."  SEE    "
+"c              CRUM,"CORPORATE EARNING POWER," P.  327.                      "
+"c                   FOR 1936-1940, THE DATA WERE COMPUTED BY NBER FROM DATA  "
+"c              IN STATISTICS OF INCOME (SEE NOTES).  THE 1938 DATA WERE      "
+"c              ADJUSTED BY NBER TO CONFORM TO 1937 INDUSTRIAL                "
+"c              CLASSIFICATION (SEE NOTES).                                   "
+"c                   THE DATA FOR 1939-1940 ARE BASED ON 1938 STANDARD        "
+"c              INDUSTRIAL CLASSIFICATION.                                    "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   " 
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1916.
+1940.
+373.000
+1481.00
+1054.00
+1448.00
+911.000
+572.000
+1014.00
+1198.00
+1099.00
+1254.00
+1166.00
+1157.00
+1247.00
+1149.00
+651.000
+460.000
+235.000
+436.000
+670.000
+767.000
+1062.00
+978.000
+680.000
+1086.00
+1229.00

@@ -1,0 +1,133 @@
+"c           VAR 0302      05062 SMELTER 3R 923-930               MD= 1E-37   "
+"c           REF 0302         LOC 2679 WIDTH  9             DK  43 COL 35-43  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              LEAD STOCKS AT SMELTERIES AND REFINERIES, END OF THE MONTH    "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  05062                                           "
+"c              AREA COVERED:  U.S.AND MEXICO                                 "
+"c              UNITS:  THOUSANDS OF SHORT TONS                               "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  12/1923-03/1930                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DATA ARE DIRECT FROM THE AMERICAN BUREAU OF METAL    "
+"c              STATISTICS                                                    "
+"c                                                                            "
+"c              NOTES:  SERIES 05062 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1923-1930 (2)--ORIGINAL DATA,  "
+"c              1929-1949 (3)--ORIGINAL, 1945-1955.                           "
+"c                   BEGINNING IN APRIL 1930, DATA COVER ONLY THE U.S.        "
+"c                   TOTAL STOCKS INCLUDE: (1)--IN ORE AMD MATTE AND IN       "
+"c              PROCESS AT SMELTERIES; (2)--IN BASE BULLION (LEAD CONTENT)    "
+"c              AT SMELTERIES, IN TRANSIT TO REFINERIES, AND IN PROCESS AT    "
+"c              REFINERIES; (3)--REFINED PIG LEAD; (4)--ANTIMONIAL LEAD.      "
+"c                   FIGURES ARE PUBLISHED AS OF THE FIRST OF EACH MONTH,     "
+"c              BUT ARE SHOWN HERE TO REPRESENT THE LAST DAY OF THE           "
+"c              PRECEDING MONTH.                                              "
+"c                   DATA WERE CHECKED BY SUMMING FIVE SUBGROUPS AND AGREES   "
+"c              THROUGHOUT.  DATA FOR FEBRUARY 1930 WERE REVISED SLIGHTLY TO  "
+"c              AGREE WITH THE SUM OF THE SUBGROUPS.                          "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+-12
+1923.01
+1930.12
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+104.200
+100.500
+101.200
+103.400
+110.500
+109.900
+108.800
+105.500
+103.500
+98.3000
+97.5000
+98.4000
+87.2000
+100.900
+105.800
+104.800
+101.000
+97.5000
+96.7000
+95.7000
+91.6000
+96.9000
+105.000
+106.900
+105.600
+104.700
+105.400
+112.600
+117.600
+120.800
+123.100
+118.700
+111.400
+113.100
+118.300
+120.100
+127.000
+134.700
+139.800
+145.800
+160.400
+175.200
+170.300
+165.600
+162.900
+160.100
+155.900
+155.600
+156.300
+157.400
+167.700
+173.400
+161.200
+159.400
+163.700
+158.900
+157.000
+155.500
+152.700
+156.900
+161.500
+156.200
+160.600
+158.100
+156.900
+162.300
+173.600
+173.500
+175.600
+168.700
+167.200
+161.700
+151.600
+149.400
+140.800
+144.400
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA

@@ -1,0 +1,165 @@
+"c           VAR 0075      15007 FED DEB 3R 939-949               MD= 1E-37   "
+"c           REF 0075         LOC  636 WIDTH  9             DK  10 COL 71-79  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              NET INTEREST-BEARING FEDERAL DEBT, MIDDLE OF MONTH            "
+"c              --------------------------------------------------            "
+"c                                                                            "
+"c              NBER SERIES:  15007                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  BILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  11/1939-12/1949                            "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  U.S. TREASURY DEPARTMENT, BULLETIN OF THE TREASURY   "
+"c              DEPARTMENT                                                    "
+"c                                                                            "
+"c              NOTES:  SERIES 15007 IS PRESENTED HERE AS FOUR                "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1917-1939  (2)--ORIGINAL       "
+"c              DATA, 1917-1939  (3)--ORIGINAL DATA, 1939-1968 (4)--ORIGINAL  "
+"c              DATA, 1939-1949.                                              "
+"c                   FROM OCTOBER 1939-SEPTEMBER 1943, THE PUBLISHED FIGURES  "
+"c              HAVE BEEN ADJUSTED TO EXLUDE U.S. SECURITY HOLDINGS IN THE    "
+"c              EXHANGE STABILIZATION FUND. BEGINNING IN OCTOBER 1943, THE    "
+"c              SOURCE INCLUDES  SUCH HOLDINGS WITH THOSE OF ALL OTHER U.S.   "
+"c              GOVERNMENT AGENCIES.                                          "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-12
+1939.01
+1949.12
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+37.1000
+37.7000
+38.0000
+38.2000
+38.3000
+38.4000
+38.4000
+-38.4000
+38.7000
+39.2000
+39.4000
+-39.6000
+-39.8000
+40.2000
+40.9000
+-41.4000
+41.8000
+42.6000
+43.0000
+43.6000
+-44.6000
+45.6000
+46.4000
+-47.6000
+-49.0000
+50.6000
+52.6000
+54.4000
+55.4000
+56.6000
+59.4000
+-62.2000
+65.2000
+69.2000
+73.3000
+77.8000
+81.4000
+87.9000
+94.6000
+97.3000
+99.1000
+106.400
+116.000
+-118.400
+119.400
+121.600
+129.200
+139.300
+142.200
+-141.200
+-141.200
+149.300
+-156.000
+-154.800
+-154.000
+160.400
+170.600
+174.000
+173.000
+171.900
+172.200
+181.200
+190.500
+-191.200
+190.800
+190.600
+-191.400
+201.000
+211.400
+-212.800
+211.400
+210.100
+-211.600
+219.000
+-226.000
+227.300
+226.000
+-223.400
+-221.400
+218.100
+214.800
+-213.400
+211.400
+209.500
+-207.800
+205.200
+203.600
+203.200
+-202.400
+201.400
+201.000
+200.700
+201.000
+201.400
+200.600
+200.000
+-199.800
+-198.400
+197.400
+196.900
+-195.600
+194.800
+194.600
+-193.800
+193.200
+193.200
+191.600
+190.400
+-190.400
+190.100
+190.500
+190.900
+190.500
+-190.600
+191.800
+-193.000
+194.000
+196.200
+197.500
+197.800
+198.200
+197.400

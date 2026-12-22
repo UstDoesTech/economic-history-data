@@ -1,0 +1,80 @@
+"c           VAR 0255      02052 NEW BLD    896-944               MD= 1E-37   "
+"c           REF 0255         LOC  151 WIDTH  9             DK   3 COL 35-43  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              VALUE OF PERMITS FOR NEW BUILDINGS, PITTSBURGH                "
+"c              ----------------------------------------------                "
+"c                                                                            "
+"c              NBER SERIES: 02052                                            "
+"c              AREA COVERED: U.S., PITTSBURGH (SEE NOTE)                     "
+"c              UNITS: MILLION CURRENT DOLLARS                                "
+"c              ANNUAL COVERAGE: 1896-1944                                    "
+"c              QUARTERLY COVERAGE: NONE                                      "
+"c              MONTHLY COVERAGE: NONE                                        "
+"c              SEASONAL ADJUSTMENT: NONE                                     "
+"c              SOURCE: SUPERINTENDENT, PITTSBURGH, BUR. OF BUILD. INSP.,     "
+"c              DEPT. OF PUBLIC SAFETY (BY CORRESPONDENCE).                   "
+"c                                                                            "
+"c              NOTES: 1896-1914: YEARS RUN FROM FEB.1 TO JAN. 31. 1915:      "
+"c              FEB. 1 - DEC. 31 (11 MONTHS). 1916-44: CALENDAR YEARS. ABOUT  "
+"c              36 DISTRICTS WERE ANNEXED BY THE CITY OF PITTSBURGH IN        "
+"c              1894-1931.  THE ONLY IMPORTANT AREA WAS THE CITY OF           "
+"c              ALLEGHENY, ANNEXED DEC. 1907, WITH ASSESSED VALUE OF $109.4   "
+"c              MILLION IN 1909 COMPARED TO THAT OF FORMER AREA, $587.3       "
+"c              MILLION IN 1910.                                              "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1896.
+1944.
+5.07000
+6.47000
+5.13000
+7.29000
+10.3900
+17.9100
+15.8200
+13.8400
+15.9700
+14.6500
+13.8400
+10.7500
+10.7700
+13.6000
+9.47000
+8.08000
+7.38000
+10.8200
+15.3000
+11.7200
+10.3400
+9.20000
+6.30000
+11.1200
+11.9300
+17.8600
+28.4500
+27.2800
+27.5500
+35.4100
+37.2900
+29.2600
+35.5100
+28.8600
+16.6200
+10.3700
+7.87000
+1.47000
+0.880000
+3.49000
+3.76000
+4.83000
+7.96000
+7.85000
+10.6100
+4.88000
+5.43000
+1.36000
+0.970000

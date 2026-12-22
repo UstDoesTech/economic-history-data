@@ -1,0 +1,56 @@
+"c           VAR 0194      01194 IRONSHP 1A 889-915               MD= 1E-37   "
+"c           REF 0194         LOC 1707 WIDTH  9             DK  27 COL 71-79  "
+"c                                                 EXP DEC=  2                "
+"c                                                                            "
+"c              IRON ORE SHIPMENTS, LAKE SUPERIOR REGION, TOTAL               "
+"c              -----------------------------------------------               "
+"c                                                                            "
+"c              NBER SERIES:  01194                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF LONG TONS                                 "
+"c              ANNUAL COVERAGE:  1889-1915                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  LAKE SUPERIOR IRON ORE ASSOCIATION, LAKE SUPERIOR    "
+"c              IRON ORES, 1938, PP. 308, 340.                                "
+"c                                                                            "
+"c              NOTES:  SERIES 01194 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1889-1915  (2)--ORIGINAL       "
+"c              DATA, 1911-1937  (3)--ORIGINAL DATA, 1930-1939.               "
+"c                   DATA INCLUDE IRON RIDGE AREA (SOUTHERN WISCONSIN); ALSO  "
+"c              BOTH RAILROAD AND WATERBORNE SHIPMENTS ARE INCLUDED.          "
+"c                                                                            "
+"c              NOT CHECKED AGAINST ORIGINALS.                                "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1889.
+1915.
+7.27000
+9.01000
+7.07000
+9.08000
+6.08000
+7.76000
+10.4400
+9.95000
+12.4700
+14.0400
+18.2400
+19.1000
+20.6200
+27.5800
+24.3300
+21.8600
+34.4000
+38.5700
+42.2600
+26.0200
+42.5900
+43.4400
+32.8000
+48.2200
+49.9500
+32.7400
+47.2700

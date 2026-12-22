@@ -1,0 +1,43 @@
+"c           VAR 0267      08066 REL HOUR A 890-907               MD= 1E-37   "
+"c           REF 0267         LOC 2364 WIDTH  9             DK  38 COL 35-43  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              RELATIVE HOURLY WAGE RATES IN MANUFACTURING AND MECHANICAL    "
+"c              INDUSTRIES                                                    "
+"c              ----------------------------------------------------------    "
+"c                                                                            "
+"c              NBER SERIES:  08066                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  1890-1899=100                                         "
+"c              ANNUAL COVERAGE:  1890-1907                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  DOUGLAS, REAL WAGES IN THE UNITED STATES,            "
+"c              1890-1926, P. 26. ORIGINAL SOURCE IS U.S. BUREAU OF LABOR     "
+"c              BULLETIN NO. 77, P. 7.                                        "
+"c                                                                            "
+"c              CHECKED MANUALLY; NO CORRECTIONS NECESSARY.                   "
+"c                                                                            "
+"c           ...............................................................  "
+-1
+1890.
+1907.
+100.300
+100.300
+100.800
+100.900
+97.9000
+98.3000
+99.7000
+99.6000
+100.200
+102.000
+105.500
+108.000
+112.200
+116.300
+117.000
+118.900
+124.200
+128.800

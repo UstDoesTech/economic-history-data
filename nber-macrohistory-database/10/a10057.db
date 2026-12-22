@@ -1,0 +1,46 @@
+"c           VAR 0184      10057 GOV MEN 1R 919-938               MD= 1E-37   "
+"c           REF 0184         LOC 1617 WIDTH  9             DK  26 COL 44-52  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              SAVINGS OF GOVERNMENT                                         "
+"c              ---------------------                                         "
+"c                                                                            "
+"c              NBER SERIES:  10057                                           "
+"c              AREA COVERED:  U.S.                                           "
+"c              UNITS:  MILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  1919-1938                                   "
+"c              QUARTERLY COVERAGE:  NONE                                     "
+"c              MONTHLY COVERAGE:  NONE                                       "
+"c              SEASONAL ADJUSTMENT:  NONE                                    "
+"c              SOURCE:  SIMON KUZNETS, NATIONAL INCOME AND ITS COMPOSITION,  "
+"c              1919-1938, (NBER), P. 276                                     "
+"c                                                                            "
+"c              NOTES:  EXTRA DIGITS ARE FROM WORKSHEETS.                     "
+"c              AVERAGES: 1919-1928=1368.6; 1929-1938=-53.1; 1919-38=657.8    "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 10/30/93.                         " 
+"c                                                                            "
+"c                                                                                                                                                                  "
+-1
+1919.
+1938.
+-1303.00
+1894.00
+958.000
+854.000
+1611.00
+1717.00
+1614.00
+2151.00
+2293.00
+1897.00
+2225.00
+2104.00
+344.000
+-906.000
+-113.000
+-575.000
+-1736.00
+-2196.00
+497.000
+-175.000

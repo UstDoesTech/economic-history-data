@@ -1,0 +1,123 @@
+"c           VAR 0066      12016 BKDEBIT 3R 964-970               MD= 1E-37   "
+"c           REF 0066         LOC  555 WIDTH  9             DK   9 COL 53-61  "
+"c                                                 EXP DEC=  1                "
+"c                                                                            "
+"c              BANK DEBITS, 232 STANDARD METROPOLITAN STATISTICAL AREAS,     "
+"c              OUTSIDE OF NEW YORK CITY, SEASONALLY ADJUSTED                 "
+"c              ---------------------------------------------------------     "
+"c                                                                            "
+"c              NBER SERIES: 12016                                            "
+"c              AREA COVERED: U.S.                                            "
+"c              UNITS:  BILLIONS OF DOLLARS                                   "
+"c              ANNUAL COVERAGE:  NONE                                        "
+"c              QUARTERLY COVERAGE:  FIRST, 1964-SECOND, 1970                 "
+"c              MONTHLY COVERAGE:  01/1964-05/1970                            "
+"c              SEASONAL ADJUSTMENT:  SEASONALLY ADJUSTED BY NBER             "
+"c              SOURCE: BUSINESS STATISTICS (BIENNIAL SUPPLEMENT TO THE       "
+"c              SURVEY OF CURRENT BUSINESS) 1967 AND 1969 ISSUES FOR 1964 TO  "
+"c              1967;  THEREAFTER, DATA FURNISHED BY MONTHLY ISSUES OF THE    "
+"c              FEDERAL RESERVE BULLETIN.  ADVANCE FIGURE IN THE F.R.B.       "
+"c              RELEASE G.6                                                   "
+"c                                                                            "
+"c              NOTES:  SERIES 12016 IS PRESENTED HERE AS THREE               "
+"c              VARIABLES--(1)--ORIGINAL DATA, 1919-1943  (2)--ORIGINAL DATA, "
+"c              1943-1964  (3)--SEASONALLY ADJUSTED DATA, 1964-1970.          "
+"c                   DATA REPRESENT ONLY DEMAND DEPOSITS AND DIFFER FROM      "
+"c              PREVIOUS SERIES BY EXCLUDING DEBITS TO U.S. GOVERNMENT        "
+"c              ACCOUNTS AS WELL AS DEBITS TO TIME DEPOSIT ACCOUNTS.          "
+"c              INTERBANK ACCOUNTS ARE ALSO EXCLUDED.                         "
+"c                      DATA FOR THIS SEGMENT WERE DERIVED BY DEDUCTING NEW   "
+"c              YORK CITY FIGURES FROM TOTALS, AND THE DATA ARE FROM MONTHLY  "
+"c              REPORTS (FEDERAL RESERVE BULLETIN, AUGUST 1943, PP. 717,      "
+"c              756).                                                         "
+"c                                                                            "
+"c              CHECKED MANUALLY; CORRECTED 10/4/93.                          " 
+"c                                                                            "
+"c                                                                            "
+-12
+1964.01
+1970.12
+2579.50
+2602.50
+2589.90
+2660.00
+2708.30
+2621.10
+2706.90
+2720.40
+2736.40
+2767.50
+2743.30
+2790.70
+2831.00
+2865.90
+2908.90
+2939.80
+2926.60
+3012.60
+3006.60
+3050.80
+3050.20
+3066.40
+3204.10
+3248.90
+3258.40
+3297.40
+3372.90
+3356.50
+3395.70
+3414.20
+3474.20
+3495.40
+3546.10
+3513.60
+3511.90
+3561.90
+3561.80
+3570.20
+3559.30
+3689.50
+3613.70
+3733.10
+3831.60
+3882.10
+3847.00
+3890.60
+3896.90
+3897.30
+4046.00
+4047.10
+4020.80
+4215.20
+4243.40
+4353.50
+4436.90
+4442.20
+4511.80
+4648.40
+4615.60
+4679.00
+4837.50
+4903.20
+4840.70
+4985.70
+5050.10
+5229.10
+5334.20
+5281.70
+5425.70
+5399.30
+5276.90
+5362.20
+5493.50
+5561.40
+5506.20
+5741.30
+5768.90
+NA
+NA
+NA
+NA
+NA
+NA
+NA
