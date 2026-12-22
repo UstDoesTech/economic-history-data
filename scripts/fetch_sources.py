@@ -6,6 +6,10 @@ Each folder that uses this script has a sources.csv with columns:
   url      where to download it from
   extract  for a .zip download, the name of the member to save as `file`
            (blank: save the download as-is)
+  link_pattern  optional regular expression. If set, `url` is a web page:
+           the script downloads it, takes the first match of the pattern
+           as the file's address, and downloads that. Use it where the
+           source changes its file address on every update.
 
 Files are saved unmodified (a zip member is written byte-for-byte). After a
 full run the script rewrites the folder's MANIFEST.csv (file, bytes, sha256)
@@ -15,7 +19,7 @@ Usage:
   python scripts/fetch_sources.py FOLDER [FOLDER ...]
   python scripts/fetch_sources.py --all     # every folder with a sources.csv
 """
-import csv, hashlib, io, os, sys, time, urllib.error, urllib.request, zipfile
+import csv, hashlib, io, os, re, sys, time, urllib.error, urllib.request, zipfile
 from datetime import date
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -46,7 +50,14 @@ def refresh(folder):
     failed = []
     for r in rows:
         try:
-            data = download(r["url"])
+            url = r["url"]
+            if r.get("link_pattern"):
+                page = download(url).decode("utf-8", "replace")
+                m = re.search(r["link_pattern"], page)
+                if not m:
+                    raise ValueError("link_pattern not found on page")
+                url = m.group(0)
+            data = download(url)
             if r.get("extract"):
                 with zipfile.ZipFile(io.BytesIO(data)) as z:
                     data = z.read(r["extract"])
