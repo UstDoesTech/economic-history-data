@@ -20,12 +20,14 @@ Public economic history datasets, kept as downloaded from their original sources
 | [`slavevoyages-transatlantic-slave-trade`](slavevoyages-transatlantic-slave-trade/) | SlaveVoyages: Trans-Atlantic Slave Trade Database | 5 | 37 | Not stated on page; check |
 | [`nber-macrohistory-database`](nber-macrohistory-database/) | NBER Macrohistory Database | 3494 | 14 | Not stated on page; check |
 | [`escoe-historical-data-uk`](escoe-historical-data-uk/) | ESCoE Historical Data UK | 105 | 133 | Not stated; check source |
+| [`shiller-us-stock-housing-and-long-term-data`](shiller-us-stock-housing-and-long-term-data/) | Shiller: US stock market, housing and long-term data | 3 | 2 | Not stated; check source |
 
 ## Not included
 
 - **IMF Historical Public Debt Database and Laeven-Valencia banking crises database:** imf.org returned "Access Denied" to automated requests.
 - **World Inequality Database:** the full bulk file is about 1 GB, too large for this repo. Subsets can be pulled by country or indicator.
 - **Federico-Tena World Trade Historical Database:** I couldn't find direct file links on its page.
+- **Marshall Library A-Z datasets list:** a directory of about 60 portals, not a repository. Apart from Shiller (added) and entries already here (Penn World Table, ESCoE Historical Data UK), the rest are query interfaces (FRED, ALFRED, Bank of England database, FRASER, ONS), licensed or login-only services (Capital IQ, CRSP, ICPSR, UK Data Service, Finaeon) or finance and survey data outside economic history.
 - **Historical Statistics of the United States** (Cambridge) and **MeasuringWorth:** behind a paywall or built around calculators, with terms that restrict redistribution.
 
 Several sources above state no licence on their download page. Check each before reusing the data outside research.
