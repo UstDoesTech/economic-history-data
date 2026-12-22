@@ -21,7 +21,7 @@ Public economic history datasets, kept as downloaded from their original sources
 | [`nber-macrohistory-database`](nber-macrohistory-database/) | NBER Macrohistory Database | 3494 | 14 | Not stated on page; check |
 | [`escoe-historical-data-uk`](escoe-historical-data-uk/) | ESCoE Historical Data UK | 105 | 133 | Not stated; check source |
 | [`shiller-us-stock-housing-and-long-term-data`](shiller-us-stock-housing-and-long-term-data/) | Shiller: US stock market, housing and long-term data | 3 | 2 | Not stated; check source |
-| [`fred-alfred-macro-series`](fred-alfred-macro-series/) | FRED and ALFRED: US rates, yields and macro series (script and workflow; populates on first run) | 0 | 0 | Terms apply; check source |
+| [`fred-alfred-macro-series`](fred-alfred-macro-series/) | FRED and ALFRED: US rates, yields and macro series (refreshed weekly by a GitHub Action) | 59 | 10 | Terms apply; check source |
 
 ## Not included
 
