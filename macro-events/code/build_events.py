@@ -11,7 +11,7 @@ d['hp2']=g.hp_chg.transform(lambda x:((1+x/100)*(1+x.shift()/100)-1)*100)
 d['eqidx']=g.eq_real.transform(lambda x:(1+x.fillna(0)/100).cumprod()); d.loc[d.eq_real.isna(),'eqidx']=np.nan
 SPEC={'BANK':(d.crisisJST==1,3,2),'OUTPUT':(d.gr<=-2,6,2),'INFL':(d.infl>=10,5,2),'DEFL':(d.infl<=-5,4,2),
  'EQUITY':(d.eq2<=-35,4,2),'HOUSING':(d.hp2<=-15,3,3),'RATE':(d.stir_chg>=3,4,2),'FX':(d.fx_chg>=20,5,2)}
-PRIO=['CURVE','RATE','HOUSING','EQUITY','BANK','FX','INFL','OUTPUT','DEFL']
+PRIO=['CURVE','RATE','HOUSING','EQUITY','BANK','FX','INFL','DEFAULT_EXT','DEFAULT_DOM','OUTPUT','DEFL']
 ev=[]
 for t,(f,n,gap) in SPEC.items():
     for e in episodes(f,d,n,gap): e.update(type=t,scope='Global (JST, 18 economies)',source='JST R6'); ev.append(e)
@@ -64,6 +64,16 @@ for e in ev:
     if gn and gc==gn: e['gdp_rec']=None
     if e['tail_n'] and e['tail_cens']==e['tail_n']: e['tail_med']=e['tail_p75']=e['tail_max']=None
     e['start_date']=str(e['start']); e['end_date']=str(e['end'])
+for e in ev: e['last']=LAST
+# ---- Reinhart-Rogoff layer (their crisis definitions, 69 countries)
+from rr_events import build_rr, LASTR
+rr_ev,_=build_rr()
+for e in rr_ev:
+    e['last']=LASTR
+    if e['end']>=LASTR: e['tail_med']=e['tail_p75']=e['tail_max']=None
+    if e['tail_n'] and e['tail_cens']==e['tail_n']: e['tail_med']=e['tail_p75']=e['tail_max']=None
+    if e['gdp_n'] and e['gdp_cens']==e['gdp_n']: e['gdp_rec']=None
+ev+=rr_ev
 # ---- US layer from FRED
 def m(sid): x=pd.read_csv(FR+sid+'.csv',parse_dates=['observation_date']); x[sid]=pd.to_numeric(x[sid],errors='coerce'); x=x.dropna(); return x.set_index('observation_date')[sid]
 un=m('UNRATE'); gdp=m('GDPC1'); rec=m('USREC'); cpi=m('CPIAUCSL'); dff=m('DFF').resample('MS').mean(); curve=m('T10Y2Y')
@@ -116,7 +126,7 @@ for e in ev:
 ev.sort(key=lambda e:(e['start'],PRIO.index(e['type'])))
 seen={}
 for e in ev:
-    k=f"E{e['start']}_{e['type']}"; seen[k]=seen.get(k,0)+1
+    k=f"{'R' if 'Reinhart' in e['scope'] else 'E'}{e['start']}_{e['type']}"; seen[k]=seen.get(k,0)+1
     e['id']=k if seen[k]==1 else k+f"_{e['scope'][:2].upper()}"
     if e['scope'].startswith('US') and not e['id'].endswith('_US'): e['id']+='_US'
 def ov(a,b):
@@ -125,6 +135,7 @@ for e in ev: e['down']=[]; e['up']=[]
 for a in ev:
     for b in ev:
         if a is b or a['type']==b['type']: continue
+        if a['scope']!=b['scope'] and not (a['scope'][:2]=='US' and 'JST' in b['scope']) and not (b['scope'][:2]=='US' and 'JST' in a['scope']): continue
         lag=b['start']-a['start']
         if lag<0 or lag>2: continue
         if lag==0 and PRIO.index(a['type'])>=PRIO.index(b['type']): continue
@@ -137,13 +148,21 @@ for e in []: print(f"{e['id']:18s}{e['scope'][:2]} {e['start_date']}..{e['end_da
 
 # ---------------- output stage
 NAMES={"E1873_BANK":"Panic of 1873","E1874_DEFL":"Long Depression deflation, first wave","E1875_OUTPUT":"Mid-1870s output contraction","E1878_DEFL":"Late-1870s deflation","E1883_DEFL":"1880s gold-standard deflation","E1890_BANK":"Baring crisis","E1892_DEFL":"1890s deflation","E1893_BANK":"Panic of 1893","E1907_BANK":"Panic of 1907","E1913_HOUSING":"WWI-era real house-price erosion","E1914_OUTPUT":"World War I output collapse","E1915_INFL":"World War I inflation","E1918_EQUITY":"Post-WWI equity bust","E1919_FX":"Post-WWI currency depreciation against the dollar","E1920_BANK":"Post-WWI banking crises","E1920_OUTPUT":"1920-21 post-war depression","E1921_DEFL":"Post-WWI deflation","E1922_FX":"Early-1920s currency collapses","E1923_INFL":"1923-24 inflation (German hyperinflation, franc depreciation)","E1929_OUTPUT":"Great Depression","E1930_HOUSING":"Great Depression house-price fall","E1930_EQUITY":"Great Depression equity crash","E1930_BANK":"Great Depression banking crises","E1930_FX":"Gold-standard exits and devaluations, 1930-32","E1930_DEFL":"Great Depression deflation","E1937_HOUSING":"Late-1930s and WWII real house-price erosion","E1939_INFL":"World War II and post-war inflation","E1940_OUTPUT":"World War II output collapse","E1945_HOUSING":"Post-war house-price collapse (France, Japan, Netherlands)","E1945_FX":"Post-WWII currency depreciation","E1947_EQUITY":"Post-war European equity slump","E1948_FX":"1949 devaluation wave","E1950_HOUSING":"Early-1950s real house-price fall","E1950_INFL":"Korean War inflation","E1973_RATE":"1970s interest-rate shocks and Volcker tightening","E1973_INFL":"Great Inflation","E1974_EQUITY":"1973-74 bear market","E1974_OUTPUT":"1974-75 recession","E1975_HOUSING":"Mid-1970s house-price fall","E1980_HOUSING":"Early-1980s house-price fall","E1981_FX":"Early-1980s dollar surge","E1989_RATE":"Late-1980s monetary tightening","E1991_HOUSING":"Early-1990s housing bust","E1991_BANK":"Early-1990s banking crises (Nordics, UK, Switzerland, Italy)","E1992_OUTPUT":"Early-1990s recession (1992-93)","E2002_EQUITY":"Dot-com bust","E2007_BANK":"Global financial crisis","E2008_EQUITY":"GFC equity crash","E2008_FX":"Dollar rally during the GFC","E2009_HOUSING":"GFC-era housing bust","E2009_OUTPUT":"Great Recession","E2020_OUTPUT":"COVID-19 recession"}
-CONTEXT={"E1873_BANK":"Vienna and New York crashes that opened the Long Depression.","E1890_BANK":"Barings' near-failure after its Argentine exposure.","E1907_BANK":"New York trust panic; a spur to creating the Federal Reserve.","E1929_OUTPUT":"Wall Street crash, US bank failures and gold-standard transmission.","E1930_FX":"Sterling left gold in September 1931; others followed in 1931-36.","E1973_INFL":"Followed the end of Bretton Woods and the 1973 oil price shock.","E1973_RATE":"Includes the US Volcker tightening of 1979-81.","E2007_BANK":"US subprime losses spread through interbank and cross-border funding.","E2020_OUTPUT":"Pandemic lockdowns; JST data end in 2020, so the tail is not observable there (see the US row).","E2022_RATE_US":"Fastest US tightening since the early 1980s."}
+CONTEXT={"R2005_FX":"Euro-area members are counted as separate countries, so the euro's 2005 fall against the dollar flags many at once. The links to 2007-08 events are probably spurious.","E1873_BANK":"Vienna and New York crashes that opened the Long Depression.","E1890_BANK":"Barings' near-failure after its Argentine exposure.","E1907_BANK":"New York trust panic; a spur to creating the Federal Reserve.","E1929_OUTPUT":"Wall Street crash, US bank failures and gold-standard transmission.","E1930_FX":"Sterling left gold in September 1931; others followed in 1931-36.","E1973_INFL":"Followed the end of Bretton Woods and the 1973 oil price shock.","E1973_RATE":"Includes the US Volcker tightening of 1979-81.","E2007_BANK":"US subprime losses spread through interbank and cross-border funding.","E2020_OUTPUT":"Pandemic lockdowns; JST data end in 2020, so the tail is not observable there (see the US row).","E2022_RATE_US":"Fastest US tightening since the early 1980s."}
 TPH={'BANK':'banking crises','OUTPUT':'contractions in real GDP per head','INFL':'inflation of 10% or more','DEFL':'deflation of 5% or more','EQUITY':'real equity falls of 35% or more over two years','HOUSING':'real house-price falls of 15% or more over two years','RATE':'short-term rate rises of 3 points or more in a year','FX':'depreciations of 20% or more against the dollar'}
+RULE_RR={'DEFAULT_EXT':'RR external default or rescheduling: >=4 countries with a new episode within a window (gaps up to 3 years merged)','DEFAULT_DOM':'RR domestic default (incl. deposit freezes): >=3 countries with a new episode','BANK':'RR event-dated banking crisis: >=6 countries with a new crisis (gaps up to 2 years merged)','INFL':'RR inflation crisis (annual inflation above 20%): >=7 countries with a new episode','FX':'RR currency crash (annual depreciation of 15% or more, debasement or conversion): >=8 countries with a new episode','EQUITY':'RR stock market crash (real prices down more than 25%): >=8 countries in a year (gaps up to 1 year merged)'}
+TPH_RR={'DEFAULT_EXT':'new external sovereign defaults or reschedulings','DEFAULT_DOM':'new domestic sovereign defaults','BANK':'new banking crises','INFL':'new inflation crises (over 20% a year)','FX':'new currency crashes (15% or more depreciation, debasement or conversion)','EQUITY':'real stock price crashes (over 25%)'}
+TM_RR={'DEFAULT_EXT':'years after the default wave ends until each country\'s default episode ends (as dated by Reinhart and Rogoff)','DEFAULT_DOM':'years after the default wave ends until each country\'s domestic default episode ends','BANK':'years after the crisis window until real GDP per head (Maddison) regains its pre-crisis peak','INFL':'years after the inflation window until annual inflation is below 10%','FX':'years after the crash window until annual depreciation is below 5%','EQUITY':'years after the crash window until real GDP per head (Maddison) regains its pre-crash peak'}
+TYPEPH={'BANK':'Banking crises','INFL':'Inflation crises','FX':'Currency crashes','EQUITY':'Stock market crashes','DEFAULT_EXT':'External defaults','DEFAULT_DOM':'Domestic defaults'}
+RRNAMES={'R1826_DEFAULT_EXT':'Defaults of the 1820s (Latin America, Greece)','R1876_DEFAULT_EXT':'Defaults of the mid-1870s','R1892_DEFAULT_EXT':'Defaults of the early 1890s','R1889_BANK':'Banking crises around the Baring crisis, 1889-90','R1893_BANK':'Panic of 1893 banking crises','R1907_BANK':'Panic of 1907','R1914_BANK':'Banking crises at the outbreak of World War I','R1914_DEFAULT_EXT':'World War I-era defaults','R1916_INFL':'World War I inflation','R1918_FX':'Post-WWI currency crashes','R1919_EQUITY':'Post-WWI stock market crashes','R1920_BANK':'Post-WWI banking crises','R1929_BANK':'Great Depression banking crises','R1930_EQUITY':'Great Depression stock market crashes','R1930_FX':'Currency crashes and gold-standard exits, 1930-33','R1931_DEFAULT_EXT':'Great Depression sovereign defaults','R1932_DEFAULT_DOM':'Great Depression domestic defaults','R1939_INFL':'World War II inflation','R1940_DEFAULT_EXT':'World War II-era defaults','R1945_FX':'Post-WWII devaluations, 1945-50','R1945_INFL':'Post-WWII inflation','R1966_FX':'Late-1960s devaluations','R1972_EQUITY':'1973-74 stock market crashes','R1973_INFL':'1973-74 inflation surge','R1979_INFL':'Second oil-shock inflation, 1979-80','R1980_DEFAULT_EXT':'1980s debt crisis: external defaults','R1980_FX':'Early-1980s currency crashes','R1981_BANK':'Early-1980s banking crises','R1981_DEFAULT_DOM':'1980s debt crisis: domestic defaults','R1993_BANK':'1990s emerging-market banking crises','R2007_BANK':'Global financial crisis banking crises','R2007_EQUITY':'Global financial crisis stock market crashes','R2008_FX':'Global financial crisis currency crashes'}
 RULE={'BANK':'JST systemic banking crisis dummy in >=3 economies','OUTPUT':'real GDP per head falls >=2% in >=6 economies (post-1946 also any fall in >=10)','INFL':'CPI inflation >=10% in >=5 economies','DEFL':'CPI inflation <=-5% in >=4 economies','EQUITY':'two-year real equity total return <=-35% in >=4 economies','HOUSING':'two-year real house-price change <=-15% in >=3 economies','RATE':'short-term rate up >=3 points in a year in >=4 economies','FX':'USD exchange rate up >=20% in a year in >=5 economies','CURVE':'US 10y-2y Treasury spread below zero for >=20 trading days (gaps under 120 days merged)'}
 TM={'BANK':'years after the crisis window until real bank loans regain their peak (0 if credit never fell below it within 8 years)','OUTPUT':'years after the contraction until real GDP per head regains its pre-contraction peak','INFL':'years after the inflation window until annual inflation is below 5%','DEFL':'years after the deflation window until annual inflation is non-negative','EQUITY':'years after the crash window until the real equity total-return index regains its pre-crash level','HOUSING':'years after the bust window until real house prices regain their pre-bust level','RATE':'years after the shock window until the short-term rate is within 1 point of its pre-shock level','FX':'years after the depreciation window until depreciation is below 5% a year'}
 NM={'Belgium':'Belgium'}
 import csv
 def cl(cs): return ', '.join(cs) if len(cs)<=6 else ', '.join(cs[:5])+f' and {len(cs)-5} others'
+def isus(x): return x['scope'].startswith('US')
+for e in ev:
+    e['overlaps']=[o['id'] for o in ev if o is not e and o['scope']!=e['scope'] and not isus(o) and not isus(e) and o['type']==e['type'] and o['type'] in ('BANK','INFL','FX','EQUITY') and o['start']<=e['end']+1 and e['start']<=o['end']+1]
 rows=[]
 for e in ev:
     us_=e['scope'].startswith('US'); t=e['type']
@@ -154,16 +173,21 @@ for e in ev:
         else: name="US tightening cycle 2022-23"; desc=f"Fed funds rate raised from near zero to its peak between {e['start_date']} and {e['end_date']}."
         acute=round(e['acute_months']/12,2); tm=e['tail_metric']
     else:
-        name=NAMES.get(e['id'],e['id']); acute=e['end']-e['start']+1; tm=TM[t]
-        desc=f"{e['n']} of 18 economies had {TPH[t]} between {e['start']} and {e['end']}: {cl(e['countries'])}."
+        rr=e['id'].startswith('R')
+        if rr:
+            name=RRNAMES.get(e['id'],f"{TYPEPH[t]} {e['start']}" if e['start']==e['end'] else f"{TYPEPH[t]} {e['start']}-{e['end']}"); acute=e['end']-e['start']+1; tm=TM_RR[t]
+            desc=f"{e['n']} of 69 countries had {TPH_RR[t]} between {e['start']} and {e['end']}: {cl(e['countries'])}."
+        else:
+            name=NAMES.get(e['id'],e['id']); acute=e['end']-e['start']+1; tm=TM[t]
+            desc=f"{e['n']} of 18 economies had {TPH[t]} between {e['start']} and {e['end']}: {cl(e['countries'])}."
     nd=len(e['down']); cls='cascade' if nd>=2 else 'single_link' if nd==1 else 'none'
-    lb=bool(e['tail_n'] and (e['tail_cens']>=e['tail_n']/2 or (not us_ and e['tail_med'] is not None and e['tail_med']>=LAST-e['end'])))
+    lb=bool(e['tail_n'] and (e['tail_cens']>=e['tail_n']/2 or (not us_ and e['tail_med'] is not None and e['tail_med']>=e['last']-e['end'])))
     rows.append(dict(event_id=e['id'],name=name,scope=e['scope'],type=t,start=e['start_date'],end=e['end_date'],acute_years=acute,countries_n=e['n'],countries='; '.join(e['countries']),
       description=desc,tail_metric=tm,tail_years_median=e['tail_med'],tail_years_p75=e['tail_p75'],tail_years_max=e['tail_max'],
       tail_is_lower_bound=lb if e['tail_med'] is not None else '',tail_countries_measured=e['tail_n'],
       gdp_recovery_years_median=e['gdp_rec'],gdp_loss_pct_median=None if e['gdp_loss'] is None else round(e['gdp_loss'],1),
       us_unemployment_tail_years=e.get('us_unemp_tail'),cascade_class=cls,is_cascade=(cls=='cascade'),triggers_n=nd,triggers=' '.join(e['down']),triggered_by=' '.join(e['up']),
-      context=CONTEXT.get(e['id'],''),detection_rule=RULE[t],source=e['source']))
+      context=CONTEXT.get(e['id'],''),detection_rule=(RULE_RR if e['id'].startswith('R') else RULE)[t],overlaps_with=' '.join(e['overlaps']),source=e['source']))
 cols=list(rows[0])
 with open(OUT+'events.csv','w',newline='') as fh:
     w=csv.DictWriter(fh,fieldnames=cols); w.writeheader(); w.writerows(rows)

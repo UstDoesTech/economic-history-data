@@ -22,7 +22,7 @@ Public economic history datasets, kept as downloaded from their original sources
 | [`escoe-historical-data-uk`](escoe-historical-data-uk/) | ESCoE Historical Data UK | 105 | 133 | Not stated; check source |
 | [`shiller-us-stock-housing-and-long-term-data`](shiller-us-stock-housing-and-long-term-data/) | Shiller: US stock market, housing and long-term data | 3 | 2 | Not stated; check source |
 | [`fred-alfred-macro-series`](fred-alfred-macro-series/) | FRED and ALFRED: US rates, yields and macro series (refreshed weekly by a GitHub Action) | 59 | 10 | Terms apply; check source |
-| [`macro-events`](macro-events/) | Derived: 73 macro-events with tail lengths and cascade links (from JST and FRED folders) | 2 | 0 | CC BY-NC-SA 4.0 (follows JST) |
+| [`macro-events`](macro-events/) | Derived: 126 macro-events with tail lengths and cascade links (from the JST, Reinhart-Rogoff, Maddison and FRED folders) | 2 | 0 | CC BY-NC-SA 4.0 (follows JST) |
 
 ## Not included
 
