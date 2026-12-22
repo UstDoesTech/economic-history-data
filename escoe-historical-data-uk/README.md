@@ -26,4 +26,5 @@ Data files from the Historical Data UK repository run by the Economic Statistics
 
 - A file listed under several categories is stored once, under the first category, and the others appear in the manifest.
 - Files hosted by ESCoE are named as on ESCoE. Files from other sites (UK government energy statistics, the LSE Grantham Institute and the ONS) have the host name as a filename prefix.
+- `Electricity_since_1920.xls` is an `.xlsx` workbook that the publisher saved with an `.xls` extension. Excel opens it normally.
 - Not included: the Bank of England Millennium dataset and the Bank balance sheet files, which are already in their own folders in this repo; the two MeasuringWorth files, whose terms restrict redistribution; two interest-rate and exchange-rate workbooks hosted on a personal website that no longer resolves; and one National Infrastructure Commission energy file that now returns 404.
