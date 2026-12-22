@@ -9,7 +9,7 @@ Selected US interest rate, yield and macro series from FRED (Federal Reserve Ban
 - `series.csv` is the list. Edit it to add or drop series; the `vintages` column marks series that also get an ALFRED vintage history.
 - `fred/<ID>.csv` has the latest observations for each series (`observation_date`, value).
 - `alfred/<ID>_vintages.csv` has every vintage: `realtime_start`, `realtime_end`, `observation_date`, `value`. It shows what the series looked like at any past date, so revisions are visible.
-- `series_metadata.csv` has title, units, frequency, date range and last-updated per series. `MANIFEST.csv` has file sizes and SHA-256. `SKIPPED.csv` lists series left out and why.
+- `series_metadata.csv` has title, units, frequency, date range and last-updated per series, and `copyright_in_notes` = yes where FRED's notes for the series carry a copyright notice. `MANIFEST.csv` has file sizes and SHA-256. `SKIPPED.csv` lists series that could not be fetched and why.
 
 Groups: Treasury yields (1M to 30Y), corporate yields, yield spreads and breakevens, policy and money-market rates, mortgage rates, inflation, output, labour, money, FX, fiscal and recession dates. Added for Weathervane (see `WEATHERVANE.md` at the repo root): credit spreads, more FX and the dollar indices, oil and gas spot prices, implied volatility indices and financial conditions indices.
 
@@ -24,7 +24,7 @@ To run it locally: `FRED_API_KEY=... python fetch_fred.py` (standard library onl
 ## Licence and terms
 
 - FRED's terms of use do not explicitly grant a right to store or redistribute copies, and say third-party owners' restrictions apply: https://fred.stlouisfed.org/docs/api/terms_of_use.html. Check before reuse beyond personal or research use.
-- The script skips any series whose FRED notes contain "Copyright". On the first run these were Moody's AAA and BAA yields, the Freddie Mac 30-year and 15-year mortgage rates (MORTGAGE30US, MORTGAGE15US) and the University of Michigan sentiment index (UMCSENT). `SKIPPED.csv` has the current list.
+- This repo is for open, research use. Series whose FRED notes carry a copyright notice are included and flagged in `series_metadata.csv` (`copyright_in_notes`). Their owners' terms apply to any reuse: Moody's (AAA, BAA, BAA10Y, AAA10Y), ICE Data Indices (the `BAML…` credit spreads), Cboe (VIXCLS, OVXCLS, GVZCLS, VXEEMCLS), Freddie Mac (MORTGAGE30US, MORTGAGE15US) and the University of Michigan (UMCSENT). Cite the owner and FRED when using them. Until 2026-12-22 the script skipped these series; it now fetches them.
 - This product uses the FRED API but is not endorsed or certified by the Federal Reserve Bank of St. Louis.
 - Retrieved: 2026-12-22 first run; weekly after that.
 
@@ -33,4 +33,4 @@ To run it locally: `FRED_API_KEY=... python fetch_fred.py` (standard library onl
 - Values are as FRED publishes them; missing observations are the string ".", as the FRED API returns them.
 - Daily series are not fetched with vintages: their histories are mostly unrevised and the files would be very large.
 - The Chicago Fed NFCI and ANFCI are re-estimated in full every week, so an ALFRED vintage file would hold the whole history once per week since publication began. They are not fetched with vintages. The weekly commits of `fred/NFCI.csv` record each vintage from the first refresh onwards.
-- FRED tags each series as public domain, "copyrighted: citation required" or "copyrighted: pre-approval required". The ICE BofA credit spread series (`BAML…`) are pre-approval required. The CBOE volatility indices, the NFCI family, STLFSI4 and the Moody's spreads are citation required. The skip rule above reads the series notes, not these tags, so `SKIPPED.csv` after each refresh is the record of which of them were left out.
+- FRED tags each series as public domain, "copyrighted: citation required" or "copyrighted: pre-approval required". The ICE BofA credit spread series (`BAML…`) are pre-approval required. The CBOE volatility indices, the NFCI family, STLFSI4 and the Moody's spreads are citation required. For the `BAML…` series, FRED's tag means ICE's approval is needed before reuse; check ICE's terms before using them beyond research.
