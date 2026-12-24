@@ -8,7 +8,7 @@ RATE_US_5Y,daily,rates,percent,change in percentage points,1962-01-02,2026-12-18
 RATE_US_10Y,daily,rates,percent,change in percentage points,1962-01-02,2026-12-18,16226,fred: DGS10,,
 RATE_US_30Y,daily,rates,percent,change in percentage points,1977-02-15,2026-12-18,12456,fred: DGS30,,
 RATE_US_10Y_REAL,daily,rates,percent,change in percentage points,2003-01-02,2026-12-18,5995,fred: DFII10,,
-RATE_US_FED_FUNDS,daily,rates,percent,change in percentage points,1954-07-01,2026-12-18,26469,fred: DFF,,
+RATE_US_FED_FUNDS,daily,rates,percent,change in percentage points,1954-07-01,2026-12-18,18706,fred: DFF,,
 RATE_UK_5Y,daily,rates,percent,change in percentage points,1993-12-01,2026-12-17,8351,bank-of-england: IUDSNPY,,
 RATE_UK_10Y,daily,rates,percent,change in percentage points,1993-11-01,2026-12-17,8373,bank-of-england: IUDMNPY,,
 RATE_UK_20Y,daily,rates,percent,change in percentage points,2000-01-04,2026-12-17,6814,bank-of-england: IUDLNPY,,
@@ -16,11 +16,11 @@ RATE_UK_BANK_RATE,daily,rates,percent,change in percentage points,1975-01-02,202
 RATE_UK_SONIA,daily,rates,percent,change in percentage points,1997-01-02,2026-12-18,7573,bank-of-england: IUDSOIA,,
 CR_US_BAA_10Y,daily,credit,percent,change in percentage points,1986-01-02,2026-12-18,10241,fred: BAA10Y,yes,
 CR_US_AAA_10Y,daily,credit,percent,change in percentage points,1983-01-03,2026-12-18,10988,fred: AAA10Y,yes,
-CR_US_IG_OAS,daily,credit,percent,change in percentage points,2023-12-22,2026-12-18,783,fred: BAMLC0A0CM,yes,FRED serves only the latest three years of ICE BofA series
-CR_US_BBB_OAS,daily,credit,percent,change in percentage points,2023-12-22,2026-12-18,784,fred: BAMLC0A4CBBB,yes,FRED serves only the latest three years of ICE BofA series
-CR_US_HY_OAS,daily,credit,percent,change in percentage points,2023-12-22,2026-12-18,784,fred: BAMLH0A0HYM2,yes,FRED serves only the latest three years of ICE BofA series
-CR_EUR_HY_OAS,daily,credit,percent,change in percentage points,2023-12-22,2026-12-18,784,fred: BAMLHE00EHYIOAS,yes,FRED serves only the latest three years of ICE BofA series
-CR_EM_CORP_OAS,daily,credit,percent,change in percentage points,2023-12-22,2026-12-18,784,fred: BAMLEMCBPIOAS,yes,FRED serves only the latest three years of ICE BofA series
+CR_US_IG_OAS,daily,credit,percent,change in percentage points,2023-12-22,2026-12-18,772,fred: BAMLC0A0CM,yes,FRED serves only the latest three years of ICE BofA series
+CR_US_BBB_OAS,daily,credit,percent,change in percentage points,2023-12-22,2026-12-18,773,fred: BAMLC0A4CBBB,yes,FRED serves only the latest three years of ICE BofA series
+CR_US_HY_OAS,daily,credit,percent,change in percentage points,2023-12-22,2026-12-18,773,fred: BAMLH0A0HYM2,yes,FRED serves only the latest three years of ICE BofA series
+CR_EUR_HY_OAS,daily,credit,percent,change in percentage points,2023-12-22,2026-12-18,773,fred: BAMLHE00EHYIOAS,yes,FRED serves only the latest three years of ICE BofA series
+CR_EM_CORP_OAS,daily,credit,percent,change in percentage points,2023-12-22,2026-12-18,773,fred: BAMLEMCBPIOAS,yes,FRED serves only the latest three years of ICE BofA series
 CR_US_BAA_AAA,daily,credit,percent,change in percentage points,1986-01-02,2026-12-18,10241,fred: BAA10Y minus AAA10Y,yes,Moody's Baa minus Aaa yield (quality spread)
 FX_GBPUSD,daily,fx,as quoted by FRED,log change,1971-01-04,2026-12-18,14033,fred: DEXUSUK,,
 FX_EURUSD,daily,fx,as quoted by FRED,log change,1999-01-04,2026-12-18,7012,fred: DEXUSEU,,

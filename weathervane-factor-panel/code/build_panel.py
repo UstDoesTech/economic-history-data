@@ -141,13 +141,49 @@ FACTORS = []  # dicts: id, group, units, convention, level (Series), change (Ser
 
 def add(fid, group, units, convention, level, sources, note="", change=None):
     level = level.dropna().sort_index()
+    explicit = change is not None
     if change is None:
         if convention == "log":
             change = np.log(level).diff()
         else:
             change = level.diff()
     FACTORS.append(dict(id=fid, group=group, units=units, convention=convention,
-                        level=level, change=change.dropna(), sources=sources, note=note))
+                        level=level, change=change.dropna(), sources=sources, note=note,
+                        explicit_change=explicit))
+
+
+# The effective fed funds rate is published for every calendar day, so it does not mark sessions.
+NOT_A_SESSION_MARKER = {"RATE_US_FED_FUNDS"}
+
+
+def session_calendar(items):
+    """Trading sessions: weekdays on which at least one factor, other than series published every
+    calendar day, has an observation; and weekend days on which an equity factor has one (the New
+    York Stock Exchange's Saturday sessions before 1952). Weekend month-end values that some index
+    providers publish (ICE BofA) are not sessions and are dropped."""
+    days = None
+    for it in items:
+        if it["id"] in NOT_A_SESSION_MARKER:
+            continue
+        idx = it["level"].index
+        if it["group"] != "equity":
+            idx = idx[idx.dayofweek < 5]
+        days = idx if days is None else days.union(idx)
+    return days
+
+
+def restrict_to_calendar(items, days):
+    """Keep each factor's levels on session days only, and recompute changes from those levels,
+    so that changes always add up to the change in level. Factors with a constructed change
+    series (spliced, masked or from returns) keep it, restricted to session days."""
+    for it in items:
+        it["level"] = it["level"][it["level"].index.isin(days)]
+        if it["explicit_change"]:
+            it["change"] = it["change"][it["change"].index.isin(days)]
+        elif it["convention"] == "log":
+            it["change"] = np.log(it["level"]).diff().dropna()
+        else:
+            it["change"] = it["level"].diff().dropna()
 
 
 def total_return_index(pct):
@@ -430,9 +466,9 @@ def write_by_decade(df, stem):
 
 def main():
     build_daily()
+    days = session_calendar(FACTORS)
+    restrict_to_calendar(FACTORS, days)
     lv, ch = wide(FACTORS, "level"), wide(FACTORS, "change")
-    days = lv.index.union(ch.index)
-    days = days[days.dayofweek < 5]
     lv, ch = lv.reindex(days), ch.reindex(days)
     write_by_decade(lv, "levels")
     write_by_decade(ch, "changes")

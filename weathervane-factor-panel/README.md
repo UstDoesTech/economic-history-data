@@ -8,14 +8,14 @@ Derived: daily and monthly time series built from the raw folders in this repo, 
 
 | File | Contents |
 |---|---|
-| `daily/levels_<decade>.csv` | 40 daily factors, levels. Business days (Monday to Friday) from 1926-06-30. |
+| `daily/levels_<decade>.csv` | 40 daily factors, levels. Trading sessions from 1926-06-30 (see Conventions). |
 | `daily/changes_<decade>.csv` | The same 40 factors as daily changes. |
 | `daily/us_industry12_<decade>.csv` | Daily log returns of the 12 value-weighted US industry portfolios, from 1926-07-01. |
 | `monthly/levels.csv`, `monthly/changes.csv` | 19 monthly factors for long-history work, from January 1871 (dated the first of the month). |
 | `conditioning/weekly.csv` | NFCI, ANFCI, NFCI risk, credit and leverage sub-indices, STLFSI4, as published (dated the Friday ending each week). |
 | `conditioning/daily.csv` | OFR Financial Stress Index and its components, daily geopolitical risk (GPRD, acts, threats), US daily policy uncertainty. |
 | `conditioning/monthly.csv` | NBER recession indicator, CPI, unemployment, industrial production, GZ spread, excess bond premium and recession probability, monthly GPR and historical GPRH, UK and global policy uncertainty. |
-| `conditioning/regime_flags_daily.csv` | Per business day: `us_recession`, `nfci_positive`, `stlfsi_positive`, `ofr_positive` (1, 0, or blank where the source has no data). |
+| `conditioning/regime_flags_daily.csv` | Per trading session: `us_recession`, `nfci_positive`, `stlfsi_positive`, `ofr_positive` (1, 0, or blank where the source has no data). |
 | `catalogue.csv` | One row per factor: group, units, change convention, date range, number of observations, sources, copyright flag and how it was constructed. |
 | `checks/splices.csv` | Diagnostics for each splice over the overlap of its two inputs. |
 | `checks/cross_source.csv` | Agreement between sources that measure the same thing (GBP/USD from FRED and the Bank of England). |
@@ -44,8 +44,9 @@ US total market (French, compounded by month, from 1926); the S&P Composite and 
 
 ## Conventions
 
-- A change on date *t* is the change from the series' previous observation to *t*. Missing days are not filled, so a change after a holiday covers the whole gap.
-- Business days are every Monday to Friday on which at least one daily factor has an observation. A factor is blank on days it has no observation.
+- A change on date *t* is the change from the series' previous observation to *t*. Missing days are not filled, so a change after a holiday covers the whole gap. Daily changes add up to the change in level over any period, except for `CM_WTI` across its two masked days.
+- Trading sessions are the weekdays on which at least one daily factor has an observation, plus the New York Stock Exchange's Saturday sessions before May 1952 (1,158 days, from the French data). The effective fed funds rate is published for every calendar day and does not count towards sessions, and the weekend month-end values ICE BofA publishes for its indices are dropped. A factor is blank on sessions it has no observation.
+- Builds before 2026-12-24 left out the Saturday sessions and counted US holidays (where only the fed funds rate had a value) as sessions, so daily changes before 1952 did not add up to the change in level. Levels were not affected.
 - Values are written with up to ten significant figures.
 
 ## Splices and masks
