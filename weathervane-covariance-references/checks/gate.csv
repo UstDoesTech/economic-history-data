@@ -1,0 +1,4 @@
+frequency,factor_i,factor_j,calm,stress,difference,required,enforced,result
+daily,EQ_US,CR_US_BAA_10Y,-0.105958,-0.246399,-0.140442,-0.1,True,pass
+weekly,EQ_US,CR_US_BAA_10Y,-0.213944,-0.388393,-0.174448,-0.1,True,pass
+monthly,EQ_US_SP_COMPOSITE,CR_US_BAA_GS10,-0.392691,-0.493803,-0.101112,-0.1,False,pass

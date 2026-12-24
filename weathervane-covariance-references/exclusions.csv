@@ -1,0 +1,8 @@
+frequency,factor_id,reason,combination
+daily,CR_US_BAA_AAA,exact combination,CR_US_BAA_10Y - CR_US_AAA_10Y
+monthly,CR_US_BAA_YIELD,exact combination,CR_US_BAA_GS10 + RATE_US_10Y
+monthly,CR_US_AAA_YIELD,exact combination,CR_US_BAA_GS10 + RATE_US_10Y - CR_US_BAA_AAA
+daily,RATE_US_FED_FUNDS,policy rate,
+daily,RATE_UK_BANK_RATE,policy rate,
+daily,RATE_UK_SONIA,overnight rate set by the policy rate,
+daily,FX_USDCNY,observation on 1994-01-03 set to missing: official and swap-market rates unified: a change in what the series measures,
