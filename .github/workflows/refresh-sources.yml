@@ -45,6 +45,13 @@ jobs:
         run: |
           python -m pip install --quiet -r weathervane-event-corpus/code/requirements.txt
           python weathervane-event-corpus/code/build_corpus.py
+      - name: Build the Weathervane covariance references
+        id: covariances
+        if: steps.corpus.outcome == 'success'
+        continue-on-error: true
+        run: |
+          python -m pip install --quiet -r weathervane-covariance-references/code/requirements.txt
+          python weathervane-covariance-references/code/build_covariances.py
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
@@ -55,6 +62,7 @@ jobs:
           for f in */sources.csv; do git add "$(dirname "$f")"; done
           if [ "${{ steps.build.outcome }}" = "success" ]; then git add weathervane-factor-panel; fi
           if [ "${{ steps.corpus.outcome }}" = "success" ]; then git add weathervane-event-corpus; fi
+          if [ "${{ steps.covariances.outcome }}" = "success" ]; then git add weathervane-covariance-references; fi
           echo "::group::Left unstaged (not committed)"
           git status --short | grep -v '^[AMDR] ' || true
           echo "::endgroup::"
@@ -63,12 +71,12 @@ jobs:
             exit 0
           fi
           git diff --cached --stat
-          git commit -m "Refresh open sources and rebuild the Weathervane factor panel and event corpus"
+          git commit -m "Refresh open sources and rebuild the Weathervane panel, corpus and covariance references"
           git pull --rebase --autostash
           git push
       - name: Report failures
-        if: steps.fetch.outcome == 'failure' || steps.build.outcome == 'failure' || steps.corpus.outcome == 'failure'
+        if: steps.fetch.outcome == 'failure' || steps.build.outcome == 'failure' || steps.corpus.outcome == 'failure' || steps.covariances.outcome == 'failure'
         run: |
-          echo "Download: ${{ steps.fetch.outcome }}; panel build: ${{ steps.build.outcome }}; corpus build: ${{ steps.corpus.outcome }}."
-          echo "See the step logs. A failed build leaves the previous panel or corpus in place."
+          echo "Download: ${{ steps.fetch.outcome }}; panel build: ${{ steps.build.outcome }}; corpus build: ${{ steps.corpus.outcome }}; covariance build: ${{ steps.covariances.outcome }}."
+          echo "See the step logs. A failed build leaves the previous panel, corpus or covariance references in place."
           exit 1

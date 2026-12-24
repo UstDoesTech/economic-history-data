@@ -1,0 +1,18 @@
+reference_id,periods,reason
+daily_type_demand,168,fewer than 250 periods
+daily_type_fiscal,109,fewer than 250 periods
+daily_type_physical,147,fewer than 250 periods
+daily_type_symbolic,42,fewer than 250 periods
+daily_type_uncertainty,189,fewer than 250 periods
+weekly_type_demand,33,fewer than 52 periods
+weekly_type_fiscal,21,fewer than 52 periods
+weekly_type_physical,29,fewer than 52 periods
+weekly_type_symbolic,9,fewer than 52 periods
+weekly_type_uncertainty,39,fewer than 52 periods
+monthly_type_credit_supply,42,2 of 17 factors have enough history
+monthly_type_demand,8,fewer than 36 periods
+monthly_type_fiscal,5,fewer than 36 periods
+monthly_type_physical,9,fewer than 36 periods
+monthly_type_supply_scarcity,29,fewer than 36 periods
+monthly_type_symbolic,3,fewer than 36 periods
+monthly_type_uncertainty,11,fewer than 36 periods

@@ -1,0 +1,32 @@
+{
+ "script": "weathervane-covariance-references/code/build_covariances.py",
+ "pandas": "3.0.5",
+ "numpy": "2.5.3",
+ "inputs": {
+  "weathervane-event-corpus/events.csv": "97295739c412854e7172492b517dae35aed40996b01c1bf23fd045d566c03dc4",
+  "weathervane-factor-panel/catalogue.csv": "49c2f8d1814369da4c79b894d081f4c84fc049fd9e123d755227f7747bb8ebc1",
+  "weathervane-factor-panel/daily/changes_1920s.csv": "1ab35751ef3db44e2a530c00e797e74b12b53da4dd436bc217a6b7fe5d69deec",
+  "weathervane-factor-panel/daily/changes_1930s.csv": "d732f75e6919e6d562a39e6edc051da3eb3ce211312d9a96ded2e263d601e6f3",
+  "weathervane-factor-panel/daily/changes_1940s.csv": "ed41becf090baa6799aa2e7f2cb1b262e2db3751a7e768b9df6f3be11924fed4",
+  "weathervane-factor-panel/daily/changes_1950s.csv": "4ed9d64b6d538d80e45bc2d9549f6ce58efd4b634190a48cd165da192bf2c947",
+  "weathervane-factor-panel/daily/changes_1960s.csv": "674bd28c75a2e4d87fe56c373646d991e60998f62220b166b1194fa7eb09ea0c",
+  "weathervane-factor-panel/daily/changes_1970s.csv": "ac125db9fc53753550860fe78f1f7eca8d2d4e0efad9bd7f2dd77e49858e69af",
+  "weathervane-factor-panel/daily/changes_1980s.csv": "a2f69af3db10bd0851528c780b9bf0f916448c0239c6f772ba5968f331cc7fa9",
+  "weathervane-factor-panel/daily/changes_1990s.csv": "a759f65a606f9ddc96126be48de9375a2037569c05ea265e833a88e86429a221",
+  "weathervane-factor-panel/daily/changes_2000s.csv": "1c6952191ad1bd49c4efced9a9f1b7e7db9cf3c987864bf7fc7cb96b6b544622",
+  "weathervane-factor-panel/daily/changes_2010s.csv": "fcb5e9d8c08e6dc815036fbc5e43d044303293d6d3540c82a013fbf7d5cabb55",
+  "weathervane-factor-panel/daily/changes_2020s.csv": "875ac7a7c447a692fed2edf2d168acba5939e1dbe8a911780647a2cfffb320b0",
+  "weathervane-factor-panel/daily/levels_1920s.csv": "050b5b0d666440a5e68bba7ea37309336d8934e8719b6bf1cbec450b12fab75b",
+  "weathervane-factor-panel/daily/levels_1930s.csv": "71a0bf1ed2161f7801bb717630c4ea52bc8ea998bae2697bb45367aacab5f22f",
+  "weathervane-factor-panel/daily/levels_1940s.csv": "d59bbc230b54da2ea9ea5f6dba55d22a69463d498e2835b40b8f2391cf8305cf",
+  "weathervane-factor-panel/daily/levels_1950s.csv": "569d206c3e652bc26ee8f783a812e0eb87d83c503e6ac20320193768ef53325d",
+  "weathervane-factor-panel/daily/levels_1960s.csv": "b42c456abe574c25835b28f323e2764623a81b8a1c5a9840985bfa9626fd6780",
+  "weathervane-factor-panel/daily/levels_1970s.csv": "a7458301b95422e242624d7b148d3fae4e0efd292df81da99a091dfe4705c3b7",
+  "weathervane-factor-panel/daily/levels_1980s.csv": "178ad246ca2096f488a9a3e9cc878ceccd271ada6a32372642485002a3b795b6",
+  "weathervane-factor-panel/daily/levels_1990s.csv": "0c871de3d9f067fdea1a22b2f08f1e609c80f4d1f5c4aefda5cd2d40659a65da",
+  "weathervane-factor-panel/daily/levels_2000s.csv": "afb924760353d8c73da603050702c40b1278cbbf8cededce6f82917327b036fd",
+  "weathervane-factor-panel/daily/levels_2010s.csv": "a73cc124b9f8722a8dde52174e4f1675e65dfbd5b32a59ab998e7c83387f97c8",
+  "weathervane-factor-panel/daily/levels_2020s.csv": "1d2f9f01b1f4fb349cb5d9068fe6b34b95f8fb64bbf89c6a6a3562d4c99f15d8",
+  "weathervane-factor-panel/monthly/changes.csv": "9cfa155d635987864aec738a978d43cf6500fb34f009ff356d32dac8d18770cb"
+ }
+}
