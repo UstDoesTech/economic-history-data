@@ -1,0 +1,56 @@
+# Weathervane event corpus: real-economy adaptation evidence
+#
+# Slower firm-level evidence about how firms adapted to an event, from published studies. Not
+# computed from market data. Each entry links to an event in events.yaml.
+
+adaptation:
+
+  - adaptation_id: evt_iran_2026_realeconomy
+    event_id: evt_iran_2026
+    title: "UK firm responses to the 2026 oil price shock"
+    evidence_type: survey_panel_estimates
+    horizon: "late February to late April 2026 (BICS waves 153-157)"
+    description: >
+      Applying their framework unchanged to the oil price shock that followed the 2026 US-
+      Israeli strikes on Iran, the authors find that energy-exposed firms report rising input
+      prices and pass a substantial part into output prices, at magnitudes similar to the same
+      horizon of the 2021-22 gas shock, report higher nominal turnover and build stock levels.
+      Output-price expectations and capital expenditure expectations, which responded strongly
+      to the gas shock, show no significant response, consistent with firms reading the oil
+      shock as more transitory. Pass-through is concentrated among smaller firms.
+    firm_size_split: "yes: pass-through concentrated in SMEs (fewer than 250 employees)"
+    references: [fetzer_2026_firms_real_time]
+    where_in_source: "Section 6.3, Figure 9, Figure B.12"
+    curation_status: draft
+
+  - adaptation_id: evt_ukraine_gas_realeconomy
+    event_id: evt_ukraine_2022
+    title: "UK firm adaptation to the 2021-23 energy price shock"
+    evidence_type: survey_and_administrative_panel_estimates
+    horizon: "2021-2023"
+    description: >
+      Energy-intensive firms passed cost increases into prices, built cash reserves and
+      shifted towards homeworking. Administrative data show no aggregate employment decline;
+      exit rose among energy-intensive small firms, with modest employment reductions in large
+      firms. Small firms drove price pass-through; large firms drove capital investment.
+    firm_size_split: "yes: small firms drive pass-through, large firms capital investment"
+    references: [fetzer_2026_firms_real_time]
+    where_in_source: "Abstract; Section 8"
+    curation_status: draft
+
+  - adaptation_id: evt_gipsi_credit_realeconomy
+    event_id: evt_greece_2010
+    title: "Belgian firm responses to the euro-area sovereign credit supply shock"
+    evidence_type: administrative_panel_estimates
+    horizon: "2010-2016 (one to seven years after the shock)"
+    description: >
+      For a one-standard-deviation difference in their lenders' exposure to distressed euro-
+      area sovereign debt, firms cut their R&D investment rate by about 4% after one year and
+      by up to 60% of the cumulative rate four years later, and cut training spending per
+      employee by about 23%. The contraction in productivity-enhancing spending translates
+      into lower physical productivity growth at three to seven years, while the contraction
+      in firm-level credit is transitory.
+    firm_size_split: "no"
+    references: [lenzu_2024_financial_shocks]
+    where_in_source: "Section 5.1, Table 2"
+    curation_status: draft

@@ -1,8 +1,9 @@
 name: Refresh open sources
 
 # Re-downloads every folder that has a sources.csv (see scripts/fetch_sources.py),
-# rebuilds the Weathervane factor panel from the refreshed folders, and commits any
-# files that changed. Runs after the FRED refresh on Mondays.
+# rebuilds the Weathervane factor panel from the refreshed folders, rebuilds the
+# Weathervane event corpus from the panel, and commits any files that changed. Runs
+# after the FRED refresh on Mondays.
 
 on:
   schedule:
@@ -37,6 +38,13 @@ jobs:
         run: |
           python -m pip install --quiet -r weathervane-factor-panel/code/requirements.txt
           python weathervane-factor-panel/code/build_panel.py
+      - name: Build the Weathervane event corpus
+        id: corpus
+        if: steps.build.outcome == 'success'
+        continue-on-error: true
+        run: |
+          python -m pip install --quiet -r weathervane-event-corpus/code/requirements.txt
+          python weathervane-event-corpus/code/build_corpus.py
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
@@ -46,6 +54,7 @@ jobs:
           echo "::endgroup::"
           for f in */sources.csv; do git add "$(dirname "$f")"; done
           if [ "${{ steps.build.outcome }}" = "success" ]; then git add weathervane-factor-panel; fi
+          if [ "${{ steps.corpus.outcome }}" = "success" ]; then git add weathervane-event-corpus; fi
           echo "::group::Left unstaged (not committed)"
           git status --short | grep -v '^[AMDR] ' || true
           echo "::endgroup::"
@@ -54,12 +63,12 @@ jobs:
             exit 0
           fi
           git diff --cached --stat
-          git commit -m "Refresh open sources and rebuild the Weathervane factor panel"
+          git commit -m "Refresh open sources and rebuild the Weathervane factor panel and event corpus"
           git pull --rebase --autostash
           git push
       - name: Report failures
-        if: steps.fetch.outcome == 'failure' || steps.build.outcome == 'failure'
+        if: steps.fetch.outcome == 'failure' || steps.build.outcome == 'failure' || steps.corpus.outcome == 'failure'
         run: |
-          echo "Download outcome: ${{ steps.fetch.outcome }}; panel build outcome: ${{ steps.build.outcome }}."
-          echo "See the step logs. A failed build leaves the previous panel in place."
+          echo "Download: ${{ steps.fetch.outcome }}; panel build: ${{ steps.build.outcome }}; corpus build: ${{ steps.corpus.outcome }}."
+          echo "See the step logs. A failed build leaves the previous panel or corpus in place."
           exit 1

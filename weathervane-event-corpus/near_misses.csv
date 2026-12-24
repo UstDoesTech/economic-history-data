@@ -1,0 +1,30 @@
+near_miss_id,source_event_id,mechanism_type,policy_response_tag,factor,window,adverse,change,z,adverse_z,materialised,near_miss_status
+NM-0001,evt_argentina_default_2001,sudden_stop,none,CR_US_BAA_10Y,1m,up,-0.01,-0.0576947,-0.0576947,no,confirmed by data
+NM-0001,evt_argentina_default_2001,sudden_stop,none,VOL_US_EQUITY,1m,up,0.000888494,0.00378462,0.00378462,no,confirmed by data
+NM-0001,evt_argentina_default_2001,sudden_stop,none,EQ_US,1m,down,-0.0115623,-0.190112,0.190112,no,confirmed by data
+NM-0002,evt_greek_referendum_2015,sudden_stop,central_bank_asset_purchases,EQ_EUROPE,1m,down,-0.0317419,-0.794021,0.794021,no,confirmed by data
+NM-0002,evt_greek_referendum_2015,sudden_stop,central_bank_asset_purchases,VOL_US_EQUITY,1m,up,0.106786,0.31275,0.31275,no,confirmed by data
+NM-0003,evt_archegos_2021,funding_channel_contagion,none,CR_US_BAA_10Y,d5,up,-0.13,-1.77923,-1.77923,no,confirmed by data
+NM-0003,evt_archegos_2021,funding_channel_contagion,none,VOL_US_EQUITY,d5,up,-0.133748,-0.755239,-0.755239,no,confirmed by data
+NM-0003,evt_archegos_2021,funding_channel_contagion,none,IND_Money,d5,down,0.0153883,0.344831,-0.344831,no,confirmed by data
+NM-0004,evt_repo_spike_2019,funding_channel_contagion,lender_of_last_resort,CR_US_BAA_10Y,1m,up,0.01,0.100748,0.100748,no,confirmed by data
+NM-0004,evt_repo_spike_2019,funding_channel_contagion,lender_of_last_resort,VOL_US_EQUITY,1m,up,-0.0801563,-0.20669,-0.20669,no,confirmed by data
+NM-0004,evt_repo_spike_2019,funding_channel_contagion,lender_of_last_resort,IND_Money,1m,down,-0.00855767,-0.163227,0.163227,no,confirmed by data
+NM-0005,evt_ftx_2022,confidence_sentiment_contagion,none,EQ_US,d5,down,-0.00261582,-0.0738327,0.0738327,no,confirmed by data
+NM-0005,evt_ftx_2022,confidence_sentiment_contagion,none,VOL_US_EQUITY,d5,up,0.0168567,0.0974367,0.0974367,no,confirmed by data
+NM-0006,evt_credit_suisse_2023,confidence_sentiment_contagion,state_brokered_takeover,EQ_EUROPE,1m,down,0.0929791,1.47823,-1.47823,no,confirmed by data
+NM-0006,evt_credit_suisse_2023,confidence_sentiment_contagion,state_brokered_takeover,VOL_US_EQUITY,1m,up,-0.408803,-1.48713,-1.48713,no,confirmed by data
+NM-0006,evt_credit_suisse_2023,confidence_sentiment_contagion,state_brokered_takeover,CR_US_BAA_10Y,1m,up,-0.19,-0.987771,-0.987771,no,confirmed by data
+NM-0007,evt_yen_unwind_2024,correlated_collateral_channel,central_bank_communication,CR_US_HY_OAS,1m,up,-0.55,-2.05715,-2.05715,no,confirmed by data
+NM-0007,evt_yen_unwind_2024,correlated_collateral_channel,central_bank_communication,EQ_US,1m,down,0.0575752,1.66154,-1.66154,no,confirmed by data
+NM-0007,evt_yen_unwind_2024,correlated_collateral_channel,central_bank_communication,VOL_US_EQUITY,1m,up,-0.408248,-1.6639,-1.6639,no,confirmed by data
+NM-0008,evt_volmageddon_2018,correlated_collateral_channel,none,CR_US_BAA_10Y,1m,up,0.14,2.03456,2.03456,yes,review: a check materialised
+NM-0009,evt_fitch_downgrade_2023,confidence_sentiment_contagion,none,EQ_US,d5,down,-0.0175617,-0.648982,0.648982,no,confirmed by data
+NM-0009,evt_fitch_downgrade_2023,confidence_sentiment_contagion,none,VOL_US_EQUITY,d5,up,0.137919,1.17405,1.17405,no,confirmed by data
+NM-0010,evt_cyprus_2013,funding_channel_contagion,capital_controls,EQ_EUROPE,1m,down,-0.0229488,-0.445398,0.445398,no,confirmed by data
+NM-0010,evt_cyprus_2013,funding_channel_contagion,capital_controls,VOL_US_EQUITY,1m,up,0.424168,1.43987,1.43987,no,confirmed by data
+NM-0011,evt_dubai_world_2009,sudden_stop,fiscal_backstop,CR_US_BAA_10Y,1m,up,-0.3,-1.3945,-1.3945,no,confirmed by data
+NM-0011,evt_dubai_world_2009,sudden_stop,fiscal_backstop,VOL_US_EQUITY,d5,up,0.0307717,0.274952,0.274952,no,confirmed by data
+NM-0011,evt_dubai_world_2009,sudden_stop,fiscal_backstop,EQ_EUROPE,d5,down,-0.0106953,-0.26977,0.26977,no,confirmed by data
+NM-0012,evt_turkey_lira_2018,sudden_stop,rate_rise,FX_USD_EMERGING,1m,up,0.0185218,1.41383,1.41383,no,confirmed by data
+NM-0012,evt_turkey_lira_2018,sudden_stop,rate_rise,EQ_EUROPE,1m,down,-0.0347442,-1.16276,1.16276,no,confirmed by data

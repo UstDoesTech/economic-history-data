@@ -1,6 +1,6 @@
 # Datasets for the Weathervane scenario engine
 
-Weathervane's factor model, regime masks, event corpus and calibration use open data only. This file maps each input to the folder that holds it in this repo and lists what is still missing. The data in each source folder stays as downloaded. The splices and masks below are applied in [`weathervane-factor-panel/`](weathervane-factor-panel/), a derived folder rebuilt from the source folders every week: 40 daily factors from 1926, 19 monthly factors from 1871, conditioning series and regime flags, in Weathervane's change conventions.
+Weathervane's factor model, regime masks, event corpus and calibration use open data only. This file maps each input to the folder that holds it in this repo and lists what is still missing. The data in each source folder stays as downloaded. The splices and masks below are applied in [`weathervane-factor-panel/`](weathervane-factor-panel/), a derived folder rebuilt from the source folders every week: 40 daily factors from 1926, 19 monthly factors from 1871, conditioning series and regime flags, in Weathervane's change conventions. The event corpus, with the observed market moves around 125 events, the links between them and the cascades that did not happen, is in [`weathervane-event-corpus/`](weathervane-event-corpus/), rebuilt from the panel every week.
 
 ## Coverage
 
@@ -25,6 +25,7 @@ Weathervane's factor model, regime masks, event corpus and calibration use open 
 | Geopolitical risk | corpus dating, shock typing | `caldara-iacoviello-geopolitical-risk` | GPR daily; GPRH monthly from 1900 | 1985-01 |
 | Policy uncertainty | corpus dating, shock typing | `baker-bloom-davis-economic-policy-uncertainty` | US daily EPU; US, UK, Europe, global monthly | 1985-01 |
 | Macro conditioning, recession dates | regime tagging | `fred-alfred-macro-series` | USREC, CPIAUCSL, UNRATE, INDPRO, PAYEMS (with vintages) | monthly |
+| Event corpus | magnitude derivation, analogue retrieval, hindcast | `weathervane-event-corpus` | events.yaml, edges.yaml, near_misses.yaml; observed/daily_moves.csv, monthly_moves.csv, sector_moves.csv; context.csv | 1873 (monthly), 1926 (daily) |
 | Long-run context | corpus, pre-1926 events | `shiller-us-stock-housing-and-long-term-data`, `jorda-schularick-taylor-macrohistory-r6`, `reinhart-rogoff-this-time-is-different`, `bank-of-england-millennium-of-macroeconomic-data`, `macro-events` | as described in each folder | monthly or annual |
 
 Series whose FRED notes carry a copyright notice are included and flagged `copyright_in_notes` in `fred-alfred-macro-series/series_metadata.csv`; their owners' terms apply to reuse (see that folder's README). FRED serves only the most recent three years of the ICE BofA series, so each weekly refresh drops the oldest observations from the file; the git history of each `fred/BAML…csv` file keeps them.

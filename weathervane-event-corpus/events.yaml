@@ -1,0 +1,1871 @@
+# Weathervane event corpus: editorial events
+#
+# One entry per dated market event. Observed moves are never typed here: code/build_corpus.py
+# computes them from weathervane-factor-panel. taxonomy.yaml defines every controlled field.
+# event_date is the market anchor (the first trading session that could price the news);
+# anchor_note explains where it differs from the calendar date of the event.
+
+events:
+
+  # ──────────────────── GEOPOLITICAL AND CONFLICT ───────────────────────────────────
+
+  - event_id: evt_pearl_harbor_1941
+    title: "Attack on Pearl Harbor"
+    event_date: 1941-12-08
+    region: us
+    categories: [conflict]
+    shock_type: [risk_sentiment]
+    market_direction: risk_off
+    description: >
+      Japan attacks the US fleet at Pearl Harbor and the US enters the Second World War.
+    anchor_note: >
+      Attack on Sunday 1941-12-07; anchor is Monday 1941-12-08.
+    curation_status: draft
+
+  - event_id: evt_cuban_missile_1962
+    title: "Cuban Missile Crisis"
+    event_date: 1962-10-23
+    region: us
+    categories: [conflict]
+    shock_type: [risk_sentiment]
+    market_direction: risk_off
+    description: >
+      President Kennedy announces the discovery of Soviet missiles in Cuba and a naval
+      quarantine; the standoff ends within a week.
+    anchor_note: >
+      Televised address on the evening of 1962-10-22; anchor is 1962-10-23.
+    curation_status: draft
+
+  - event_id: evt_kuwait_1990
+    title: "Iraq invades Kuwait"
+    event_date: 1990-08-02
+    region: middle_east
+    categories: [conflict, energy]
+    shock_type: [supply_scarcity, risk_sentiment]
+    market_direction: risk_off
+    description: >
+      Iraqi forces invade Kuwait, seizing a major oil producer and threatening Gulf supply;
+      oil prices spike and equities sell off on supply-scarcity and war risk.
+    references: [zhang_2026_rand_typology]
+    curation_status: draft
+
+  - event_id: evt_desert_storm_1991
+    title: "Gulf War air campaign begins (Desert Storm)"
+    event_date: 1991-01-17
+    region: middle_east
+    categories: [conflict, energy]
+    shock_type: [supply_scarcity, risk_sentiment]
+    market_direction: risk_on
+    description: >
+      Coalition air campaign against Iraq begins; oil falls sharply and equities rally as war-
+      outcome uncertainty resolves faster than feared.
+    anchor_note: >
+      Classic resolution-of-uncertainty event — pair with evt_kuwait_1990.
+    curation_status: draft
+
+  - event_id: evt_september11_2001
+    title: "September 11 attacks"
+    event_date: 2001-09-11
+    region: us
+    categories: [conflict, terrorism]
+    shock_type: [uncertainty, risk_sentiment]
+    market_direction: risk_off
+    description: >
+      Terrorist attacks on the United States; US equity markets closed for four sessions,
+      reopening sharply lower with flight to Treasuries and a Fed intermeeting cut.
+    anchor_note: >
+      Attacks on 2001-09-11; US equity markets closed until 2001-09-17. Windows count from
+      2001-09-11, so equity's first session is 2001-09-17.
+    curation_status: draft
+
+  - event_id: evt_iraq_war_2003
+    title: "Iraq War begins"
+    event_date: 2003-03-20
+    region: middle_east
+    categories: [conflict, energy]
+    shock_type: [risk_sentiment]
+    market_direction: risk_on
+    description: >
+      US-led invasion of Iraq begins after a long build-up; equities rally on the removal of
+      timing uncertainty despite the onset of war.
+    anchor_note: >
+      Heavily pre-announced — a discipline case for anticipation effects in windows.
+    curation_status: draft
+
+  - event_id: evt_crimea_2014
+    title: "Russia moves on Crimea"
+    event_date: 2014-03-03
+    region: em_europe
+    categories: [conflict, sanctions]
+    shock_type: [risk_sentiment]
+    market_direction: risk_off
+    description: >
+      Russian forces take control of Crimea; European equities and the rouble fall, gas-
+      transit and sanctions risk reprice, US impact modest.
+    anchor_note: >
+      Escalation priced on Monday 03-03; annexation treaty 03-18.
+    curation_status: draft
+
+  - event_id: evt_nk_test_2017
+    title: "North Korea sixth nuclear test"
+    event_date: 2017-09-04
+    region: em_asia
+    categories: [conflict]
+    shock_type: [risk_sentiment]
+    market_direction: negligible
+    description: >
+      North Korea conducts its largest nuclear test amid missile-crisis rhetoric; KOSPI and
+      yen react, US and European factor impact negligible.
+    anchor_note: >
+      Test on Sunday 2017-09-03; anchor is 2017-09-04, the first session anywhere (US markets
+      were closed for Labor Day, so US series first move on 2017-09-05).
+    notes: >
+      Headline-heavy event with a small market footprint.
+    curation_status: draft
+
+  - event_id: evt_abqaiq_2019
+    title: "Drone attack on Abqaiq–Khurais oil facilities"
+    event_date: 2019-09-16
+    region: middle_east
+    categories: [conflict, energy]
+    shock_type: [supply_scarcity]
+    market_direction: mixed
+    description: >
+      Drone and missile attack on the Abqaiq processing plant and Khurais field knocks out
+      about half of Saudi oil output; oil spikes while equities barely move, a near-pure
+      supply-scarcity shock.
+    anchor_note: >
+      Attack on Saturday 2019-09-14; anchor is Monday 2019-09-16.
+    notes: >
+      Equities barely moved while oil spiked: the reference case for a supply-scarcity shock.
+    curation_status: draft
+
+  - event_id: evt_soleimani_2020
+    title: "US strike kills Qasem Soleimani"
+    event_date: 2020-01-03
+    region: middle_east
+    categories: [conflict, energy]
+    shock_type: [risk_sentiment]
+    market_direction: risk_off
+    description: >
+      US drone strike kills Iran's Quds Force commander in Baghdad; oil and gold jump,
+      equities dip briefly, moves retrace within days as retaliation stays contained.
+    anchor_note: >
+      Transitory profile — pair with sustained-shock analogues per WP 26/44's contrast.
+    references: [fetzer_2026_firms_real_time]
+    curation_status: draft
+
+  - event_id: evt_ukraine_2022
+    title: "Russia invades Ukraine"
+    event_date: 2022-02-24
+    region: em_europe
+    categories: [conflict, energy, sanctions]
+    shock_type: [supply_scarcity, risk_sentiment]
+    market_direction: risk_off
+    window_profile: long
+    description: >
+      Full-scale Russian invasion of Ukraine; energy, wheat, and European gas surge, European
+      equities and the euro fall, defence stocks rerate; sustained supply shock.
+    references: [fetzer_2026_firms_real_time, alotaibi_morales_2022]
+    curation_status: draft
+
+  - event_id: evt_israel_hamas_2023
+    title: "Hamas attack on Israel"
+    event_date: 2023-10-09
+    region: middle_east
+    categories: [conflict, energy]
+    shock_type: [risk_sentiment]
+    market_direction: risk_off
+    description: >
+      Hamas assault on Israel triggers war in Gaza; oil and gold rise on regional escalation
+      risk, broad-market impact limited outside the region.
+    anchor_note: >
+      Attack Saturday 10-07; first session 10-09.
+    curation_status: draft
+
+  - event_id: evt_redsea_2023
+    title: "Red Sea shipping attacks escalate"
+    event_date: 2023-12-18
+    region: middle_east
+    categories: [conflict, supply_chain, trade]
+    shock_type: [supply_scarcity]
+    market_direction: mixed
+    description: >
+      Houthi attacks force major carriers to abandon Red Sea routes and reroute around the
+      Cape; container rates spike, oil firms modestly, equity impact sectoral.
+    curation_status: draft
+
+  - event_id: evt_iran_israel_2024
+    title: "Iran–Israel direct exchange of strikes"
+    event_date: 2024-04-15
+    region: middle_east
+    categories: [conflict, energy]
+    shock_type: [risk_sentiment]
+    market_direction: risk_off
+    description: >
+      Iran launches direct drone and missile attack on Israel following the Damascus consulate
+      strike; oil and gold firm then fade as interception succeeds and retaliation is
+      calibrated.
+    anchor_note: >
+      Attack Saturday 04-13; anchor Monday 04-15. Transitory profile.
+    curation_status: draft
+
+  - event_id: evt_israel_iran_2025
+    title: "Israel strikes Iran"
+    event_date: 2025-06-13
+    region: middle_east
+    categories: [conflict, energy]
+    shock_type: [supply_scarcity, risk_sentiment]
+    market_direction: risk_off
+    description: >
+      Israel launches air strikes on Iranian nuclear and military sites, starting a twelve-day
+      war; oil and oil volatility rise.
+    anchor_note: >
+      Strikes began early on 2025-06-13, local time, before the US open.
+    curation_status: draft
+
+  - event_id: evt_us_strikes_iran_2025
+    title: "US strikes Iran; ceasefire announced"
+    event_date: 2025-06-23
+    region: middle_east
+    categories: [conflict, energy]
+    shock_type: [risk_sentiment]
+    market_direction: risk_on
+    description: >
+      After US strikes on Iranian nuclear sites, Iran's retaliation against a US base is
+      limited and a ceasefire is announced the same evening; oil falls back.
+    anchor_note: >
+      US strikes on 2025-06-21 (US time); Iran's retaliation and the ceasefire announcement on
+      2025-06-23. Anchor is 2025-06-23.
+    notes: >
+      Resolution of the June 2025 war: escalation resolved faster than priced.
+    curation_status: draft
+
+  - event_id: evt_iran_2026
+    title: "US–Israeli strikes on Iran"
+    event_date: 2026-03-02
+    region: middle_east
+    categories: [conflict, energy]
+    shock_type: [supply_scarcity, risk_sentiment]
+    market_direction: risk_off
+    window_profile: long
+    description: >
+      US and Israeli strikes on Iran begin a war in which Iran attacks shipping and Gulf
+      infrastructure and declares the Strait of Hormuz closed; oil and oil volatility rise
+      sharply and stay high through March, in the largest disruption to Gulf oil supply on
+      record.
+    anchor_note: >
+      Strikes began on Saturday 2026-02-28; anchor is Monday 2026-03-02, the first trading
+      session.
+    notes: >
+      Real-economy evidence for this event is in adaptation.yaml (evt_iran_2026_realeconomy).
+      Later events in the same war: evt_iran_ceasefire_2026, evt_hormuz_blockade_2026.
+    references: [fetzer_2026_firms_real_time]
+    sources:
+      - "https://www.npr.org/2026/03/01/nx-s1-5731584/oil-prices-iran-us-israel-attacks-war"
+      - "https://www.aljazeera.com/economy/2026/3/2/oil-prices-rise-sharply-after-us-israeli-attacks-on-iran"
+    curation_status: draft
+
+  - event_id: evt_iran_ceasefire_2026
+    title: "US-Iran two-week ceasefire"
+    event_date: 2026-04-08
+    region: middle_east
+    categories: [conflict, energy]
+    shock_type: [supply_scarcity, risk_sentiment]
+    market_direction: risk_on
+    description: >
+      The US announces a two-week ceasefire with Iran that includes reopening the Strait of
+      Hormuz; oil falls sharply and equities rally.
+    anchor_note: >
+      Ceasefire announced late on Tuesday 2026-04-07 (US time); anchor is 2026-04-08.
+    notes: >
+      Resolution shock within the 2026 war; pair with evt_iran_2026.
+    sources:
+      - "https://www.pbs.org/newshour/economy/oil-plunges-below-95-as-dow-surges-1100-following-iran-ceasefire-deal"
+    curation_status: draft
+
+  - event_id: evt_hormuz_blockade_2026
+    title: "US blockade as Hormuz stays closed"
+    event_date: 2026-04-13
+    region: middle_east
+    categories: [conflict, energy, trade]
+    shock_type: [supply_scarcity]
+    market_direction: risk_off
+    window_profile: long
+    description: >
+      With the Strait of Hormuz still not reopened under the ceasefire, the US orders a naval
+      blockade; oil rises back above $100 a barrel.
+    anchor_note: >
+      Anchor is Monday 2026-04-13. Brent futures rose about 7% that day; FRED's spot Brent
+      series moved less.
+    notes: >
+      US equities rose over the following week as talks continued.
+    sources:
+      - "https://www.bangordailynews.com/2026/04/13/nation/iran-retaliation-threat-us-blockade-hormuz/"
+    curation_status: draft
+
+  # ──────────────────── SOVEREIGN AND FISCAL ────────────────────────────────────────
+
+  - event_id: evt_asian_contagion_1997
+    title: "Asian crisis reaches Hong Kong and global markets"
+    event_date: 1997-10-27
+    region: em_asia
+    categories: [emerging_markets, fx]
+    shock_type: [risk_sentiment]
+    market_direction: risk_off
+    window_profile: long
+    description: >
+      After speculative attacks on the Hong Kong dollar peg and a sharp fall in Hong Kong
+      equities, US equities fall steeply and trading halts are triggered.
+    anchor_note: >
+      Hong Kong's market fell sharply on 1997-10-23; anchor is the US decline on 1997-10-27.
+    curation_status: draft
+
+  - event_id: evt_russia_ltcm_1998
+    title: "Russia default and LTCM crisis"
+    event_date: 1998-08-17
+    region: em_europe
+    categories: [sovereign, credit_event, emerging_markets]
+    shock_type: [credit_supply, risk_sentiment]
+    market_direction: risk_off
+    window_profile: long
+    description: >
+      Russia defaults on domestic debt and devalues; contagion through leveraged positions
+      culminates in the LTCM rescue; credit spreads blow out, flight to Treasuries, three Fed
+      cuts follow.
+    notes: >
+      LTCM recapitalisation 09-23 is inside the 3m window — treat as one episode.
+    references: [allen_carletti_2008]
+    curation_status: draft
+
+  - event_id: evt_argentina_default_2001
+    title: "Argentina sovereign default"
+    event_date: 2001-12-24
+    region: em_latam
+    categories: [sovereign, emerging_markets]
+    shock_type: [risk_sentiment]
+    market_direction: negligible
+    description: >
+      Argentina announces the largest sovereign default to date after deposit freezes and
+      political collapse; heavily pre-priced, global factor contagion limited.
+    anchor_note: >
+      Holiday-thinned trading; a contagion-limits case — pair with 1998 to show the same
+      category producing opposite global footprints.
+    references: [allen_carletti_2008]
+    curation_status: draft
+
+  - event_id: evt_dubai_world_2009
+    title: "Dubai World debt standstill"
+    event_date: 2009-11-26
+    region: middle_east
+    categories: [sovereign, credit_event]
+    shock_type: [credit_supply]
+    market_direction: risk_off
+    description: >
+      Dubai World, a state-owned conglomerate, asks creditors for a standstill on its debt;
+      European markets fall the next day.
+    anchor_note: >
+      Announced on 2009-11-25; US markets were closed for Thanksgiving on 2009-11-26, so US
+      series first move on 2009-11-27.
+    curation_status: draft
+
+  - event_id: evt_greece_2010
+    title: "Greek bailout request and euro sovereign crisis onset"
+    event_date: 2010-04-23
+    region: europe
+    categories: [sovereign, banking, europe]
+    shock_type: [credit_supply, risk_sentiment]
+    market_direction: risk_off
+    window_profile: long
+    description: >
+      Greece formally requests EU/IMF assistance as spreads spiral; onset of the euro
+      sovereign crisis that widens to Ireland, Portugal, Spain, and Italy, tightening bank
+      credit supply across the periphery.
+    notes: >
+      Start of the euro-area sovereign stress whose credit-supply effects on Belgian firms are
+      studied in lenzu_2024_financial_shocks: a long-window case, where real effects outlast
+      the market move. S&P downgraded Greece and Portugal on 2010-04-27, inside the five-
+      session window.
+    references: [lenzu_2024_financial_shocks, hubrich_2013_ecb_op143]
+    curation_status: draft
+
+  - event_id: evt_us_downgrade_2011
+    title: "S&P downgrades the United States"
+    event_date: 2011-08-08
+    region: us
+    categories: [sovereign, fiscal_policy]
+    shock_type: [risk_sentiment]
+    market_direction: risk_off
+    description: >
+      S&P strips the US of AAA after the debt-ceiling standoff; equities rout, VIX spikes —
+      and Treasuries rally, the signature risk-sentiment inversion.
+    notes: >
+      ECB WP 2472 identified risk date. The Treasuries-rally-on-US-downgrade pattern is a
+      teaching case for secondary propagation direction.
+    references: [venditti_veronese_2020]
+    curation_status: draft
+
+  - event_id: evt_euro_crisis_aug2011
+    title: "Euro sovereign crisis eruption"
+    event_date: 2011-08-18
+    region: europe
+    categories: [sovereign, banking, europe]
+    shock_type: [risk_sentiment, credit_supply]
+    market_direction: risk_off
+    description: >
+      Renewed euro-area sovereign and bank funding stress drives a second August rout;
+      financial volatility spikes and gold rallies.
+    references: [venditti_veronese_2020]
+    curation_status: draft
+
+  - event_id: evt_draghi_2012
+    title: "Draghi \"whatever it takes\""
+    event_date: 2012-07-26
+    region: europe
+    categories: [sovereign, monetary_policy, europe]
+    shock_type: [monetary, risk_sentiment]
+    market_direction: risk_on
+    window_profile: long
+    description: >
+      ECB President pledges to do whatever it takes to preserve the euro; peripheral spreads
+      collapse, European banks and equities rally — a resolution shock.
+    curation_status: draft
+
+  - event_id: evt_shutdown_2013
+    title: "US government shutdown"
+    event_date: 2013-10-01
+    region: us
+    categories: [fiscal_policy]
+    shock_type: [fiscal]
+    market_direction: negligible
+    description: >
+      A 16-day US federal shutdown over a budget impasse; equities rise through it and the
+      market impact is negligible despite heavy coverage.
+    notes: >
+      With evt_shutdown_2018, evidence for negligible market impact from US government
+      shutdowns.
+    curation_status: draft
+
+  - event_id: evt_greek_referendum_2015
+    title: "Greek referendum and capital controls"
+    event_date: 2015-06-29
+    region: europe
+    categories: [sovereign, europe]
+    shock_type: [risk_sentiment]
+    market_direction: risk_off
+    description: >
+      Greece announces a bailout referendum, closes banks and imposes capital controls;
+      European equities fall, and contagion to other euro-area sovereigns is weaker than in
+      2011.
+    curation_status: draft
+
+  - event_id: evt_shutdown_2018
+    title: "US government shutdown (longest on record)"
+    event_date: 2018-12-24
+    region: us
+    categories: [fiscal_policy]
+    shock_type: [fiscal]
+    market_direction: negligible
+    description: >
+      A 35-day US federal shutdown beginning at the December 2018 market low; the rally that
+      followed came from the Fed's change of course, not the shutdown.
+    notes: >
+      Confounded window (overlaps evt_powell_pivot_2019) — an editorial exemplar for the
+      overlapping-events curation problem. Credit spreads widened in late December 2018 for
+      reasons unrelated to the shutdown.
+    curation_status: draft
+
+  - event_id: evt_uk_minibudget_2022
+    title: "UK mini-budget and gilt/LDI crisis"
+    event_date: 2022-09-23
+    region: uk
+    categories: [fiscal_policy, uk, sovereign]
+    shock_type: [fiscal, credit_supply]
+    market_direction: risk_off
+    window_profile: long
+    description: >
+      Unfunded UK tax-cut package triggers a gilt collapse and sterling slide, amplified by
+      leveraged LDI margin spirals until BoE intervention.
+    notes: >
+      The amplification-spiral mechanics (forced selling into falling prices) are the
+      accelerator literature in miniature — a UK-book essential.
+    curation_status: draft
+
+  - event_id: evt_fitch_downgrade_2023
+    title: "Fitch downgrades the United States"
+    event_date: 2023-08-02
+    region: us
+    categories: [sovereign, fiscal_policy]
+    shock_type: [risk_sentiment]
+    market_direction: negligible
+    description: >
+      Fitch downgrades the US from AAA; a modest, short-lived market reaction, in contrast to
+      the 2011 downgrade by S&P.
+    anchor_note: >
+      Fitch announced after the US close on 2023-08-01; anchor is 2023-08-02.
+    notes: >
+      Same-category pair with evt_us_downgrade_2011 — evidence that category alone does not
+      set magnitude; conditions do.
+    curation_status: draft
+
+  # ──────────────────── CREDIT AND BANKING ──────────────────────────────────────────
+
+  - event_id: evt_vienna_crash_1873
+    title: "Vienna stock exchange crash"
+    event_date: 1873-05-09
+    region: europe
+    categories: [credit_event, europe]
+    shock_type: [risk_sentiment, credit_supply]
+    market_direction: risk_off
+    window_profile: long
+    description: >
+      The Vienna stock exchange crashes after a speculative boom, starting a European
+      financial crisis; European holders later sell US railroad bonds.
+    notes: >
+      Source event of the first graph edge (E-0001). Only monthly US data exist for 1873.
+    references: [fed_history_gilded_age_panics]
+    curation_status: draft
+
+  - event_id: evt_us_panic_1873
+    title: "Jay Cooke & Co. fails: Panic of 1873"
+    event_date: 1873-09-18
+    region: us
+    categories: [credit_event, banking]
+    shock_type: [credit_supply]
+    market_direction: risk_off
+    window_profile: long
+    description: >
+      Jay Cooke & Co., the leading financier of US railroads, fails; a banking panic follows
+      and the New York Stock Exchange closes for ten days.
+    notes: >
+      Target event of E-0001. Monthly data only.
+    references: [fed_history_gilded_age_panics]
+    curation_status: draft
+
+  - event_id: evt_creditanstalt_1931
+    title: "Creditanstalt failure"
+    event_date: 1931-05-11
+    region: europe
+    categories: [banking, credit_event, europe]
+    shock_type: [credit_supply]
+    market_direction: risk_off
+    window_profile: long
+    description: >
+      Austria's largest bank, Creditanstalt, announces large losses and needs a state rescue;
+      runs and capital flight spread through central Europe and then to sterling.
+    notes: >
+      Source event of E-0017.
+    curation_status: draft
+
+  - event_id: evt_us_bank_holiday_1933
+    title: "US national bank holiday"
+    event_date: 1933-03-06
+    region: us
+    categories: [banking, monetary_policy]
+    shock_type: [credit_supply, monetary]
+    market_direction: risk_on
+    window_profile: long
+    description: >
+      President Roosevelt declares a national bank holiday after a wave of bank runs; the
+      Emergency Banking Act follows and banks and the stock exchange reopen with a strong
+      rally.
+    anchor_note: >
+      Bank holiday declared on 1933-03-06; the New York Stock Exchange was closed from
+      1933-03-04 and reopened on 1933-03-15, so equity's first session is 1933-03-15.
+    curation_status: draft
+
+  - event_id: evt_bnp_freeze_2007
+    title: "BNP Paribas freezes subprime funds"
+    event_date: 2007-08-09
+    region: europe
+    categories: [credit_event, banking]
+    shock_type: [credit_supply]
+    market_direction: risk_off
+    window_profile: long
+    description: >
+      BNP Paribas halts withdrawals from three funds citing evaporated liquidity in US
+      subprime; interbank markets seize — the conventional GFC onset date.
+    references: [hubrich_2013_ecb_op143, corsello_nispi_landi_2017]
+    curation_status: draft
+
+  - event_id: evt_northern_rock_2007
+    title: "Northern Rock bank run"
+    event_date: 2007-09-14
+    region: uk
+    categories: [credit_event, banking, uk]
+    shock_type: [credit_supply]
+    market_direction: risk_off
+    description: >
+      First UK retail bank run in over a century after emergency BoE support; UK financials
+      fall, deposit-funding fragility repriced.
+    notes: >
+      The Fed cut rates by 50bp on 2007-09-18, inside the five-session window.
+    curation_status: draft
+
+  - event_id: evt_bear_stearns_2008
+    title: "Bear Stearns rescue"
+    event_date: 2008-03-17
+    region: us
+    categories: [credit_event, banking]
+    shock_type: [credit_supply]
+    market_direction: risk_off
+    description: >
+      Fed-backed JPMorgan takeover of Bear Stearns after a terminal funding run; financials
+      gap lower then stabilise on the backstop.
+    anchor_note: >
+      Deal announced Sunday 03-16; anchor Monday 03-17.
+    notes: >
+      The Fed cut rates by 75bp on 2008-03-18, inside the five-session window.
+    curation_status: draft
+
+  - event_id: evt_lehman_2008
+    title: "Lehman Brothers bankruptcy"
+    event_date: 2008-09-15
+    region: us
+    categories: [credit_event, banking]
+    shock_type: [credit_supply, risk_sentiment]
+    market_direction: risk_off
+    window_profile: long
+    description: >
+      Lehman Brothers files the largest bankruptcy in US history; credit spreads widen
+      sharply, money markets break and global equities fall.
+    references: [jermann_quadrini_2012, corsello_nispi_landi_2017, caldara_2016_ifdp1166, zhang_2026_rand_typology]
+    curation_status: draft
+
+  - event_id: evt_tarp_rejection_2008
+    title: "House rejects TARP"
+    event_date: 2008-09-29
+    region: us
+    categories: [credit_event, fiscal_policy]
+    shock_type: [fiscal, risk_sentiment]
+    market_direction: risk_off
+    description: >
+      The US House votes down the bank rescue package (TARP); a sharp one-day equity fall, a
+      policy-failure shock inside a credit crisis.
+    curation_status: draft
+
+  - event_id: evt_uk_recap_2008
+    title: "UK bank recapitalisation announced"
+    event_date: 2008-10-13
+    region: uk
+    categories: [credit_event, banking, uk]
+    shock_type: [monetary, credit_supply]
+    market_direction: risk_on
+    description: >
+      The UK announces recapitalisation of RBS, HBOS and Lloyds alongside coordinated
+      international action; UK and global equities rally strongly.
+    notes: >
+      Equities rallied while Baa spreads kept widening through October 2008.
+    curation_status: draft
+
+  - event_id: evt_gfc_trough_2009
+    title: "Global growth fears at the crisis trough"
+    event_date: 2009-02-17
+    region: global
+    categories: [credit_event, macro_surprise]
+    shock_type: [risk_sentiment]
+    market_direction: risk_off
+    description: >
+      Renewed global growth fears drive equities toward the March 2009 low; volatility and
+      gold rise. An identified risk-sentiment day late in the financial crisis.
+    notes: >
+      With evt_gfc_relapse_2009, a stress-period observation late in the financial crisis.
+    references: [venditti_veronese_2020]
+    curation_status: draft
+
+  - event_id: evt_gfc_relapse_2009
+    title: "Bank stress relapse day"
+    event_date: 2009-04-20
+    region: global
+    categories: [credit_event, macro_surprise]
+    shock_type: [risk_sentiment]
+    market_direction: risk_off
+    description: >
+      Bank-loss fears interrupt the early recovery rally; financials and oil drop, volatility
+      jumps — identified risk-sentiment day in the late crisis.
+    references: [venditti_veronese_2020]
+    curation_status: draft
+
+  - event_id: evt_cyprus_2013
+    title: "Cyprus bail-in"
+    event_date: 2013-03-18
+    region: europe
+    categories: [banking, sovereign, europe]
+    shock_type: [credit_supply]
+    market_direction: risk_off
+    description: >
+      Euro-area finance ministers agree a Cyprus rescue that imposes losses on bank
+      depositors; Cypriot banks close and capital controls follow.
+    anchor_note: >
+      Agreement reached early on Saturday 2013-03-16; anchor is Monday 2013-03-18.
+    notes: >
+      Contagion to other euro-area banks was limited.
+    curation_status: draft
+
+  - event_id: evt_credit_trough_2016
+    title: "Credit-spread peak and growth scare"
+    event_date: 2016-02-11
+    region: global
+    categories: [credit_event, macro_surprise]
+    shock_type: [credit_supply, risk_sentiment]
+    market_direction: risk_off
+    description: >
+      High-yield spreads peak amid the oil collapse, fears about China and stress in bank
+      contingent convertible bonds.
+    notes: >
+      The anchor is the low point, so windows after it show the recovery.
+    curation_status: draft
+
+  - event_id: evt_archegos_2021
+    title: "Archegos collapse"
+    event_date: 2021-03-26
+    region: us
+    categories: [credit_event, market_structure]
+    shock_type: [credit_supply]
+    market_direction: negligible
+    description: >
+      Forced liquidation of a leveraged family office hits prime brokers and specific names;
+      losses large but contained — no factor-level contagion.
+    curation_status: draft
+
+  - event_id: evt_ftx_2022
+    title: "FTX collapse"
+    event_date: 2022-11-11
+    region: global
+    categories: [credit_event, crypto]
+    shock_type: [credit_supply]
+    market_direction: negligible
+    description: >
+      Major crypto exchange fails amid fraud; crypto assets crash while traditional factor
+      markets are unmoved — a contained-ecosystem event.
+    anchor_note: >
+      Anchor is the bankruptcy filing. FTX halted withdrawals on 2022-11-08; anchoring on the
+      filing keeps the 2022-11-10 US CPI release out of the windows.
+    notes: >
+      Honest-zero evidence for crypto-headline hypotheticals against conventional books.
+    curation_status: draft
+
+  - event_id: evt_svb_2023
+    title: "Silicon Valley Bank failure"
+    event_date: 2023-03-10
+    region: us
+    categories: [credit_event, banking]
+    shock_type: [credit_supply]
+    market_direction: risk_off
+    window_profile: long
+    description: >
+      US regulators close Silicon Valley Bank after a deposit run triggered by losses on its
+      bond portfolio; regional bank shares fall and short-dated Treasury yields drop as
+      markets price fewer rate rises.
+    notes: >
+      Short-dated Treasuries rallied on bank stress: the opposite sign to what average-day co-
+      movement implies.
+    references: [zhang_2026_rand_typology]
+    curation_status: draft
+
+  - event_id: evt_credit_suisse_2023
+    title: "Credit Suisse rescue and AT1 wipeout"
+    event_date: 2023-03-20
+    region: europe
+    categories: [credit_event, banking, europe]
+    shock_type: [credit_supply]
+    market_direction: risk_off
+    description: >
+      UBS takes over Credit Suisse in a deal brokered by the Swiss authorities that writes
+      Credit Suisse's AT1 bonds down to zero; European bank capital instruments reprice and
+      wider contagion is contained.
+    anchor_note: >
+      Rescue announced on Sunday 2023-03-19; anchor is 2023-03-20. Credit Suisse shares had
+      already fallen sharply on 2023-03-15.
+    curation_status: draft
+
+  # ──────────────────── MONETARY POLICY ─────────────────────────────────────────────
+
+  - event_id: evt_uk_gold_exit_1931
+    title: "UK leaves the gold standard"
+    event_date: 1931-09-21
+    region: uk
+    categories: [monetary_policy, fx, uk]
+    shock_type: [monetary]
+    market_direction: mixed
+    window_profile: long
+    description: >
+      After weeks of reserve losses the UK suspends gold convertibility of sterling, which
+      then depreciates; a currency regime break that spread to other gold-standard countries.
+    anchor_note: >
+      Decision announced on Sunday 1931-09-20; anchor is Monday 1931-09-21.
+    notes: >
+      Daily data for 1931 are US equity only.
+    curation_status: draft
+
+  - event_id: evt_volcker_1979
+    title: "Volcker Saturday announcement"
+    event_date: 1979-10-08
+    region: us
+    categories: [monetary_policy]
+    shock_type: [monetary]
+    market_direction: risk_off
+    description: >
+      Fed shifts to targeting money supply, abandoning rate smoothing; bond yields and
+      volatility jump — the archetypal monetary-regime shock.
+    anchor_note: >
+      Announced on Saturday 1979-10-06; anchor is Monday 1979-10-08. The US bond market was
+      closed for Columbus Day on 1979-10-08, so rates first move on 1979-10-09.
+    curation_status: draft
+
+  - event_id: evt_erm_exit_1992
+    title: "Black Wednesday: sterling leaves the ERM"
+    event_date: 1992-09-16
+    region: uk
+    categories: [monetary_policy, fx, uk]
+    shock_type: [monetary]
+    market_direction: mixed
+    window_profile: long
+    description: >
+      The UK raises interest rates twice in a day and then suspends sterling's membership of
+      the European Exchange Rate Mechanism; sterling depreciates and UK rates fall in the
+      following months.
+    notes: >
+      A currency peg break in an advanced economy.
+    curation_status: draft
+
+  - event_id: evt_bond_massacre_1994
+    title: "Fed starts the 1994 tightening"
+    event_date: 1994-02-04
+    region: us
+    categories: [monetary_policy]
+    shock_type: [monetary]
+    market_direction: risk_off
+    window_profile: long
+    description: >
+      The Fed raises rates for the first time in five years, starting a tightening cycle that
+      produced large losses in global bond markets during 1994.
+    notes: >
+      Source event of E-0010.
+    curation_status: draft
+
+  - event_id: evt_mexico_peso_1994
+    title: "Mexican peso devaluation (Tequila crisis)"
+    event_date: 1994-12-20
+    region: em_latam
+    categories: [fx, emerging_markets, sovereign]
+    shock_type: [monetary, risk_sentiment]
+    market_direction: negligible
+    window_profile: long
+    description: >
+      Mexico widens the peso's trading band and the peso collapses within days; a US-led
+      rescue package follows in early 1995.
+    notes: >
+      Target event of E-0010. The effect was concentrated in Mexican and Latin American
+      assets, which the open data in this repo do not cover; US and European factors barely
+      moved.
+    curation_status: draft
+
+  - event_id: evt_thai_baht_1997
+    title: "Thailand floats the baht"
+    event_date: 1997-07-02
+    region: em_asia
+    categories: [fx, emerging_markets]
+    shock_type: [monetary]
+    market_direction: negligible
+    window_profile: long
+    description: >
+      Thailand abandons the baht's peg to the US dollar after exhausting reserves defending
+      it; the start of the Asian financial crisis.
+    notes: >
+      Little immediate global market reaction; source event of E-0002.
+    curation_status: draft
+
+  - event_id: evt_brazil_devaluation_1999
+    title: "Brazil devalues the real"
+    event_date: 1999-01-13
+    region: em_latam
+    categories: [fx, emerging_markets]
+    shock_type: [monetary]
+    market_direction: risk_off
+    window_profile: long
+    description: >
+      Brazil devalues the real after capital outflows that followed the Russian default, and
+      lets it float two days later.
+    notes: >
+      Target event of E-0004.
+    curation_status: draft
+
+  - event_id: evt_fed_surprise_cut_2001
+    title: "Fed surprise intermeeting cut"
+    event_date: 2001-01-03
+    region: us
+    categories: [monetary_policy]
+    shock_type: [monetary]
+    market_direction: risk_on
+    description: >
+      An unscheduled 50bp Fed rate cut between meetings; US equities, led by technology, rally
+      strongly. A clean positive monetary surprise.
+    curation_status: draft
+
+  - event_id: evt_qe1_expansion_2009
+    title: "Fed expands QE1"
+    event_date: 2009-03-18
+    region: us
+    categories: [monetary_policy]
+    shock_type: [monetary]
+    market_direction: risk_on
+    description: >
+      The Fed announces large-scale purchases of Treasuries and an expansion of agency debt
+      and MBS purchases; Treasury yields fall sharply and equities and credit rally.
+    curation_status: draft
+
+  - event_id: evt_taper_tantrum_2013
+    title: "Taper tantrum begins"
+    event_date: 2013-05-22
+    region: us
+    categories: [monetary_policy]
+    shock_type: [monetary]
+    market_direction: risk_off
+    description: >
+      Bernanke signals QE tapering; Treasury yields surge over the following weeks, EM
+      currencies and duration-sensitive assets sell off.
+    notes: >
+      Slow-burn profile — the 1m/3m windows carry the story better than ±5td.
+    curation_status: draft
+
+  - event_id: evt_snb_depeg_2015
+    title: "SNB abandons the franc cap"
+    event_date: 2015-01-15
+    region: europe
+    categories: [monetary_policy, fx]
+    shock_type: [monetary]
+    market_direction: mixed
+    description: >
+      The Swiss National Bank abandons its EUR/CHF floor without warning; the franc
+      appreciates sharply. The canonical exchange-rate regime break.
+    curation_status: draft
+
+  - event_id: evt_ecb_qe_2015
+    title: "ECB announces sovereign QE"
+    event_date: 2015-01-22
+    region: europe
+    categories: [monetary_policy, europe]
+    shock_type: [monetary]
+    market_direction: risk_on
+    description: >
+      ECB launches large-scale sovereign bond purchases; the euro falls, European equities and
+      periphery bonds rally — positive monetary shock.
+    curation_status: draft
+
+  - event_id: evt_china_deval_2015
+    title: "China devalues the yuan"
+    event_date: 2015-08-11
+    region: china
+    categories: [fx, monetary_policy, emerging_markets]
+    shock_type: [monetary, risk_sentiment]
+    market_direction: risk_off
+    description: >
+      A surprise devaluation of the renminbi triggers global growth fears; emerging-market
+      currencies, commodities and equities fall through the month, ending in the global
+      selloff of 2015-08-24.
+    notes: >
+      The 08-24 "China Black Monday" session sits inside this window — one episode, not two
+      entries.
+    curation_status: draft
+
+  - event_id: evt_fed_liftoff_2015
+    title: "Fed liftoff from zero"
+    event_date: 2015-12-16
+    region: us
+    categories: [monetary_policy]
+    shock_type: [monetary]
+    market_direction: negligible
+    description: >
+      First Fed hike in nine years, fully telegraphed; markets take it in stride — the
+      calibration case for well-anticipated policy.
+    curation_status: draft
+
+  - event_id: evt_turkey_lira_2018
+    title: "Turkish lira crisis"
+    event_date: 2018-08-10
+    region: em_europe
+    categories: [fx, emerging_markets]
+    shock_type: [monetary, risk_sentiment]
+    market_direction: risk_off
+    description: >
+      The lira falls sharply after the US doubles tariffs on Turkish steel and aluminium amid
+      a diplomatic dispute; European banks with Turkish exposure fall.
+    curation_status: draft
+
+  - event_id: evt_dec2018_hike
+    title: "December 2018 hike into weakness"
+    event_date: 2018-12-19
+    region: us
+    categories: [monetary_policy]
+    shock_type: [monetary]
+    market_direction: risk_off
+    description: >
+      Fed hikes and signals further tightening despite market stress; equities slump to the
+      Christmas Eve trough — a hawkish-surprise shock.
+    curation_status: draft
+
+  - event_id: evt_powell_pivot_2019
+    title: "Powell pivot"
+    event_date: 2019-01-04
+    region: us
+    categories: [monetary_policy]
+    shock_type: [monetary]
+    market_direction: risk_on
+    description: >
+      Powell signals patience and flexibility on rates and the balance sheet; equities and
+      credit rally hard off the December low.
+    curation_status: draft
+
+  - event_id: evt_fed_emergency_mar2020
+    title: "Fed emergency action, March 2020"
+    event_date: 2020-03-16
+    region: us
+    categories: [monetary_policy]
+    shock_type: [monetary, risk_sentiment]
+    market_direction: risk_off
+    description: >
+      A Sunday emergency rate cut to zero with large asset purchases fails to stop the
+      selloff; US equities fall sharply on the Monday, easing overwhelmed by the underlying
+      shock.
+    anchor_note: >
+      Announced Sunday 03-15; anchor Monday 03-16. Teaching case — a large positive policy
+      shock inside a larger negative regime; sign conventions matter.
+    curation_status: draft
+
+  - event_id: evt_fomc_75bp_2022
+    title: "First 75bp hike since 1994"
+    event_date: 2022-06-15
+    region: us
+    categories: [monetary_policy]
+    shock_type: [monetary]
+    market_direction: mixed
+    description: >
+      The Fed raises rates by 75bp, its largest increase since 1994, days after a high CPI
+      print; short-dated yields swing.
+    curation_status: draft
+
+  - event_id: evt_boe_intervention_2022
+    title: "Bank of England gilt market intervention"
+    event_date: 2022-09-28
+    region: uk
+    categories: [monetary_policy, uk]
+    shock_type: [monetary]
+    market_direction: risk_on
+    description: >
+      The Bank of England announces temporary long-dated gilt purchases to halt the LDI
+      spiral; long gilt yields fall sharply.
+    curation_status: draft
+
+  - event_id: evt_boj_ycc_2022
+    title: "BoJ surprise YCC widening"
+    event_date: 2022-12-20
+    region: japan
+    categories: [monetary_policy, japan]
+    shock_type: [monetary]
+    market_direction: mixed
+    description: >
+      Bank of Japan unexpectedly widens its yield-curve-control band; JGB yields and the yen
+      jump, global duration sells off in sympathy.
+    curation_status: draft
+
+  - event_id: evt_boj_exit_2024
+    title: "BoJ ends negative rates"
+    event_date: 2024-03-19
+    region: japan
+    categories: [monetary_policy, japan]
+    shock_type: [monetary]
+    market_direction: negligible
+    description: >
+      Bank of Japan exits negative rates and YCC after months of signalling; the yen weakens
+      and markets absorb it calmly — anticipated-regime-change case.
+    curation_status: draft
+
+  - event_id: evt_boj_hike_2024
+    title: "Bank of Japan raises rates"
+    event_date: 2024-07-31
+    region: japan
+    categories: [monetary_policy, japan]
+    shock_type: [monetary]
+    market_direction: mixed
+    description: >
+      The Bank of Japan raises its policy rate and announces a reduction in bond purchases;
+      the yen strengthens.
+    notes: >
+      Source event of E-0016.
+    curation_status: draft
+
+  - event_id: evt_yen_unwind_2024
+    title: "Yen carry-trade unwind"
+    event_date: 2024-08-05
+    region: japan
+    categories: [monetary_policy, market_structure, japan]
+    shock_type: [risk_sentiment, monetary]
+    market_direction: risk_off
+    description: >
+      After a Bank of Japan rate rise and weak US payrolls, yen-funded carry positions unwind;
+      Japanese equities fall sharply and volatility spikes, with much of the move reversed
+      within weeks.
+    notes: >
+      Fast-reversal profile — window comparison (±5td vs 1m) is the point.
+    curation_status: draft
+
+  # ──────────────────── INFLATION AND MACRO SURPRISES ───────────────────────────────
+
+  - event_id: evt_weak_growth_jun2010
+    title: "Global growth fears, June 2010"
+    event_date: 2010-06-01
+    region: global
+    categories: [macro_surprise]
+    shock_type: [risk_sentiment]
+    market_direction: risk_off
+    description: >
+      Weak global data and euro-crisis spillover drive an identified risk-off day; volatility
+      and gold rise, oil falls.
+    notes: >
+      Weak US payrolls on 2010-06-04 fall inside the five-session window.
+    references: [venditti_veronese_2020]
+    curation_status: draft
+
+  - event_id: evt_growth_rebound_2011
+    title: "Global growth rebound day"
+    event_date: 2011-09-07
+    region: global
+    categories: [macro_surprise]
+    shock_type: [risk_sentiment]
+    market_direction: risk_on
+    description: >
+      Strong risk-on session as global growth fears ebb; equities and oil rally, gold and
+      volatility fall — an identified positive risk-sentiment shock.
+    notes: >
+      One of the few cleanly identified upside risk-sentiment days.
+    references: [venditti_veronese_2020]
+    curation_status: draft
+
+  - event_id: evt_weak_payrolls_2012
+    title: "Growth disappointment, June 2012"
+    event_date: 2012-06-01
+    region: us
+    categories: [macro_surprise]
+    shock_type: [risk_sentiment]
+    market_direction: risk_off
+    description: >
+      Weak US payrolls and euro-area fears drive a risk-off session; identified risk-sentiment
+      day late in the euro crisis.
+    references: [venditti_veronese_2020]
+    curation_status: draft
+
+  - event_id: evt_growth_scare_aug2019
+    title: "Curve inversion growth scare"
+    event_date: 2019-08-14
+    region: global
+    categories: [macro_surprise, trade_policy]
+    shock_type: [risk_sentiment]
+    market_direction: risk_off
+    description: >
+      The 2-year/10-year Treasury curve inverts amid trade-war escalation; equities fall on
+      recession fears. An identified risk-sentiment day.
+    references: [venditti_veronese_2020]
+    curation_status: draft
+
+  - event_id: evt_cpi_shock_2022
+    title: "Upside CPI surprise forces Fed repricing"
+    event_date: 2022-06-10
+    region: us
+    categories: [macro_surprise, inflation]
+    shock_type: [monetary, demand]
+    market_direction: risk_off
+    description: >
+      US CPI re-accelerates against expectations of a peak; equities and bonds fall together
+      as terminal-rate expectations jump — an inflation-regime shock where the equity-bond
+      correlation flips sign.
+    notes: >
+      Equities and bonds fell together: the equity-bond correlation in an inflation regime.
+      Reports on 2022-06-13 that the Fed would raise rates by 75bp drove the next session's
+      fall.
+    curation_status: draft
+
+  - event_id: evt_cpi_downside_2022
+    title: "Downside CPI surprise"
+    event_date: 2022-11-10
+    region: us
+    categories: [macro_surprise, inflation]
+    shock_type: [monetary, demand]
+    market_direction: risk_on
+    description: >
+      US CPI comes in below expectations; equities rally strongly and Treasury yields fall. A
+      clean positive macro surprise.
+    curation_status: draft
+
+  # ──────────────────── ENERGY AND COMMODITIES ──────────────────────────────────────
+
+  - event_id: evt_opec_1973
+    title: "OPEC oil embargo"
+    event_date: 1973-10-17
+    region: middle_east
+    categories: [energy, conflict]
+    shock_type: [supply_scarcity]
+    market_direction: risk_off
+    window_profile: slow
+    description: >
+      Arab OPEC members embargo oil exports to the West; oil prices quadruple over months —
+      the archetypal supply-scarcity shock, stagflationary transmission.
+    references: [zhang_2026_rand_typology]
+    curation_status: draft
+
+  - event_id: evt_opec_nocut_2014
+    title: "OPEC declines to cut"
+    event_date: 2014-11-27
+    region: middle_east
+    categories: [energy]
+    shock_type: [demand]
+    market_direction: mixed
+    description: >
+      OPEC leaves output unchanged despite a supply glut from US shale; oil falls over the
+      following weeks and stress builds in energy credit into 2015-16. A supply and demand
+      rebalancing, not a scarcity shock.
+    anchor_note: >
+      US markets were closed for Thanksgiving on 2014-11-27; Brent traded, so US series first
+      move on 2014-11-28.
+    notes: >
+      Oil-down event whose worst factor damage lands in HY energy credit at the 1m-3m windows
+      — a secondary-propagation showcase.
+    curation_status: draft
+
+  - event_id: evt_oil_price_war_2020
+    title: "Saudi–Russia oil price war"
+    event_date: 2020-03-09
+    region: middle_east
+    categories: [energy]
+    shock_type: [supply_scarcity, demand]
+    market_direction: risk_off
+    description: >
+      OPEC+ talks collapse and Saudi Arabia raises output; oil falls sharply and US equities
+      trigger circuit breakers. A supply glut on top of the pandemic demand shock.
+    notes: >
+      Two shock types in one window, decomposed in venditti_veronese_2020.
+    references: [alotaibi_morales_2022, venditti_veronese_2020]
+    curation_status: draft
+
+  - event_id: evt_opec_cut_2020
+    title: "Historic OPEC+ production cut"
+    event_date: 2020-04-13
+    region: middle_east
+    categories: [energy]
+    shock_type: [supply_scarcity]
+    market_direction: negligible
+    description: >
+      OPEC+ agrees a cut of about 10 million barrels a day; prices barely respond against
+      collapsed demand.
+    anchor_note: >
+      Agreed Sunday 04-12; anchor Monday 04-13.
+    notes: >
+      Credit spreads were narrowing after the Fed announced corporate credit facilities on
+      2020-04-09.
+    references: [alotaibi_morales_2022]
+    curation_status: draft
+
+  - event_id: evt_wti_negative_2020
+    title: "WTI settles negative"
+    event_date: 2020-04-20
+    region: us
+    categories: [energy, market_structure]
+    shock_type: [demand]
+    market_direction: mixed
+    description: >
+      Front-month WTI futures settle below zero as storage runs out near contract expiry;
+      broad market impact is modest.
+    references: [alotaibi_morales_2022]
+    curation_status: draft
+
+  - event_id: evt_evergiven_2021
+    title: "Ever Given blocks the Suez Canal"
+    event_date: 2021-03-24
+    region: middle_east
+    categories: [supply_chain, trade]
+    shock_type: [supply_scarcity]
+    market_direction: negligible
+    description: >
+      Container ship grounds in the Suez Canal blocking transit for six days; shipping rates
+      and some supply chains affected, negligible broad factor impact.
+    curation_status: draft
+
+  - event_id: evt_nordstream_halt_2022
+    title: "Nord Stream indefinite shutdown"
+    event_date: 2022-09-05
+    region: europe
+    categories: [energy, conflict, europe]
+    shock_type: [supply_scarcity]
+    market_direction: risk_off
+    description: >
+      Russia halts gas flows through Nord Stream 1 indefinitely at the height of the European
+      gas crisis; European gas and power prices spike, and the euro and European equities
+      fall.
+    anchor_note: >
+      Announced Friday evening 09-02; anchor Monday 09-05.
+    notes: >
+      Dutch TTF gas is not in the open data; the monthly World Bank European gas price
+      (CM_GAS_EUROPE) and Brent, equity and FX moves are the available proxies.
+    references: [fetzer_2026_firms_real_time]
+    curation_status: draft
+
+  # ──────────────────── PANDEMIC AND HEALTH ─────────────────────────────────────────
+
+  - event_id: evt_sars_2003
+    title: "SARS outbreak"
+    event_date: 2003-03-12
+    region: china
+    categories: [pandemic]
+    shock_type: [demand]
+    market_direction: negligible
+    description: >
+      WHO issues a global alert on SARS; Asian travel and retail sectors hit, global factor
+      impact mild and short-lived.
+    notes: >
+      The run-up to the Iraq war falls inside the five-session window.
+    curation_status: draft
+
+  - event_id: evt_ebola_2014
+    title: "Ebola cases reach the US"
+    event_date: 2014-10-01
+    region: us
+    categories: [pandemic]
+    shock_type: [uncertainty]
+    market_direction: negligible
+    description: >
+      First Ebola diagnosis on US soil amid the West African epidemic; airline and headline
+      volatility briefly, factor impact negligible.
+    anchor_note: >
+      The CDC confirmed the case on the evening of 2014-09-30; anchor is 2014-10-01.
+    notes: >
+      High headline salience, near-zero market footprint.
+    curation_status: draft
+
+  - event_id: evt_covid_2020
+    title: "COVID-19 spreads to Europe"
+    event_date: 2020-02-24
+    region: global
+    categories: [pandemic, macro_surprise]
+    shock_type: [risk_sentiment, demand]
+    market_direction: risk_off
+    window_profile: long
+    description: >
+      An outbreak in Italy makes global spread of COVID-19 undeniable; a rapid equity drawdown
+      begins, with a demand collapse, an oil price war and a dollar funding squeeze
+      compounding over the following weeks.
+    notes: >
+      ECB WP 2472 identified risk date and its worked decomposition — two-thirds of the
+      initial oil fall attributed to risk sentiment, not demand. The richest compound episode
+      in the corpus.
+    references: [venditti_veronese_2020, alotaibi_morales_2022, zhang_2026_rand_typology, fetzer_2026_firms_real_time]
+    curation_status: draft
+
+  - event_id: evt_who_pandemic_2020
+    title: "WHO declares a pandemic"
+    event_date: 2020-03-11
+    region: global
+    categories: [pandemic, policy_symbolic]
+    shock_type: [symbolic]
+    market_direction: risk_off
+    description: >
+      Formal pandemic declaration mid-crash; largely symbolic against information already
+      priced — declaration vs information timing case.
+    notes: >
+      The US ban on travel from Europe was announced on the evening of 2020-03-11; the next
+      session's fall reflects both.
+    curation_status: draft
+
+  - event_id: evt_vaccine_day_2020
+    title: "Pfizer vaccine efficacy announcement"
+    event_date: 2020-11-09
+    region: global
+    categories: [pandemic, macro_surprise]
+    shock_type: [risk_sentiment, demand]
+    market_direction: sector_rotation
+    description: >
+      The first COVID-19 vaccine efficacy results far exceed expectations; a sharp rotation
+      from growth to value stocks, with banks and travel up and momentum stocks down. The
+      signature is across sectors rather than in the overall market.
+    notes: >
+      The strongest sector-level event in the corpus, and an upside observation.
+    curation_status: draft
+
+  - event_id: evt_omicron_2021
+    title: "Omicron variant announcement"
+    event_date: 2021-11-26
+    region: global
+    categories: [pandemic]
+    shock_type: [risk_sentiment]
+    market_direction: risk_off
+    description: >
+      Announcement of the Omicron variant triggers a holiday-thinned selloff, with oil and
+      travel stocks hit hardest; most of the move reverses within weeks.
+    curation_status: draft
+
+  # ──────────────────── PHYSICAL HAZARDS AND DISASTERS ──────────────────────────────
+
+  - event_id: evt_kobe_1995
+    title: "Great Hanshin (Kobe) earthquake"
+    event_date: 1995-01-17
+    region: japan
+    categories: [disaster, japan]
+    shock_type: [physical]
+    market_direction: negligible
+    description: >
+      A major earthquake destroys much of Kobe, a large port city; Japanese markets fall in
+      the following days, and losses on Nikkei futures contribute to the collapse of Barings
+      in February.
+    notes: >
+      Small footprint at US and global factor level.
+    curation_status: draft
+
+  - event_id: evt_katrina_2005
+    title: "Hurricane Katrina"
+    event_date: 2005-08-29
+    region: us
+    categories: [disaster, energy]
+    shock_type: [physical]
+    market_direction: mixed
+    description: >
+      Katrina devastates New Orleans and Gulf energy infrastructure; gasoline spikes on
+      refinery outages, broad factor impact modest, insurers hit — a regional capital-
+      destruction shock with sectoral transmission.
+    notes: >
+      ngfs_2024_acute_physical (Box 5) describes how Federal Reserve staff revised their
+      estimate of Katrina's impact across successive forecast rounds.
+    references: [ngfs_2024_acute_physical, zhang_2026_rand_typology]
+    curation_status: draft
+
+  - event_id: evt_christchurch_2011
+    title: "Christchurch earthquake"
+    event_date: 2011-02-22
+    region: oceania
+    categories: [disaster]
+    shock_type: [physical]
+    market_direction: negligible
+    description: >
+      A devastating earthquake hits Christchurch, New Zealand's second city, as part of a
+      quake sequence with damage near 20% of GDP; the Reserve Bank of New Zealand cuts rates.
+      Global market impact is negligible.
+    notes: >
+      ngfs_2024_acute_physical, Box 4. A large local catastrophe with no global market
+      footprint.
+    references: [ngfs_2024_acute_physical]
+    curation_status: draft
+
+  - event_id: evt_tohoku_2011
+    title: "Tōhoku earthquake, tsunami and Fukushima"
+    event_date: 2011-03-11
+    region: japan
+    categories: [disaster, supply_chain, japan]
+    shock_type: [physical, supply_scarcity]
+    market_direction: risk_off
+    description: >
+      Japan's strongest recorded earthquake triggers a tsunami and the Fukushima nuclear
+      crisis; Japanese equities fall sharply, autos and electronics supply chains are
+      disrupted for months, and yen strength leads to coordinated G7 intervention.
+    references: [ngfs_2024_acute_physical]
+    curation_status: draft
+
+  - event_id: evt_thailand_floods_2011
+    title: "Thailand floods hit hard-drive supply"
+    event_date: 2011-10-12
+    region: em_asia
+    categories: [disaster, supply_chain]
+    shock_type: [physical, supply_scarcity]
+    market_direction: sector_rotation
+    window_profile: slow
+    description: >
+      Months-long flooding in Thailand halts a large share of global hard-drive production;
+      technology hardware supply chains are disrupted into 2012. A slow-onset sectoral supply
+      shock.
+    references: [ngfs_2024_acute_physical]
+    curation_status: draft
+
+  - event_id: evt_sandy_2012
+    title: "Hurricane Sandy"
+    event_date: 2012-10-29
+    region: us
+    categories: [disaster]
+    shock_type: [physical]
+    market_direction: negligible
+    description: >
+      Sandy floods New York, closing US equity markets for two days; insurers and utilities
+      hit, macro impact transitory.
+    anchor_note: >
+      Landfall on 2012-10-29; US equity markets closed on 2012-10-29 and 2012-10-30, so
+      equity's first session is 2012-10-31.
+    references: [ngfs_2024_acute_physical]
+    curation_status: draft
+
+  - event_id: evt_harvey_2017
+    title: "Hurricane Harvey"
+    event_date: 2017-08-28
+    region: us
+    categories: [disaster, energy]
+    shock_type: [physical, supply_scarcity]
+    market_direction: mixed
+    description: >
+      Harvey floods Houston and shuts a quarter of US refining capacity; gasoline crack
+      spreads spike while crude softens — a refined-products scarcity shock with an
+      instructive crude/products divergence.
+    anchor_note: >
+      Landfall late on Friday 2017-08-25; anchor is Monday 2017-08-28.
+    curation_status: draft
+
+  - event_id: evt_texas_freeze_2021
+    title: "Texas winter storm Uri"
+    event_date: 2021-02-15
+    region: us
+    categories: [disaster, energy]
+    shock_type: [physical]
+    market_direction: mixed
+    description: >
+      Deep freeze collapses the Texas grid; power prices hit caps, gas spikes, utilities and
+      insurers absorb heavy losses — infrastructure fragility shock, national factor impact
+      modest.
+    anchor_note: >
+      US markets were closed for Presidents' Day on 2021-02-15, so US series first move on
+      2021-02-16.
+    references: [ngfs_2024_acute_physical]
+    curation_status: draft
+
+  - event_id: evt_pakistan_floods_2022
+    title: "Pakistan floods"
+    event_date: 2022-08-29
+    region: em_asia
+    categories: [disaster, emerging_markets]
+    shock_type: [physical]
+    market_direction: negligible
+    description: >
+      Catastrophic flooding submerges a third of Pakistan; enormous humanitarian and local
+      economic cost, negligible developed-market factor impact.
+    notes: >
+      Honest-zero at DM factor grain; the description should not imply otherwise.
+    curation_status: draft
+
+  - event_id: evt_la_wildfires_2025
+    title: "Los Angeles wildfires"
+    event_date: 2025-01-08
+    region: us
+    categories: [disaster]
+    shock_type: [physical]
+    market_direction: negligible
+    description: >
+      Wildfires across Los Angeles cause very large insured losses; insurers and California
+      utilities fall, with limited broad market impact.
+    references: [ngfs_2024_acute_physical]
+    curation_status: draft
+
+  # ──────────────────── POLICY, SYMBOLIC AND ELECTIONS ──────────────────────────────
+
+  - event_id: evt_scottish_ref_2014
+    title: "Scottish independence referendum"
+    event_date: 2014-09-19
+    region: uk
+    categories: [election, uk]
+    shock_type: [symbolic]
+    market_direction: risk_on
+    description: >
+      Scotland votes to remain in the UK; sterling and gilts rally modestly as the break-up
+      tail closes — anticipated-event resolution.
+    curation_status: draft
+
+  - event_id: evt_brexit_2016
+    title: "Brexit referendum result"
+    event_date: 2016-06-24
+    region: uk
+    categories: [election, policy, uk]
+    shock_type: [risk_sentiment, uncertainty]
+    market_direction: risk_off
+    description: >
+      The UK votes to leave the EU; sterling falls sharply, gilts rally, domestically focused
+      UK equities and European banks drop while the FTSE 100 is cushioned by overseas
+      earnings.
+    notes: >
+      The FTSE 100 vs FTSE 250 divergence shows currency exposure dominating sector exposure.
+    references: [venditti_veronese_2020, fetzer_2026_firms_real_time]
+    curation_status: draft
+
+  - event_id: evt_us_election_2016
+    title: "US election night 2016"
+    event_date: 2016-11-09
+    region: us
+    categories: [election]
+    shock_type: [uncertainty]
+    market_direction: sector_rotation
+    description: >
+      Trump wins against polling expectations; futures crash overnight then reverse into a
+      reflation rally — banks, small caps and yields up, an intraday sign flip ending as
+      sector rotation.
+    curation_status: draft
+
+  - event_id: evt_uk_election_2019
+    title: "UK general election 2019"
+    event_date: 2019-12-13
+    region: uk
+    categories: [election, uk]
+    shock_type: [uncertainty]
+    market_direction: risk_on
+    description: >
+      Decisive Conservative majority ends Brexit-deadlock uncertainty; sterling and domestic
+      UK equities rally sharply.
+    curation_status: draft
+
+  - event_id: evt_us_election_2020
+    title: "US election week 2020"
+    event_date: 2020-11-04
+    region: us
+    categories: [election]
+    shock_type: [uncertainty]
+    market_direction: risk_on
+    description: >
+      Contested-count risk resolves into a divided-government rally; equities up strongly
+      through the week — anticipated tail risk failing to materialise.
+    curation_status: draft
+
+  - event_id: evt_juneteenth_2021
+    title: "Juneteenth established as US federal holiday"
+    event_date: 2021-06-17
+    region: us
+    categories: [policy_symbolic]
+    shock_type: [symbolic]
+    market_direction: negligible
+    description: >
+      New US federal holiday signed into law; no discernible market impact — the benchmark
+      symbolic non-event.
+    notes: >
+      A purely symbolic event, kept as the benchmark for no market impact.
+    curation_status: draft
+
+  - event_id: evt_truss_resignation_2022
+    title: "UK Prime Minister resigns"
+    event_date: 2022-10-20
+    region: uk
+    categories: [policy, uk]
+    shock_type: [fiscal, risk_sentiment]
+    market_direction: risk_on
+    description: >
+      Truss resigns after the mini-budget crisis; gilts and sterling rally as fiscal
+      credibility risk unwinds.
+    curation_status: draft
+
+  - event_id: evt_french_election_2024
+    title: "French snap election called"
+    event_date: 2024-06-10
+    region: europe
+    categories: [election, sovereign, europe]
+    shock_type: [uncertainty]
+    market_direction: risk_off
+    description: >
+      Surprise dissolution of the French National Assembly; OAT-Bund spreads widen sharply,
+      French banks fall, contagion beyond France limited.
+    curation_status: draft
+
+  - event_id: evt_uk_election_2024
+    title: "UK general election 2024"
+    event_date: 2024-07-05
+    region: uk
+    categories: [election, uk]
+    shock_type: [symbolic]
+    market_direction: negligible
+    description: >
+      Labour wins a large anticipated majority; gilts and sterling barely move — a fully
+      priced political transition.
+    curation_status: draft
+
+  - event_id: evt_us_election_2024
+    title: "US election night 2024"
+    event_date: 2024-11-06
+    region: us
+    categories: [election]
+    shock_type: [uncertainty]
+    market_direction: sector_rotation
+    description: >
+      A decisive result lands overnight; the dollar, Treasury yields, banks and small caps
+      rise, repeating the 2016 sector pattern in compressed form.
+    curation_status: draft
+
+  # ──────────────────── TRADE POLICY ────────────────────────────────────────────────
+
+  - event_id: evt_trade_war_2018
+    title: "US–China tariff escalation"
+    event_date: 2018-04-02
+    region: china
+    categories: [trade_policy]
+    shock_type: [risk_sentiment, demand]
+    market_direction: risk_off
+    description: >
+      China announces retaliatory tariffs as the trade war turns concrete; equities fall,
+      soybeans and exposed industrials hit — identified risk-sentiment day.
+    references: [venditti_veronese_2020]
+    curation_status: draft
+
+  - event_id: evt_tariff_tweets_may2019
+    title: "Trade-war re-escalation, May 2019"
+    event_date: 2019-05-23
+    region: us
+    categories: [trade_policy]
+    shock_type: [risk_sentiment]
+    market_direction: risk_off
+    description: >
+      Tariff escalation and the US ban on Huawei drive a risk-off week; a second identified
+      date (2019-05-31, a surprise threat of tariffs on Mexico) falls in the same window.
+    notes: >
+      Two ECB-identified dates (05-23, 05-31) merged into one episode entry — windows overlap;
+      splitting them double-counts.
+    references: [venditti_veronese_2020]
+    curation_status: draft
+
+  - event_id: evt_liberation_day_2025
+    title: "Sweeping US tariffs announced"
+    event_date: 2025-04-03
+    region: us
+    categories: [trade_policy]
+    shock_type: [fiscal, risk_sentiment]
+    market_direction: risk_off
+    description: >
+      Across-the-board US tariffs far exceed expectations; equities fall sharply over two days
+      and the dollar and Treasuries fail to act as safe havens, giving simultaneous equity,
+      bond and currency stress.
+    anchor_note: >
+      Announced after close 04-02; anchor 04-03.
+    notes: >
+      Treasuries failed to hedge the equity fall.
+    curation_status: draft
+
+  - event_id: evt_tariff_pause_2025
+    title: "90-day tariff pause"
+    event_date: 2025-04-09
+    region: us
+    categories: [trade_policy]
+    shock_type: [fiscal, risk_sentiment]
+    market_direction: risk_on
+    description: >
+      A sudden 90-day pause on most of the new US tariffs; equities post one of their largest
+      one-day gains. A policy-reversal shock.
+    notes: >
+      A large upside observation.
+    curation_status: draft
+
+  # ──────────────────── MARKET STRUCTURE, TECHNOLOGY AND IDIOSYNCRATIC ──────────────
+
+  - event_id: evt_crash_1929
+    title: "Wall Street Crash"
+    event_date: 1929-10-28
+    region: us
+    categories: [market_structure, credit_event]
+    shock_type: [risk_sentiment]
+    market_direction: risk_off
+    window_profile: long
+    description: >
+      US equities fall sharply on 28 and 29 October after the first break on 24 October, the
+      start of the Great Depression decline.
+    anchor_note: >
+      Anchor is Black Monday, 1929-10-28; the pre-event window includes Black Thursday,
+      1929-10-24.
+    curation_status: draft
+
+  - event_id: evt_black_monday_1987
+    title: "Black Monday"
+    event_date: 1987-10-19
+    region: us
+    categories: [market_structure]
+    shock_type: [risk_sentiment]
+    market_direction: risk_off
+    description: >
+      US equities suffer their largest one-day fall, amplified by portfolio-insurance selling,
+      with limited real-economy aftermath.
+    references: [alotaibi_morales_2022]
+    curation_status: draft
+
+  - event_id: evt_dotcom_reversal_2000
+    title: "Nasdaq peak and reversal"
+    event_date: 2000-03-10
+    region: us
+    categories: [tech, macro_surprise]
+    shock_type: [risk_sentiment]
+    market_direction: sector_rotation
+    window_profile: slow
+    description: >
+      Nasdaq peaks and begins a multi-year unwind; a slow-motion sector repricing rather than
+      a dated shock — event-study windows fit poorly.
+    notes: >
+      A regime change rather than a dated shock; event windows fit it poorly.
+    curation_status: draft
+
+  - event_id: evt_flash_crash_2010
+    title: "Flash Crash"
+    event_date: 2010-05-06
+    region: us
+    categories: [market_structure]
+    shock_type: [uncertainty]
+    market_direction: risk_off
+    description: >
+      US equities plunge and recover within minutes amid euro-crisis nerves and a market-
+      structure failure; daily-close windows show only part of the intraday move.
+    notes: >
+      Microstructure event — daily windows understate it by construction; useful as a
+      confidence-honesty case, not a magnitude analogue.
+    curation_status: draft
+
+  - event_id: evt_volmageddon_2018
+    title: "Volmageddon"
+    event_date: 2018-02-05
+    region: us
+    categories: [market_structure]
+    shock_type: [risk_sentiment]
+    market_direction: risk_off
+    description: >
+      Products that bet against volatility collapse as the VIX more than doubles in a day;
+      equities fall while credit barely moves. An unwind in the volatility complex, not a
+      credit event.
+    notes: >
+      The equity/credit divergence is a secondary-propagation discipline case — an equity
+      shock whose conditional credit move was genuinely small.
+    curation_status: draft
+
+  - event_id: evt_repo_spike_2019
+    title: "Repo market rate spike"
+    event_date: 2019-09-17
+    region: us
+    categories: [market_structure, monetary_policy]
+    shock_type: [credit_supply]
+    market_direction: negligible
+    description: >
+      Overnight repo rates spike on reserve scarcity and the Fed resumes repo operations;
+      equity and credit impact negligible.
+    notes: >
+      Category-vs-impact discipline case — credit_supply type, near-zero factor footprint. The
+      Abqaiq attack (2019-09-16) falls on the session before the anchor.
+    curation_status: draft
+
+  - event_id: evt_gamestop_2021
+    title: "GameStop short squeeze"
+    event_date: 2021-01-27
+    region: us
+    categories: [market_structure]
+    shock_type: [uncertainty]
+    market_direction: negligible
+    description: >
+      Retail-driven squeeze forces deleveraging in crowded shorts; single names and one broker
+      stressed, factor-level impact negligible.
+    notes: >
+      Heavy coverage, negligible market footprint.
+    curation_status: draft
+
+  - event_id: evt_deepseek_2025
+    title: "DeepSeek AI selloff"
+    event_date: 2025-01-27
+    region: china
+    categories: [tech]
+    shock_type: [uncertainty]
+    market_direction: sector_rotation
+    description: >
+      A low-cost Chinese AI model challenges assumptions about spending on computing;
+      semiconductor and power stocks fall sharply while the broad market is little changed. A
+      shock confined to one industry complex.
+    notes: >
+      Sector-vs-factor grain showcase — portfolio impact depends almost entirely on position-
+      level exposure, not broad factors.
+    curation_status: draft
