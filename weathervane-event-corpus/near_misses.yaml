@@ -1,0 +1,171 @@
+# Weathervane event corpus: near-misses
+#
+# Events after which a known transmission mechanism could have produced a cascade but did not
+# (corpus graph addendum, section C.1). They are the negative examples needed to judge any cascade
+# rule: without them every threshold looks more reliable than it is.
+#
+# Each near-miss names the adverse moves a cascade would have produced. The build measures them
+# (near_misses.csv). A check counts as materialised when the move is adverse and its z-score is
+# above 2 (see README). If any check materialises, the build flags the near-miss for review: the
+# data then disagree with calling it a near-miss.
+#
+# Factor ids are those in weathervane-factor-panel/catalogue.csv; IND_<name> is a US industry
+# portfolio from weathervane-factor-panel/daily/us_industry12_*.csv.
+
+near_misses:
+
+  - near_miss_id: NM-0001
+    source_event_id: evt_argentina_default_2001
+    mechanism_type: sudden_stop
+    expected_cascade: >
+      Contagion to other emerging-market borrowers and to US credit, as after Russia in 1998.
+    checks:
+      - {factor: CR_US_BAA_10Y, window: 1m, adverse: up}
+      - {factor: VOL_US_EQUITY, window: 1m, adverse: up}
+      - {factor: EQ_US, window: 1m, adverse: down}
+    policy_response_tag: none
+    notes: >
+      The default was widely anticipated after the deposit freeze; source_refs to be added at
+      review.
+    source_refs: []
+
+  - near_miss_id: NM-0002
+    source_event_id: evt_greek_referendum_2015
+    mechanism_type: sudden_stop
+    expected_cascade: >
+      Renewed pressure on other euro-area sovereigns and banks, as in 2010-12.
+    checks:
+      - {factor: EQ_EUROPE, window: 1m, adverse: down}
+      - {factor: VOL_US_EQUITY, window: 1m, adverse: up}
+    policy_response_tag: central_bank_asset_purchases
+    notes: >
+      The ECB's purchase programme had started in March 2015.
+    source_refs: []
+
+  - near_miss_id: NM-0003
+    source_event_id: evt_archegos_2021
+    mechanism_type: funding_channel_contagion
+    expected_cascade: >
+      Losses at prime brokers spreading to bank funding and credit markets.
+    checks:
+      - {factor: CR_US_BAA_10Y, window: d5, adverse: up}
+      - {factor: VOL_US_EQUITY, window: d5, adverse: up}
+      - {factor: IND_Money, window: d5, adverse: down}
+    policy_response_tag: none
+    source_refs: []
+
+  - near_miss_id: NM-0004
+    source_event_id: evt_repo_spike_2019
+    mechanism_type: funding_channel_contagion
+    expected_cascade: >
+      Funding stress in repo spreading to bank and corporate funding.
+    checks:
+      - {factor: CR_US_BAA_10Y, window: 1m, adverse: up}
+      - {factor: VOL_US_EQUITY, window: 1m, adverse: up}
+      - {factor: IND_Money, window: 1m, adverse: down}
+    policy_response_tag: lender_of_last_resort
+    notes: >
+      The Fed resumed repo operations within a day.
+    source_refs: []
+
+  - near_miss_id: NM-0005
+    source_event_id: evt_ftx_2022
+    mechanism_type: confidence_sentiment_contagion
+    expected_cascade: >
+      Spillover from crypto-asset losses into conventional risk assets.
+    checks:
+      - {factor: EQ_US, window: d5, adverse: down}
+      - {factor: VOL_US_EQUITY, window: d5, adverse: up}
+    policy_response_tag: none
+    notes: >
+      The anchor date (the bankruptcy filing) falls after the CPI-driven rally of 2022-11-10,
+      which is outside the window.
+    source_refs: []
+
+  - near_miss_id: NM-0006
+    source_event_id: evt_credit_suisse_2023
+    mechanism_type: confidence_sentiment_contagion
+    expected_cascade: >
+      Further European bank failures; pressure on Deutsche Bank on 2023-03-24 did not develop
+      into one.
+    checks:
+      - {factor: EQ_EUROPE, window: 1m, adverse: down}
+      - {factor: VOL_US_EQUITY, window: 1m, adverse: up}
+      - {factor: CR_US_BAA_10Y, window: 1m, adverse: up}
+    policy_response_tag: state_brokered_takeover
+    source_refs: [finma_2023_cs_lessons]
+
+  - near_miss_id: NM-0007
+    source_event_id: evt_yen_unwind_2024
+    mechanism_type: correlated_collateral_channel
+    expected_cascade: >
+      Forced deleveraging spreading into credit and a sustained global selloff.
+    checks:
+      - {factor: CR_US_HY_OAS, window: 1m, adverse: up}
+      - {factor: EQ_US, window: 1m, adverse: down}
+      - {factor: VOL_US_EQUITY, window: 1m, adverse: up}
+    policy_response_tag: central_bank_communication
+    notes: >
+      The Bank of Japan's deputy governor said on 2024-08-07 that it would not raise rates while
+      markets were unstable.
+    source_refs: []
+
+  - near_miss_id: NM-0008
+    source_event_id: evt_volmageddon_2018
+    mechanism_type: correlated_collateral_channel
+    expected_cascade: >
+      Losses on short-volatility products spreading into credit.
+    checks:
+      - {factor: CR_US_BAA_10Y, window: 1m, adverse: up}
+    policy_response_tag: none
+    source_refs: []
+
+  - near_miss_id: NM-0009
+    source_event_id: evt_fitch_downgrade_2023
+    mechanism_type: confidence_sentiment_contagion
+    expected_cascade: >
+      A repeat of the risk-off move that followed the S&P downgrade of 2011.
+    checks:
+      - {factor: EQ_US, window: d5, adverse: down}
+      - {factor: VOL_US_EQUITY, window: d5, adverse: up}
+    policy_response_tag: none
+    source_refs: []
+
+  - near_miss_id: NM-0010
+    source_event_id: evt_cyprus_2013
+    mechanism_type: funding_channel_contagion
+    expected_cascade: >
+      Deposit flight from banks in other euro-area periphery countries after losses were imposed
+      on Cypriot depositors.
+    checks:
+      - {factor: EQ_EUROPE, window: 1m, adverse: down}
+      - {factor: VOL_US_EQUITY, window: 1m, adverse: up}
+    policy_response_tag: capital_controls
+    source_refs: []
+
+  - near_miss_id: NM-0011
+    source_event_id: evt_dubai_world_2009
+    mechanism_type: sudden_stop
+    expected_cascade: >
+      Repricing of other Gulf and emerging-market quasi-sovereign credit.
+    checks:
+      - {factor: CR_US_BAA_10Y, window: 1m, adverse: up}
+      - {factor: VOL_US_EQUITY, window: d5, adverse: up}
+      - {factor: EQ_EUROPE, window: d5, adverse: down}
+    policy_response_tag: fiscal_backstop
+    notes: >
+      Abu Dhabi provided support to Dubai in December 2009.
+    source_refs: []
+
+  - near_miss_id: NM-0012
+    source_event_id: evt_turkey_lira_2018
+    mechanism_type: sudden_stop
+    expected_cascade: >
+      Capital flight from other emerging markets with large external financing needs.
+    checks:
+      - {factor: FX_USD_EMERGING, window: 1m, adverse: up}
+      - {factor: EQ_EUROPE, window: 1m, adverse: down}
+    policy_response_tag: rate_rise
+    notes: >
+      Turkey's central bank raised rates sharply in September 2018.
+    source_refs: []

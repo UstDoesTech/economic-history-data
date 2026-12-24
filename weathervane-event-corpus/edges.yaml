@@ -1,0 +1,348 @@
+# Weathervane event corpus: directed edges between events
+#
+# Schema from the corpus graph addendum (draft v0.1). One entry per directed link from a source event
+# to a target event through a named transmission mechanism. lag_days is not entered here: the build
+# computes it from the two events' dates (edges.csv). regime_adjustment is mandatory on every edge;
+# an empty note means "not yet reviewed", not "not applicable". conditional_magnitude stays narrative
+# until a magnitude is derived from data.
+
+edges:
+
+  - edge_id: E-0001
+    source_event_id: evt_vienna_crash_1873
+    target_event_id: evt_us_panic_1873
+    mechanism_type: common_holder_forced_selling
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        European, chiefly German and British, holders of US railroad bonds sold after losses at
+        home, cutting the funding available to US railroad financiers such as Jay Cooke & Co.
+    evidence_strength: single_instance
+    regime_adjustment:
+      applicable: true
+      notes: >
+        Transatlantic settlement and communication lags, and the absence of a central bank, are
+        not representative of current market structure.
+    policy_response_tag: no_lender_of_last_resort
+    source_refs: [fed_history_gilded_age_panics]
+    notes: >
+      The addendum's worked fixture (section E). Kept as single_instance: usable for schema
+      and traversal tests, not for calibrating cascade thresholds.
+
+  - edge_id: E-0002
+    source_event_id: evt_thai_baht_1997
+    target_event_id: evt_asian_contagion_1997
+    mechanism_type: currency_peg_break_spillover
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        After the baht float, pegs and managed rates came under attack across the region
+        (Philippines, Malaysia, Indonesia, then Hong Kong and Korea).
+    evidence_strength: recurring_pattern
+    regime_adjustment:
+      applicable: true
+      notes: >
+        Fewer hard pegs and larger reserve buffers in emerging Asia today reduce the number of
+        economies exposed to the same mechanism.
+    policy_response_tag: imf_programme
+    source_refs: [allen_carletti_2008]
+
+  - edge_id: E-0003
+    source_event_id: evt_asian_contagion_1997
+    target_event_id: evt_russia_ltcm_1998
+    mechanism_type: sudden_stop
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        Investors withdrew from emerging markets as a class after the Asian crisis; Russia,
+        reliant on short-term foreign financing and with falling oil revenue, defaulted in
+        August 1998.
+    evidence_strength: recurring_pattern
+    regime_adjustment:
+      applicable: true
+      notes: >
+        Emerging-market sovereigns now borrow more in local currency and hold larger reserves.
+    policy_response_tag: imf_programme
+    source_refs: [allen_carletti_2008]
+
+  - edge_id: E-0004
+    source_event_id: evt_russia_ltcm_1998
+    target_event_id: evt_brazil_devaluation_1999
+    mechanism_type: sudden_stop
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        Capital outflows from Brazil after the Russian default forced the abandonment of the
+        crawling peg in January 1999 despite an IMF-led package in late 1998.
+    evidence_strength: recurring_pattern
+    regime_adjustment:
+      applicable: true
+      notes: >
+        Brazil now floats its currency and holds large reserves.
+    policy_response_tag: imf_programme
+    source_refs: [allen_carletti_2008]
+
+  - edge_id: E-0005
+    source_event_id: evt_bnp_freeze_2007
+    target_event_id: evt_northern_rock_2007
+    mechanism_type: funding_channel_contagion
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        Wholesale and securitisation funding markets closed after August 2007; Northern Rock,
+        which relied on them, sought emergency support from the Bank of England and suffered a
+        retail deposit run.
+    evidence_strength: recurring_pattern
+    regime_adjustment:
+      applicable: true
+      notes: >
+        UK deposit insurance was raised and made full after 2007, and liquidity rules now limit
+        reliance on short-term wholesale funding.
+    policy_response_tag: lender_of_last_resort
+    source_refs: [hc_treasury_2008_run_on_the_rock]
+
+  - edge_id: E-0006
+    source_event_id: evt_bear_stearns_2008
+    target_event_id: evt_lehman_2008
+    mechanism_type: funding_channel_contagion
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        After Bear Stearns lost its repo funding, the same run dynamics turned to the next
+        weakest broker-dealer; Lehman Brothers failed in September without a rescue.
+    evidence_strength: recurring_pattern
+    regime_adjustment:
+      applicable: true
+      notes: >
+        Broker-dealers now sit inside bank holding companies with access to Fed facilities, and
+        tri-party repo was reformed.
+    policy_response_tag: state_brokered_takeover
+    source_refs: [fcic_2011]
+    notes: >
+      Policy tag refers to the Bear Stearns sale to JPMorgan with Fed support; no comparable
+      rescue was arranged for Lehman.
+
+  - edge_id: E-0007
+    source_event_id: evt_greece_2010
+    target_event_id: evt_euro_crisis_aug2011
+    mechanism_type: sudden_stop
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        After Greece, markets reassessed other euro-area sovereigns with high debt or bank
+        exposure; Ireland and Portugal needed programmes, and Spanish and Italian yields rose
+        sharply in summer 2011.
+    evidence_strength: recurring_pattern
+    regime_adjustment:
+      applicable: true
+      notes: >
+        The ECB's OMT and later purchase programmes changed the backstop available to
+        euro-area sovereigns after 2012.
+    policy_response_tag: imf_programme
+    source_refs: []
+
+  - edge_id: E-0008
+    source_event_id: evt_svb_2023
+    target_event_id: evt_credit_suisse_2023
+    mechanism_type: confidence_sentiment_contagion
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        Bank stress in the US raised scrutiny of weak banks elsewhere; deposit and client
+        outflows at Credit Suisse accelerated and led to its takeover within ten days.
+    evidence_strength: single_instance
+    regime_adjustment:
+      applicable: true
+      notes: >
+        The speed of digital deposit flight in 2023 is itself a recent feature; pre-2010
+        analogues understate it.
+    policy_response_tag: state_brokered_takeover
+    source_refs: [finma_2023_cs_lessons]
+
+  - edge_id: E-0009
+    source_event_id: evt_china_deval_2015
+    target_event_id: evt_credit_trough_2016
+    mechanism_type: confidence_sentiment_contagion
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        Worries about growth in China raised risk aversion and tightened financial conditions in
+        late 2015, contributing to the oil fall and the credit stress of early 2016.
+    evidence_strength: single_instance
+    regime_adjustment:
+      applicable: true
+      notes: ""
+    policy_response_tag: monetary_pause
+    source_refs: [venditti_veronese_2020]
+    notes: >
+      venditti_veronese_2020 (Appendix D) attributes the late-2015 oil fall partly to these
+      worries and notes that the Fed stayed on hold for a year.
+
+  - edge_id: E-0010
+    source_event_id: evt_bond_massacre_1994
+    target_event_id: evt_mexico_peso_1994
+    mechanism_type: sudden_stop
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        Rising US rates through 1994 drew capital away from Mexico, which was financing a large
+        current account deficit with short-term dollar-linked debt.
+    evidence_strength: recurring_pattern
+    regime_adjustment:
+      applicable: true
+      notes: >
+        Mexico now floats the peso; dollar-linked short-term sovereign debt of the 1994 kind is
+        rare.
+    policy_response_tag: imf_programme
+    source_refs: []
+
+  - edge_id: E-0011
+    source_event_id: evt_ukraine_2022
+    target_event_id: evt_nordstream_halt_2022
+    mechanism_type: trade_linkage
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        Russia progressively cut pipeline gas supply to Europe after the invasion, ending with
+        the indefinite halt of Nord Stream 1.
+    evidence_strength: single_instance
+    regime_adjustment:
+      applicable: true
+      notes: >
+        European dependence on Russian pipeline gas fell sharply after 2022.
+    policy_response_tag: fiscal_backstop
+    source_refs: []
+
+  - edge_id: E-0012
+    source_event_id: evt_israel_hamas_2023
+    target_event_id: evt_redsea_2023
+    mechanism_type: conflict_escalation
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        The Gaza war widened to attacks on Red Sea shipping by the Houthis, diverting container
+        and tanker traffic around the Cape of Good Hope.
+    evidence_strength: recurring_pattern
+    regime_adjustment:
+      applicable: true
+      notes: ""
+    policy_response_tag: military_or_diplomatic
+    source_refs: []
+
+  - edge_id: E-0013
+    source_event_id: evt_israel_hamas_2023
+    target_event_id: evt_iran_israel_2024
+    mechanism_type: conflict_escalation
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        The war drew Iran into direct exchanges of strikes with Israel in April 2024.
+    evidence_strength: recurring_pattern
+    regime_adjustment:
+      applicable: true
+      notes: ""
+    policy_response_tag: military_or_diplomatic
+    source_refs: []
+
+  - edge_id: E-0014
+    source_event_id: evt_iran_israel_2024
+    target_event_id: evt_israel_iran_2025
+    mechanism_type: conflict_escalation
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        Direct exchanges in 2024 were followed by Israel's air campaign against Iran in June
+        2025.
+    evidence_strength: recurring_pattern
+    regime_adjustment:
+      applicable: true
+      notes: ""
+    policy_response_tag: military_or_diplomatic
+    source_refs: []
+
+  - edge_id: E-0015
+    source_event_id: evt_israel_iran_2025
+    target_event_id: evt_iran_2026
+    mechanism_type: conflict_escalation
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        The June 2025 war ended in a ceasefire without settling the dispute over Iran's nuclear
+        programme; US and Israeli strikes resumed in February 2026, this time closing the Strait
+        of Hormuz.
+    evidence_strength: recurring_pattern
+    regime_adjustment:
+      applicable: true
+      notes: ""
+    policy_response_tag: military_or_diplomatic
+    source_refs: []
+
+  - edge_id: E-0016
+    source_event_id: evt_boj_hike_2024
+    target_event_id: evt_yen_unwind_2024
+    mechanism_type: correlated_collateral_channel
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        The rate rise and a stronger yen raised the cost of positions funded in yen; margin calls
+        and stop-losses forced an unwind across equities and currencies.
+    evidence_strength: single_instance
+    regime_adjustment:
+      applicable: true
+      notes: ""
+    policy_response_tag: central_bank_communication
+    source_refs: []
+    notes: >
+      Weak US payrolls on 2024-08-02 also contributed; the edge does not claim the rate rise was
+      the only cause.
+
+  - edge_id: E-0017
+    source_event_id: evt_creditanstalt_1931
+    target_event_id: evt_uk_gold_exit_1931
+    mechanism_type: funding_channel_contagion
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        Runs spread from Austria to Germany, where a standstill froze foreign banks' claims,
+        including those of London banks; confidence in sterling fell and the Bank of England
+        lost gold until convertibility was suspended.
+    evidence_strength: single_instance
+    regime_adjustment:
+      applicable: true
+      notes: >
+        Gold standard constraints on the lender of last resort no longer apply.
+    policy_response_tag: peg_or_gold_defence
+    source_refs: []
+
+  - edge_id: E-0018
+    source_event_id: evt_iran_2026
+    target_event_id: evt_hormuz_blockade_2026
+    mechanism_type: conflict_escalation
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        With the Strait still closed under the April ceasefire, the US imposed a naval blockade.
+    evidence_strength: recurring_pattern
+    regime_adjustment:
+      applicable: true
+      notes: ""
+    policy_response_tag: military_or_diplomatic
+    source_refs: []

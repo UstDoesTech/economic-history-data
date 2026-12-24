@@ -1,0 +1,126 @@
+event_id,title,event_date,anchor_session,region,categories,shock_type,market_direction,window_profile,data_coverage,daily_groups_missing,daily_factors_d5,references,sources_n,curation_status
+evt_vienna_crash_1873,Vienna stock exchange crash,1873-05-09,1926-06-30,europe,credit_event;europe,risk_sentiment;credit_supply,risk_off,long,monthly_only,,0,fed_history_gilded_age_panics,0,draft
+evt_us_panic_1873,Jay Cooke & Co. fails: Panic of 1873,1873-09-18,1926-06-30,us,credit_event;banking,credit_supply,risk_off,long,monthly_only,,0,fed_history_gilded_age_panics,0,draft
+evt_crash_1929,Wall Street Crash,1929-10-28,1929-10-28,us,market_structure;credit_event,risk_sentiment,risk_off,long,daily_partial,rates;credit;fx;commodities;volatility,1,,0,draft
+evt_creditanstalt_1931,Creditanstalt failure,1931-05-11,1931-05-11,europe,banking;credit_event;europe,credit_supply,risk_off,long,daily_partial,rates;credit;fx;commodities;volatility,1,,0,draft
+evt_uk_gold_exit_1931,UK leaves the gold standard,1931-09-21,1931-09-21,uk,monetary_policy;fx;uk,monetary,mixed,long,daily_partial,rates;credit;fx;commodities;volatility,1,,0,draft
+evt_us_bank_holiday_1933,US national bank holiday,1933-03-06,1933-03-15,us,banking;monetary_policy,credit_supply;monetary,risk_on,long,daily_partial,rates;credit;fx;commodities;volatility,1,,0,draft
+evt_pearl_harbor_1941,Attack on Pearl Harbor,1941-12-08,1941-12-08,us,conflict,risk_sentiment,risk_off,standard,daily_partial,rates;credit;fx;commodities;volatility,1,,0,draft
+evt_cuban_missile_1962,Cuban Missile Crisis,1962-10-23,1962-10-23,us,conflict,risk_sentiment,risk_off,standard,daily_partial,credit;fx;commodities;volatility,5,,0,draft
+evt_opec_1973,OPEC oil embargo,1973-10-17,1973-10-17,middle_east,energy;conflict,supply_scarcity,risk_off,slow,daily_partial,credit;commodities;volatility,9,zhang_2026_rand_typology,0,draft
+evt_volcker_1979,Volcker Saturday announcement,1979-10-08,1979-10-08,us,monetary_policy,monetary,risk_off,standard,daily_partial,credit;commodities;volatility,12,,0,draft
+evt_black_monday_1987,Black Monday,1987-10-19,1987-10-19,us,market_structure,risk_sentiment,risk_off,standard,daily_all_groups,,19,alotaibi_morales_2022,0,draft
+evt_kuwait_1990,Iraq invades Kuwait,1990-08-02,1990-08-02,middle_east,conflict;energy,supply_scarcity;risk_sentiment,risk_off,standard,daily_all_groups,,22,zhang_2026_rand_typology,0,draft
+evt_desert_storm_1991,Gulf War air campaign begins (Desert Storm),1991-01-17,1991-01-17,middle_east,conflict;energy,supply_scarcity;risk_sentiment,risk_on,standard,daily_all_groups,,22,,0,draft
+evt_erm_exit_1992,Black Wednesday: sterling leaves the ERM,1992-09-16,1992-09-16,uk,monetary_policy;fx;uk,monetary,mixed,long,daily_all_groups,,22,,0,draft
+evt_bond_massacre_1994,Fed starts the 1994 tightening,1994-02-04,1994-02-04,us,monetary_policy,monetary,risk_off,long,daily_all_groups,,24,,0,draft
+evt_mexico_peso_1994,Mexican peso devaluation (Tequila crisis),1994-12-20,1994-12-20,em_latam,fx;emerging_markets;sovereign,monetary;risk_sentiment,negligible,long,daily_all_groups,,24,,0,draft
+evt_kobe_1995,Great Hanshin (Kobe) earthquake,1995-01-17,1995-01-17,japan,disaster;japan,physical,negligible,standard,daily_all_groups,,24,,0,draft
+evt_thai_baht_1997,Thailand floats the baht,1997-07-02,1997-07-02,em_asia,fx;emerging_markets,monetary,negligible,long,daily_all_groups,,26,,0,draft
+evt_asian_contagion_1997,Asian crisis reaches Hong Kong and global markets,1997-10-27,1997-10-27,em_asia,emerging_markets;fx,risk_sentiment,risk_off,long,daily_all_groups,,26,,0,draft
+evt_russia_ltcm_1998,Russia default and LTCM crisis,1998-08-17,1998-08-17,em_europe,sovereign;credit_event;emerging_markets,credit_supply;risk_sentiment,risk_off,long,daily_all_groups,,26,allen_carletti_2008,0,draft
+evt_brazil_devaluation_1999,Brazil devalues the real,1999-01-13,1999-01-13,em_latam,fx;emerging_markets,monetary,risk_off,long,daily_all_groups,,27,,0,draft
+evt_dotcom_reversal_2000,Nasdaq peak and reversal,2000-03-10,2000-03-10,us,tech;macro_surprise,risk_sentiment,sector_rotation,slow,daily_all_groups,,29,,0,draft
+evt_fed_surprise_cut_2001,Fed surprise intermeeting cut,2001-01-03,2001-01-03,us,monetary_policy,monetary,risk_on,standard,daily_all_groups,,29,,0,draft
+evt_september11_2001,September 11 attacks,2001-09-11,2001-09-11,us,conflict;terrorism,uncertainty;risk_sentiment,risk_off,standard,daily_all_groups,,29,,0,draft
+evt_argentina_default_2001,Argentina sovereign default,2001-12-24,2001-12-24,em_latam,sovereign;emerging_markets,risk_sentiment,negligible,standard,daily_all_groups,,29,allen_carletti_2008,0,draft
+evt_sars_2003,SARS outbreak,2003-03-12,2003-03-12,china,pandemic,demand,negligible,standard,daily_all_groups,,29,,0,draft
+evt_iraq_war_2003,Iraq War begins,2003-03-20,2003-03-20,middle_east,conflict;energy,risk_sentiment,risk_on,standard,daily_all_groups,,30,,0,draft
+evt_katrina_2005,Hurricane Katrina,2005-08-29,2005-08-29,us,disaster;energy,physical,mixed,standard,daily_all_groups,,30,ngfs_2024_acute_physical;zhang_2026_rand_typology,0,draft
+evt_bnp_freeze_2007,BNP Paribas freezes subprime funds,2007-08-09,2007-08-09,europe,credit_event;banking,credit_supply,risk_off,long,daily_all_groups,,33,hubrich_2013_ecb_op143;corsello_nispi_landi_2017,0,draft
+evt_northern_rock_2007,Northern Rock bank run,2007-09-14,2007-09-14,uk,credit_event;banking;uk,credit_supply,risk_off,standard,daily_all_groups,,33,,0,draft
+evt_bear_stearns_2008,Bear Stearns rescue,2008-03-17,2008-03-17,us,credit_event;banking,credit_supply,risk_off,standard,daily_all_groups,,33,,0,draft
+evt_lehman_2008,Lehman Brothers bankruptcy,2008-09-15,2008-09-15,us,credit_event;banking,credit_supply;risk_sentiment,risk_off,long,daily_all_groups,,34,jermann_quadrini_2012;corsello_nispi_landi_2017;caldara_2016_ifdp1166;zhang_2026_rand_typology,0,draft
+evt_tarp_rejection_2008,House rejects TARP,2008-09-29,2008-09-29,us,credit_event;fiscal_policy,fiscal;risk_sentiment,risk_off,standard,daily_all_groups,,34,,0,draft
+evt_uk_recap_2008,UK bank recapitalisation announced,2008-10-13,2008-10-13,uk,credit_event;banking;uk,monetary;credit_supply,risk_on,standard,daily_all_groups,,34,,0,draft
+evt_gfc_trough_2009,Global growth fears at the crisis trough,2009-02-17,2009-02-17,global,credit_event;macro_surprise,risk_sentiment,risk_off,standard,daily_all_groups,,34,venditti_veronese_2020,0,draft
+evt_qe1_expansion_2009,Fed expands QE1,2009-03-18,2009-03-18,us,monetary_policy,monetary,risk_on,standard,daily_all_groups,,34,,0,draft
+evt_gfc_relapse_2009,Bank stress relapse day,2009-04-20,2009-04-20,global,credit_event;macro_surprise,risk_sentiment,risk_off,standard,daily_all_groups,,34,venditti_veronese_2020,0,draft
+evt_dubai_world_2009,Dubai World debt standstill,2009-11-26,2009-11-26,middle_east,sovereign;credit_event,credit_supply,risk_off,standard,daily_all_groups,,34,,0,draft
+evt_greece_2010,Greek bailout request and euro sovereign crisis onset,2010-04-23,2010-04-23,europe,sovereign;banking;europe,credit_supply;risk_sentiment,risk_off,long,daily_all_groups,,34,lenzu_2024_financial_shocks;hubrich_2013_ecb_op143,0,draft
+evt_flash_crash_2010,Flash Crash,2010-05-06,2010-05-06,us,market_structure,uncertainty,risk_off,standard,daily_all_groups,,34,,0,draft
+evt_weak_growth_jun2010,"Global growth fears, June 2010",2010-06-01,2010-06-01,global,macro_surprise,risk_sentiment,risk_off,standard,daily_all_groups,,34,venditti_veronese_2020,0,draft
+evt_christchurch_2011,Christchurch earthquake,2011-02-22,2011-02-22,oceania,disaster,physical,negligible,standard,daily_all_groups,,34,ngfs_2024_acute_physical,0,draft
+evt_tohoku_2011,"Tōhoku earthquake, tsunami and Fukushima",2011-03-11,2011-03-11,japan,disaster;supply_chain;japan,physical;supply_scarcity,risk_off,standard,daily_all_groups,,34,ngfs_2024_acute_physical,0,draft
+evt_us_downgrade_2011,S&P downgrades the United States,2011-08-08,2011-08-08,us,sovereign;fiscal_policy,risk_sentiment,risk_off,standard,daily_all_groups,,35,venditti_veronese_2020,0,draft
+evt_euro_crisis_aug2011,Euro sovereign crisis eruption,2011-08-18,2011-08-18,europe,sovereign;banking;europe,risk_sentiment;credit_supply,risk_off,standard,daily_all_groups,,35,venditti_veronese_2020,0,draft
+evt_growth_rebound_2011,Global growth rebound day,2011-09-07,2011-09-07,global,macro_surprise,risk_sentiment,risk_on,standard,daily_all_groups,,35,venditti_veronese_2020,0,draft
+evt_thailand_floods_2011,Thailand floods hit hard-drive supply,2011-10-12,2011-10-12,em_asia,disaster;supply_chain,physical;supply_scarcity,sector_rotation,slow,daily_all_groups,,35,ngfs_2024_acute_physical,0,draft
+evt_weak_payrolls_2012,"Growth disappointment, June 2012",2012-06-01,2012-06-01,us,macro_surprise,risk_sentiment,risk_off,standard,daily_all_groups,,35,venditti_veronese_2020,0,draft
+evt_draghi_2012,"Draghi ""whatever it takes""",2012-07-26,2012-07-26,europe,sovereign;monetary_policy;europe,monetary;risk_sentiment,risk_on,long,daily_all_groups,,35,,0,draft
+evt_sandy_2012,Hurricane Sandy,2012-10-29,2012-10-29,us,disaster,physical,negligible,standard,daily_all_groups,,35,ngfs_2024_acute_physical,0,draft
+evt_cyprus_2013,Cyprus bail-in,2013-03-18,2013-03-18,europe,banking;sovereign;europe,credit_supply,risk_off,standard,daily_all_groups,,35,,0,draft
+evt_taper_tantrum_2013,Taper tantrum begins,2013-05-22,2013-05-22,us,monetary_policy,monetary,risk_off,standard,daily_all_groups,,35,,0,draft
+evt_shutdown_2013,US government shutdown,2013-10-01,2013-10-01,us,fiscal_policy,fiscal,negligible,standard,daily_all_groups,,35,,0,draft
+evt_crimea_2014,Russia moves on Crimea,2014-03-03,2014-03-03,em_europe,conflict;sanctions,risk_sentiment,risk_off,standard,daily_all_groups,,35,,0,draft
+evt_scottish_ref_2014,Scottish independence referendum,2014-09-19,2014-09-19,uk,election;uk,symbolic,risk_on,standard,daily_all_groups,,35,,0,draft
+evt_ebola_2014,Ebola cases reach the US,2014-10-01,2014-10-01,us,pandemic,uncertainty,negligible,standard,daily_all_groups,,35,,0,draft
+evt_opec_nocut_2014,OPEC declines to cut,2014-11-27,2014-11-27,middle_east,energy,demand,mixed,standard,daily_all_groups,,35,,0,draft
+evt_snb_depeg_2015,SNB abandons the franc cap,2015-01-15,2015-01-15,europe,monetary_policy;fx,monetary,mixed,standard,daily_all_groups,,35,,0,draft
+evt_ecb_qe_2015,ECB announces sovereign QE,2015-01-22,2015-01-22,europe,monetary_policy;europe,monetary,risk_on,standard,daily_all_groups,,35,,0,draft
+evt_greek_referendum_2015,Greek referendum and capital controls,2015-06-29,2015-06-29,europe,sovereign;europe,risk_sentiment,risk_off,standard,daily_all_groups,,35,,0,draft
+evt_china_deval_2015,China devalues the yuan,2015-08-11,2015-08-11,china,fx;monetary_policy;emerging_markets,monetary;risk_sentiment,risk_off,standard,daily_all_groups,,35,,0,draft
+evt_fed_liftoff_2015,Fed liftoff from zero,2015-12-16,2015-12-16,us,monetary_policy,monetary,negligible,standard,daily_all_groups,,35,,0,draft
+evt_credit_trough_2016,Credit-spread peak and growth scare,2016-02-11,2016-02-11,global,credit_event;macro_surprise,credit_supply;risk_sentiment,risk_off,standard,daily_all_groups,,35,,0,draft
+evt_brexit_2016,Brexit referendum result,2016-06-24,2016-06-24,uk,election;policy;uk,risk_sentiment;uncertainty,risk_off,standard,daily_all_groups,,35,venditti_veronese_2020;fetzer_2026_firms_real_time,0,draft
+evt_us_election_2016,US election night 2016,2016-11-09,2016-11-09,us,election,uncertainty,sector_rotation,standard,daily_all_groups,,35,,0,draft
+evt_harvey_2017,Hurricane Harvey,2017-08-28,2017-08-28,us,disaster;energy,physical;supply_scarcity,mixed,standard,daily_all_groups,,35,,0,draft
+evt_nk_test_2017,North Korea sixth nuclear test,2017-09-04,2017-09-04,em_asia,conflict,risk_sentiment,negligible,standard,daily_all_groups,,35,,0,draft
+evt_volmageddon_2018,Volmageddon,2018-02-05,2018-02-05,us,market_structure,risk_sentiment,risk_off,standard,daily_all_groups,,35,,0,draft
+evt_trade_war_2018,US–China tariff escalation,2018-04-02,2018-04-02,china,trade_policy,risk_sentiment;demand,risk_off,standard,daily_all_groups,,35,venditti_veronese_2020,0,draft
+evt_turkey_lira_2018,Turkish lira crisis,2018-08-10,2018-08-10,em_europe,fx;emerging_markets,monetary;risk_sentiment,risk_off,standard,daily_all_groups,,35,,0,draft
+evt_dec2018_hike,December 2018 hike into weakness,2018-12-19,2018-12-19,us,monetary_policy,monetary,risk_off,standard,daily_all_groups,,35,,0,draft
+evt_shutdown_2018,US government shutdown (longest on record),2018-12-24,2018-12-24,us,fiscal_policy,fiscal,negligible,standard,daily_all_groups,,35,,0,draft
+evt_powell_pivot_2019,Powell pivot,2019-01-04,2019-01-04,us,monetary_policy,monetary,risk_on,standard,daily_all_groups,,35,,0,draft
+evt_tariff_tweets_may2019,"Trade-war re-escalation, May 2019",2019-05-23,2019-05-23,us,trade_policy,risk_sentiment,risk_off,standard,daily_all_groups,,35,venditti_veronese_2020,0,draft
+evt_growth_scare_aug2019,Curve inversion growth scare,2019-08-14,2019-08-14,global,macro_surprise;trade_policy,risk_sentiment,risk_off,standard,daily_all_groups,,35,venditti_veronese_2020,0,draft
+evt_abqaiq_2019,Drone attack on Abqaiq–Khurais oil facilities,2019-09-16,2019-09-16,middle_east,conflict;energy,supply_scarcity,mixed,standard,daily_all_groups,,35,,0,draft
+evt_repo_spike_2019,Repo market rate spike,2019-09-17,2019-09-17,us,market_structure;monetary_policy,credit_supply,negligible,standard,daily_all_groups,,35,,0,draft
+evt_uk_election_2019,UK general election 2019,2019-12-13,2019-12-13,uk,election;uk,uncertainty,risk_on,standard,daily_all_groups,,35,,0,draft
+evt_soleimani_2020,US strike kills Qasem Soleimani,2020-01-03,2020-01-03,middle_east,conflict;energy,risk_sentiment,risk_off,standard,daily_all_groups,,35,fetzer_2026_firms_real_time,0,draft
+evt_covid_2020,COVID-19 spreads to Europe,2020-02-24,2020-02-24,global,pandemic;macro_surprise,risk_sentiment;demand,risk_off,long,daily_all_groups,,35,venditti_veronese_2020;alotaibi_morales_2022;zhang_2026_rand_typology;fetzer_2026_firms_real_time,0,draft
+evt_oil_price_war_2020,Saudi–Russia oil price war,2020-03-09,2020-03-09,middle_east,energy,supply_scarcity;demand,risk_off,standard,daily_all_groups,,35,alotaibi_morales_2022;venditti_veronese_2020,0,draft
+evt_who_pandemic_2020,WHO declares a pandemic,2020-03-11,2020-03-11,global,pandemic;policy_symbolic,symbolic,risk_off,standard,daily_all_groups,,35,,0,draft
+evt_fed_emergency_mar2020,"Fed emergency action, March 2020",2020-03-16,2020-03-16,us,monetary_policy,monetary;risk_sentiment,risk_off,standard,daily_all_groups,,35,,0,draft
+evt_opec_cut_2020,Historic OPEC+ production cut,2020-04-13,2020-04-13,middle_east,energy,supply_scarcity,negligible,standard,daily_all_groups,,35,alotaibi_morales_2022,0,draft
+evt_wti_negative_2020,WTI settles negative,2020-04-20,2020-04-20,us,energy;market_structure,demand,mixed,standard,daily_all_groups,,35,alotaibi_morales_2022,0,draft
+evt_us_election_2020,US election week 2020,2020-11-04,2020-11-04,us,election,uncertainty,risk_on,standard,daily_all_groups,,35,,0,draft
+evt_vaccine_day_2020,Pfizer vaccine efficacy announcement,2020-11-09,2020-11-09,global,pandemic;macro_surprise,risk_sentiment;demand,sector_rotation,standard,daily_all_groups,,35,,0,draft
+evt_gamestop_2021,GameStop short squeeze,2021-01-27,2021-01-27,us,market_structure,uncertainty,negligible,standard,daily_all_groups,,35,,0,draft
+evt_texas_freeze_2021,Texas winter storm Uri,2021-02-15,2021-02-15,us,disaster;energy,physical,mixed,standard,daily_all_groups,,35,ngfs_2024_acute_physical,0,draft
+evt_evergiven_2021,Ever Given blocks the Suez Canal,2021-03-24,2021-03-24,middle_east,supply_chain;trade,supply_scarcity,negligible,standard,daily_all_groups,,35,,0,draft
+evt_archegos_2021,Archegos collapse,2021-03-26,2021-03-26,us,credit_event;market_structure,credit_supply,negligible,standard,daily_all_groups,,35,,0,draft
+evt_juneteenth_2021,Juneteenth established as US federal holiday,2021-06-17,2021-06-17,us,policy_symbolic,symbolic,negligible,standard,daily_all_groups,,35,,0,draft
+evt_omicron_2021,Omicron variant announcement,2021-11-26,2021-11-26,global,pandemic,risk_sentiment,risk_off,standard,daily_all_groups,,35,,0,draft
+evt_ukraine_2022,Russia invades Ukraine,2022-02-24,2022-02-24,em_europe,conflict;energy;sanctions,supply_scarcity;risk_sentiment,risk_off,long,daily_all_groups,,35,fetzer_2026_firms_real_time;alotaibi_morales_2022,0,draft
+evt_cpi_shock_2022,Upside CPI surprise forces Fed repricing,2022-06-10,2022-06-10,us,macro_surprise;inflation,monetary;demand,risk_off,standard,daily_all_groups,,35,,0,draft
+evt_fomc_75bp_2022,First 75bp hike since 1994,2022-06-15,2022-06-15,us,monetary_policy,monetary,mixed,standard,daily_all_groups,,35,,0,draft
+evt_pakistan_floods_2022,Pakistan floods,2022-08-29,2022-08-29,em_asia,disaster;emerging_markets,physical,negligible,standard,daily_all_groups,,35,,0,draft
+evt_nordstream_halt_2022,Nord Stream indefinite shutdown,2022-09-05,2022-09-05,europe,energy;conflict;europe,supply_scarcity,risk_off,standard,daily_all_groups,,35,fetzer_2026_firms_real_time,0,draft
+evt_uk_minibudget_2022,UK mini-budget and gilt/LDI crisis,2022-09-23,2022-09-23,uk,fiscal_policy;uk;sovereign,fiscal;credit_supply,risk_off,long,daily_all_groups,,35,,0,draft
+evt_boe_intervention_2022,Bank of England gilt market intervention,2022-09-28,2022-09-28,uk,monetary_policy;uk,monetary,risk_on,standard,daily_all_groups,,35,,0,draft
+evt_truss_resignation_2022,UK Prime Minister resigns,2022-10-20,2022-10-20,uk,policy;uk,fiscal;risk_sentiment,risk_on,standard,daily_all_groups,,35,,0,draft
+evt_cpi_downside_2022,Downside CPI surprise,2022-11-10,2022-11-10,us,macro_surprise;inflation,monetary;demand,risk_on,standard,daily_all_groups,,35,,0,draft
+evt_ftx_2022,FTX collapse,2022-11-11,2022-11-11,global,credit_event;crypto,credit_supply,negligible,standard,daily_all_groups,,35,,0,draft
+evt_boj_ycc_2022,BoJ surprise YCC widening,2022-12-20,2022-12-20,japan,monetary_policy;japan,monetary,mixed,standard,daily_all_groups,,35,,0,draft
+evt_svb_2023,Silicon Valley Bank failure,2023-03-10,2023-03-10,us,credit_event;banking,credit_supply,risk_off,long,daily_all_groups,,35,zhang_2026_rand_typology,0,draft
+evt_credit_suisse_2023,Credit Suisse rescue and AT1 wipeout,2023-03-20,2023-03-20,europe,credit_event;banking;europe,credit_supply,risk_off,standard,daily_all_groups,,35,,0,draft
+evt_fitch_downgrade_2023,Fitch downgrades the United States,2023-08-02,2023-08-02,us,sovereign;fiscal_policy,risk_sentiment,negligible,standard,daily_all_groups,,35,,0,draft
+evt_israel_hamas_2023,Hamas attack on Israel,2023-10-09,2023-10-09,middle_east,conflict;energy,risk_sentiment,risk_off,standard,daily_all_groups,,35,,0,draft
+evt_redsea_2023,Red Sea shipping attacks escalate,2023-12-18,2023-12-18,middle_east,conflict;supply_chain;trade,supply_scarcity,mixed,standard,daily_all_groups,,35,,0,draft
+evt_boj_exit_2024,BoJ ends negative rates,2024-03-19,2024-03-19,japan,monetary_policy;japan,monetary,negligible,standard,daily_all_groups,,40,,0,draft
+evt_iran_israel_2024,Iran–Israel direct exchange of strikes,2024-04-15,2024-04-15,middle_east,conflict;energy,risk_sentiment,risk_off,standard,daily_all_groups,,40,,0,draft
+evt_french_election_2024,French snap election called,2024-06-10,2024-06-10,europe,election;sovereign;europe,uncertainty,risk_off,standard,daily_all_groups,,40,,0,draft
+evt_uk_election_2024,UK general election 2024,2024-07-05,2024-07-05,uk,election;uk,symbolic,negligible,standard,daily_all_groups,,40,,0,draft
+evt_boj_hike_2024,Bank of Japan raises rates,2024-07-31,2024-07-31,japan,monetary_policy;japan,monetary,mixed,standard,daily_all_groups,,40,,0,draft
+evt_yen_unwind_2024,Yen carry-trade unwind,2024-08-05,2024-08-05,japan,monetary_policy;market_structure;japan,risk_sentiment;monetary,risk_off,standard,daily_all_groups,,40,,0,draft
+evt_us_election_2024,US election night 2024,2024-11-06,2024-11-06,us,election,uncertainty,sector_rotation,standard,daily_all_groups,,40,,0,draft
+evt_la_wildfires_2025,Los Angeles wildfires,2025-01-08,2025-01-08,us,disaster,physical,negligible,standard,daily_all_groups,,40,ngfs_2024_acute_physical,0,draft
+evt_deepseek_2025,DeepSeek AI selloff,2025-01-27,2025-01-27,china,tech,uncertainty,sector_rotation,standard,daily_all_groups,,40,,0,draft
+evt_liberation_day_2025,Sweeping US tariffs announced,2025-04-03,2025-04-03,us,trade_policy,fiscal;risk_sentiment,risk_off,standard,daily_all_groups,,40,,0,draft
+evt_tariff_pause_2025,90-day tariff pause,2025-04-09,2025-04-09,us,trade_policy,fiscal;risk_sentiment,risk_on,standard,daily_all_groups,,40,,0,draft
+evt_israel_iran_2025,Israel strikes Iran,2025-06-13,2025-06-13,middle_east,conflict;energy,supply_scarcity;risk_sentiment,risk_off,standard,daily_all_groups,,40,,0,draft
+evt_us_strikes_iran_2025,US strikes Iran; ceasefire announced,2025-06-23,2025-06-23,middle_east,conflict;energy,risk_sentiment,risk_on,standard,daily_all_groups,,40,,0,draft
+evt_iran_2026,US–Israeli strikes on Iran,2026-03-02,2026-03-02,middle_east,conflict;energy,supply_scarcity;risk_sentiment,risk_off,long,daily_all_groups,,40,fetzer_2026_firms_real_time,2,draft
+evt_iran_ceasefire_2026,US-Iran two-week ceasefire,2026-04-08,2026-04-08,middle_east,conflict;energy,supply_scarcity;risk_sentiment,risk_on,standard,daily_all_groups,,40,,1,draft
+evt_hormuz_blockade_2026,US blockade as Hormuz stays closed,2026-04-13,2026-04-13,middle_east,conflict;energy;trade,supply_scarcity,risk_off,long,daily_all_groups,,40,,1,draft

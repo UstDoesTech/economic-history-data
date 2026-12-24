@@ -1,0 +1,118 @@
+# Weathervane event corpus: controlled vocabularies
+#
+# Every controlled field in events.yaml, edges.yaml, near_misses.yaml and adaptation.yaml must use a
+# value listed here; code/build_corpus.py stops with an error otherwise. Add a value here, with its
+# definition, before using it.
+
+shock_type:  # at most two per event
+  credit_supply: Lenders cut or expand credit for reasons other than borrower demand or creditworthiness (bank losses, funding runs, capital constraints).
+  uncertainty: A rise in uncertainty about the economy or policy, without a direct change in fundamentals or credit supply.
+  risk_sentiment: A shift in investors' appetite for risk across asset classes, identified by joint moves in volatility, safe assets and risky assets.
+  demand: A change in current demand for goods, services or commodities.
+  supply_scarcity: A loss (or restoration) of supply, typically of energy or a key input, that moves prices independently of demand.
+  monetary: A change in monetary policy or the monetary regime, including exchange-rate pegs and gold convertibility.
+  fiscal: A change in fiscal or trade policy (budgets, taxes, tariffs, rescues financed by the state).
+  physical: A natural hazard or physical disruption (earthquake, storm, flood, fire, freeze).
+  symbolic: An event with heavy coverage and no expected change in fundamentals, policy or supply.
+
+market_direction:  # editorial expectation, checked against the data in checks/direction_check.csv
+  risk_off: Equities down, volatility and credit spreads up.
+  risk_on: Equities up, volatility and credit spreads down.
+  mixed: Large moves without a single risk-on or risk-off pattern (for example oil up and equities flat).
+  sector_rotation: Large moves across sectors with a small move in the overall market.
+  negligible: No material move expected in broad market factors.
+
+window_profile:  # every window is computed for every event; this says which ones carry the event's story
+  standard: The short windows (first session to 3 months) describe the event.
+  long: The event's effects persist; the 12-month and 24-month windows are part of its story.
+  slow: The event unfolds over months and event windows fit it poorly; treat window results with care.
+
+region:  # where the shock originates
+  us: United States
+  uk: United Kingdom
+  europe: Continental Europe, including Switzerland
+  japan: Japan
+  china: Mainland China and Hong Kong
+  em_asia: Emerging and developing Asia other than China (including the Korean peninsula)
+  em_latam: Latin America
+  em_europe: Russia, Ukraine, Turkey and other emerging Europe
+  middle_east: Middle East and North Africa, including the Gulf and the Suez and Red Sea routes
+  oceania: Australia and New Zealand
+  global: No single origin
+
+categories:  # thematic labels; an event can have several
+  banking: Bank failures, runs and rescues
+  conflict: War, military action and attacks
+  credit_event: Defaults, credit market seizures and forced deleveraging
+  crypto: Crypto-asset markets
+  disaster: Natural hazards and physical disruption
+  election: Elections and referendums
+  emerging_markets: Shocks originating in emerging markets
+  energy: Oil, gas and power
+  europe: Euro-area or European policy and markets
+  fiscal_policy: Government budgets, debt limits and shutdowns
+  fx: Exchange-rate regimes and currency crises
+  inflation: Inflation data and inflation regimes
+  japan: Japanese policy and markets
+  macro_surprise: Data releases and growth scares
+  market_structure: Trading mechanics, leverage and market plumbing
+  monetary_policy: Central bank decisions and communication
+  pandemic: Epidemics and pandemics
+  policy: Political events other than elections
+  policy_symbolic: Symbolic policy acts
+  sanctions: Economic sanctions
+  sovereign: Sovereign debt, ratings and bailouts
+  supply_chain: Supply chain and shipping disruption
+  tech: Technology sector
+  terrorism: Terrorist attacks
+  trade: Trade flows and routes
+  trade_policy: Tariffs and trade disputes
+  uk: UK policy and markets
+
+mechanism_type:  # transmission from one event to another (edges and near-misses)
+  common_holder_forced_selling: A shared investor base liquidates an unrelated asset to cover losses elsewhere.
+  funding_channel_contagion: Interbank or wholesale funding stress transmits between institutions or markets.
+  correlated_collateral_channel: Collateral calls or haircut changes propagate through leveraged positions.
+  trade_linkage: A demand or supply shock transmits through trade relationships.
+  confidence_sentiment_contagion: Repricing in one market shifts risk perception in another without a direct financial linkage.
+  currency_peg_break_spillover: A peg failure transmits stress to economies with similar peg or reserve structures.
+  sudden_stop: Capital flight from one jurisdiction triggers reassessment of similarly classified jurisdictions.
+  conflict_escalation: A conflict widens to new actors, theatres or supply routes. Added to the addendum's initial set for the 2023-2026 Middle East sequence.
+
+evidence_strength:
+  single_instance: The transmission is documented for this pair of events only.
+  recurring_pattern: The same mechanism links several pairs of events in the corpus or the literature.
+
+magnitude_basis:
+  narrative: Only a qualitative account exists; no magnitude is asserted.
+  quantified: A magnitude has been derived from data (not asserted). Not yet used.
+
+policy_response_tag:  # the policy response in place while the transmission ran (kept separate from mechanism_type)
+  no_lender_of_last_resort: No central bank lender of last resort was available or used.
+  lender_of_last_resort: A central bank provided emergency liquidity to institutions or markets.
+  central_bank_asset_purchases: A central bank bought assets or stood ready to (for example OMT, QE).
+  central_bank_communication: A central bank calmed markets by signalling its policy path.
+  monetary_pause: A central bank paused a planned tightening.
+  rate_rise: A central bank raised rates to defend a currency or contain inflation.
+  peg_or_gold_defence: Authorities defended a fixed exchange rate or gold convertibility.
+  imf_programme: An IMF or official-sector financing programme.
+  fiscal_backstop: A government or sovereign guarantee, recapitalisation or support package.
+  state_brokered_takeover: Authorities arranged a takeover of a failing institution.
+  capital_controls: Restrictions on withdrawals or capital movements.
+  military_or_diplomatic: A military deployment, ceasefire or diplomatic intervention.
+  none: No material policy response during the transmission window.
+
+curation_status:
+  draft: Entered from the literature and the data; not yet reviewed by a second editor.
+  reviewed: Checked against cited sources by a second editor.
+
+evidence_type:  # adaptation.yaml
+  survey_panel_estimates: Estimates from a repeated firm survey.
+  administrative_panel_estimates: Estimates from administrative firm-level records.
+  survey_and_administrative_panel_estimates: Estimates combining survey and administrative records.
+
+check_window:  # near_misses.yaml checks; see README for definitions
+  d1: First session
+  d5: Five sessions
+  1m: 21 sessions
+  3m: 63 sessions

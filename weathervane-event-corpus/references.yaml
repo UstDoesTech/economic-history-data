@@ -1,0 +1,39 @@
+# Weathervane event corpus: references
+#
+# Cited by id from events.yaml (references), edges.yaml and near_misses.yaml (source_refs) and
+# adaptation.yaml (references).
+
+references:
+  allen_carletti_2008:
+    citation: "Allen, F. and Carletti, E. (2008). Financial system: shock absorber or amplifier? BIS Working Papers No 257, Bank for International Settlements."
+  alotaibi_morales_2022:
+    citation: "Alotaibi, T. A. N. M. S. and Morales, L. (2022). Financial Uncertainty from a Dual Shock at Global Level: Insights from Kuwait. International Journal of Financial Studies 10(4), 101."
+    url: "https://doi.org/10.3390/ijfs10040101"
+  caldara_2016_ifdp1166:
+    citation: "Caldara, D., Fuentes-Albero, C., Gilchrist, S. and Zakrajšek, E. (2016). The Macroeconomic Impact of Financial and Uncertainty Shocks. International Finance Discussion Papers 1166, Board of Governors of the Federal Reserve System."
+    url: "http://dx.doi.org/10.17016/IFDP.2016.1166"
+  corsello_nispi_landi_2017:
+    citation: "Corsello, F. and Nispi Landi, V. (2017). Labor Market and Financial Shocks: a Time-Varying Analysis. Working paper, SSRN 3006609."
+  fcic_2011:
+    citation: "Financial Crisis Inquiry Commission (2011). The Financial Crisis Inquiry Report. US Government Printing Office."
+  fed_history_gilded_age_panics:
+    citation: "Federal Reserve History. Banking Panics of the Gilded Age. Federal Reserve Bank of St. Louis and partner Reserve Banks."
+  fetzer_2026_firms_real_time:
+    citation: "Fetzer, T., Palmou, C., Schneebacher, J. and Yotzov, I. (2026). How do firms cope with economic shocks in real time? IFS Working Paper 26/44, Institute for Fiscal Studies. Version of 21 July 2026."
+  finma_2023_cs_lessons:
+    citation: "Swiss Financial Market Supervisory Authority FINMA (2023). FINMA report: Lessons Learned from the CS Crisis. December 2023."
+  hc_treasury_2008_run_on_the_rock:
+    citation: "House of Commons Treasury Committee (2008). The run on the Rock. Fifth Report of Session 2007-08, HC 56-I."
+  hubrich_2013_ecb_op143:
+    citation: "Hubrich, K., D'Agostino, A., Červená, M., Ciccarelli, M., Guarda, P., Haavio, M., Jeanfils, P., Mendicino, C., Ortega, E., Valderrama, M. T. and Valentinyiné Endrész, M. (2013). Financial shocks and the macroeconomy: heterogeneity and non-linearities. ECB Occasional Paper No 143."
+  jermann_quadrini_2012:
+    citation: "Jermann, U. and Quadrini, V. (2012). Macroeconomic Effects of Financial Shocks. American Economic Review 102(1), 238-271."
+  lenzu_2024_financial_shocks:
+    citation: "Lenzu, S., Rivers, D. A., Tielens, J. and Hu, S. (2024). Financial Shocks, Productivity, and Prices. Working paper, November 2024."
+  ngfs_2024_acute_physical:
+    citation: "Network for Greening the Financial System (2024). Acute physical impacts from climate change and monetary policy. NGFS technical document, August 2024."
+  venditti_veronese_2020:
+    citation: "Venditti, F. and Veronese, G. (2020). Global financial markets and oil price shocks in real time. ECB Working Paper No 2472."
+  zhang_2026_rand_typology:
+    citation: "Zhang, V., Giambertoni, M., Scott, K. M. and Wenger, J. B. (2026). A Typology of Economic Shocks and Applications for Macroeconomic Analysis. RAND Corporation, Research Report RR-A4392-2."
+    url: "https://www.rand.org/t/RRA4392-2"
