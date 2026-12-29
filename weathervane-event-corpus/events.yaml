@@ -680,6 +680,206 @@ events:
       - "https://amp.cnn.com/cnn/business/live-news/stock-market-news-today-credit-downgrade/index.html"
     curation_status: draft
 
+  - event_id: evt_korea_imf_1997
+    title: "South Korea requests IMF support"
+    event_date: 1997-11-21
+    region: em_asia
+    categories: [emerging_markets, fx, sovereign]
+    shock_type: [credit_supply, risk_sentiment]
+    market_direction: negligible
+    window_profile: long
+    description: >
+      With reserves nearly spent defending the won and foreign banks refusing to roll over
+      short-term loans, South Korea asks the IMF for a standby loan. The won steadies on the day,
+      but the programme agreed on 3 December does not stop the slide, and sovereign downgrades
+      follow in December.
+    anchor_note: >
+      Reports that Seoul would seek IMF help moved the won during Seoul trading on Friday
+      21 November; the formal announcement came at 22:20 Seoul time, before the New York open
+      the same day. The Korean stock market first priced it on Monday 24 November.
+    notes: >
+      A month after evt_asian_contagion_1997 and inside its long window: a separate step in the
+      same crisis, where the shock moves from currency pegs to bank funding. market_direction
+      describes broad (US and global) factors; the local reaction was risk-off.
+    sources:
+      - "https://www.hoover.org/research/what-happened"
+      - "https://money.cnn.com/1997/11/21/economy/korea/"
+      - "https://www.imf.org/en/News/Articles/2015/09/29/18/03/nb9725"
+    curation_status: draft
+
+  - event_id: evt_turkey_crisis_2001
+    title: "Turkish political row breaks the lira peg"
+    event_date: 2001-02-19
+    region: em_europe
+    categories: [fx, emerging_markets, banking]
+    shock_type: [monetary, credit_supply]
+    market_direction: negligible
+    description: >
+      A public clash between Prime Minister Ecevit and President Sezer at the National Security
+      Council sets off a run on the lira. The central bank defends the crawling peg for three
+      days as overnight rates soar, then the government floats the lira on 22 February,
+      abandoning the IMF-backed stabilisation programme.
+    anchor_note: >
+      Ecevit walked out of the meeting and spoke to the press on the morning of Monday
+      19 February; the float was decided in the early hours of Thursday 22 February.
+    notes: >
+      The second Turkish crisis in three months, after the liquidity crisis of November 2000.
+      Compare evt_turkey_lira_2018. market_direction describes broad factors; the local
+      reaction was risk-off.
+    sources:
+      - "https://link.springer.com/chapter/10.1057/9780230239494_4"
+      - "https://www.everycrsreport.com/reports/RS20842.html"
+      - "https://www.cbsnews.com/news/spiraling-crisis-in-turkey"
+    curation_status: draft
+
+  - event_id: evt_fiscal_cliff_deal_2013
+    title: "Fiscal cliff deal"
+    event_date: 2013-01-02
+    region: us
+    categories: [fiscal_policy, policy]
+    shock_type: [fiscal, uncertainty]
+    market_direction: risk_on
+    description: >
+      Congress passes a last-minute bill that averts most of the scheduled tax rises and delays
+      the automatic spending cuts by two months. US equities have their best day in more than a
+      year and Treasuries fall; the debt-ceiling and sequester fights are left for later.
+    anchor_note: >
+      The Senate passed the bill early on 1 January and the House late on New Year's Day, a
+      market holiday; first session Wednesday 2 January. Expectation of a deal had already
+      lifted stocks on 31 December.
+    notes: >
+      Resolves a dated fiscal deadline; evt_us_election_2012 opened the episode.
+    sources:
+      - "https://www.npr.org/sections/thetwo-way/2013/01/02/168460285/financial-markets-cheer-fiscal-cliff-news"
+      - "https://www.cnbc.com/id/100348612"
+      - "https://www.upi.com/Business_News/2013/01/02/Dow-climbs-23-percent-SP-up-25-percent/44801357142956/"
+    curation_status: draft
+
+  - event_id: evt_brazil_junk_2015
+    title: "S&P cuts Brazil to junk"
+    event_date: 2015-09-10
+    region: em_latam
+    categories: [sovereign, emerging_markets, fiscal_policy]
+    shock_type: [fiscal, risk_sentiment]
+    market_direction: negligible
+    description: >
+      S&P strips Brazil of the investment-grade rating it gained in 2008, citing the budget
+      deficit and political strife, and keeps a negative outlook. The real falls to a multi-year
+      low before the central bank intervenes; equities fall modestly as investors bet the other
+      agencies will not follow at once.
+    anchor_note: >
+      Announced after the close on Wednesday 9 September; first session Thursday 10 September.
+    notes: >
+      Brazilian CDS already traded at a junk-implied level: a largely anticipated downgrade.
+      Compare evt_us_downgrade_2011 and evt_moodys_us_2025. market_direction describes broad
+      factors; the local reaction was risk-off.
+    sources:
+      - "https://www.business-standard.com/article/reuters/brazil-markets-sink-as-s-p-cuts-sovereign-to-junk-115091001230_1.html"
+      - "https://en.mercopress.com/2015/09/10/brazil-loses-investment-grade-credit-rating-with-outlook-remaining-negative"
+      - "https://cdn.ihs.com/www/blog/commentary/pdf/Brazilian-bonds-sink-prior-to-downgrade.pdf"
+      - "https://business-standard.com/article/reuters/brazil-markets-fall-less-than-feared-after-s-p-downgrade-to-junk-115091100081_1.html"
+    curation_status: draft
+
+  - event_id: evt_nene_firing_2015
+    title: "Zuma fires South Africa's finance minister"
+    event_date: 2015-12-10
+    region: africa
+    categories: [policy, fiscal_policy, fx, emerging_markets]
+    shock_type: [fiscal, uncertainty]
+    market_direction: negligible
+    description: >
+      President Zuma removes Finance Minister Nhlanhla Nene without explanation and appoints a
+      little-known backbencher, days after rating agencies moved South Africa closer to junk. The
+      rand falls to a record low, bank shares and government bonds sell off and CDS widen. Zuma
+      reverses course four days later by appointing Pravin Gordhan.
+    anchor_note: >
+      Announced on the evening of Wednesday 9 December, after the Johannesburg close. The rand
+      fell in offshore trading that night; local equities and bonds first priced it on Thursday
+      10 December.
+    notes: >
+      The corpus's first Sub-Saharan event. Bank shares fell with the sovereign because their
+      funding cost is tied to it: a sovereign-to-bank channel without a bank failure.
+      market_direction describes broad factors; the local reaction was risk-off.
+    sources:
+      - "https://mg.co.za/article/2015-12-10-nene-bombshell-shatters-sa"
+      - "https://www.news24.com/citypress/business/nene-axing-sa-becomes-case-study-in-policy-uncertainty-20151213"
+      - "https://businessinsider.in/south-africa-just-fired-its-finance-minister-and-now-its-currency-is-crashing/articleshow/50115231.cms"
+    curation_status: draft
+
+  - event_id: evt_italy_savona_2018
+    title: "Italian government crisis"
+    event_date: 2018-05-29
+    region: europe
+    categories: [sovereign, europe, policy]
+    shock_type: [uncertainty, fiscal]
+    market_direction: risk_off
+    description: >
+      After President Mattarella vetoes the eurosceptic Paolo Savona as economy minister, the
+      Five Star-League coalition talks collapse and a technocratic caretaker is named, raising
+      the prospect of early elections fought over the euro. Short-dated Italian yields have their
+      biggest one-day jump since 1992, euro-area bank shares fall, and Bunds, Treasuries, the yen
+      and the Swiss franc rally.
+    anchor_note: >
+      The veto came on Sunday 27 May. Monday 28 May opened with a relief rally that turned into a
+      selloff, on a US holiday; the worst session was Tuesday 29 May.
+    notes: >
+      A government is agreed on 31 May with a different economy minister and spreads retrace part
+      of the move: a fast-reversal profile. Compare evt_greece_2010.
+    sources:
+      - "https://www.business-standard.com/article/reuters/italian-bonds-suffer-worst-day-in-more-than-25-years-118052901166_1.html"
+      - "https://euobserver.com/economic/141934"
+      - "https://www.bloombergquint.com/amp/markets/2018/05/29/italian-two-year-bond-yields-climb-to-highest-level-since-2013"
+      - "https://ca.investing.com/news/stock-market-news/global-marketsworsening-italian-crisis-batters-stock-markets-euro-1155475"
+      - "https://www.bloombergquint.com/markets/italian-markets-jump-as-president-vetoes-savona-as-finance-chief"
+    curation_status: draft
+
+  - event_id: evt_argentina_paso_2019
+    title: "Argentine primary rejects Macri"
+    event_date: 2019-08-12
+    region: em_latam
+    categories: [election, sovereign, emerging_markets, fx]
+    shock_type: [uncertainty, fiscal]
+    market_direction: negligible
+    description: >
+      Alberto Fernandez, with Cristina Fernandez de Kirchner as running mate, beats President
+      Macri in the PASO primary by a margin far beyond the polls. The peso, equities and dollar
+      bonds crash on fears of a return to interventionist policy and of default on IMF-backed
+      debt; a reprofiling of short-term debt and capital controls follow within weeks.
+    anchor_note: >
+      Primary held on Sunday 11 August; first session Monday 12 August.
+    notes: >
+      A polling miss priced in one session. market_direction describes broad factors; the
+      local reaction was risk-off. evt_growth_scare_aug2019 falls two sessions later, so broad
+      factors in this event's windows carry that move, not Argentina's.
+    sources:
+      - "https://www.aljazeera.com/amp/economy/2019/8/12/argentina-peso-plunges-after-voters-punish-macri-at-polls"
+      - "https://news.cgtn.com/news/2019-08-13/Argentine-stocks-and-currency-crash-after-Macri-vote-defeat-J7nDDcgGsM/index.html"
+      - "https://www.npr.org/2019/08/13/750707125/markets-in-argentina-plunge-after-poor-primary-showing-for-incumbent-president"
+    curation_status: draft
+
+  - event_id: evt_moodys_us_2025
+    title: "Moody's cuts the US to Aa1"
+    event_date: 2025-05-19
+    region: us
+    categories: [sovereign, fiscal_policy]
+    shock_type: [fiscal]
+    market_direction: negligible
+    description: >
+      Moody's removes the last AAA rating the US held from a major agency, citing deficits and
+      the cost of refinancing debt at higher rates as Congress debates further tax cuts.
+      Long-dated Treasury yields rise and stocks and the dollar open lower, but stocks close
+      little changed.
+    anchor_note: >
+      Announced after the close on Friday 16 May; first session Monday 19 May.
+    notes: >
+      The third agency downgrade of the US, after evt_us_downgrade_2011 and
+      evt_fitch_downgrade_2023. The reaction sat at the long end of the curve, not in equities.
+    sources:
+      - "https://www.axios.com/2025/05/19/markets-moodys-downgrade-treasuries"
+      - "https://abcnews.com/Business/moodys-rating-downgrade-economy/story?id=121944070"
+      - "https://www.goodmorningamerica.com/news/story/stocks-slide-after-moodys-downgrades-us-debt-121944086"
+    curation_status: draft
+
   # ──────────────────── CREDIT AND BANKING ──────────────────────────────────────────
 
   - event_id: evt_vienna_crash_1873
@@ -1473,6 +1673,33 @@ events:
       - "https://bnnbloomberg.ca/investing/2024/08/05/64-trillion-stock-wipeout-has-traders-fearing-great-unwind-is-just-starting"
     curation_status: draft
 
+  - event_id: evt_china_stimulus_2024
+    title: "PBOC stimulus package"
+    event_date: 2024-09-24
+    region: china
+    categories: [monetary_policy, emerging_markets]
+    shock_type: [monetary, demand]
+    market_direction: risk_on
+    description: >
+      At a rare joint briefing with the financial regulators, PBOC Governor Pan Gongsheng
+      announces cuts to policy rates, reserve requirements and existing mortgage rates, plus new
+      facilities to fund equity purchases. Chinese equities have their biggest one-day gain in
+      years and the yuan rises; a Politburo pledge of fiscal support on 26 September extends the
+      rally.
+    anchor_note: >
+      Announced during the Asian session on Tuesday 24 September; Chinese markets priced it the
+      same day.
+    notes: >
+      A risk-on policy shock centred on China and Hong Kong, spilling into commodities and
+      China-exposed stocks elsewhere. Much of the gain was given back after the October Golden
+      Week holiday. US equities, volatility and credit barely moved, so the direction check,
+      which reads US factors for Chinese events, rates it weak.
+    sources:
+      - "https://www.rte.ie/news/business/2024/0924/1471617-new-chinese-stimulus-plans"
+      - "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20240925/fcbd762270bc4ec8b6fbe429e08d0551.html"
+      - "https://www.brecorder.com/news/amp/40323726"
+    curation_status: draft
+
   # ──────────────────── INFLATION AND MACRO SURPRISES ───────────────────────────────
 
   - event_id: evt_weak_growth_jun2010
@@ -1852,6 +2079,32 @@ events:
       - "https://ph.investing.com/news/stock-market-news/global-marketsstocks-sink-as-coronavirus-lockdowns-loom-298591"
       - "https://www.malaymail.com/news/money/2020/10/29/europe-a-sea-of-red-german-shares-plunge-up-to-5pc-on-emergency-lockdown/1917363"
     curation_status: draft
+  - event_id: evt_wuhan_lockdown_2020
+    title: "Wuhan placed under lockdown"
+    event_date: 2020-01-23
+    region: china
+    categories: [pandemic, macro_surprise]
+    shock_type: [demand, risk_sentiment]
+    market_direction: risk_off
+    description: >
+      China halts transport out of Wuhan, a city of 11 million, and then other Hubei cities to
+      contain the new coronavirus on the eve of Lunar New Year travel. Chinese stocks have their
+      worst pre-holiday session on record, oil falls to a seven-week low on demand fears, and
+      airline, luxury and casino shares fall.
+    anchor_note: >
+      The travel shutdown began on the morning of Thursday 23 January, Beijing time. Mainland
+      markets then closed for Lunar New Year until 3 February. US equities fell further on
+      24 January and most on Monday 27 January, the first session after the weekend's case
+      count rose.
+    notes: >
+      The Chinese stage of the pandemic. evt_covid_2020, anchored on the European outbreak,
+      starts about a month later.
+    sources:
+      - "https://www.malaymail.com/news/money/2020/01/23/chinese-shares-tumble-as-fears-over-killer-virus-grow/1830815"
+      - "https://m.uk.investing.com/news/stock-market-news/chinese-stocks-plunge-in-worst-end-to-lunar-year-on-record-2036373?ampMode=1"
+      - "https://www.businessinsider.in/stock-market/news/the-wuhan-virus-isnt-just-hitting-chinese-stocks-heres-how-global-oil-and-bond-markets-are-moving/articleshow/73558781.cms"
+    curation_status: draft
+
   # ──────────────────── PHYSICAL HAZARDS AND DISASTERS ──────────────────────────────
 
   - event_id: evt_kobe_1995
@@ -2043,6 +2296,75 @@ events:
       - "https://theinsurer.com/ti/analysis/reinsurance-stocks-down-on-la-wildfire-fears-2025-01-13"
     curation_status: draft
 
+  - event_id: evt_taiwan_quake_1999
+    title: "Chi-Chi earthquake in Taiwan"
+    event_date: 1999-09-21
+    region: em_asia
+    categories: [disaster, supply_chain, tech]
+    shock_type: [physical, supply_scarcity]
+    market_direction: sector_rotation
+    description: >
+      A major earthquake in central Taiwan cuts power to the Hsinchu Science Park, halting
+      foundry and memory-chip production for days. DRAM prices jump; US PC makers and chip
+      designers that rely on Taiwanese foundries fall, while memory makers elsewhere rise.
+    anchor_note: >
+      Struck at 01:47 local time on Tuesday 21 September (17:47 UTC on 20 September). The Taiwan
+      Stock Exchange stayed closed for five days; the first US session to price it was
+      21 September.
+    notes: >
+      An early semiconductor supply-chain shock; compare evt_tohoku_2011.
+    sources:
+      - "https://en.wikipedia.org/wiki/1999_Jiji_earthquake"
+      - "https://money.cnn.com/1999/09/22/technology/chip_quake/"
+      - "https://www.businesstoday.com.tw/article/category/80393/post/199910210010/"
+    curation_status: draft
+
+  - event_id: evt_eyjafjallajokull_2010
+    title: "Icelandic ash cloud closes European airspace"
+    event_date: 2010-04-15
+    region: europe
+    categories: [disaster]
+    shock_type: [physical]
+    market_direction: negligible
+    description: >
+      Ash from the Eyjafjallajokull eruption in Iceland leads about 20 European countries to
+      close their airspace, disrupting some 100,000 flights over the following week. European
+      airline shares fall; broad markets barely register it.
+    anchor_note: >
+      The explosive phase began on 14 April; UK and Scandinavian airspace closed from the morning
+      of Thursday 15 April, the first session to price the disruption.
+    notes: >
+      A sector-concentrated physical shock: the airline sector, not the market, is the unit of
+      analysis. evt_greece_2010 and evt_flash_crash_2010 fall inside the one-month window.
+    sources:
+      - "https://volcanoes.usgs.gov/volcanic_ash/ash_clouds_air_routes_eyjafjallajokull.html"
+      - "https://knowledge.wharton.upenn.edu/?p=9382"
+      - "https://www.eurocontrol.int/archive_download/all/node/10542"
+    curation_status: draft
+
+  - event_id: evt_turkey_quake_2023
+    title: "Kahramanmaras earthquakes in Turkey and Syria"
+    event_date: 2023-02-06
+    region: em_europe
+    categories: [disaster, emerging_markets]
+    shock_type: [physical]
+    market_direction: negligible
+    description: >
+      Two major earthquakes in southern Turkey and northern Syria kill tens of thousands. The lira
+      touches a record low and Turkish equities fall, led by banks; Borsa Istanbul halts trading
+      after circuit breakers on 8 February, stays shut for a week and cancels that day's trades.
+      Global markets barely react.
+    anchor_note: >
+      The first quake struck at 04:17 local time on Monday 6 February, before markets opened.
+    notes: >
+      A local physical shock in a market where the authorities were managing the lira. The
+      closure and the cancelled trades make local price windows unreliable.
+    sources:
+      - "https://www.kitco.com/news/off-the-wire/2023-02-06/turkeys-lira-slips-record-low-stocks-tumble"
+      - "https://business.inquirer.net/?p=385692"
+      - "https://www.kitco.com/news/off-the-wire/2023-02-21/turkey-dug-deep-reserves-keep-lira-stable-through-quake-bankers"
+    curation_status: draft
+
   # ──────────────────── POLICY, SYMBOLIC AND ELECTIONS ──────────────────────────────
 
   - event_id: evt_scottish_ref_2014
@@ -2227,6 +2549,96 @@ events:
       - "https://www.nbcnews.com/business/markets/tech-stocks-plunge-ai-midterms-rcna607650"
       - "https://www.aljazeera.com/economy/2026/11/5/ai-stocks-plunge-after-election-driving-down-us-markets"
     curation_status: draft
+  - event_id: evt_us_election_2012
+    title: "US election 2012"
+    event_date: 2012-11-07
+    region: us
+    categories: [election, fiscal_policy]
+    shock_type: [uncertainty, fiscal]
+    market_direction: risk_off
+    description: >
+      Obama is re-elected with a Republican House, setting up a confrontation over the fiscal
+      cliff of tax rises and spending cuts due in January. US equities have their worst day of the
+      year, led by banks, oil falls and Treasuries rally; renewed euro-area worries add to the
+      move.
+    anchor_note: >
+      Result called late on Tuesday 6 November; first session Wednesday 7 November.
+    notes: >
+      The expected winner: the market priced divided government and the deadline, not the result.
+      Opens the episode that evt_fiscal_cliff_deal_2013 resolves.
+    sources:
+      - "https://webarchive.library.unt.edu/web/20121108005934/http://www.bloomberg.com/news/2012-11-07/european-futures-treasuries-gain-on-obama-victory-dollar-falls.html"
+      - "https://csmonitor.com/Business/Latest-News-Wires/2012/1107/Dow-loses-313-in-post-election-sell-off"
+      - "https://money.cnn.com/2012/11/07/investing/stocks-markets/index.html"
+    curation_status: draft
+
+  - event_id: evt_greek_election_2015
+    title: "Syriza wins Greek election"
+    event_date: 2015-01-26
+    region: europe
+    categories: [election, sovereign, europe]
+    shock_type: [uncertainty]
+    market_direction: negligible
+    description: >
+      The anti-austerity Syriza party wins a snap election and forms a coalition pledged to end
+      the bailout terms. Greek bank shares and bonds fall, while euro-area stocks and the euro
+      recover from an early dip.
+    anchor_note: >
+      Election held on Sunday 25 January; first session Monday 26 January.
+    notes: >
+      Opens the 2015 Greek episode that peaks with evt_greek_referendum_2015. Contagion was
+      contained by the bond purchases announced four days earlier (evt_ecb_qe_2015).
+    sources:
+      - "https://www.business-standard.com/article/reuters/european-markets-shake-off-syriza-win-in-greece-115012600490_1.html"
+      - "https://www.ansa.it/english/news/business/2015/01/27/athens-bourse-down-more-than-5_dd2f0e23-8921-4d96-9f8e-4540ded00ee2.html"
+      - "https://www.euronews.com/2015/01/26/major-markets-gain-as-syriza-rapidly-forms-government"
+    curation_status: draft
+
+  - event_id: evt_french_election_2017
+    title: "French presidential first round 2017"
+    event_date: 2017-04-24
+    region: europe
+    categories: [election, europe]
+    shock_type: [uncertainty]
+    market_direction: risk_on
+    description: >
+      Macron and Le Pen go through to the run-off, ruling out a contest between two anti-EU
+      candidates. French and euro-area equities jump, led by banks; the euro rises, French spreads
+      over Bunds narrow, euro implied volatility falls and safe havens sell off.
+    anchor_note: >
+      First round held on Sunday 23 April; first session Monday 24 April.
+    notes: >
+      Resolution of a tail risk; compare evt_scottish_ref_2014 and evt_brexit_2016.
+    sources:
+      - "https://uk.finance.yahoo.com/news/euro-soars-five-month-high-063801314.html"
+      - "https://www.foxbusiness.com/features/euro-jumps-as-investors-cheer-french-election-results"
+      - "https://www.business-standard.com/article/reuters/french-election-relief-sends-europe-soaring-117042400586_1.html"
+    curation_status: draft
+
+  - event_id: evt_comey_memo_2017
+    title: "Comey memo report"
+    event_date: 2017-05-17
+    region: us
+    categories: [policy]
+    shock_type: [uncertainty]
+    market_direction: risk_off
+    description: >
+      Reports that President Trump asked FBI Director Comey to drop the Flynn investigation raise
+      doubts about the tax-cut and deregulation agenda. After a long spell of low volatility, US
+      equities have their worst day in eight months; VIX jumps, banks lead the fall, and gold and
+      Treasuries rally.
+    anchor_note: >
+      The New York Times report appeared on the evening of Tuesday 16 May; first session
+      Wednesday 17 May.
+    notes: >
+      A political scare that reversed within days; a calibration case for shocks in a
+      low-volatility regime.
+    sources:
+      - "https://money.cnn.com/2017/05/17/investing/stocks-trump-comey/index.html?iid=EL"
+      - "https://investing.com/news/stock-market-news/futures-slide-as-concerns-over-trump-spook-investors-485323"
+      - "https://www.ktvu.com/news/stocks-bond-yields-drop-as-d-c-turmoil-roils-wall-street"
+    curation_status: draft
+
   # ──────────────────── TRADE POLICY ────────────────────────────────────────────────
 
   - event_id: evt_trade_war_2018
@@ -2569,4 +2981,29 @@ events:
     sources:
       - "https://www.bloomberg.com/news/articles/2026-11-19/stock-market-today-dow-s-p-live-updates"
       - "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-futures-plunge-131303598.html"
+    curation_status: draft
+
+  - event_id: evt_china_circuit_breaker_2016
+    title: "China's circuit breaker halts trading"
+    event_date: 2016-01-07
+    region: china
+    categories: [market_structure, emerging_markets, fx]
+    shock_type: [risk_sentiment, demand]
+    market_direction: risk_off
+    description: >
+      For the second time in four sessions, a newly introduced circuit breaker shuts China's
+      stock markets for the day, this time within half an hour of the open, after the PBOC sets
+      a weaker yuan fixing. Global equities fall for a sixth day and regulators suspend the
+      mechanism that evening.
+    anchor_note: >
+      Mainland trading stopped around 10:00 Beijing time on Thursday 7 January, before European
+      and US markets opened. The first halt, on Monday 4 January, falls inside the window.
+    notes: >
+      A market-structure rule that amplified the selloff it was meant to stop. Opens the early
+      2016 global selloff alongside falling oil; compare evt_china_deval_2015.
+    sources:
+      - "https://fortune.com/2016/01/07/china-suspends-market-circuit-breaker-after-stock-rout/"
+      - "https://www.uscc.gov/sites/default/files/Research/Issue brief - China's Stocks Fall Again.pdf"
+      - "https://www.bofit.fi/en/monitoring/weekly/2016/vw201601_4/"
+      - "https://www.rfa.org/english/news/china/chinas-stock-cut-off-trigger-gets-mixed-reviews-as-market-plummets-01072016101514.html"
     curation_status: draft

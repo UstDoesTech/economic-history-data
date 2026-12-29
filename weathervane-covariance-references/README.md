@@ -30,11 +30,11 @@ Reference ids are `<frequency>_<regime>`: for example `daily_stress`, `weekly_ca
 
 | Frequency | Regimes | Shock-type references | Sample |
 |---|---|---|---|
-| daily | full, calm, stress | supply_scarcity, credit_supply, monetary, risk_sentiment | from 29 June 1990 |
-| weekly | full, calm, stress | supply_scarcity, credit_supply, monetary, risk_sentiment | from 29 June 1990 |
+| daily | full, calm, stress | supply_scarcity, credit_supply, monetary, risk_sentiment, uncertainty | from 29 June 1990 |
+| weekly | full, calm, stress | supply_scarcity, credit_supply, monetary, risk_sentiment, uncertainty | from 29 June 1990 |
 | monthly | full, calm, stress | monetary, risk_sentiment | from 1871 |
 
-A reference is estimated when its mask has at least 250 sessions, 52 weeks or 36 months, and at least half the frequency's factors have enough history in it. Demand, fiscal, physical, uncertainty and symbolic shocks fall short at every frequency, and supply_scarcity and credit_supply at monthly frequency. `SUMMARY.md` gives the current periods, events and factors for each reference, and `checks/not_estimated.csv` the reasons for each one left out.
+A reference is estimated when its mask has at least 250 sessions, 52 weeks or 36 months, and at least half the frequency's factors have enough history in it. Demand, fiscal, physical and symbolic shocks fall short at every frequency, and uncertainty, supply_scarcity and credit_supply at monthly frequency. Uncertainty crossed the daily and weekly thresholds when 18 events were added to the corpus on 29 December 2026; of the rest, demand (239 daily sessions since 1990) and fiscal (193) are closest. `SUMMARY.md` gives the current periods, events and factors for each reference, and `checks/not_estimated.csv` the reasons for each one left out.
 
 ## How the masks are built
 
@@ -63,7 +63,7 @@ Covariances are per period, in the panel's units: log change for prices, indices
 
 ## Using them in Weathervane
 
-- **Selection.** The interpreter picks a reference by scenario category and stated shock type: a supply-scarcity scenario takes `type_supply_scarcity`, a credit or banking scenario `type_credit_supply`, a severe scenario of any other type `stress`. Where the shock type has no reference (demand, fiscal, physical, uncertainty, symbolic), use `stress` for a severe case and `full` otherwise, and say so on the spec card. The addendum's validator rule applies: a severe financial or geopolitical scenario paired with `calm` gets a mandatory caveat.
+- **Selection.** The interpreter picks a reference by scenario category and stated shock type: a supply-scarcity scenario takes `type_supply_scarcity`, a credit or banking scenario `type_credit_supply`, a political, election or policy-uncertainty scenario `type_uncertainty` (daily or weekly), a severe scenario of any other type `stress`. Where the shock type has no reference (demand, fiscal, physical, symbolic), use `stress` for a severe case and `full` otherwise, and say so on the spec card. The addendum's validator rule applies: a severe financial or geopolitical scenario paired with `calm` gets a mandatory caveat.
 - **Frequency.** Prefer weekly for anything that pairs factors closing in different time zones. Daily correlations between US and European factors are understated because Europe closes first (`checks/asynchrony.csv`): over the full sample (build of 29 December 2026), US–Europe equity is 0.53 daily and 0.71 weekly, US–UK 10-year yields 0.51 and 0.65. US–developed equity, which closes at a similar time, barely moves (0.86 and 0.88).
 - **Horizon.** The matrices are per period. Scaling to a scenario horizon is the engine's job, under its frequency conventions.
 - **Short histories.** Check `events_in_sample` and `estimation_obs` in `factors.csv`; `SUMMARY.md` lists every factor in a stress or shock-type reference that rests on fewer than 10 events. The ICE BofA OAS series are the main case. Their history starts in December 2023 (FRED publishes three years; from 29 December 2026 the repo keeps what leaves FRED's window), so in the stress references they rest on a handful of 2025–26 events, and their volatility there comes out around 1.5 times what those events showed: the regression on Baa spreads, equities and VIX carries the 1990–2026 stress history (2008 included) across. A series is in a reference only with at least 120 sessions in its mask. Before the repo kept old observations, FRED's rolling window pushed the OAS series out of `type_supply_scarcity` on 24 December 2026; the history kept since then only grows. Where a weekly or shock-type reference lacks them, use `CR_US_BAA_10Y`.
@@ -77,26 +77,26 @@ Figures in this section are from the build of 29 December 2026. `SUMMARY.md` has
 
 | Frequency | Pair | Calm | Stress | Difference | Result |
 |---|---|---|---|---|---|
-| daily | EQ_US, CR_US_BAA_10Y | −0.07 | −0.27 | −0.20 | pass |
+| daily | EQ_US, CR_US_BAA_10Y | −0.07 | −0.25 | −0.17 | pass |
 | weekly | EQ_US, CR_US_BAA_10Y | −0.18 | −0.40 | −0.22 | pass |
-| monthly | EQ_US_SP_COMPOSITE, CR_US_BAA_GS10 | −0.39 | −0.49 | −0.099 | fail (not enforced) |
+| monthly | EQ_US_SP_COMPOSITE, CR_US_BAA_GS10 | −0.39 | −0.50 | −0.106 | pass (not enforced) |
 
-**Volatility in stress relative to calm** (daily / weekly): US equity 2.12 / 2.11, European equity 1.93 / 2.11, Baa spread 1.76 / 2.29, Brent 1.67 / 1.64, VIX 1.53 / 1.60, US 10-year 1.33 / 1.31, broad dollar 1.21 / 1.29.
+**Volatility in stress relative to calm** (daily / weekly): US equity 2.07 / 2.08, European equity 1.88 / 2.06, Baa spread 1.71 / 2.22, Brent 1.62 / 1.61, VIX 1.54 / 1.60, US 10-year 1.29 / 1.27, broad dollar 1.18 / 1.24.
 
 **Oil and equities under the scarcity mask.** The model and worked-example paper's synthetic illustration has the oil–equity correlation positive in calm and pooled stress and negative under the scarcity mask. On the real data:
 
 | Correlation | daily calm | daily stress | daily scarcity | weekly calm | weekly stress | weekly scarcity |
 |---|---|---|---|---|---|---|
-| US equity, Brent | 0.04 | 0.17 | 0.06 | 0.09 | 0.18 | 0.08 |
-| Brent, VIX | −0.03 | −0.14 | 0.08 | −0.04 | −0.18 | 0.03 |
-| US equity, broad dollar | −0.05 | −0.24 | −0.39 | −0.11 | −0.45 | −0.55 |
-| US equity, US 10-year | 0.07 | 0.27 | 0.14 | 0.08 | 0.17 | −0.08 |
+| US equity, Brent | 0.04 | 0.17 | 0.06 | 0.10 | 0.18 | 0.06 |
+| Brent, VIX | −0.03 | −0.14 | 0.08 | −0.04 | −0.18 | 0.05 |
+| US equity, broad dollar | −0.05 | −0.28 | −0.37 | −0.13 | −0.44 | −0.48 |
+| US equity, US 10-year | 0.07 | 0.28 | 0.13 | 0.08 | 0.17 | −0.06 |
 
 The pooled stress reference does carry the positive oil–equity correlation that turns an oil spike into an equity rally, and the scarcity mask removes it, but to about zero rather than below it. The scarcity mask's distinct sign is in oil against volatility: oil up with VIX up. Under the scarcity reference, an oil shock propagates to equities mainly through the dollar, yields and volatility, not directly.
 
 **Calm days that look stressed** (`checks/unlisted_stress.csv`). Sessions in the calm mask with VIX at 35 or more, or US equity realised volatility at 35% or more, grouped into episodes: candidate events for the corpus. The first build (24 December 2026) found 26 episodes. Thirteen of the events behind them were added to the corpus on 29 December (Smoot–Hawley, the 1937 panic, Munich, the outbreak of war in 1939, the invasion of France, the 1946 break, the 1962 flash crash, WorldCom, the second UK bank rescue, the Financial Stability Plan, the 2020 European lockdowns and the two November 2026 AI selloffs), and the GameStop squeeze was recoded as risk-off, leaving 17. What remains is mostly the persistent stress of 1932–34, which no single event explains; run-ups to dated events (late September 1937, mid-January 1991 before the Gulf War deadline, mid-January 2009 before the RBS loss); and stress that outlasted an event's window (after the 1987 crash, October 2002).
 
-The monthly gate result moved from just passing (−0.101) to just failing (−0.099) with those additions. It is reported, not enforced, for the reason given above.
+The monthly gate result moved from just passing (−0.101) to just failing (−0.099) with those additions, and back to passing (−0.106) with the 18 events added later the same day. It is reported, not enforced, for the reason given above. The daily stress correlation eased from −0.27 to −0.25 with that second batch, most of whose events are local or moderate.
 
 ## Limitations
 

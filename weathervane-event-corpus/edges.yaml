@@ -346,3 +346,263 @@ edges:
       notes: ""
     policy_response_tag: military_or_diplomatic
     source_refs: []
+
+  - edge_id: E-0019
+    source_event_id: evt_asian_contagion_1997
+    target_event_id: evt_korea_imf_1997
+    mechanism_type: sudden_stop
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        After the attack on the Hong Kong peg, foreign banks, Japanese banks first, stopped
+        rolling over short-term loans to Korean banks, draining the reserves used to defend the
+        won.
+    evidence_strength: recurring_pattern
+    regime_adjustment:
+      applicable: true
+      notes: >
+        Korea now floats the won, holds far larger reserves and has much less short-term external
+        bank debt.
+    policy_response_tag: imf_programme
+    source_refs: [allen_carletti_2008]
+
+  - edge_id: E-0020
+    source_event_id: evt_brazil_devaluation_1999
+    target_event_id: evt_argentina_default_2001
+    mechanism_type: trade_linkage
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        Brazil's devaluation cut the competitiveness of Argentine exports to its largest trading
+        partner while Argentina stayed tied to the dollar under its currency board, deepening the
+        recession that ended in default.
+    evidence_strength: single_instance
+    regime_adjustment:
+      applicable: true
+      notes: >
+        Depends on a hard peg next to a floating neighbour; Argentina no longer runs a currency
+        board.
+    policy_response_tag: imf_programme
+    source_refs: []
+
+  - edge_id: E-0021
+    source_event_id: evt_lehman_2008
+    target_event_id: evt_uk_recap_2008
+    mechanism_type: funding_channel_contagion
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        The freeze in interbank and wholesale funding after Lehman's failure cut off UK banks that
+        relied on it, chiefly HBOS and RBS, and forced the government recapitalisation.
+    evidence_strength: recurring_pattern
+    regime_adjustment:
+      applicable: true
+      notes: >
+        Post-2008 liquidity rules (LCR, NSFR) reduce reliance on short-term wholesale funding.
+    policy_response_tag: fiscal_backstop
+    source_refs: [fcic_2011]
+
+  - edge_id: E-0022
+    source_event_id: evt_greek_election_2015
+    target_event_id: evt_greek_referendum_2015
+    mechanism_type: funding_channel_contagion
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        Deposits left Greek banks through the first half of 2015 and the ECB stopped accepting
+        Greek government bonds as collateral in February, leaving the banks on emergency
+        liquidity; when that was capped in late June, the banks closed.
+    evidence_strength: single_instance
+    regime_adjustment:
+      applicable: true
+      notes: >
+        Specific to a euro-area sovereign without market access and outside a programme.
+    policy_response_tag: capital_controls
+    source_refs: []
+
+  - edge_id: E-0023
+    source_event_id: evt_china_deval_2015
+    target_event_id: evt_china_circuit_breaker_2016
+    mechanism_type: confidence_sentiment_contagion
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        Weaker yuan fixings in early January revived the August fear of a managed depreciation and
+        capital flight, feeding the selloff that tripped the new circuit breakers.
+    evidence_strength: single_instance
+    regime_adjustment:
+      applicable: true
+      notes: ""
+    policy_response_tag: none
+    source_refs: []
+
+  - edge_id: E-0024
+    source_event_id: evt_china_circuit_breaker_2016
+    target_event_id: evt_credit_trough_2016
+    mechanism_type: confidence_sentiment_contagion
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        The January turmoil in China, with falling oil, raised global risk aversion and widened
+        high-yield and bank credit spreads into February.
+    evidence_strength: single_instance
+    regime_adjustment:
+      applicable: true
+      notes: ""
+    policy_response_tag: monetary_pause
+    source_refs: [venditti_veronese_2020]
+    notes: >
+      The Fed cut its projected 2016 rate rises in March. Compare E-0009, from the same
+      source country.
+
+  - edge_id: E-0025
+    source_event_id: evt_wuhan_lockdown_2020
+    target_event_id: evt_covid_2020
+    mechanism_type: trade_linkage
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        Shutdowns in China cut the supply of components and Chinese demand for commodities and
+        travel before the virus itself reached Europe, as profit warnings from firms with Chinese
+        supply chains showed in February.
+    evidence_strength: single_instance
+    regime_adjustment:
+      applicable: true
+      notes: ""
+    policy_response_tag: none
+    source_refs: []
+    notes: >
+      The physical spread of the virus runs alongside the trade channel; the two cannot be
+      separated in the market data.
+
+  - edge_id: E-0026
+    source_event_id: evt_covid_2020
+    target_event_id: evt_oil_price_war_2020
+    mechanism_type: trade_linkage
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        The fall in oil demand led OPEC to propose deeper output cuts; Russia refused, and Saudi
+        Arabia answered by raising output and cutting prices.
+    evidence_strength: single_instance
+    regime_adjustment:
+      applicable: true
+      notes: ""
+    policy_response_tag: none
+    source_refs: [venditti_veronese_2020]
+
+  - edge_id: E-0027
+    source_event_id: evt_oil_price_war_2020
+    target_event_id: evt_wti_negative_2020
+    mechanism_type: trade_linkage
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        Extra supply on top of the demand collapse filled US crude storage, so holders of the
+        expiring May WTI contract could not take delivery.
+    evidence_strength: single_instance
+    regime_adjustment:
+      applicable: true
+      notes: ""
+    policy_response_tag: none
+    source_refs: []
+    notes: >
+      The OPEC+ cut agreed in April (evt_opec_cut_2020) came too late to prevent it.
+
+  - edge_id: E-0028
+    source_event_id: evt_covid_2020
+    target_event_id: evt_fed_emergency_mar2020
+    mechanism_type: funding_channel_contagion
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        A dash for cash led investors to sell even Treasuries, and dollar funding markets and
+        money-market funds came under stress, until the Fed's emergency facilities and purchases.
+    evidence_strength: recurring_pattern
+    regime_adjustment:
+      applicable: true
+      notes: >
+        Treasury market structure changed after 2020 (standing repo facility, central clearing in
+        progress).
+    policy_response_tag: lender_of_last_resort
+    source_refs: []
+
+  - edge_id: E-0029
+    source_event_id: evt_uk_minibudget_2022
+    target_event_id: evt_boe_intervention_2022
+    mechanism_type: correlated_collateral_channel
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        The gilt selloff triggered collateral calls on pension funds' liability-driven investment
+        funds, which sold gilts to meet them, pushing yields higher again.
+    evidence_strength: single_instance
+    regime_adjustment:
+      applicable: true
+      notes: >
+        LDI funds now hold larger collateral buffers under Bank of England and Pensions Regulator
+        guidance.
+    policy_response_tag: central_bank_asset_purchases
+    source_refs: []
+
+  - edge_id: E-0030
+    source_event_id: evt_kuwait_1990
+    target_event_id: evt_desert_storm_1991
+    mechanism_type: conflict_escalation
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        Iraq's occupation of Kuwait led to a US-led coalition deployment and then the air
+        campaign, which removed the supply risk priced since August.
+    evidence_strength: recurring_pattern
+    regime_adjustment:
+      applicable: true
+      notes: ""
+    policy_response_tag: military_or_diplomatic
+    source_refs: []
+
+  - edge_id: E-0031
+    source_event_id: evt_crimea_2014
+    target_event_id: evt_ukraine_2022
+    mechanism_type: conflict_escalation
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        The conflict that began with the annexation of Crimea and the war in Donbas widened into
+        a full-scale invasion, with sanctions and disruption to energy and grain supplies.
+    evidence_strength: single_instance
+    regime_adjustment:
+      applicable: true
+      notes: ""
+    policy_response_tag: military_or_diplomatic
+    source_refs: []
+
+  - edge_id: E-0032
+    source_event_id: evt_israel_iran_2025
+    target_event_id: evt_us_strikes_iran_2025
+    mechanism_type: conflict_escalation
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        The Israeli campaign against Iran drew in the United States, which struck Iranian nuclear
+        sites; Iran's limited retaliation and a ceasefire followed.
+    evidence_strength: recurring_pattern
+    regime_adjustment:
+      applicable: true
+      notes: ""
+    policy_response_tag: military_or_diplomatic
+    source_refs: []

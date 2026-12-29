@@ -1,6 +1,6 @@
 # Datasets for the Weathervane scenario engine
 
-Weathervane's factor model, regime masks, event corpus and calibration use open data only. This file maps each input to the folder that holds it in this repo and lists what is still missing. The data in each source folder stays as downloaded. The splices and masks below are applied in [`weathervane-factor-panel/`](weathervane-factor-panel/), a derived folder rebuilt from the source folders every week: 40 daily factors from 1926, 19 monthly factors from 1871, conditioning series and regime flags, in Weathervane's change conventions. The event corpus, with the observed market moves around 138 events, the links between them and the cascades that did not happen, is in [`weathervane-event-corpus/`](weathervane-event-corpus/), rebuilt from the panel every week. The covariance references the engine propagates through (full, calm, stress and by shock type, with stress windows taken from the corpus) are in [`weathervane-covariance-references/`](weathervane-covariance-references/), rebuilt after the corpus.
+Weathervane's factor model, regime masks, event corpus and calibration use open data only. This file maps each input to the folder that holds it in this repo and lists what is still missing. The data in each source folder stays as downloaded. The splices and masks below are applied in [`weathervane-factor-panel/`](weathervane-factor-panel/), a derived folder rebuilt from the source folders every week: 40 daily factors from 1926, 19 monthly factors from 1871, conditioning series and regime flags, in Weathervane's change conventions. The event corpus, with the observed market moves around 156 events, the links between them and the cascades that did not happen, is in [`weathervane-event-corpus/`](weathervane-event-corpus/), rebuilt from the panel every week. The covariance references the engine propagates through (full, calm, stress and by shock type, with stress windows taken from the corpus) are in [`weathervane-covariance-references/`](weathervane-covariance-references/), rebuilt after the corpus.
 
 ## Coverage
 
@@ -13,8 +13,8 @@ Weathervane's factor model, regime masks, event corpus and calibration use open 
 | US Treasury yields | factor | `fred-alfred-macro-series` | DTB3, DGS1MO to DGS30, DFII10 | 1954-01 (DTB3) |
 | UK gilt yields, Bank Rate, SONIA | factor | `bank-of-england-database-rates-and-fx` | IUDSNPY, IUDMNPY, IUDLNPY, IUDBEDR, IUDSOIA | 1993-11 (10y) |
 | US credit spreads, long history | factor | `fred-alfred-macro-series` | BAA10Y, AAA10Y (daily); BAA, AAA (monthly from 1919-01) | 1983-01 (AAA10Y), 1986-01 (BAA10Y) |
-| US credit spreads, ICE BofA | factor | `fred-alfred-macro-series` | BAMLC0A0CM, BAMLC0A4CBBB, BAMLH0A0HYM2 | 2023-12 (FRED serves three years) |
-| Euro and EM credit spreads | factor | `fred-alfred-macro-series` | BAMLHE00EHYIOAS, BAMLEMCBPIOAS | 2023-12 (FRED serves three years) |
+| US credit spreads, ICE BofA | factor | `fred-alfred-macro-series` | BAMLC0A0CM, BAMLC0A4CBBB, BAMLH0A0HYM2 | 2023-12 (FRED serves three years; the repo keeps older observations from 2026-12-29) |
+| Euro and EM credit spreads | factor | `fred-alfred-macro-series` | BAMLHE00EHYIOAS, BAMLEMCBPIOAS | 2023-12 (FRED serves three years; the repo keeps older observations from 2026-12-29) |
 | US credit spread, long history | factor (monthly), identification | `fed-excess-bond-premium` | gz_spread, ebp | monthly, 1973-01 |
 | Sterling and other FX | factor | `bank-of-england-database-rates-and-fx`, `fred-alfred-macro-series` | XUDLUSS, XUDLERS, XUDLBK67; DEXUSUK, DEXUSEU, DEXJPUS, DEXSZUS, DEXCHUS | 1971-01 (DEXUSUK) |
 | Dollar indices | factor | `fred-alfred-macro-series` | DTWEXM (to 2019), DTWEXBGS, DTWEXAFEGS, DTWEXEMEGS | 1973-01 (DTWEXM) |
@@ -29,7 +29,7 @@ Weathervane's factor model, regime masks, event corpus and calibration use open 
 | Covariance references | shock propagation, Monte Carlo, risk measures | `weathervane-covariance-references` | references.csv, covariances.csv, factors.csv; masks/ | 1871 (monthly), 1990 (daily and weekly) |
 | Long-run context | corpus, pre-1926 events | `shiller-us-stock-housing-and-long-term-data`, `jorda-schularick-taylor-macrohistory-r6`, `reinhart-rogoff-this-time-is-different`, `bank-of-england-millennium-of-macroeconomic-data`, `macro-events` | as described in each folder | monthly or annual |
 
-Series whose FRED notes carry a copyright notice are included and flagged `copyright_in_notes` in `fred-alfred-macro-series/series_metadata.csv`; their owners' terms apply to reuse (see that folder's README). FRED serves only the most recent three years of the ICE BofA series, so each weekly refresh drops the oldest observations from the file; the git history of each `fred/BAML…csv` file keeps them.
+Series whose FRED notes carry a copyright notice are included and flagged `copyright_in_notes` in `fred-alfred-macro-series/series_metadata.csv`; their owners' terms apply to reuse (see that folder's README). FRED serves only the most recent three years of the ICE BofA series. Since 2026-12-29 the refresh keeps observations that have left FRED's window (the series are marked `keep_history`), so the files reach back to 22 December 2023 and their history grows from there; see the folder's README.
 
 ## Splice and mask rules
 
@@ -50,7 +50,7 @@ These close the open items that blocked the first clean data snapshot. `weatherv
 | Daily gold spot price | factor | FRED dropped the LBMA series. Monthly gold is in the Pink Sheet; GVZCLS covers gold volatility only. No open daily source found. |
 | Daily non-US equity index levels (FTSE, DAX) and non-US sector indices | factor, sector grain | Stooq did not respond from the build workspace. To be tested from the GitHub Actions runner. |
 | ECB rates and the CISS stress index | factor, euro-area regime masks | The ECB Data Portal API did not respond from the build workspace. To be tested from the runner. |
-| ICE BofA credit spreads before 2023-12 | factor | FRED serves three years only. Long credit history is covered by Moody's BAA10Y/AAA10Y (daily) and BAA/AAA (monthly from 1919) and the GZ spread (monthly from 1973). |
+| ICE BofA credit spreads before 2023-12 | factor | FRED serves three years only, and the repo's kept history starts in December 2023. Long credit history is covered by Moody's BAA10Y/AAA10Y (daily) and BAA/AAA (monthly from 1919) and the GZ spread (monthly from 1973). |
 | Dutch gas (TTF) | factor | No open source. Proxy only. |
 | ONS Business Insights and Conditions Survey; BoE Decision Maker Panel | firm adaptation evidence | Not started. |
 | IMF PortWatch chokepoint transits | corpus, monitoring | Not started. |

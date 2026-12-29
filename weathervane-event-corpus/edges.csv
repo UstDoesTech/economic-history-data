@@ -17,3 +17,17 @@ E-0015,evt_israel_iran_2025,evt_iran_2026,2025-06-13,2026-03-02,262,conflict_esc
 E-0016,evt_boj_hike_2024,evt_yen_unwind_2024,2024-07-31,2024-08-05,5,correlated_collateral_channel,single_instance,narrative,,central_bank_communication,japan,japan,True,False,
 E-0017,evt_creditanstalt_1931,evt_uk_gold_exit_1931,1931-05-11,1931-09-21,133,funding_channel_contagion,single_instance,narrative,,peg_or_gold_defence,europe,uk,True,True,
 E-0018,evt_iran_2026,evt_hormuz_blockade_2026,2026-03-02,2026-04-13,42,conflict_escalation,recurring_pattern,narrative,,military_or_diplomatic,middle_east,middle_east,True,False,
+E-0019,evt_asian_contagion_1997,evt_korea_imf_1997,1997-10-27,1997-11-21,25,sudden_stop,recurring_pattern,narrative,,imf_programme,em_asia,em_asia,True,True,allen_carletti_2008
+E-0020,evt_brazil_devaluation_1999,evt_argentina_default_2001,1999-01-13,2001-12-24,1076,trade_linkage,single_instance,narrative,,imf_programme,em_latam,em_latam,True,True,
+E-0021,evt_lehman_2008,evt_uk_recap_2008,2008-09-15,2008-10-13,28,funding_channel_contagion,recurring_pattern,narrative,,fiscal_backstop,us,uk,True,True,fcic_2011
+E-0022,evt_greek_election_2015,evt_greek_referendum_2015,2015-01-26,2015-06-29,154,funding_channel_contagion,single_instance,narrative,,capital_controls,europe,europe,True,True,
+E-0023,evt_china_deval_2015,evt_china_circuit_breaker_2016,2015-08-11,2016-01-07,149,confidence_sentiment_contagion,single_instance,narrative,,none,china,china,True,False,
+E-0024,evt_china_circuit_breaker_2016,evt_credit_trough_2016,2016-01-07,2016-02-11,35,confidence_sentiment_contagion,single_instance,narrative,,monetary_pause,china,global,True,False,venditti_veronese_2020
+E-0025,evt_wuhan_lockdown_2020,evt_covid_2020,2020-01-23,2020-02-24,32,trade_linkage,single_instance,narrative,,none,china,global,True,False,
+E-0026,evt_covid_2020,evt_oil_price_war_2020,2020-02-24,2020-03-09,14,trade_linkage,single_instance,narrative,,none,global,middle_east,True,False,venditti_veronese_2020
+E-0027,evt_oil_price_war_2020,evt_wti_negative_2020,2020-03-09,2020-04-20,42,trade_linkage,single_instance,narrative,,none,middle_east,us,True,False,
+E-0028,evt_covid_2020,evt_fed_emergency_mar2020,2020-02-24,2020-03-16,21,funding_channel_contagion,recurring_pattern,narrative,,lender_of_last_resort,global,us,True,True,
+E-0029,evt_uk_minibudget_2022,evt_boe_intervention_2022,2022-09-23,2022-09-28,5,correlated_collateral_channel,single_instance,narrative,,central_bank_asset_purchases,uk,uk,True,True,
+E-0030,evt_kuwait_1990,evt_desert_storm_1991,1990-08-02,1991-01-17,168,conflict_escalation,recurring_pattern,narrative,,military_or_diplomatic,middle_east,middle_east,True,False,
+E-0031,evt_crimea_2014,evt_ukraine_2022,2014-03-03,2022-02-24,2915,conflict_escalation,single_instance,narrative,,military_or_diplomatic,em_europe,em_europe,True,False,
+E-0032,evt_israel_iran_2025,evt_us_strikes_iran_2025,2025-06-13,2025-06-23,10,conflict_escalation,recurring_pattern,narrative,,military_or_diplomatic,middle_east,middle_east,True,False,
