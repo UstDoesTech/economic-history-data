@@ -77,33 +77,26 @@ Figures in this section are from the build of 29 December 2026. `SUMMARY.md` has
 
 | Frequency | Pair | Calm | Stress | Difference | Result |
 |---|---|---|---|---|---|
-| daily | EQ_US, CR_US_BAA_10Y | −0.11 | −0.25 | −0.14 | pass |
-| weekly | EQ_US, CR_US_BAA_10Y | −0.21 | −0.39 | −0.18 | pass |
-| monthly | EQ_US_SP_COMPOSITE, CR_US_BAA_GS10 | −0.39 | −0.49 | −0.10 | pass (not enforced) |
+| daily | EQ_US, CR_US_BAA_10Y | −0.07 | −0.27 | −0.20 | pass |
+| weekly | EQ_US, CR_US_BAA_10Y | −0.18 | −0.40 | −0.22 | pass |
+| monthly | EQ_US_SP_COMPOSITE, CR_US_BAA_GS10 | −0.39 | −0.49 | −0.099 | fail (not enforced) |
 
-**Volatility in stress relative to calm** (daily / weekly): US equity 2.00 / 1.99, European equity 1.84 / 2.07, Baa spread 1.71 / 2.29, Brent 1.71 / 1.68, VIX 1.50 / 1.49, US 10-year 1.32 / 1.32, broad dollar 1.18 / 1.34.
+**Volatility in stress relative to calm** (daily / weekly): US equity 2.12 / 2.11, European equity 1.93 / 2.11, Baa spread 1.76 / 2.29, Brent 1.67 / 1.64, VIX 1.53 / 1.60, US 10-year 1.33 / 1.31, broad dollar 1.21 / 1.29.
 
 **Oil and equities under the scarcity mask.** The model and worked-example paper's synthetic illustration has the oil–equity correlation positive in calm and pooled stress and negative under the scarcity mask. On the real data:
 
 | Correlation | daily calm | daily stress | daily scarcity | weekly calm | weekly stress | weekly scarcity |
 |---|---|---|---|---|---|---|
-| US equity, Brent | 0.04 | 0.17 | 0.06 | 0.09 | 0.19 | 0.08 |
-| Brent, VIX | −0.03 | −0.14 | 0.08 | −0.04 | −0.13 | 0.03 |
-| US equity, broad dollar | −0.04 | −0.26 | −0.39 | −0.05 | −0.48 | −0.55 |
-| US equity, US 10-year | 0.11 | 0.25 | 0.14 | 0.11 | 0.10 | −0.08 |
+| US equity, Brent | 0.04 | 0.17 | 0.06 | 0.09 | 0.18 | 0.08 |
+| Brent, VIX | −0.03 | −0.14 | 0.08 | −0.04 | −0.18 | 0.03 |
+| US equity, broad dollar | −0.05 | −0.24 | −0.39 | −0.11 | −0.45 | −0.55 |
+| US equity, US 10-year | 0.07 | 0.27 | 0.14 | 0.08 | 0.17 | −0.08 |
 
 The pooled stress reference does carry the positive oil–equity correlation that turns an oil spike into an equity rally, and the scarcity mask removes it, but to about zero rather than below it. The scarcity mask's distinct sign is in oil against volatility: oil up with VIX up. Under the scarcity reference, an oil shock propagates to equities mainly through the dollar, yields and volatility, not directly.
 
-**Calm days that look stressed** (`checks/unlisted_stress.csv`). Sessions in the calm mask with VIX at 35 or more, or US equity realised volatility at 35% or more, grouped into episodes. 26 episodes, more than half of them between 1929 and 1940, when stress was persistent. Those that look like missing corpus events:
+**Calm days that look stressed** (`checks/unlisted_stress.csv`). Sessions in the calm mask with VIX at 35 or more, or US equity realised volatility at 35% or more, grouped into episodes: candidate events for the corpus. The first build (24 December 2026) found 26 episodes. Thirteen of the events behind them were added to the corpus on 29 December (Smoot–Hawley, the 1937 panic, Munich, the outbreak of war in 1939, the invasion of France, the 1946 break, the 1962 flash crash, WorldCom, the second UK bank rescue, the Financial Stability Plan, the 2020 European lockdowns and the two November 2026 AI selloffs), and the GameStop squeeze was recoded as risk-off, leaving 17. What remains is mostly the persistent stress of 1932–34, which no single event explains; run-ups to dated events (late September 1937, mid-January 1991 before the Gulf War deadline, mid-January 2009 before the RBS loss); and stress that outlasted an event's window (after the 1987 crash, October 2002).
 
-- 1937 recession crash (24 September to 14 December 1937)
-- German invasion of France (May and June 1940)
-- September 1946 crash
-- the 1962 Kennedy Slide (from 31 May 1962)
-- the 2002 accounting-scandal bear market (15 July to 29 October 2002)
-- November 2026: VIX closed at 35.9 on 20 November in an AI-led tech selloff; the corpus's latest event is in April 2026
-
-The aftermaths of the 1987 crash (December 1987 to February 1988) and of Lehman (January and February 2009) also show, because those events' windows (21 sessions for 1987, 63 for Lehman) close while stress persisted.
+The monthly gate result moved from just passing (−0.101) to just failing (−0.099) with those additions. It is reported, not enforced, for the reason given above.
 
 ## Limitations
 

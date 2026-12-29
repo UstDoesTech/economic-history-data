@@ -2,10 +2,17 @@ event_id,title,event_date,anchor_session,region,categories,shock_type,market_dir
 evt_vienna_crash_1873,Vienna stock exchange crash,1873-05-09,1926-06-30,europe,credit_event;europe,risk_sentiment;credit_supply,risk_off,long,monthly_only,,0,fed_history_gilded_age_panics,0,draft
 evt_us_panic_1873,Jay Cooke & Co. fails: Panic of 1873,1873-09-18,1926-06-30,us,credit_event;banking,credit_supply,risk_off,long,monthly_only,,0,fed_history_gilded_age_panics,0,draft
 evt_crash_1929,Wall Street Crash,1929-10-28,1929-10-28,us,market_structure;credit_event,risk_sentiment,risk_off,long,daily_partial,rates;credit;fx;commodities;volatility,1,,0,draft
+evt_smoot_hawley_1930,Hoover says he will sign the Smoot-Hawley tariff,1930-06-16,1930-06-16,us,trade_policy,fiscal;uncertainty,risk_off,standard,daily_partial,rates;credit;fx;commodities;volatility,1,,3,draft
 evt_creditanstalt_1931,Creditanstalt failure,1931-05-11,1931-05-11,europe,banking;credit_event;europe,credit_supply,risk_off,long,daily_partial,rates;credit;fx;commodities;volatility,1,,0,draft
 evt_uk_gold_exit_1931,UK leaves the gold standard,1931-09-21,1931-09-21,uk,monetary_policy;fx;uk,monetary,mixed,long,daily_partial,rates;credit;fx;commodities;volatility,1,,0,draft
 evt_us_bank_holiday_1933,US national bank holiday,1933-03-06,1933-03-15,us,banking;monetary_policy,credit_supply;monetary,risk_on,long,daily_partial,rates;credit;fx;commodities;volatility,1,,0,draft
+evt_crash_1937,Stock market panic of October 1937,1937-10-18,1937-10-18,us,market_structure;macro_surprise,risk_sentiment,risk_off,long,daily_partial,rates;credit;fx;commodities;volatility,1,,3,draft
+evt_munich_1938,Munich conference announced,1938-09-28,1938-09-28,europe,conflict,risk_sentiment,risk_on,standard,daily_partial,rates;credit;fx;commodities;volatility,1,,2,draft
+evt_ww2_outbreak_1939,Germany invades Poland; Britain and France declare war,1939-09-01,1939-09-01,europe,conflict,demand,mixed,standard,daily_partial,rates;credit;fx;commodities;volatility,1,,3,draft
+evt_france_invasion_1940,Germany invades France and the Low Countries,1940-05-10,1940-05-10,europe,conflict,risk_sentiment,risk_off,standard,daily_partial,rates;credit;fx;commodities;volatility,1,,3,draft
 evt_pearl_harbor_1941,Attack on Pearl Harbor,1941-12-08,1941-12-08,us,conflict,risk_sentiment,risk_off,standard,daily_partial,rates;credit;fx;commodities;volatility,1,,0,draft
+evt_crash_1946,September 1946 stock market break,1946-09-03,1946-09-03,us,market_structure,risk_sentiment,risk_off,standard,daily_partial,rates;credit;fx;commodities;volatility,1,,3,draft
+evt_kennedy_slide_1962,Flash crash of 1962 (Kennedy Slide),1962-05-28,1962-05-28,us,market_structure,risk_sentiment,risk_off,standard,daily_partial,credit;fx;commodities;volatility,5,,2,draft
 evt_cuban_missile_1962,Cuban Missile Crisis,1962-10-23,1962-10-23,us,conflict,risk_sentiment,risk_off,standard,daily_partial,credit;fx;commodities;volatility,5,,0,draft
 evt_opec_1973,OPEC oil embargo,1973-10-17,1973-10-17,middle_east,energy;conflict,supply_scarcity,risk_off,slow,daily_partial,credit;commodities;volatility,9,zhang_2026_rand_typology,0,draft
 evt_volcker_1979,Volcker Saturday announcement,1979-10-08,1979-10-08,us,monetary_policy,monetary,risk_off,standard,daily_partial,credit;commodities;volatility,12,,0,draft
@@ -24,6 +31,7 @@ evt_dotcom_reversal_2000,Nasdaq peak and reversal,2000-03-10,2000-03-10,us,tech;
 evt_fed_surprise_cut_2001,Fed surprise intermeeting cut,2001-01-03,2001-01-03,us,monetary_policy,monetary,risk_on,standard,daily_all_groups,,29,,0,draft
 evt_september11_2001,September 11 attacks,2001-09-11,2001-09-11,us,conflict;terrorism,uncertainty;risk_sentiment,risk_off,standard,daily_all_groups,,29,,0,draft
 evt_argentina_default_2001,Argentina sovereign default,2001-12-24,2001-12-24,em_latam,sovereign;emerging_markets,risk_sentiment,negligible,standard,daily_all_groups,,29,allen_carletti_2008,0,draft
+evt_worldcom_2002,WorldCom discloses accounting fraud,2002-06-26,2002-06-26,us,credit_event;market_structure,risk_sentiment,risk_off,long,daily_all_groups,,29,,3,draft
 evt_sars_2003,SARS outbreak,2003-03-12,2003-03-12,china,pandemic,demand,negligible,standard,daily_all_groups,,29,,0,draft
 evt_iraq_war_2003,Iraq War begins,2003-03-20,2003-03-20,middle_east,conflict;energy,risk_sentiment,risk_on,standard,daily_all_groups,,30,,0,draft
 evt_katrina_2005,Hurricane Katrina,2005-08-29,2005-08-29,us,disaster;energy,physical,mixed,standard,daily_all_groups,,30,ngfs_2024_acute_physical;zhang_2026_rand_typology,0,draft
@@ -33,6 +41,8 @@ evt_bear_stearns_2008,Bear Stearns rescue,2008-03-17,2008-03-17,us,credit_event;
 evt_lehman_2008,Lehman Brothers bankruptcy,2008-09-15,2008-09-15,us,credit_event;banking,credit_supply;risk_sentiment,risk_off,long,daily_all_groups,,34,jermann_quadrini_2012;corsello_nispi_landi_2017;caldara_2016_ifdp1166;zhang_2026_rand_typology,0,draft
 evt_tarp_rejection_2008,House rejects TARP,2008-09-29,2008-09-29,us,credit_event;fiscal_policy,fiscal;risk_sentiment,risk_off,standard,daily_all_groups,,34,,0,draft
 evt_uk_recap_2008,UK bank recapitalisation announced,2008-10-13,2008-10-13,uk,credit_event;banking;uk,monetary;credit_supply,risk_on,standard,daily_all_groups,,34,,0,draft
+evt_uk_blue_monday_2009,RBS loss and second UK bank rescue,2009-01-19,2009-01-19,uk,banking;credit_event;uk,credit_supply,risk_off,standard,daily_all_groups,,34,,3,draft
+evt_geithner_plan_2009,Financial Stability Plan disappoints,2009-02-10,2009-02-10,us,banking;fiscal_policy,fiscal;credit_supply,risk_off,standard,daily_all_groups,,34,,3,draft
 evt_gfc_trough_2009,Global growth fears at the crisis trough,2009-02-17,2009-02-17,global,credit_event;macro_surprise,risk_sentiment,risk_off,standard,daily_all_groups,,34,venditti_veronese_2020,0,draft
 evt_qe1_expansion_2009,Fed expands QE1,2009-03-18,2009-03-18,us,monetary_policy,monetary,risk_on,standard,daily_all_groups,,34,,0,draft
 evt_gfc_relapse_2009,Bank stress relapse day,2009-04-20,2009-04-20,global,credit_event;macro_surprise,risk_sentiment,risk_off,standard,daily_all_groups,,34,venditti_veronese_2020,0,draft
@@ -84,9 +94,10 @@ evt_who_pandemic_2020,WHO declares a pandemic,2020-03-11,2020-03-11,global,pande
 evt_fed_emergency_mar2020,"Fed emergency action, March 2020",2020-03-16,2020-03-16,us,monetary_policy,monetary;risk_sentiment,risk_off,standard,daily_all_groups,,35,,0,draft
 evt_opec_cut_2020,Historic OPEC+ production cut,2020-04-13,2020-04-13,middle_east,energy,supply_scarcity,negligible,standard,daily_all_groups,,35,alotaibi_morales_2022,0,draft
 evt_wti_negative_2020,WTI settles negative,2020-04-20,2020-04-20,us,energy;market_structure,demand,mixed,standard,daily_all_groups,,35,alotaibi_morales_2022,0,draft
+evt_europe_lockdowns_2020,Second-wave lockdowns in France and Germany,2020-10-28,2020-10-28,europe,pandemic;europe,demand;risk_sentiment,risk_off,standard,daily_all_groups,,35,,2,draft
 evt_us_election_2020,US election week 2020,2020-11-04,2020-11-04,us,election,uncertainty,risk_on,standard,daily_all_groups,,35,,0,draft
 evt_vaccine_day_2020,Pfizer vaccine efficacy announcement,2020-11-09,2020-11-09,global,pandemic;macro_surprise,risk_sentiment;demand,sector_rotation,standard,daily_all_groups,,35,,0,draft
-evt_gamestop_2021,GameStop short squeeze,2021-01-27,2021-01-27,us,market_structure,uncertainty,negligible,standard,daily_all_groups,,35,,0,draft
+evt_gamestop_2021,GameStop short squeeze,2021-01-27,2021-01-27,us,market_structure,risk_sentiment,risk_off,standard,daily_all_groups,,35,,2,draft
 evt_texas_freeze_2021,Texas winter storm Uri,2021-02-15,2021-02-15,us,disaster;energy,physical,mixed,standard,daily_all_groups,,35,ngfs_2024_acute_physical,0,draft
 evt_evergiven_2021,Ever Given blocks the Suez Canal,2021-03-24,2021-03-24,middle_east,supply_chain;trade,supply_scarcity,negligible,standard,daily_all_groups,,35,,0,draft
 evt_archegos_2021,Archegos collapse,2021-03-26,2021-03-26,us,credit_event;market_structure,credit_supply,negligible,standard,daily_all_groups,,35,,0,draft
@@ -124,3 +135,5 @@ evt_us_strikes_iran_2025,US strikes Iran; ceasefire announced,2025-06-23,2025-06
 evt_iran_2026,US–Israeli strikes on Iran,2026-03-02,2026-03-02,middle_east,conflict;energy,supply_scarcity;risk_sentiment,risk_off,long,daily_all_groups,,40,fetzer_2026_firms_real_time,2,draft
 evt_iran_ceasefire_2026,US-Iran two-week ceasefire,2026-04-08,2026-04-08,middle_east,conflict;energy,supply_scarcity;risk_sentiment,risk_on,standard,daily_all_groups,,40,,1,draft
 evt_hormuz_blockade_2026,US blockade as Hormuz stays closed,2026-04-13,2026-04-13,middle_east,conflict;energy;trade,supply_scarcity,risk_off,long,daily_all_groups,,40,,1,draft
+evt_us_midterms_2026,AI-infrastructure selloff after the US midterms,2026-11-05,2026-11-05,us,election;tech,uncertainty;risk_sentiment,risk_off,standard,daily_partial,equity,37,,3,draft
+evt_ai_selloff_2026,"AI trade capitulation, November 2026",2026-11-16,2026-11-16,us,tech;market_structure,risk_sentiment,risk_off,standard,daily_partial,equity,37,,2,draft

@@ -304,6 +304,72 @@ events:
       - "https://www.bangordailynews.com/2026/04/13/nation/iran-retaliation-threat-us-blockade-hormuz/"
     curation_status: draft
 
+
+  - event_id: evt_munich_1938
+    title: "Munich conference announced"
+    event_date: 1938-09-28
+    region: europe
+    categories: [conflict]
+    shock_type: [risk_sentiment]
+    market_direction: risk_on
+    description: >
+      Chamberlain announces that Hitler has agreed to a four-power conference at Munich, defusing
+      the Sudeten crisis; markets in New York, London and Paris recover much of the crisis's
+      losses. The agreement is signed on 29-30 September.
+    anchor_note: >
+      Announced on Wednesday 1938-09-28 shortly before the London close; New York rallied the
+      same day.
+    notes: >
+      A de-escalation shock; compare evt_iran_ceasefire_2026.
+    sources:
+      - "https://paperspast.natlib.govt.nz/newspapers/CHP19380930.2.77"
+      - "https://paperspast.natlib.govt.nz/newspapers/EP19380930.2.103.3"
+    curation_status: draft
+
+  - event_id: evt_ww2_outbreak_1939
+    title: "Germany invades Poland; Britain and France declare war"
+    event_date: 1939-09-01
+    region: europe
+    categories: [conflict]
+    shock_type: [demand]
+    market_direction: mixed
+    description: >
+      Germany invades Poland on 1 September and Britain and France declare war on 3 September.
+      US equities rally on expected war orders, led by steel, metals and aircraft makers, while
+      US government bonds fall and commodity markets surge.
+    anchor_note: >
+      Invasion at dawn on Friday 1939-09-01 (European time), before the New York open. Short
+      session on Saturday 2 September; the exchange was closed for Labor Day on Monday
+      4 September, and the largest move came on Tuesday 5 September.
+    notes: >
+      The opposite sign to most conflict shocks in the corpus: a neutral US priced war demand.
+      Compare evt_france_invasion_1940 and evt_pearl_harbor_1941.
+    sources:
+      - "https://time.com/archive/6647679/state-of-business-war-and-commerce"
+      - "https://paperspast.natlib.govt.nz/newspapers/AS19390906.2.84"
+      - "https://mises.org/online-book/economics-and-public-welfare/75-outbreak-world-war-ii"
+    curation_status: draft
+
+  - event_id: evt_france_invasion_1940
+    title: "Germany invades France and the Low Countries"
+    event_date: 1940-05-10
+    region: europe
+    categories: [conflict]
+    shock_type: [risk_sentiment]
+    market_direction: risk_off
+    description: >
+      German forces attack the Netherlands, Belgium, Luxembourg and France. The New York market
+      has two weeks of selling panic as the campaign goes Germany's way.
+    anchor_note: >
+      Invasion at dawn on Friday 1940-05-10 (European time), before the New York open. The
+      heaviest falls came on Monday 13 and Tuesday 14 May as the panic built.
+    notes: >
+      Compare evt_ww2_outbreak_1939, when US equities rallied on the outbreak of war.
+    sources:
+      - "https://content.time.com/time/magazine/article/0,9171,789845,00.html"
+      - "https://dynamic-rsnz.natlib.govt.nz/newspapers/MS19400516.2.82"
+      - "https://ww2db.com/event/today/05/10/1940"
+    curation_status: draft
   # ──────────────────── SOVEREIGN AND FISCAL ────────────────────────────────────────
 
   - event_id: evt_asian_contagion_1997
@@ -779,6 +845,46 @@ events:
       already fallen sharply on 2023-03-15.
     curation_status: draft
 
+
+  - event_id: evt_uk_blue_monday_2009
+    title: "RBS loss and second UK bank rescue"
+    event_date: 2009-01-19
+    region: uk
+    categories: [banking, credit_event, uk]
+    shock_type: [credit_supply]
+    market_direction: risk_off
+    description: >
+      The UK government announces a second bank rescue package as RBS warns of the largest
+      annual loss in British corporate history and the state's stake in it rises towards 70%.
+      UK bank shares collapse on fears of nationalisation and fall again the next day.
+    anchor_note: >
+      Monday 2009-01-19; US markets were closed for Martin Luther King Jr. Day.
+    notes: >
+      Compare evt_uk_recap_2008, the first rescue.
+    sources:
+      - "https://www.irishtimes.com/business/some-say-it-is-only-a-matter-of-time-before-rbs-is-nationalised-1.1235427"
+      - "https://en.mercopress.com/2009/01/20/british-banking-sector-suffers-devastating-share-losses"
+      - "https://mg.co.za/business/2009-01-19-second-lifeline-for-uk-s-troubled-banks/"
+    curation_status: draft
+
+  - event_id: evt_geithner_plan_2009
+    title: "Financial Stability Plan disappoints"
+    event_date: 2009-02-10
+    region: us
+    categories: [banking, fiscal_policy]
+    shock_type: [fiscal, credit_supply]
+    market_direction: risk_off
+    description: >
+      Treasury Secretary Geithner outlines the Financial Stability Plan, including bank stress
+      tests and a public-private fund for bad assets. Markets fall broadly on the lack of detail,
+      led by bank shares.
+    notes: >
+      One week before evt_gfc_trough_2009, so their windows overlap.
+    sources:
+      - "https://home.treasury.gov/news/press-releases/tg18"
+      - "https://www.cnbc.com/2009/02/10/dow-skids-nearly-400-after-bailout-is-revealed.html"
+      - "https://www.npr.org/2009/02/10/100534817/lack-of-tarp-2-details-pushes-dow-down"
+    curation_status: draft
   # ──────────────────── MONETARY POLICY ─────────────────────────────────────────────
 
   - event_id: evt_uk_gold_exit_1931
@@ -1402,6 +1508,24 @@ events:
       travel stocks hit hardest; most of the move reverses within weeks.
     curation_status: draft
 
+
+  - event_id: evt_europe_lockdowns_2020
+    title: "Second-wave lockdowns in France and Germany"
+    event_date: 2020-10-28
+    region: europe
+    categories: [pandemic, europe]
+    shock_type: [demand, risk_sentiment]
+    market_direction: risk_off
+    description: >
+      Germany and France move to new national restrictions as Covid-19 cases surge across Europe.
+      European equities fall to five-month lows, the euro weakens and German yields fall.
+    notes: >
+      The US election (evt_us_election_2020) and the vaccine announcement (evt_vaccine_day_2020)
+      fall within the window.
+    sources:
+      - "https://ph.investing.com/news/stock-market-news/global-marketsstocks-sink-as-coronavirus-lockdowns-loom-298591"
+      - "https://www.malaymail.com/news/money/2020/10/29/europe-a-sea-of-red-german-shares-plunge-up-to-5pc-on-emergency-lockdown/1917363"
+    curation_status: draft
   # ──────────────────── PHYSICAL HAZARDS AND DISASTERS ──────────────────────────────
 
   - event_id: evt_kobe_1995
@@ -1686,6 +1810,28 @@ events:
       rise, repeating the 2016 sector pattern in compressed form.
     curation_status: draft
 
+
+  - event_id: evt_us_midterms_2026
+    title: "AI-infrastructure selloff after the US midterms"
+    event_date: 2026-11-05
+    region: us
+    categories: [election, tech]
+    shock_type: [uncertainty, risk_sentiment]
+    market_direction: risk_off
+    description: >
+      Two sessions after the midterm elections, chip and data-centre stocks lead a broad selloff
+      as investors weigh Democratic gains, including candidates who campaigned against
+      data-centre construction, against the AI investment boom.
+    anchor_note: >
+      Elections on Tuesday 2026-11-03; stocks rose on Wednesday 4 November and fell on
+      Thursday 5 November.
+    notes: >
+      Opens the November 2026 AI selloff; see evt_ai_selloff_2026.
+    sources:
+      - "https://www.aol.com/articles/stocks-plunge-dem-midterm-sweep-205246000.html"
+      - "https://www.nbcnews.com/business/markets/tech-stocks-plunge-ai-midterms-rcna607650"
+      - "https://www.aljazeera.com/economy/2026/11/5/ai-stocks-plunge-after-election-driving-down-us-markets"
+    curation_status: draft
   # ──────────────────── TRADE POLICY ────────────────────────────────────────────────
 
   - event_id: evt_trade_war_2018
@@ -1748,6 +1894,27 @@ events:
       A large upside observation.
     curation_status: draft
 
+
+  - event_id: evt_smoot_hawley_1930
+    title: "Hoover says he will sign the Smoot-Hawley tariff"
+    event_date: 1930-06-16
+    region: us
+    categories: [trade_policy]
+    shock_type: [fiscal, uncertainty]
+    market_direction: risk_off
+    description: >
+      President Hoover announces that he will sign the Tariff Act of 1930, which raises US tariffs
+      on thousands of imported goods, despite an appeal for a veto from more than 1,000
+      economists. He signs it on 17 June.
+    anchor_note: >
+      Announced late on Sunday 1930-06-15; anchor is Monday 1930-06-16.
+    notes: >
+      An early analogue for evt_liberation_day_2025.
+    sources:
+      - "https://cato.org/blog/contemporary-economists-account-crowning-folly-tariff-1930"
+      - "https://millercenter.org/node/2453"
+      - "https://cfr.org/articles/herbert-hoover-signs-the-smoot-hawley-tariff-act"
+    curation_status: draft
   # ──────────────────── MARKET STRUCTURE, TECHNOLOGY AND IDIOSYNCRATIC ──────────────
 
   - event_id: evt_crash_1929
@@ -1845,13 +2012,19 @@ events:
     event_date: 2021-01-27
     region: us
     categories: [market_structure]
-    shock_type: [uncertainty]
-    market_direction: negligible
+    shock_type: [risk_sentiment]
+    market_direction: risk_off
     description: >
-      Retail-driven squeeze forces deleveraging in crowded shorts; single names and one broker
-      stressed, factor-level impact negligible.
+      A retail-driven squeeze forces hedge funds short GameStop and similar stocks to cut gross
+      exposure. US equities have their worst day in three months, VIX jumps, Treasury yields fall
+      and the dollar rises.
     notes: >
-      Heavy coverage, negligible market footprint.
+      Recoded from negligible in December 2026: contemporary reports and the calm-mask screen in
+      weathervane-covariance-references show a broad risk-off day. The Fed's statement and
+      Boeing's loss the same afternoon are confounds.
+    sources:
+      - "https://www.dtnpf.com/agriculture/web/ag/news/article/2021/01/27/us-stocks-log-worst-day-since"
+      - "https://www.bnnbloomberg.ca/gamestop-frenzy-reaches-biden-and-powell-as-hedge-funds-squeezed-1.1555170"
     curation_status: draft
 
   - event_id: evt_deepseek_2025
@@ -1868,4 +2041,101 @@ events:
     notes: >
       Sector-vs-factor grain showcase — portfolio impact depends almost entirely on position-
       level exposure, not broad factors.
+    curation_status: draft
+
+  - event_id: evt_crash_1937
+    title: "Stock market panic of October 1937"
+    event_date: 1937-10-18
+    region: us
+    categories: [market_structure, macro_surprise]
+    shock_type: [risk_sentiment]
+    market_direction: risk_off
+    window_profile: long
+    description: >
+      Two days of selling panic on 18 and 19 October cap a market break that began after the
+      mid-August high, as the US enters the recession of 1937-38.
+    anchor_note: >
+      The decline began after the 14 August high; the panel shows heavy falls on 7, 10 and
+      24 September. The anchor is the first panic day, so the windows start after much of the fall.
+    sources:
+      - "https://paperspast.natlib.govt.nz/newspapers/DOM19371221.2.151"
+      - "https://www.fool.com/investing/general/2012/09/24/fear-and-loathing-of-market-regulation.aspx"
+      - "https://www.federalreservehistory.org/essays/recession-of-1937-38"
+    curation_status: draft
+
+  - event_id: evt_crash_1946
+    title: "September 1946 stock market break"
+    event_date: 1946-09-03
+    region: us
+    categories: [market_structure]
+    shock_type: [risk_sentiment]
+    market_direction: risk_off
+    description: >
+      The post-war bull market breaks on the first session after Labor Day, with further heavy
+      selling on 9 and 10 September. The New York Times found no basic reason for the fall.
+    sources:
+      - "https://novelinvestor.com/when-war-and-other-major-events-hit-wall-street/"
+      - "https://content.time.com/time/magazine/article/0,9171,812778,00.html"
+      - "https://paperspast.natlib.govt.nz/newspapers/ESD19460910.2.114"
+    curation_status: draft
+
+  - event_id: evt_kennedy_slide_1962
+    title: "Flash crash of 1962 (Kennedy Slide)"
+    event_date: 1962-05-28
+    region: us
+    categories: [market_structure]
+    shock_type: [risk_sentiment]
+    market_direction: risk_off
+    description: >
+      The decline in US equities since December 1961 turns into a one-day collapse on Monday
+      28 May, with the ticker tape running far behind; prices recover over the following days.
+    notes: >
+      Follows President Kennedy's April confrontation with the steel industry over prices, often
+      cited as a cause. Compare evt_black_monday_1987.
+    sources:
+      - "https://jasonzweig.com/?p=3193"
+      - "https://www.life.com/history/market-woes-remembering-the-flash-crash-of-1962/"
+    curation_status: draft
+
+  - event_id: evt_worldcom_2002
+    title: "WorldCom discloses accounting fraud"
+    event_date: 2002-06-26
+    region: us
+    categories: [credit_event, market_structure]
+    shock_type: [risk_sentiment]
+    market_direction: risk_off
+    window_profile: long
+    description: >
+      WorldCom discloses that it booked billions of dollars of ordinary expenses as capital
+      investment, and files for bankruptcy on 21 July. Coming after Enron, the disclosure deepens
+      the 2002 bear market.
+    anchor_note: >
+      Disclosed after the US close on Tuesday 2002-06-25; anchor is 2002-06-26. US equities
+      recovered their opening losses that day; the heavier falls came in July.
+    sources:
+      - "https://abcnews.go.com/Business/worldcom-admits-38-billion-accounting-trick/story?id=87084"
+      - "https://www.voanews.com/a/a-13-a-2002-06-26-43-us-67428522/384198.html"
+      - "https://ebsco.com/research-starters/business-and-management/worldcom-scandal"
+    curation_status: draft
+
+  - event_id: evt_ai_selloff_2026
+    title: "AI trade capitulation, November 2026"
+    event_date: 2026-11-16
+    region: us
+    categories: [tech, market_structure]
+    shock_type: [risk_sentiment]
+    market_direction: risk_off
+    description: >
+      Selling in AI-linked stocks turns into a broad de-risking: the S&P 500's worst week since
+      April 2025 takes it into a correction and the Nasdaq-100 to the edge of a bear market,
+      while bonds and haven currencies rise.
+    anchor_note: >
+      No single announcement. The S&P 500 fell for seven sessions to Friday 2026-11-20; the
+      anchor is Monday 16 November, the first session of the week in which the selling became
+      a capitulation.
+    notes: >
+      Follows evt_us_midterms_2026.
+    sources:
+      - "https://www.bloomberg.com/news/articles/2026-11-19/stock-market-today-dow-s-p-live-updates"
+      - "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-futures-plunge-131303598.html"
     curation_status: draft
