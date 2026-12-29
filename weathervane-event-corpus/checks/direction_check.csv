@@ -2,10 +2,17 @@ event_id,region,market_direction,equity_factor,equity_z_d1,equity_z_d5,vol_z_d5,
 evt_vienna_crash_1873,europe,risk_off,,,,,,,,,,insufficient_data
 evt_us_panic_1873,us,risk_off,,,,,,,,,,insufficient_data
 evt_crash_1929,us,risk_off,EQ_US,-10.3152,-4.69779,,,10.3152,4.69779,4.69779,1.04487,agree
+evt_smoot_hawley_1930,us,risk_off,EQ_US,-2.53318,-1.3834,,,2.53318,1.3834,1.3834,0.308568,agree
 evt_creditanstalt_1931,europe,risk_off,EQ_US,-0.0489678,-1.46541,,,0.0489678,1.46541,1.46541,0.472402,agree
 evt_uk_gold_exit_1931,uk,mixed,EQ_US,-1.0033,-0.516568,,,1.0033,0.516568,0.516568,0.663249,not_tested
 evt_us_bank_holiday_1933,us,risk_on,EQ_US,5.37184,1.79142,,,-5.37184,-1.79142,1.79142,0.731463,agree
+evt_crash_1937,us,risk_off,EQ_US,-6.99313,0.213085,,,6.99313,-0.213085,0.213085,0.886228,agree_first_session_only
+evt_munich_1938,europe,risk_on,EQ_US,2.1805,3.18852,,,-2.1805,-3.18852,3.18852,0.569985,agree
+evt_ww2_outbreak_1939,europe,mixed,EQ_US,0.352901,3.82807,,,-0.352901,-3.82807,3.82807,2.63913,not_tested
+evt_france_invasion_1940,europe,risk_off,EQ_US,-2.58767,-6.83197,,,2.58767,6.83197,6.83197,2.20051,agree
 evt_pearl_harbor_1941,us,risk_off,EQ_US,-6.80854,-4.98038,,,6.80854,4.98038,4.98038,1.89391,agree
+evt_crash_1946,us,risk_off,EQ_US,-8.14049,-5.61052,,,8.14049,5.61052,5.61052,1.02094,agree
+evt_kennedy_slide_1962,us,risk_off,EQ_US,-12.7509,-2.87181,,,12.7509,2.87181,2.87181,0.777517,agree
 evt_cuban_missile_1962,us,risk_off,EQ_US,-2.74218,0.551455,,,2.74218,-0.551455,0.551455,0.582896,agree_first_session_only
 evt_opec_1973,middle_east,risk_off,EQ_US,-0.328505,-0.38191,,,0.328505,0.38191,0.38191,0.726654,weak
 evt_volcker_1979,us,risk_off,EQ_US,-1.61081,-4.06633,,,1.61081,4.06633,4.06633,0.854208,agree
@@ -24,6 +31,7 @@ evt_dotcom_reversal_2000,us,sector_rotation,EQ_US,-0.371834,0.342727,-0.508621,1
 evt_fed_surprise_cut_2001,us,risk_on,EQ_US,3.34257,0.33754,-0.554561,-0.900562,-3.36686,-0.597555,0.900562,1.76175,agree
 evt_september11_2001,us,risk_off,EQ_US,-3.47739,-3.47739,5.00326,7.39558,4.40487,5.29208,7.39558,2.24616,agree
 evt_argentina_default_2001,em_latam,negligible,EQ_US,0.0209246,0.57392,-0.452922,0,-0.371401,-0.342281,0.57392,0.396085,agree
+evt_worldcom_2002,us,risk_off,EQ_US,-0.218277,-1.15396,0.32276,1.84715,1.02459,1.10796,1.84715,0.634096,agree
 evt_sars_2003,china,negligible,EQ_US,0.198157,2.10123,-0.796643,-2.39703,-0.294046,-1.76497,2.39703,0.675485,agree_first_session_only
 evt_iraq_war_2003,middle_east,risk_on,EQ_US,0.170451,-0.0873902,-0.887204,-0.414874,-0.165472,-0.404896,0.887204,0.208337,weak
 evt_katrina_2005,us,mixed,EQ_US,1.00574,0.868565,-0.10345,3.70806,-0.6225,0.912015,3.70806,0.755913,not_tested
@@ -33,6 +41,8 @@ evt_bear_stearns_2008,us,risk_off,EQ_US,-1.05732,1.19529,-1.05192,0,1.42757,-0.7
 evt_lehman_2008,us,risk_off,EQ_US,-3.51564,0.319327,1.43392,4.64911,4.52918,1.92124,4.64911,0.805027,agree
 evt_tarp_rejection_2008,us,risk_off,EQ_US,-6.03649,-3.16004,1.67408,5.67379,4.5936,3.50264,5.67379,0.744666,agree
 evt_uk_recap_2008,uk,risk_on,EQ_EUROPE,5.85101,1.09139,0.0328483,6.23786,-3.60165,1.72644,6.23786,0.994903,agree_first_session_only
+evt_uk_blue_monday_2009,uk,risk_off,EQ_EUROPE,-1.05524,-1.30511,0.158205,0.659676,1.22562,0.707664,1.30511,0.411459,agree
+evt_geithner_plan_2009,us,risk_off,EQ_US,-1.83262,-0.878984,-0.102845,1.21229,0.837579,0.662811,1.21229,0.228648,agree
 evt_gfc_trough_2009,global,risk_off,EQ_US,-1.71458,-1.82536,1.13866,0,1.30865,0.988009,1.82536,0.47576,agree
 evt_qe1_expansion_2009,us,risk_on,EQ_US,0.795396,0.640523,0.283262,1.44317,1.16487,0.361969,1.44317,0.334031,weak
 evt_gfc_relapse_2009,global,risk_off,EQ_US,-1.60341,-0.0713126,0.464518,-1.25414,0.729336,-0.239437,1.25414,0.37936,agree_first_session_only
@@ -84,9 +94,10 @@ evt_who_pandemic_2020,global,risk_off,EQ_US,-4.49096,-5.32416,2.4271,7.65338,2.6
 evt_fed_emergency_mar2020,us,risk_off,EQ_US,-8.73248,-4.79314,0.648594,11.5918,4.95626,5.67783,11.5918,0.940374,agree
 evt_opec_cut_2020,middle_east,negligible,EQ_US,-0.460688,0.713038,-0.417105,-3.08128,-1.23993,-1.40381,3.08128,0.799493,disagree
 evt_wti_negative_2020,us,mixed,EQ_US,-0.780455,-0.195718,-0.282841,-0.174874,0.813369,-0.087332,0.282841,0.357878,not_tested
+evt_europe_lockdowns_2020,europe,risk_off,EQ_EUROPE,-1.97837,0.082248,0.325363,-0.169035,1.50216,0.0246933,0.325363,0.352137,agree_first_session_only
 evt_us_election_2020,us,risk_on,EQ_US,1.02114,1.02606,-1.82192,-1.18291,-1.03495,-1.34363,1.82192,0.562067,agree
 evt_vaccine_day_2020,global,sector_rotation,EQ_US,0.377962,0.388466,-0.366861,-0.65971,-0.246316,-0.471679,0.65971,0.677694,not_tested
-evt_gamestop_2021,us,negligible,EQ_US,-1.16589,-0.0650005,0.530986,0.167504,2.20448,0.254497,0.530986,0.173808,agree
+evt_gamestop_2021,us,risk_off,EQ_US,-1.16589,-0.0650005,0.530986,0.167504,2.20448,0.254497,0.530986,0.173808,agree_first_session_only
 evt_texas_freeze_2021,us,mixed,EQ_US,-0.0634965,-0.184098,0.52849,-0.470013,0.026375,0.0808582,0.52849,0.31435,not_tested
 evt_evergiven_2021,middle_east,negligible,EQ_US,-0.622209,0.213439,-0.195557,-0.866685,0.297966,-0.425227,0.866685,0.564634,agree
 evt_archegos_2021,us,negligible,EQ_US,1.06713,0.902342,-0.755239,-1.77923,-0.766573,-1.1456,1.77923,0.415503,agree
@@ -124,3 +135,5 @@ evt_us_strikes_iran_2025,middle_east,risk_on,EQ_US,0.729707,1.19406,-1.01751,0.4
 evt_iran_2026,middle_east,risk_off,EQ_US,0.115907,-0.770836,2.09768,-0.826786,0.0176101,0.680577,2.09768,1.19713,agree
 evt_iran_ceasefire_2026,middle_east,risk_on,EQ_US,2.17801,2.05279,-2.07433,-0.831315,-1.89933,-1.65281,2.07433,1.48074,agree
 evt_hormuz_blockade_2026,middle_east,risk_off,EQ_US,1.06064,1.96443,-0.576625,0,-0.379388,-0.847019,1.96443,1.12423,disagree
+evt_us_midterms_2026,us,risk_off,,,,0.30917,-0.237184,4.72533,0.0359927,0.30917,,agree_first_session_only
+evt_ai_selloff_2026,us,risk_off,,,,3.37251,2.95488,1.75013,3.16369,3.37251,,agree
