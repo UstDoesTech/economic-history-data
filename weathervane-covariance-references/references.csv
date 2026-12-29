@@ -1,12 +1,12 @@
 reference_id,frequency,regime,shock_type,periods,first_period,last_period,events,n_factors,n_factors_left_out,mean_correlation,shrinkage_intensity,min_eigenvalue_shrunk,nearest_correlation_repair,repair_distance,min_eigenvalue,condition_number
-daily_full,daily,full,,9520,1990-06-29,2026-12-24,,36,0,0.0220061,0.0163953,0.0164986,False,0,0.0164986,522.959
+daily_full,daily,full,,9520,1990-06-29,2026-12-24,,36,0,0.0219979,0.0163138,0.016419,False,0,0.016419,525.789
 daily_calm,daily,calm,,6026,1990-06-29,2026-11-04,,36,0,0.0196544,0.0202781,0.0202876,False,0,0.0202876,395.607
 daily_stress,daily,stress,,1613,1990-08-02,2026-12-14,61,36,0,0.0216526,0.0541954,0.0535772,False,0,0.0535772,190.489
 daily_type_credit_supply,daily,shock_type,credit_supply,520,1998-08-17,2023-06-06,16,31,5,0.042003,0.0431194,0.0417334,False,0,0.0417334,209.278
 daily_type_monetary,daily,shock_type,monetary,569,1992-09-16,2024-09-02,22,31,5,0.0366524,0.0865053,0.0839257,False,0,0.0839257,66.6578
 daily_type_risk_sentiment,daily,shock_type,risk_sentiment,1286,1990-08-02,2026-12-14,49,36,0,0.0238434,0.0655768,0.0644974,False,0,0.0644974,156.993
-daily_type_supply_scarcity,daily,shock_type,supply_scarcity,408,1990-08-02,2026-07-08,14,31,5,0.0501149,0.0853364,0.0811066,False,0,0.0811066,84.5751
-weekly_full,weekly,full,,1905,1990-06-29,2026-12-25,,36,0,0.0261881,0.0531942,0.0521826,False,0,0.0521826,181.394
+daily_type_supply_scarcity,daily,shock_type,supply_scarcity,408,1990-08-02,2026-07-08,14,36,0,0.0376434,0.0875959,0.0843429,False,0,0.0843429,103.457
+weekly_full,weekly,full,,1905,1990-06-29,2026-12-25,,36,0,0.0261847,0.0530177,0.0520109,False,0,0.0520109,182.088
 weekly_calm,weekly,calm,,1162,1990-06-29,2026-10-30,,36,0,0.0231049,0.0762008,0.0748322,False,0,0.0748322,110.533
 weekly_stress,weekly,stress,,320,1990-08-10,2026-12-11,61,31,5,0.0511399,0.0770825,0.0734429,False,0,0.0734429,106.538
 weekly_type_credit_supply,weekly,shock_type,credit_supply,101,1998-08-21,2023-06-02,16,30,6,0.0314312,0.153627,0.148968,False,0,0.148968,55.436

@@ -95,4 +95,4 @@ Editorial content: written for this repo. Computed files follow the terms of the
 
 - Shiller's long-term bond yield (`RATE_US_10Y_LONG`, used for the 1873 events) has identical monthly changes within many years before 1953, which suggests interpolation from annual data; its short monthly windows carry little information.
 - The French Data Library ends about two months before the other daily series, so recent events have no equity windows until it updates.
-- ICE BofA spreads cover only the last three years in FRED; credit windows before 2023 use Moody's Baa and Aaa spreads.
+- ICE BofA spreads start in December 2023 (FRED serves three years; the repo keeps what leaves its window); credit windows before then use Moody's Baa and Aaa spreads.
