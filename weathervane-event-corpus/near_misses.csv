@@ -15,7 +15,7 @@ NM-0005,evt_ftx_2022,confidence_sentiment_contagion,none,VOL_US_EQUITY,d5,up,0.0
 NM-0006,evt_credit_suisse_2023,confidence_sentiment_contagion,state_brokered_takeover,EQ_EUROPE,1m,down,0.0929791,1.47823,-1.47823,no,confirmed by data
 NM-0006,evt_credit_suisse_2023,confidence_sentiment_contagion,state_brokered_takeover,VOL_US_EQUITY,1m,up,-0.408803,-1.48713,-1.48713,no,confirmed by data
 NM-0006,evt_credit_suisse_2023,confidence_sentiment_contagion,state_brokered_takeover,CR_US_BAA_10Y,1m,up,-0.19,-0.987771,-0.987771,no,confirmed by data
-NM-0007,evt_yen_unwind_2024,correlated_collateral_channel,central_bank_communication,CR_US_HY_OAS,1m,up,-0.55,-2.03511,-2.03511,no,confirmed by data
+NM-0007,evt_yen_unwind_2024,correlated_collateral_channel,central_bank_communication,CR_US_HY_OAS,1m,up,-0.55,-2.05715,-2.05715,no,confirmed by data
 NM-0007,evt_yen_unwind_2024,correlated_collateral_channel,central_bank_communication,EQ_US,1m,down,0.0575752,1.66154,-1.66154,no,confirmed by data
 NM-0007,evt_yen_unwind_2024,correlated_collateral_channel,central_bank_communication,VOL_US_EQUITY,1m,up,-0.408248,-1.6639,-1.6639,no,confirmed by data
 NM-0008,evt_volmageddon_2018,correlated_collateral_channel,none,CR_US_BAA_10Y,1m,up,0.14,2.03456,2.03456,yes,review: a check materialised

@@ -31,7 +31,7 @@ The daily files are split by decade so that a weekly rebuild rewrites only the c
 
 - **Equity (log changes):** `EQ_US` (US total market from 1926), `EQ_DEVELOPED`, `EQ_EUROPE` (from July 1990). Each is the French Data Library market excess return plus that file's risk-free rate, cumulated to an index of 100 on the day before the first return. Returns are in US dollars.
 - **Rates (percentage points):** US 3-month, 2, 5, 10 and 30-year, 10-year real, effective fed funds; UK 5, 10 and 20-year gilt par yields, Bank Rate, SONIA.
-- **Credit (percentage points):** Moody's Baa and Aaa yields over the 10-year Treasury (from 1986 and 1983), their difference, and the ICE BofA US IG, BBB, high-yield, euro high-yield and EM corporate option-adjusted spreads. FRED serves only the latest three years of the ICE BofA series.
+- **Credit (percentage points):** Moody's Baa and Aaa yields over the 10-year Treasury (from 1986 and 1983), their difference, and the ICE BofA US IG, BBB, high-yield, euro high-yield and EM corporate option-adjusted spreads. FRED serves only the latest three years of the ICE BofA series; the repo keeps observations that leave FRED's window (see `fred-alfred-macro-series/README.md`), so their history starts on 22 December 2023 and grows from there.
 - **FX (log changes):** GBP/USD, EUR/USD, USD/JPY, USD/CHF, USD/CNY, GBP/EUR, the sterling effective rate, the broad dollar index (spliced) and the advanced and emerging dollar indices. Each name gives the quote: `FX_GBPUSD` is US dollars per pound.
 - **Commodities (log changes):** Brent, WTI, Henry Hub.
 - **Volatility (log changes):** US equity implied volatility (VIX, with rescaled VXO before 1990), oil (OVX), gold (GVZ), EM equity (VXEEM).
