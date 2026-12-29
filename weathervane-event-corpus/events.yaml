@@ -20,6 +20,9 @@ events:
       Japan attacks the US fleet at Pearl Harbor and the US enters the Second World War.
     anchor_note: >
       Attack on Sunday 1941-12-07; anchor is Monday 1941-12-08.
+    sources:
+      - "https://www.everycrsreport.com/reports/RS21011.html"
+      - "https://www.csmonitor.com/2001/1015/p14s4-wmpi.html"
     curation_status: draft
 
   - event_id: evt_cuban_missile_1962
@@ -34,6 +37,9 @@ events:
       quarantine; the standoff ends within a week.
     anchor_note: >
       Televised address on the evening of 1962-10-22; anchor is 1962-10-23.
+    sources:
+      - "https://content.time.com/time/magazine/article/0,9171,874627,00.html"
+      - "https://ideas.repec.org/p/een/camaaa/2020-65.html"
     curation_status: draft
 
   - event_id: evt_kuwait_1990
@@ -47,6 +53,9 @@ events:
       Iraqi forces invade Kuwait, seizing a major oil producer and threatening Gulf supply;
       oil prices spike and equities sell off on supply-scarcity and war risk.
     references: [zhang_2026_rand_typology]
+    sources:
+      - "https://en.wikipedia.org/wiki/1990_oil_price_shock"
+      - "https://www.e-education.psu.edu/egee120/print/book/export/html/577"
     curation_status: draft
 
   - event_id: evt_desert_storm_1991
@@ -61,6 +70,9 @@ events:
       outcome uncertainty resolves faster than feared.
     anchor_note: >
       Classic resolution-of-uncertainty event — pair with evt_kuwait_1990.
+    sources:
+      - "https://gulflink.health.mil/story/time_jan1991jsp.shtml"
+      - "https://benzinga.com/z/11034581"
     curation_status: draft
 
   - event_id: evt_september11_2001
@@ -76,6 +88,9 @@ events:
     anchor_note: >
       Attacks on 2001-09-11; US equity markets closed until 2001-09-17. Windows count from
       2001-09-11, so equity's first session is 2001-09-17.
+    sources:
+      - "https://www.pbs.org/newshour/economy/business-july-dec01-stock_exchange_09-17"
+      - "https://money.cnn.com/2001/09/17/markets/markets_newyork/"
     curation_status: draft
 
   - event_id: evt_iraq_war_2003
@@ -90,6 +105,9 @@ events:
       timing uncertainty despite the onset of war.
     anchor_note: >
       Heavily pre-announced — a discipline case for anticipation effects in windows.
+    sources:
+      - "https://www.pbs.org/newshour/nation/middle_east-jan-june03-strikes_03-20"
+      - "https://money.cnn.com/2003/03/21/markets/markets_newyork/index.htm"
     curation_status: draft
 
   - event_id: evt_crimea_2014
@@ -104,6 +122,9 @@ events:
       transit and sanctions risk reprice, US impact modest.
     anchor_note: >
       Escalation priced on Monday 03-03; annexation treaty 03-18.
+    sources:
+      - "https://money.cnn.com/2014/03/03/investing/russia-markets-ruble/"
+      - "https://www.rferl.org/a/russia-bank-raises-rates/25283148.html"
     curation_status: draft
 
   - event_id: evt_nk_test_2017
@@ -121,6 +142,9 @@ events:
       were closed for Labor Day, so US series first move on 2017-09-05).
     notes: >
       Headline-heavy event with a small market footprint.
+    sources:
+      - "https://money.cnn.com/2017/09/04/investing/north-korea-nuclear-test-market-reaction/index.html"
+      - "https://www.brecorder.com/news/amp/367875"
     curation_status: draft
 
   - event_id: evt_abqaiq_2019
@@ -138,6 +162,9 @@ events:
       Attack on Saturday 2019-09-14; anchor is Monday 2019-09-16.
     notes: >
       Equities barely moved while oil spiked: the reference case for a supply-scarcity shock.
+    sources:
+      - "https://www.npr.org/2019/09/16/761118726/oil-prices-jump-following-drone-attack-on-saudi-oil-facility"
+      - "https://www.bloomberg.com/news/articles/2019-09-17/how-attack-on-saudi-oil-upended-a-global-calculus-quicktake"
     curation_status: draft
 
   - event_id: evt_soleimani_2020
@@ -153,6 +180,9 @@ events:
     anchor_note: >
       Transitory profile — pair with sustained-shock analogues per WP 26/44's contrast.
     references: [fetzer_2026_firms_real_time]
+    sources:
+      - "https://www.pbs.org/newshour/economy/oil-prices-spike-after-u-s-airstrike-kills-iran-genearl"
+      - "https://www.malaymail.com/news/money/2020/01/04/oil-safe-havens-surge-after-us-strikes-kill-iran-commander/1824529"
     curation_status: draft
 
   - event_id: evt_ukraine_2022
@@ -167,6 +197,12 @@ events:
       Full-scale Russian invasion of Ukraine; energy, wheat, and European gas surge, European
       equities and the euro fall, defence stocks rerate; sustained supply shock.
     references: [fetzer_2026_firms_real_time, alotaibi_morales_2022]
+    anchor_note: >
+      US equities fell at the open and closed higher on 24 February, so the first-session sign
+      for US equity is not representative; Europe and commodities moved as expected.
+    sources:
+      - "https://www.cnbc.com/2022/02/24/global-markets-roiled-as-russia-invades-ukraine.html"
+      - "https://www.npr.org/2022/02/24/1075861943/stocks-sink-nasdaq-bear-market-russia-ukraine-invasion"
     curation_status: draft
 
   - event_id: evt_israel_hamas_2023
@@ -181,6 +217,9 @@ events:
       risk, broad-market impact limited outside the region.
     anchor_note: >
       Attack Saturday 10-07; first session 10-09.
+    sources:
+      - "https://investing.com/news/economy/middle-east-violence-rattles-markets-oil-jumps-3193274"
+      - "https://www.irishtimes.com/business/markets/2023/10/09/oil-price-jumps-as-hamas-attack-on-israel-raise-supply-fears/"
     curation_status: draft
 
   - event_id: evt_redsea_2023
@@ -193,6 +232,12 @@ events:
     description: >
       Houthi attacks force major carriers to abandon Red Sea routes and reroute around the
       Cape; container rates spike, oil firms modestly, equity impact sectoral.
+    anchor_note: >
+      Maersk and Hapag-Lloyd suspended Red Sea passages on Friday 15 December; BP's pause on
+      Monday 18 December was the first by an oil major.
+    sources:
+      - "https://www.pbs.org/newshour/world/bp-joins-list-of-companies-halting-red-sea-shipments-due-to-houthi-attack-fears"
+      - "https://www.spglobal.com/energy/en/news-research/latest-news/shipping/121823-bp-halts-oil-tankers-passing-through-red-sea-on-deteriorating-security"
     curation_status: draft
 
   - event_id: evt_iran_israel_2024
@@ -208,6 +253,9 @@ events:
       calibrated.
     anchor_note: >
       Attack Saturday 04-13; anchor Monday 04-15. Transitory profile.
+    sources:
+      - "https://www.cnbc.com/2024/04/16/5-things-to-know-before-the-stock-market-opens-tuesday-april-16.html"
+      - "https://ca.finance.yahoo.com/news/us-stocks-stocks-close-lower-202939525.html"
     curation_status: draft
 
   - event_id: evt_israel_iran_2025
@@ -222,6 +270,9 @@ events:
       war; oil and oil volatility rise.
     anchor_note: >
       Strikes began early on 2025-06-13, local time, before the US open.
+    sources:
+      - "https://www.npr.org/2025/06/13/nx-s1-5432610/oil-prices-jump-stocks-tumble-israel-attack-iran"
+      - "https://abcnews.com/Business/oil-prices-surge-stocks-slump-after-israel-attack/story?id=122811543"
     curation_status: draft
 
   - event_id: evt_us_strikes_iran_2025
@@ -239,6 +290,9 @@ events:
       2025-06-23. Anchor is 2025-06-23.
     notes: >
       Resolution of the June 2025 war: escalation resolved faster than priced.
+    sources:
+      - "https://www.ksat.com/business/2025/06/23/oil-sells-off-as-traders-calmly-look-beyond-the-bombs-in-the-middle-east/"
+      - "https://investingnews.com/oil-prices-tumble-iran-retaliation/"
     curation_status: draft
 
   - event_id: evt_iran_2026
@@ -385,6 +439,9 @@ events:
       equities, US equities fall steeply and trading halts are triggered.
     anchor_note: >
       Hong Kong's market fell sharply on 1997-10-23; anchor is the US decline on 1997-10-27.
+    sources:
+      - "https://www.sec.gov/news/studies/tradrep.htm"
+      - "https://money.cnn.com/1997/10/27/markets/marketwrap/"
     curation_status: draft
 
   - event_id: evt_russia_ltcm_1998
@@ -402,6 +459,9 @@ events:
     notes: >
       LTCM recapitalisation 09-23 is inside the 3m window — treat as one episode.
     references: [allen_carletti_2008]
+    sources:
+      - "https://www.brookings.edu/articles/an-analysis-of-russias-1998-meltdown-fundamentals-and-market-signals/"
+      - "https://openknowledge.worldbank.org/bitstreams/06417085-7d0c-5505-b106-2be08e529965/download"
     curation_status: draft
 
   - event_id: evt_argentina_default_2001
@@ -418,6 +478,9 @@ events:
       Holiday-thinned trading; a contagion-limits case — pair with 1998 to show the same
       category producing opposite global footprints.
     references: [allen_carletti_2008]
+    sources:
+      - "https://www.pbs.org/newshour/politics/latin_america-july-dec01-argentina_12-24"
+      - "https://newbagehot.yale.edu/node/438"
     curation_status: draft
 
   - event_id: evt_dubai_world_2009
@@ -433,6 +496,9 @@ events:
     anchor_note: >
       Announced on 2009-11-25; US markets were closed for Thanksgiving on 2009-11-26, so US
       series first move on 2009-11-27.
+    sources:
+      - "https://www.irishtimes.com/business/markets-shudder-at-unforeseen-dubai-debt-standstill-1.779400"
+      - "https://www.meed.com/dubai-world-seeks-time-to-repay-debts-2/"
     curation_status: draft
 
   - event_id: evt_greece_2010
@@ -447,12 +513,18 @@ events:
       Greece formally requests EU/IMF assistance as spreads spiral; onset of the euro
       sovereign crisis that widens to Ireland, Portugal, Spain, and Italy, tightening bank
       credit supply across the periphery.
+    anchor_note: >
+      The request on Friday 23 April drew a modest positive first reaction; contagion to
+      Portugal and Spain built through late April and early May inside the long window.
     notes: >
       Start of the euro-area sovereign stress whose credit-supply effects on Belgian firms are
       studied in lenzu_2024_financial_shocks: a long-window case, where real effects outlast
       the market move. S&P downgraded Greece and Portugal on 2010-04-27, inside the five-
       session window.
     references: [lenzu_2024_financial_shocks, hubrich_2013_ecb_op143]
+    sources:
+      - "https://www.washingtontimes.com/news/2010/apr/23/greece-asks-eu-imf-bailout/"
+      - "https://www.globalsecurity.org/military/library/news/2010/04/mil-100423-rferl09.htm"
     curation_status: draft
 
   - event_id: evt_us_downgrade_2011
@@ -465,10 +537,16 @@ events:
     description: >
       S&P strips the US of AAA after the debt-ceiling standoff; equities rout, VIX spikes —
       and Treasuries rally, the signature risk-sentiment inversion.
+    anchor_note: >
+      S&P announced after the close on Friday 5 August; Monday 8 August was the first session to
+      trade on it.
     notes: >
       ECB WP 2472 identified risk date. The Treasuries-rally-on-US-downgrade pattern is a
       teaching case for secondary propagation direction.
     references: [venditti_veronese_2020]
+    sources:
+      - "https://www.pbs.org/newshour/economy/sp-downgrades-us-credit-rating-from-aaa-for-first-time"
+      - "https://money.cnn.com/2011/08/08/markets/markets_newyork/index.htm"
     curation_status: draft
 
   - event_id: evt_euro_crisis_aug2011
@@ -482,6 +560,9 @@ events:
       Renewed euro-area sovereign and bank funding stress drives a second August rout;
       financial volatility spikes and gold rallies.
     references: [venditti_veronese_2020]
+    sources:
+      - "https://www.cnbc.com/2011/08/18/behind-the-selloff-stocks-are-pricing-worst-case-scenario.html"
+      - "https://www.ecb.europa.eu/pub/pdf/other/mb201109_focus05.en.pdf"
     curation_status: draft
 
   - event_id: evt_draghi_2012
@@ -495,6 +576,9 @@ events:
     description: >
       ECB President pledges to do whatever it takes to preserve the euro; peripheral spreads
       collapse, European banks and equities rally — a resolution shock.
+    sources:
+      - "https://www.ecb.europa.eu/press/key/date/2012/html/sp120726.en.html"
+      - "https://money.cnn.com/2012/07/26/investing/draghi-ecb/index.htm"
     curation_status: draft
 
   - event_id: evt_shutdown_2013
@@ -510,6 +594,9 @@ events:
     notes: >
       With evt_shutdown_2018, evidence for negligible market impact from US government
       shutdowns.
+    sources:
+      - "https://money.cnn.com/2013/10/01/investing/stocks-markets/index.html"
+      - "https://www.cbsnews.com/news/investors-unfazed-by-shutdown-but-fear-looming-debt-limit"
     curation_status: draft
 
   - event_id: evt_greek_referendum_2015
@@ -523,6 +610,12 @@ events:
       Greece announces a bailout referendum, closes banks and imposes capital controls;
       European equities fall, and contagion to other euro-area sovereigns is weaker than in
       2011.
+    anchor_note: >
+      Tsipras called the referendum early on Saturday 27 June and announced capital controls on
+      Sunday 28 June; the anchor is Monday 29 June.
+    sources:
+      - "https://fortune.com/2015/06/28/greece-capital-controls-bank-holiday-ecb"
+      - "https://www.taipeitimes.com/News/front/archives/2015/06/30/2003621908"
     curation_status: draft
 
   - event_id: evt_shutdown_2018
@@ -535,10 +628,17 @@ events:
     description: >
       A 35-day US federal shutdown beginning at the December 2018 market low; the rally that
       followed came from the Fed's change of course, not the shutdown.
+    anchor_note: >
+      The shutdown began on Saturday 22 December; the Christmas Eve selloff on Monday 24
+      December was driven mainly by Treasury Secretary Mnuchin's calls to bank chief executives
+      and the President's attacks on the Fed, which are confounds.
     notes: >
       Confounded window (overlaps evt_powell_pivot_2019) — an editorial exemplar for the
       overlapping-events curation problem. Credit spreads widened in late December 2018 for
       reasons unrelated to the shutdown.
+    sources:
+      - "https://www.pbs.org/newshour/nation/u-s-stocks-plunge-on-christmas-eve"
+      - "https://www.npr.org/2018/12/25/680010415/dow-suffers-record-breaking-christmas-eve-losses"
     curation_status: draft
 
   - event_id: evt_uk_minibudget_2022
@@ -555,6 +655,9 @@ events:
     notes: >
       The amplification-spiral mechanics (forced selling into falling prices) are the
       accelerator literature in miniature — a UK-book essential.
+    sources:
+      - "https://uk.finance.yahoo.com/news/pound-falls-37-low-against-130631650.html"
+      - "https://www.aljazeera.com/economy/2022/9/26/boe-says-monitoring-markets-very-closely-after-pound-plunges"
     curation_status: draft
 
   - event_id: evt_fitch_downgrade_2023
@@ -572,6 +675,9 @@ events:
     notes: >
       Same-category pair with evt_us_downgrade_2011 — evidence that category alone does not
       set magnitude; conditions do.
+    sources:
+      - "https://investing.com/news/economy/fitch-cuts-us-governments-aaa-credit-rating-by-one-notch-3141126"
+      - "https://amp.cnn.com/cnn/business/live-news/stock-market-news-today-credit-downgrade/index.html"
     curation_status: draft
 
   # ──────────────────── CREDIT AND BANKING ──────────────────────────────────────────
@@ -590,6 +696,9 @@ events:
     notes: >
       Source event of the first graph edge (E-0001). Only monthly US data exist for 1873.
     references: [fed_history_gilded_age_panics]
+    sources:
+      - "https://www.habsburger.net/en/events/stock-exchange-crash-1873"
+      - "https://www.lse.ac.uk/Economic-History/Assets/Documents/Seminars/GEH/Papers2016-17/Rieder.pdf"
     curation_status: draft
 
   - event_id: evt_us_panic_1873
@@ -603,9 +712,16 @@ events:
     description: >
       Jay Cooke & Co., the leading financier of US railroads, fails; a banking panic follows
       and the New York Stock Exchange closes for ten days.
+    anchor_note: >
+      Jay Cooke & Co. failed on Thursday 18 September; the New York Stock Exchange closed from
+      Saturday 20 September for ten days, so daily and weekly series have a gap inside the
+      window.
     notes: >
       Target event of E-0001. Monthly data only.
     references: [fed_history_gilded_age_panics]
+    sources:
+      - "https://www.federalreservehistory.org/essays/banking_panics_of_the_gilded_age"
+      - "https://www.library.hbs.edu/hc/crises/1873.html"
     curation_status: draft
 
   - event_id: evt_creditanstalt_1931
@@ -621,6 +737,9 @@ events:
       runs and capital flight spread through central Europe and then to sterling.
     notes: >
       Source event of E-0017.
+    sources:
+      - "https://www.lse.ac.uk/asset-library/information/wp274.pdf"
+      - "https://globalfinancialdata.com/the-collapse-of-the-creditanstalt-bank"
     curation_status: draft
 
   - event_id: evt_us_bank_holiday_1933
@@ -638,6 +757,9 @@ events:
     anchor_note: >
       Bank holiday declared on 1933-03-06; the New York Stock Exchange was closed from
       1933-03-04 and reopened on 1933-03-15, so equity's first session is 1933-03-15.
+    sources:
+      - "https://www.federalreservehistory.org/essays/bank_holiday_of_1933"
+      - "https://www.newyorkfed.org/research/epr/09v15n1/0907silb.html"
     curation_status: draft
 
   - event_id: evt_bnp_freeze_2007
@@ -652,6 +774,9 @@ events:
       BNP Paribas halts withdrawals from three funds citing evaporated liquidity in US
       subprime; interbank markets seize — the conventional GFC onset date.
     references: [hubrich_2013_ecb_op143, corsello_nispi_landi_2017]
+    sources:
+      - "https://www.irishtimes.com/business/economy/financial-crisis-ten-years-ago-today-the-tremors-started-1.3181242"
+      - "https://en.mercopress.com/2007/08/09/central-banks-inject-funds-to-contain-fears-of-global-credit-crunch"
     curation_status: draft
 
   - event_id: evt_northern_rock_2007
@@ -666,6 +791,9 @@ events:
       fall, deposit-funding fragility repriced.
     notes: >
       The Fed cut rates by 50bp on 2007-09-18, inside the five-session window.
+    sources:
+      - "https://www.bankofengland.co.uk/-/media/boe/files/news/2007/september/liquidity-support-facility-for-northern-rock-plc"
+      - "https://publications.parliament.uk/pa/cm200708/cmselect/cmtreasy/56/5604.htm"
     curation_status: draft
 
   - event_id: evt_bear_stearns_2008
@@ -682,6 +810,9 @@ events:
       Deal announced Sunday 03-16; anchor Monday 03-17.
     notes: >
       The Fed cut rates by 75bp on 2008-03-18, inside the five-session window.
+    sources:
+      - "https://www.npr.org/2008/03/17/88388277/jp-morgan-snaps-up-bear-stearns-for-2-a-share"
+      - "https://www.pbs.org/newshour/economy/business-jan-june08-economy_03-17"
     curation_status: draft
 
   - event_id: evt_lehman_2008
@@ -696,6 +827,9 @@ events:
       Lehman Brothers files the largest bankruptcy in US history; credit spreads widen
       sharply, money markets break and global equities fall.
     references: [jermann_quadrini_2012, corsello_nispi_landi_2017, caldara_2016_ifdp1166, zhang_2026_rand_typology]
+    sources:
+      - "https://money.cnn.com/2008/09/15/markets/markets_newyork2/index.htm"
+      - "https://moneyweek.com/339618/15-september-2008-lehman-brothers-goes-bust"
     curation_status: draft
 
   - event_id: evt_tarp_rejection_2008
@@ -708,6 +842,9 @@ events:
     description: >
       The US House votes down the bank rescue package (TARP); a sharp one-day equity fall, a
       policy-failure shock inside a credit crisis.
+    sources:
+      - "https://www.npr.org/2008/09/29/95180529/house-rejects-bailout-bill-wall-street-shudders"
+      - "https://money.cnn.com/2008/09/29/markets/markets_newyork/"
     curation_status: draft
 
   - event_id: evt_uk_recap_2008
@@ -720,8 +857,15 @@ events:
     description: >
       The UK announces recapitalisation of RBS, HBOS and Lloyds alongside coordinated
       international action; UK and global equities rally strongly.
+    anchor_note: >
+      The recapitalisation scheme was announced on 8 October; the capital injections into RBS,
+      HBOS and Lloyds TSB were announced on Monday 13 October alongside coordinated euro-area
+      rescues, which are confounds.
     notes: >
       Equities rallied while Baa spreads kept widening through October 2008.
+    sources:
+      - "https://www.aljazeera.com/news/2008/10/13/markets-surge-on-rescue-pledges"
+      - "https://newbagehot.yale.edu/node/167"
     curation_status: draft
 
   - event_id: evt_gfc_trough_2009
@@ -737,6 +881,9 @@ events:
     notes: >
       With evt_gfc_relapse_2009, a stress-period observation late in the financial crisis.
     references: [venditti_veronese_2020]
+    sources:
+      - "https://money.cnn.com/2009/02/17/markets/markets_newyork/"
+      - "https://www.cnbc.com/id/29235373"
     curation_status: draft
 
   - event_id: evt_gfc_relapse_2009
@@ -750,6 +897,9 @@ events:
       Bank-loss fears interrupt the early recovery rally; financials and oil drop, volatility
       jumps — identified risk-sentiment day in the late crisis.
     references: [venditti_veronese_2020]
+    sources:
+      - "https://www.cnbc.com/id/30307933"
+      - "https://www.csmonitor.com/Business/2009/0420/bank-of-america-makes-money-and-the-stock-market-dives"
     curation_status: draft
 
   - event_id: evt_cyprus_2013
@@ -766,6 +916,9 @@ events:
       Agreement reached early on Saturday 2013-03-16; anchor is Monday 2013-03-18.
     notes: >
       Contagion to other euro-area banks was limited.
+    sources:
+      - "https://www.npr.org/sections/thetwo-way/2013/03/18/174613249/cyprus-bailout-to-hit-depositors-sends-shivers-through-markets"
+      - "https://qz.com/64018/stocks-and-euro-fall-as-cyprus-bank-levy-reignites-fears-of-euro-zone-bank-runs"
     curation_status: draft
 
   - event_id: evt_credit_trough_2016
@@ -780,6 +933,9 @@ events:
       contingent convertible bonds.
     notes: >
       The anchor is the low point, so windows after it show the recovery.
+    sources:
+      - "https://money.cnn.com/2016/02/11/investing/dow-jones-oil-stocks-nasdaq/"
+      - "https://ca.investing.com/news/stock-market-news/global-markets-shares,-bond-yields-plunge-on-fears-for-banks-and-global-growth-75207"
     curation_status: draft
 
   - event_id: evt_archegos_2021
@@ -792,6 +948,12 @@ events:
     description: >
       Forced liquidation of a leveraged family office hits prime brokers and specific names;
       losses large but contained — no factor-level contagion.
+    anchor_note: >
+      The block-trade liquidation was on Friday 26 March; Nomura and Credit Suisse disclosed
+      their losses on Monday 29 March.
+    sources:
+      - "https://www.cnbc.com/2021/03/29/the-archegos-blowup-and-its-ripple-effect-across-markets.html"
+      - "https://news.yahoo.com/nomura-credit-suisse-warn-losses-072836792.html"
     curation_status: draft
 
   - event_id: evt_ftx_2022
@@ -809,6 +971,9 @@ events:
       filing keeps the 2022-11-10 US CPI release out of the windows.
     notes: >
       Honest-zero evidence for crypto-headline hypotheticals against conventional books.
+    sources:
+      - "https://fortune.com/2022/11/11/ftx-chapter-11-bankruptcy-sam-bankman-fried-resigns/"
+      - "https://www.theblock.co/news/business/2022-11-11-ftx-files-for-chapter-11-bankruptcy-185083"
     curation_status: draft
 
   - event_id: evt_svb_2023
@@ -823,10 +988,16 @@ events:
       US regulators close Silicon Valley Bank after a deposit run triggered by losses on its
       bond portfolio; regional bank shares fall and short-dated Treasury yields drop as
       markets price fewer rate rises.
+    anchor_note: >
+      SVB was closed during the session on Friday 10 March; the systemic response (all
+      depositors protected, the Fed's BTFP) came on Sunday 12 March.
     notes: >
       Short-dated Treasuries rallied on bank stress: the opposite sign to what average-day co-
       movement implies.
     references: [zhang_2026_rand_typology]
+    sources:
+      - "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/silicon-valley.html"
+      - "https://www.npr.org/2023/03/10/1162599556/silicon-valley-bank-collapse-failure-fdic-regulators-run-on-bank"
     curation_status: draft
 
   - event_id: evt_credit_suisse_2023
@@ -843,6 +1014,9 @@ events:
     anchor_note: >
       Rescue announced on Sunday 2023-03-19; anchor is 2023-03-20. Credit Suisse shares had
       already fallen sharply on 2023-03-15.
+    sources:
+      - "https://www.npr.org/2023/03/19/1164600167/banking-troubles-go-global-swiss-force-deal-between-ubs-credit-suisse"
+      - "https://www.troweprice.com/financial-intermediary/us/en/insights/articles/2023/q1/credit-suisse-and-at1-bonds.html"
     curation_status: draft
 
 
@@ -902,6 +1076,9 @@ events:
       Decision announced on Sunday 1931-09-20; anchor is Monday 1931-09-21.
     notes: >
       Daily data for 1931 are US equity only.
+    sources:
+      - "https://www.nationalarchives.gov.uk/education/resources/thirties-britain/going-gold/"
+      - "https://www.gold.org/sites/default/files/documents/after-the-gold-standard/1931sep20.pdf"
     curation_status: draft
 
   - event_id: evt_volcker_1979
@@ -917,6 +1094,9 @@ events:
     anchor_note: >
       Announced on Saturday 1979-10-06; anchor is Monday 1979-10-08. The US bond market was
       closed for Columbus Day on 1979-10-08, so rates first move on 1979-10-09.
+    sources:
+      - "https://www.federalreservehistory.org/essays/anti_inflation_measures"
+      - "https://www.frbsf.org/research-and-insights/publications/economic-letter/october-6-1979"
     curation_status: draft
 
   - event_id: evt_erm_exit_1992
@@ -933,6 +1113,9 @@ events:
       following months.
     notes: >
       A currency peg break in an advanced economy.
+    sources:
+      - "https://www.econlib.org/wednesday-black-and-white/"
+      - "https://moneyweek.com/408262/16-september-1992-sterling-crashes-out-of-the-erm-on-black-wednesday"
     curation_status: draft
 
   - event_id: evt_bond_massacre_1994
@@ -948,6 +1131,9 @@ events:
       produced large losses in global bond markets during 1994.
     notes: >
       Source event of E-0010.
+    sources:
+      - "https://www.federalreserve.gov/FOMC/19940204default.htm"
+      - "https://www.stlouisfed.org/publications/review/2025/apr/risk-management-monetary-policy-1994-95-fomc-tightening-episode"
     curation_status: draft
 
   - event_id: evt_mexico_peso_1994
@@ -961,10 +1147,15 @@ events:
     description: >
       Mexico widens the peso's trading band and the peso collapses within days; a US-led
       rescue package follows in early 1995.
+    anchor_note: >
+      The band was widened on Tuesday 20 December; the peso was floated on Thursday 22 December.
     notes: >
       Target event of E-0010. The effect was concentrated in Mexican and Latin American
       assets, which the open data in this repo do not cover; US and European factors barely
       moved.
+    sources:
+      - "https://www.federalreserve.gov/pubs/bulletin/1996/396lead.pdf"
+      - "https://link.springer.com/chapter/10.1007/978-94-009-0123-0_7"
     curation_status: draft
 
   - event_id: evt_thai_baht_1997
@@ -980,6 +1171,9 @@ events:
       it; the start of the Asian financial crisis.
     notes: >
       Little immediate global market reaction; source event of E-0002.
+    sources:
+      - "https://www.imf.org/external/np/sec/nb/1997/nb9712.htm"
+      - "https://frbsf.org/economic-research/publications/economic-letter/1997/november/lessons-from-thailand"
     curation_status: draft
 
   - event_id: evt_brazil_devaluation_1999
@@ -993,8 +1187,14 @@ events:
     description: >
       Brazil devalues the real after capital outflows that followed the Russian default, and
       lets it float two days later.
+    anchor_note: >
+      The band was widened and the central bank president resigned on Wednesday 13 January; the
+      real was floated on Friday 15 January.
     notes: >
       Target event of E-0004.
+    sources:
+      - "https://money.cnn.com/1999/01/13/worldbiz/brazil_wrapup/"
+      - "https://www.frbatlanta.org/regional-economy/econsouth/econsouth-vol_1_no_1-brazils_policy_changes_dampen_outlook_for_latin_america"
     curation_status: draft
 
   - event_id: evt_fed_surprise_cut_2001
@@ -1007,6 +1207,9 @@ events:
     description: >
       An unscheduled 50bp Fed rate cut between meetings; US equities, led by technology, rally
       strongly. A clean positive monetary surprise.
+    sources:
+      - "https://money.cnn.com/2001/01/03/economy/fed/"
+      - "https://money.cnn.com/2001/01/03/markets/markets_newyork/"
     curation_status: draft
 
   - event_id: evt_qe1_expansion_2009
@@ -1019,6 +1222,9 @@ events:
     description: >
       The Fed announces large-scale purchases of Treasuries and an expansion of agency debt
       and MBS purchases; Treasury yields fall sharply and equities and credit rally.
+    sources:
+      - "https://www.federalreserve.gov/newsevents/pressreleases/monetary20090318a.htm"
+      - "https://files.stlouisfed.org/research/publications/es/09/ES0925.pdf"
     curation_status: draft
 
   - event_id: evt_taper_tantrum_2013
@@ -1031,8 +1237,14 @@ events:
     description: >
       Bernanke signals QE tapering; Treasury yields surge over the following weeks, EM
       currencies and duration-sensitive assets sell off.
+    anchor_note: >
+      Bernanke's 'next few meetings' answer came in the question session on Wednesday 22 May;
+      the 19 June FOMC press conference set out the taper timetable.
     notes: >
       Slow-burn profile — the 1m/3m windows carry the story better than ±5td.
+    sources:
+      - "https://www.federalreserve.gov/newsevents/testimony/bernanke20130522a.htm"
+      - "https://www.npr.org/transcripts/193576466"
     curation_status: draft
 
   - event_id: evt_snb_depeg_2015
@@ -1045,6 +1257,9 @@ events:
     description: >
       The Swiss National Bank abandons its EUR/CHF floor without warning; the franc
       appreciates sharply. The canonical exchange-rate regime break.
+    sources:
+      - "https://www.snb.ch/en/publications/communication/press-releases/2015/pre_20150115"
+      - "https://www.bis.org/review/r150116a.htm"
     curation_status: draft
 
   - event_id: evt_ecb_qe_2015
@@ -1057,6 +1272,9 @@ events:
     description: >
       ECB launches large-scale sovereign bond purchases; the euro falls, European equities and
       periphery bonds rally — positive monetary shock.
+    sources:
+      - "https://www.ecb.europa.eu/press/pr/date/2015/html/pr150122_1.en.html"
+      - "https://www.ecb.europa.eu/press/pressconf/2015/html/is150122.en.html"
     curation_status: draft
 
   - event_id: evt_china_deval_2015
@@ -1073,6 +1291,9 @@ events:
     notes: >
       The 08-24 "China Black Monday" session sits inside this window — one episode, not two
       entries.
+    sources:
+      - "https://www.scmp.com/economy/china-economy/article/3321464/10-years-day-chinas-big-yuan-devaluation-set-shock-waves-what-has-changed"
+      - "https://www.weforum.org/stories/2015/08/whats-really-behind-chinas-currency-devaluation/"
     curation_status: draft
 
   - event_id: evt_fed_liftoff_2015
@@ -1085,6 +1306,9 @@ events:
     description: >
       First Fed hike in nine years, fully telegraphed; markets take it in stride — the
       calibration case for well-anticipated policy.
+    sources:
+      - "https://www.cnbc.com/2015/12/16/fed-raises-rates-for-first-time-since-2006.html"
+      - "https://www.centralbanking.com/central-banks/monetary-policy/2439564/yellen-warns-not-to-overblow-liftoff-as-federal-reserve-raises-rates"
     curation_status: draft
 
   - event_id: evt_turkey_lira_2018
@@ -1097,6 +1321,9 @@ events:
     description: >
       The lira falls sharply after the US doubles tariffs on Turkish steel and aluminium amid
       a diplomatic dispute; European banks with Turkish exposure fall.
+    sources:
+      - "https://www.aljazeera.com/economy/2018/08/10/erdogan-says-turkey-economy-under-attack-as-trump-doubles-tariffs/"
+      - "https://www.voanews.com/a/turkish-lira-plummets-erdogan-pledges-economic-war-/4523754.html"
     curation_status: draft
 
   - event_id: evt_dec2018_hike
@@ -1109,6 +1336,9 @@ events:
     description: >
       Fed hikes and signals further tightening despite market stress; equities slump to the
       Christmas Eve trough — a hawkish-surprise shock.
+    sources:
+      - "https://www.pbs.org/newshour/economy/stocks-dive-to-15-month-low-after-fed-raises-rates-again"
+      - "https://www.bloomberg.com/news/articles/2018-12-19/s-p-500-suffers-worst-fed-rate-decision-day-since-2011"
     curation_status: draft
 
   - event_id: evt_powell_pivot_2019
@@ -1121,6 +1351,12 @@ events:
     description: >
       Powell signals patience and flexibility on rates and the balance sheet; equities and
       credit rally hard off the December low.
+    anchor_note: >
+      Powell's 'patient' remarks at the American Economic Association came on Friday 4 January,
+      the same morning as a strong payrolls report; the two cannot be separated in daily data.
+    sources:
+      - "https://www.centralbanking.com/central-banks/monetary-policy/3953081/powell-sends-cautious-message-to-markets"
+      - "https://www.upi.com/Powell-says-Federal-Reserve-will-have-patience-with-future-rates/5461546623580/"
     curation_status: draft
 
   - event_id: evt_fed_emergency_mar2020
@@ -1137,6 +1373,9 @@ events:
     anchor_note: >
       Announced Sunday 03-15; anchor Monday 03-16. Teaching case — a large positive policy
       shock inside a larger negative regime; sign conventions matter.
+    sources:
+      - "https://www.pbs.org/newshour/economy/fed-slashes-rate-to-near-zero-eases-lending-rules"
+      - "https://spglobal.com/marketintelligence/en/mi/research-analysis/fed-aggressive-monetary-policy-response-to-covid-19.html"
     curation_status: draft
 
   - event_id: evt_fomc_75bp_2022
@@ -1149,6 +1388,9 @@ events:
     description: >
       The Fed raises rates by 75bp, its largest increase since 1994, days after a high CPI
       print; short-dated yields swing.
+    sources:
+      - "https://www.bloomberg.com/news/articles/2022-06-15/fed-hikes-rates-75-basis-points-intensifying-inflation-fight"
+      - "https://spglobal.com/marketintelligence/en/news-insights/latest-news-headlines/rate-hikes-steepen-as-us-fed-combats-runaway-inflation-70827165"
     curation_status: draft
 
   - event_id: evt_boe_intervention_2022
@@ -1161,6 +1403,9 @@ events:
     description: >
       The Bank of England announces temporary long-dated gilt purchases to halt the LDI
       spiral; long gilt yields fall sharply.
+    sources:
+      - "https://www.bankofengland.co.uk/news/2022/september/bank-of-england-announces-gilt-market-operation"
+      - "https://www.bankofengland.co.uk/quarterly-bulletin/2023/2023/financial-stability-buy-sell-tools-a-gilt-market-case-study"
     curation_status: draft
 
   - event_id: evt_boj_ycc_2022
@@ -1173,6 +1418,9 @@ events:
     description: >
       Bank of Japan unexpectedly widens its yield-curve-control band; JGB yields and the yen
       jump, global duration sells off in sympathy.
+    sources:
+      - "https://think.ing.com/snaps/bank-of-japan-surprise-surprise-surprise"
+      - "https://www.spglobal.com/market-intelligence/en/news-insights/articles/2022/12/japan-central-bank-s-unexpected-policy-change-offers-little-succor-to-lenders-73573559"
     curation_status: draft
 
   - event_id: evt_boj_exit_2024
@@ -1185,6 +1433,9 @@ events:
     description: >
       Bank of Japan exits negative rates and YCC after months of signalling; the yen weakens
       and markets absorb it calmly — anticipated-regime-change case.
+    sources:
+      - "https://www.japantimes.co.jp/business/2024/03/19/boj-ends-negative-rates"
+      - "https://www.axios.com/2024/03/19/japan-bank-negative-interest-rate-hike"
     curation_status: draft
 
   - event_id: evt_boj_hike_2024
@@ -1199,6 +1450,9 @@ events:
       the yen strengthens.
     notes: >
       Source event of E-0016.
+    sources:
+      - "https://www.boj.or.jp/en/mopo/mpmdeci/state_2024/k240731a.htm"
+      - "https://think.ing.com/snaps/bank-of-japan-surprise-15bp-hike-and-gradual-tapering-of-jgb-purchases"
     curation_status: draft
 
   - event_id: evt_yen_unwind_2024
@@ -1214,6 +1468,9 @@ events:
       within weeks.
     notes: >
       Fast-reversal profile — window comparison (±5td vs 1m) is the point.
+    sources:
+      - "https://www.cityam.com/how-the-bank-of-japan-fuelled-the-market-rout/"
+      - "https://bnnbloomberg.ca/investing/2024/08/05/64-trillion-stock-wipeout-has-traders-fearing-great-unwind-is-just-starting"
     curation_status: draft
 
   # ──────────────────── INFLATION AND MACRO SURPRISES ───────────────────────────────
@@ -1231,6 +1488,9 @@ events:
     notes: >
       Weak US payrolls on 2010-06-04 fall inside the five-session window.
     references: [venditti_veronese_2020]
+    sources:
+      - "https://money.cnn.com/2010/06/01/markets/markets_newyork/index.htm"
+      - "https://www.csmonitor.com/Money/2010/0604/Dow-plunges-below-10000-amid-bad-news-on-euro-and-US-jobs"
     curation_status: draft
 
   - event_id: evt_growth_rebound_2011
@@ -1246,6 +1506,9 @@ events:
     notes: >
       One of the few cleanly identified upside risk-sentiment days.
     references: [venditti_veronese_2020]
+    sources:
+      - "https://money.cnn.com/2011/09/07/markets/markets_newyork/index.htm"
+      - "https://m.washingtontimes.com/news/2011/sep/7/stocks-recover-german-court-backs-bailouts/"
     curation_status: draft
 
   - event_id: evt_weak_payrolls_2012
@@ -1259,6 +1522,9 @@ events:
       Weak US payrolls and euro-area fears drive a risk-off session; identified risk-sentiment
       day late in the euro crisis.
     references: [venditti_veronese_2020]
+    sources:
+      - "https://money.cnn.com/2012/06/01/investing/stocks-markets/index.htm"
+      - "https://www.npr.org/transcripts/154170179"
     curation_status: draft
 
   - event_id: evt_growth_scare_aug2019
@@ -1272,6 +1538,9 @@ events:
       The 2-year/10-year Treasury curve inverts amid trade-war escalation; equities fall on
       recession fears. An identified risk-sentiment day.
     references: [venditti_veronese_2020]
+    sources:
+      - "https://www.axios.com/2019/08/14/stock-market-recession-fears-inverted-yield-curve"
+      - "https://www.marketplace.org/story/2019/08/14/dow-slumps-800-points-after-bonds-flash-recession-warning"
     curation_status: draft
 
   - event_id: evt_cpi_shock_2022
@@ -1289,6 +1558,9 @@ events:
       Equities and bonds fell together: the equity-bond correlation in an inflation regime.
       Reports on 2022-06-13 that the Fed would raise rates by 75bp drove the next session's
       fall.
+    sources:
+      - "https://fortune.com/2022/06/10/us-inflation-accelerates-may-8-6-40-year-high/"
+      - "https://www.nbcnews.com/news/amp/rcna32950"
     curation_status: draft
 
   - event_id: evt_cpi_downside_2022
@@ -1301,6 +1573,9 @@ events:
     description: >
       US CPI comes in below expectations; equities rally strongly and Treasury yields fall. A
       clean positive macro surprise.
+    sources:
+      - "https://www.npr.org/2022/11/10/1135755585/inflation-prices-october-stocks-economy"
+      - "https://www.bnnbloomberg.ca/u-s-stocks-skyrocket-in-best-post-cpi-day-on-record-1.1844190"
     curation_status: draft
 
   # ──────────────────── ENERGY AND COMMODITIES ──────────────────────────────────────
@@ -1317,6 +1592,12 @@ events:
       Arab OPEC members embargo oil exports to the West; oil prices quadruple over months —
       the archetypal supply-scarcity shock, stagflationary transmission.
     references: [zhang_2026_rand_typology]
+    anchor_note: >
+      OAPEC announced the production cuts on 17 October; the full embargo on the United States
+      followed on 19-20 October, inside the window.
+    sources:
+      - "https://www.federalreservehistory.org/essays/oil-shock-of-1973-74"
+      - "https://history.state.gov/historicaldocuments/frus1969-76v25/d200"
     curation_status: draft
 
   - event_id: evt_opec_nocut_2014
@@ -1336,6 +1617,9 @@ events:
     notes: >
       Oil-down event whose worst factor damage lands in HY energy credit at the 1m-3m windows
       — a secondary-propagation showcase.
+    sources:
+      - "https://www.npr.org/sections/thetwo-way/2014/11/27/367013836/opec-holds-production-steady-signaling-lower-fuel-prices"
+      - "https://www.rferl.org/a/opec-production-level/26714780.html"
     curation_status: draft
 
   - event_id: evt_oil_price_war_2020
@@ -1348,9 +1632,15 @@ events:
     description: >
       OPEC+ talks collapse and Saudi Arabia raises output; oil falls sharply and US equities
       trigger circuit breakers. A supply glut on top of the pandemic demand shock.
+    anchor_note: >
+      OPEC+ talks collapsed on Friday 6 March and Saudi Arabia cut its selling prices over the
+      weekend; Monday 9 March was the first session to trade on it.
     notes: >
       Two shock types in one window, decomposed in venditti_veronese_2020.
     references: [alotaibi_morales_2022, venditti_veronese_2020]
+    sources:
+      - "https://www.bnnbloomberg.ca/oil-slammed-by-price-war-and-virus-in-worst-loss-since-1991-1.1402231"
+      - "https://www.npr.org/2020/03/09/813763805/stocks-continue-downward-slide-now-greased-by-oil-prices"
     curation_status: draft
 
   - event_id: evt_opec_cut_2020
@@ -1369,6 +1659,9 @@ events:
       Credit spreads were narrowing after the Fed announced corporate credit facilities on
       2020-04-09.
     references: [alotaibi_morales_2022]
+    sources:
+      - "https://www.spglobal.com/platts/en/market-insights/latest-news/oil/041220-opec-finalizes-oil-cut-deal-halting-a-bruising-price-war-but-coronavirus-pain-to-linger"
+      - "https://www.npr.org/2020/04/12/831261657/as-demand-for-oil-dries-up-opec-and-allies-agree-to-historic-cuts-in-output"
     curation_status: draft
 
   - event_id: evt_wti_negative_2020
@@ -1382,6 +1675,9 @@ events:
       Front-month WTI futures settle below zero as storage runs out near contract expiry;
       broad market impact is modest.
     references: [alotaibi_morales_2022]
+    sources:
+      - "https://www.eia.gov/TodayinEnergy/detail.php?id=43495"
+      - "https://www.cftc.gov/node/234886"
     curation_status: draft
 
   - event_id: evt_evergiven_2021
@@ -1394,6 +1690,12 @@ events:
     description: >
       Container ship grounds in the Suez Canal blocking transit for six days; shipping rates
       and some supply chains affected, negligible broad factor impact.
+    anchor_note: >
+      The ship grounded on the morning of Tuesday 23 March; the blockage was widely reported,
+      and priced, on 24 March.
+    sources:
+      - "https://www.spglobal.com/platts/en/market-insights/latest-news/oil/032421-suez-canal-blockage-sends-ripples-through-global-commodity-markets"
+      - "https://www.spglobal.com/market-intelligence/en/news-insights/research/suez-canal-blockage-supply-chain-vulnerability"
     curation_status: draft
 
   - event_id: evt_nordstream_halt_2022
@@ -1413,6 +1715,9 @@ events:
       Dutch TTF gas is not in the open data; the monthly World Bank European gas price
       (CM_GAS_EUROPE) and Brent, equity and FX moves are the available proxies.
     references: [fetzer_2026_firms_real_time]
+    sources:
+      - "https://icis.com/explore/resources/news/2022/09/02/10802070/breaking-news-nord-stream-1-gas-flows-to-europe-to-remain-suspended-indefinitely-russia-s-gazprom"
+      - "https://www.intellinews.com/russia-s-indefinite-closure-of-nord-stream-1-triggers-another-price-spike-255423/"
     curation_status: draft
 
   # ──────────────────── PANDEMIC AND HEALTH ─────────────────────────────────────────
@@ -1429,6 +1734,9 @@ events:
       impact mild and short-lived.
     notes: >
       The run-up to the Iraq war falls inside the five-session window.
+    sources:
+      - "https://www.who.int/emergencies/disease-outbreak-news/item/2003_03_12-en"
+      - "https://repository.hku.hk/bitstream/10722/88855/1/content.pdf"
     curation_status: draft
 
   - event_id: evt_ebola_2014
@@ -1445,6 +1753,9 @@ events:
       The CDC confirmed the case on the evening of 2014-09-30; anchor is 2014-10-01.
     notes: >
       High headline salience, near-zero market footprint.
+    sources:
+      - "https://archive.cdc.gov/www_cdc_gov/media/releases/2014/s0930-ebola-confirmed-case.html"
+      - "https://marketrealist.com/2014/10/why-ebola-scare-led-to-a-16-drop-in-airline-index"
     curation_status: draft
 
   - event_id: evt_covid_2020
@@ -1464,6 +1775,9 @@ events:
       initial oil fall attributed to risk sentiment, not demand. The richest compound episode
       in the corpus.
     references: [venditti_veronese_2020, alotaibi_morales_2022, zhang_2026_rand_typology, fetzer_2026_firms_real_time]
+    sources:
+      - "https://www.npr.org/2020/02/24/808811280/stocks-fall-sharply-on-coronavirus-fears"
+      - "https://www.pbs.org/newshour/economy/stocks-plunge-on-fears-of-novel-coronavirus-spreading"
     curation_status: draft
 
   - event_id: evt_who_pandemic_2020
@@ -1479,6 +1793,9 @@ events:
     notes: >
       The US ban on travel from Europe was announced on the evening of 2020-03-11; the next
       session's fall reflects both.
+    sources:
+      - "https://www.aljazeera.com/economy/2020/03/11/dow-falls-1400-points-as-pandemic-fears-end-11-year-bull-run/"
+      - "https://www.bloomberg.com/news/articles/2020-03-10/stock-rally-to-build-in-asia-after-strong-wall-st-markets-wrap"
     curation_status: draft
 
   - event_id: evt_vaccine_day_2020
@@ -1494,6 +1811,9 @@ events:
       signature is across sectors rather than in the overall market.
     notes: >
       The strongest sector-level event in the corpus, and an upside observation.
+    sources:
+      - "https://www.bloomberg.com/news/articles/2020-11-09/ridiculed-value-stock-bets-looking-brilliant-on-vaccine-progress"
+      - "https://www.cnbc.com/2020/11/10/this-changes-everything-what-the-vaccine-news-could-mean-for-markets-in-2021.html"
     curation_status: draft
 
   - event_id: evt_omicron_2021
@@ -1506,6 +1826,12 @@ events:
     description: >
       Announcement of the Omicron variant triggers a holiday-thinned selloff, with oil and
       travel stocks hit hardest; most of the move reverses within weeks.
+    anchor_note: >
+      Friday 26 November was a half session after Thanksgiving; Asian and European markets moved
+      the same day.
+    sources:
+      - "https://www.pbs.org/newshour/economy/stocks-sink-on-new-covid-variant-dow-loses-905-points"
+      - "https://www.npr.org/2021/11/25/1059272133/new-covid-19-variant-in-south-africa-raises-concern"
     curation_status: draft
 
 
@@ -1539,8 +1865,14 @@ events:
       A major earthquake destroys much of Kobe, a large port city; Japanese markets fall in
       the following days, and losses on Nikkei futures contribute to the collapse of Barings
       in February.
+    anchor_note: >
+      The quake struck at 05:46 JST on 17 January (20:46 UTC on 16 January); the Nikkei's
+      sharpest fall came on 23 January, inside the window.
     notes: >
       Small footprint at US and global factor level.
+    sources:
+      - "https://www.nippon.com/en/articles/-/17662"
+      - "https://www.fool.com/investing/international/2011/03/15/revisiting-the-1995-kobe-earthquake.aspx"
     curation_status: draft
 
   - event_id: evt_katrina_2005
@@ -1558,6 +1890,9 @@ events:
       ngfs_2024_acute_physical (Box 5) describes how Federal Reserve staff revised their
       estimate of Katrina's impact across successive forecast rounds.
     references: [ngfs_2024_acute_physical, zhang_2026_rand_typology]
+    sources:
+      - "https://www.everycrsreport.com/files/20050831_RS22233_26203667a9cf249b2a5145fd24b0eaff417dedf2.html"
+      - "https://www.ogj.com/general-interest/article/17242906/market-watchenergy-prices-seesaw-as-katrina-fools-markets"
     curation_status: draft
 
   - event_id: evt_christchurch_2011
@@ -1575,6 +1910,9 @@ events:
       ngfs_2024_acute_physical, Box 4. A large local catastrophe with no global market
       footprint.
     references: [ngfs_2024_acute_physical]
+    sources:
+      - "https://www.rnz.co.nz/news/business/69228/investors-nervous-over-quake-cost"
+      - "https://www.rbnz.govt.nz/hub/news/2011/03/news-release-announcing-mps-for-march-2011"
     curation_status: draft
 
   - event_id: evt_tohoku_2011
@@ -1589,6 +1927,12 @@ events:
       crisis; Japanese equities fall sharply, autos and electronics supply chains are
       disrupted for months, and yen strength leads to coordinated G7 intervention.
     references: [ngfs_2024_acute_physical]
+    anchor_note: >
+      The quake struck at 14:46 JST on Friday 11 March, near the Tokyo close; the Nikkei's main
+      falls came on 14 and 15 March and the G7 intervened on the yen on 18 March.
+    sources:
+      - "https://www.meti.go.jp/english/report/downloadfiles/2011WhitePaper/1-4.pdf"
+      - "https://troweprice.com/institutional/ac/en/insights/articles/2020/q2/a-potential-bounce-back-story-from-a-natural-disaster-na.html"
     curation_status: draft
 
   - event_id: evt_thailand_floods_2011
@@ -1604,6 +1948,9 @@ events:
       technology hardware supply chains are disrupted into 2012. A slow-onset sectoral supply
       shock.
     references: [ngfs_2024_acute_physical]
+    sources:
+      - "https://www.techpowerup.com/153454/wd-reports-impact-on-hdd-production-due-to-severe-flooding-in-thailand?cp=1"
+      - "https://spectrum.ieee.org/computing/hardware/the-lessons-of-thailands-flood"
     curation_status: draft
 
   - event_id: evt_sandy_2012
@@ -1620,6 +1967,9 @@ events:
       Landfall on 2012-10-29; US equity markets closed on 2012-10-29 and 2012-10-30, so
       equity's first session is 2012-10-31.
     references: [ngfs_2024_acute_physical]
+    sources:
+      - "https://www.npr.org/2012/10/30/163960661/new-york-stock-exchange-to-reopen-wednesday"
+      - "https://treasuryandrisk.com/2012/11/02/sandy-shows-wall-street-no-less-vulnerable"
     curation_status: draft
 
   - event_id: evt_harvey_2017
@@ -1635,6 +1985,9 @@ events:
       instructive crude/products divergence.
     anchor_note: >
       Landfall late on Friday 2017-08-25; anchor is Monday 2017-08-28.
+    sources:
+      - "https://www.eia.gov/todayinenergy/detail.php?id=32852"
+      - "https://www.stlouisfed.org/on-the-economy/2017/september/three-reasons-gas-prices-spiked-hurricane-harvey"
     curation_status: draft
 
   - event_id: evt_texas_freeze_2021
@@ -1652,6 +2005,9 @@ events:
       US markets were closed for Presidents' Day on 2021-02-15, so US series first move on
       2021-02-16.
     references: [ngfs_2024_acute_physical]
+    sources:
+      - "https://www.iea.org/commentaries/severe-power-cuts-in-texas-highlight-energy-security-risks-related-to-extreme-weather-events"
+      - "https://publications.anl.gov/anlpubs/2021/07/169454.pdf"
     curation_status: draft
 
   - event_id: evt_pakistan_floods_2022
@@ -1666,6 +2022,9 @@ events:
       economic cost, negligible developed-market factor impact.
     notes: >
       Honest-zero at DM factor grain; the description should not imply otherwise.
+    sources:
+      - "https://reliefweb.int/report/pakistan/pakistan-asia-pacific-monsoon-floods-emergency-appeal-no-mdrpk023"
+      - "https://www.brookings.edu/articles/pakistan-floods"
     curation_status: draft
 
   - event_id: evt_la_wildfires_2025
@@ -1679,6 +2038,9 @@ events:
       Wildfires across Los Angeles cause very large insured losses; insurers and California
       utilities fall, with limited broad market impact.
     references: [ngfs_2024_acute_physical]
+    sources:
+      - "https://www.verisk.com/company/newsroom/verisk-estimates-industry-insured-losses-for-the-palisades-and-eaton-fires-will-fall-between-usd-28-billion-and-usd-35-billion/"
+      - "https://theinsurer.com/ti/analysis/reinsurance-stocks-down-on-la-wildfire-fears-2025-01-13"
     curation_status: draft
 
   # ──────────────────── POLICY, SYMBOLIC AND ELECTIONS ──────────────────────────────
@@ -1693,6 +2055,9 @@ events:
     description: >
       Scotland votes to remain in the UK; sterling and gilts rally modestly as the break-up
       tail closes — anticipated-event resolution.
+    sources:
+      - "https://www.rte.ie/news/business/2014/0919/644833-pound-scotland"
+      - "https://www.malaymail.com/news/money/2014/09/19/pound-heads-for-biggest-two-day-jump-as-scotland-votes-no/748593"
     curation_status: draft
 
   - event_id: evt_brexit_2016
@@ -1709,6 +2074,9 @@ events:
     notes: >
       The FTSE 100 vs FTSE 250 divergence shows currency exposure dominating sector exposure.
     references: [venditti_veronese_2020, fetzer_2026_firms_real_time]
+    sources:
+      - "https://www.business-standard.com/article/reuters/world-stocks-tumble-as-britain-votes-for-eu-exit-116062401163_1.html"
+      - "https://japantimes.co.jp/news/2016/06/24/world/politics-diplomacy-world/following-brexit-referendum-cameron-says-he-will-step-down-by-october"
     curation_status: draft
 
   - event_id: evt_us_election_2016
@@ -1722,6 +2090,9 @@ events:
       Trump wins against polling expectations; futures crash overnight then reverse into a
       reflation rally — banks, small caps and yields up, an intraday sign flip ending as
       sector rotation.
+    sources:
+      - "https://content.naic.org/sites/default/files/naic_archive/Markets%20React%20to%20Surprise%20U.pdf"
+      - "https://wolfstreet.com/2016/11/09/this-is-what-happened-to-the-trump-crash"
     curation_status: draft
 
   - event_id: evt_uk_election_2019
@@ -1734,6 +2105,9 @@ events:
     description: >
       Decisive Conservative majority ends Brexit-deadlock uncertainty; sterling and domestic
       UK equities rally sharply.
+    sources:
+      - "https://morningstar.co.uk/uk/news/198214/election-2019-ftse-250-hits-record-but-brexit-looms.aspx"
+      - "https://www.trustnet.com/news/7461046/fund/sectors"
     curation_status: draft
 
   - event_id: evt_us_election_2020
@@ -1746,6 +2120,9 @@ events:
     description: >
       Contested-count risk resolves into a divided-government rally; equities up strongly
       through the week — anticipated tail risk failing to materialise.
+    sources:
+      - "https://cheddar.com/media/stocks-stock-markets-nov-4-2020"
+      - "https://www.axios.com/2020/11/05/the-no-wave-rally-begins"
     curation_status: draft
 
   - event_id: evt_juneteenth_2021
@@ -1760,6 +2137,9 @@ events:
       symbolic non-event.
     notes: >
       A purely symbolic event, kept as the benchmark for no market impact.
+    sources:
+      - "https://bidenwhitehouse.archives.gov/briefing-room/legislation/2021/06/17/bill-signed-s-475/"
+      - "https://www.nbcnews.com/politics/white-house/biden-signs-law-bill-establishing-juneteenth-federal-holiday-n1271213"
     curation_status: draft
 
   - event_id: evt_truss_resignation_2022
@@ -1772,6 +2152,9 @@ events:
     description: >
       Truss resigns after the mini-budget crisis; gilts and sterling rally as fiscal
       credibility risk unwinds.
+    sources:
+      - "https://www.proactiveinvestors.co.uk/companies/news/995979/pound-spikes-and-gilts-rally-as-liz-truss-resigns-as-pm-995979.html"
+      - "https://www.cnbc.com/2022/10/20/uk-prime-minister-liz-truss-resigns-after-failed-budget-and-market-turmoil.html"
     curation_status: draft
 
   - event_id: evt_french_election_2024
@@ -1784,6 +2167,12 @@ events:
     description: >
       Surprise dissolution of the French National Assembly; OAT-Bund spreads widen sharply,
       French banks fall, contagion beyond France limited.
+    anchor_note: >
+      Macron called the election on the evening of Sunday 9 June; Monday 10 June was the first
+      session.
+    sources:
+      - "https://www.dailymaverick.co.za/article/2024-06-10-french-markets-slide-as-nation-plunged-into-political-turmoil/"
+      - "https://www.bloomberg.com/news/articles/2024-06-14/macron-election-call-sends-french-markets-to-worst-week-in-years"
     curation_status: draft
 
   - event_id: evt_uk_election_2024
@@ -1796,6 +2185,9 @@ events:
     description: >
       Labour wins a large anticipated majority; gilts and sterling barely move — a fully
       priced political transition.
+    sources:
+      - "https://www.rte.ie/news/business/2024/0705/1458340-sterling-movements"
+      - "https://www.hermes-investment.com/be/fr/professional/?p=10365"
     curation_status: draft
 
   - event_id: evt_us_election_2024
@@ -1808,6 +2200,9 @@ events:
     description: >
       A decisive result lands overnight; the dollar, Treasury yields, banks and small caps
       rise, repeating the 2016 sector pattern in compressed form.
+    sources:
+      - "https://www.kitco.com/news/off-the-wire/2024-11-06/trump-presidency-lifts-wall-st-record-high-dollar-treasury-yields"
+      - "https://global.morningstar.com/en-ca/markets/stocks-dollar-bitcoin-rise-trump-wins-second-term"
     curation_status: draft
 
 
@@ -1845,6 +2240,9 @@ events:
       China announces retaliatory tariffs as the trade war turns concrete; equities fall,
       soybeans and exposed industrials hit — identified risk-sentiment day.
     references: [venditti_veronese_2020]
+    sources:
+      - "https://www.fas.usda.gov/data/china-china-imposes-additional-tariffs-selected-us-origin-products"
+      - "https://m.washingtontimes.com/news/2018/apr/2/white-house-trump-will-push-back-china-over-trade/"
     curation_status: draft
 
   - event_id: evt_tariff_tweets_may2019
@@ -1861,6 +2259,9 @@ events:
       Two ECB-identified dates (05-23, 05-31) merged into one episode entry — windows overlap;
       splitting them double-counts.
     references: [venditti_veronese_2020]
+    sources:
+      - "https://www.bnnbloomberg.ca/stocks-slump-as-u-s-china-trade-worries-deepen-1.1262849"
+      - "https://news.yahoo.com/stock-market-news-may-24-134301365.html"
     curation_status: draft
 
   - event_id: evt_liberation_day_2025
@@ -1878,6 +2279,9 @@ events:
       Announced after close 04-02; anchor 04-03.
     notes: >
       Treasuries failed to hedge the equity fall.
+    sources:
+      - "https://www.pbs.org/newshour/economy/u-s-stock-market-tumbles-the-day-after-trumps-major-tariff-announcement"
+      - "https://www.axios.com/2025/04/03/stock-market-tariffs-trump-trade-war?stream=top"
     curation_status: draft
 
   - event_id: evt_tariff_pause_2025
@@ -1890,8 +2294,14 @@ events:
     description: >
       A sudden 90-day pause on most of the new US tariffs; equities post one of their largest
       one-day gains. A policy-reversal shock.
+    anchor_note: >
+      The pause was posted at about 13:18 ET on 9 April, mid-session; markets in Asia and Europe
+      traded it on 10 April.
     notes: >
       A large upside observation.
+    sources:
+      - "https://www.pbs.org/newshour/economy/u-s-stocks-shoot-to-historic-gains-after-trump-pauses-most-of-his-tariffs"
+      - "https://finance.yahoo.com/news/futures-struggle-trumps-reciprocal-tariffs-094400028.html"
     curation_status: draft
 
 
@@ -1931,6 +2341,9 @@ events:
     anchor_note: >
       Anchor is Black Monday, 1929-10-28; the pre-event window includes Black Thursday,
       1929-10-24.
+    sources:
+      - "https://www.federalreservehistory.org/essays/stock-market-crash-of-1929"
+      - "https://history.com/articles/what-caused-the-stock-market-crash-of-1929"
     curation_status: draft
 
   - event_id: evt_black_monday_1987
@@ -1944,6 +2357,9 @@ events:
       US equities suffer their largest one-day fall, amplified by portfolio-insurance selling,
       with limited real-economy aftermath.
     references: [alotaibi_morales_2022]
+    sources:
+      - "https://www.federalreservehistory.org/essays/stock-market-crash-of-1987"
+      - "https://www.federalreserve.gov/Pubs/feds/2007/200713/index.html"
     curation_status: draft
 
   - event_id: evt_dotcom_reversal_2000
@@ -1959,6 +2375,9 @@ events:
       a dated shock — event-study windows fit poorly.
     notes: >
       A regime change rather than a dated shock; event windows fit it poorly.
+    sources:
+      - "https://moneyweek.com/430172/10-march-2000-the-dotcom-bubble-peaks"
+      - "https://money.cnn.com/2003/03/07/technology/nasdaq/index.htm"
     curation_status: draft
 
   - event_id: evt_flash_crash_2010
@@ -1974,6 +2393,9 @@ events:
     notes: >
       Microstructure event — daily windows understate it by construction; useful as a
       confidence-honesty case, not a magnitude analogue.
+    sources:
+      - "https://www.cftc.gov/MarketReports/StaffReportonMay6MarketEvents/staffreport050610marketevents.html"
+      - "https://www.sec.gov/news/speech/2010/spch101310geb.htm"
     curation_status: draft
 
   - event_id: evt_volmageddon_2018
@@ -1990,6 +2412,9 @@ events:
     notes: >
       The equity/credit divergence is a secondary-propagation discipline case — an equity
       shock whose conditional credit move was genuinely small.
+    sources:
+      - "https://www.bis.org/publ/qtrpdf/r_qt1803t.htm"
+      - "https://money.cnn.com/2018/02/05/investing/stock-market-today-dow-jones/"
     curation_status: draft
 
   - event_id: evt_repo_spike_2019
@@ -2005,6 +2430,9 @@ events:
     notes: >
       Category-vs-impact discipline case — credit_supply type, near-zero factor footprint. The
       Abqaiq attack (2019-09-16) falls on the session before the anchor.
+    sources:
+      - "https://www.federalreserve.gov/econres/notes/feds-notes/what-happened-in-money-markets-in-september-2019-20200227.html"
+      - "https://www.financialresearch.gov/the-ofr-blog/2023/04/25/ofr-identifies-factors-that-may-have-contributed-to-the-2019-spike-in-repo-rates/"
     curation_status: draft
 
   - event_id: evt_gamestop_2021
@@ -2041,6 +2469,9 @@ events:
     notes: >
       Sector-vs-factor grain showcase — portfolio impact depends almost entirely on position-
       level exposure, not broad factors.
+    sources:
+      - "https://www.bloomberg.com/news/articles/2025-01-27/asml-sinks-as-china-ai-startup-triggers-panic-in-tech-stocks"
+      - "https://www.statista.com/chart/26779/biggest-single-day-market-cap-losses"
     curation_status: draft
 
   - event_id: evt_crash_1937
