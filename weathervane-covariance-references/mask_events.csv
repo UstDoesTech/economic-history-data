@@ -1,0 +1,394 @@
+frequency,mask,event_id,window_start,window_end
+daily and weekly,stress,evt_crash_1929,1929-10-28,1930-01-21
+daily and weekly,stress,evt_creditanstalt_1931,1931-05-11,1931-07-24
+daily and weekly,stress,evt_pearl_harbor_1941,1941-12-08,1942-01-02
+daily and weekly,stress,evt_cuban_missile_1962,1962-10-23,1962-11-21
+daily and weekly,stress,evt_opec_1973,1973-10-17,1974-01-16
+daily and weekly,stress,evt_volcker_1979,1979-10-08,1979-11-05
+daily and weekly,stress,evt_black_monday_1987,1987-10-19,1987-11-16
+daily and weekly,stress,evt_kuwait_1990,1990-08-02,1990-08-30
+daily and weekly,stress,evt_bond_massacre_1994,1994-02-04,1994-05-03
+daily and weekly,stress,evt_asian_contagion_1997,1997-10-27,1998-01-21
+daily and weekly,stress,evt_russia_ltcm_1998,1998-08-17,1998-11-11
+daily and weekly,stress,evt_brazil_devaluation_1999,1999-01-13,1999-04-09
+daily and weekly,stress,evt_september11_2001,2001-09-11,2001-10-09
+daily and weekly,stress,evt_bnp_freeze_2007,2007-08-09,2007-11-05
+daily and weekly,stress,evt_northern_rock_2007,2007-09-14,2007-10-12
+daily and weekly,stress,evt_bear_stearns_2008,2008-03-17,2008-04-14
+daily and weekly,stress,evt_lehman_2008,2008-09-15,2008-12-10
+daily and weekly,stress,evt_tarp_rejection_2008,2008-09-29,2008-10-27
+daily and weekly,stress,evt_gfc_trough_2009,2009-02-17,2009-03-17
+daily and weekly,stress,evt_gfc_relapse_2009,2009-04-20,2009-05-18
+daily and weekly,stress,evt_dubai_world_2009,2009-11-26,2009-12-24
+daily and weekly,stress,evt_greece_2010,2010-04-23,2010-07-20
+daily and weekly,stress,evt_flash_crash_2010,2010-05-06,2010-06-03
+daily and weekly,stress,evt_weak_growth_jun2010,2010-06-01,2010-06-29
+daily and weekly,stress,evt_tohoku_2011,2011-03-11,2011-04-08
+daily and weekly,stress,evt_us_downgrade_2011,2011-08-08,2011-09-05
+daily and weekly,stress,evt_euro_crisis_aug2011,2011-08-18,2011-09-15
+daily and weekly,stress,evt_weak_payrolls_2012,2012-06-01,2012-06-29
+daily and weekly,stress,evt_cyprus_2013,2013-03-18,2013-04-15
+daily and weekly,stress,evt_taper_tantrum_2013,2013-05-22,2013-06-19
+daily and weekly,stress,evt_crimea_2014,2014-03-03,2014-03-31
+daily and weekly,stress,evt_greek_referendum_2015,2015-06-29,2015-07-27
+daily and weekly,stress,evt_china_deval_2015,2015-08-11,2015-09-08
+daily and weekly,stress,evt_credit_trough_2016,2016-02-11,2016-03-10
+daily and weekly,stress,evt_brexit_2016,2016-06-24,2016-07-22
+daily and weekly,stress,evt_volmageddon_2018,2018-02-05,2018-03-05
+daily and weekly,stress,evt_trade_war_2018,2018-04-02,2018-04-30
+daily and weekly,stress,evt_turkey_lira_2018,2018-08-10,2018-09-07
+daily and weekly,stress,evt_dec2018_hike,2018-12-19,2019-01-16
+daily and weekly,stress,evt_tariff_tweets_may2019,2019-05-23,2019-06-20
+daily and weekly,stress,evt_growth_scare_aug2019,2019-08-14,2019-09-11
+daily and weekly,stress,evt_soleimani_2020,2020-01-03,2020-01-31
+daily and weekly,stress,evt_covid_2020,2020-02-24,2020-05-20
+daily and weekly,stress,evt_oil_price_war_2020,2020-03-09,2020-04-06
+daily and weekly,stress,evt_who_pandemic_2020,2020-03-11,2020-04-08
+daily and weekly,stress,evt_fed_emergency_mar2020,2020-03-16,2020-04-13
+daily and weekly,stress,evt_omicron_2021,2021-11-26,2021-12-24
+daily and weekly,stress,evt_ukraine_2022,2022-02-24,2022-05-23
+daily and weekly,stress,evt_cpi_shock_2022,2022-06-10,2022-07-08
+daily and weekly,stress,evt_nordstream_halt_2022,2022-09-05,2022-10-03
+daily and weekly,stress,evt_uk_minibudget_2022,2022-09-23,2022-12-20
+daily and weekly,stress,evt_svb_2023,2023-03-10,2023-06-06
+daily and weekly,stress,evt_credit_suisse_2023,2023-03-20,2023-04-17
+daily and weekly,stress,evt_israel_hamas_2023,2023-10-09,2023-11-06
+daily and weekly,stress,evt_iran_israel_2024,2024-04-15,2024-05-13
+daily and weekly,stress,evt_french_election_2024,2024-06-10,2024-07-08
+daily and weekly,stress,evt_yen_unwind_2024,2024-08-05,2024-09-02
+daily and weekly,stress,evt_liberation_day_2025,2025-04-03,2025-05-01
+daily and weekly,stress,evt_israel_iran_2025,2025-06-13,2025-07-11
+daily and weekly,stress,evt_iran_2026,2026-03-02,2026-05-27
+daily and weekly,stress,evt_hormuz_blockade_2026,2026-04-13,2026-07-08
+daily and weekly,type_credit_supply,evt_creditanstalt_1931,1931-05-11,1931-07-24
+daily and weekly,type_credit_supply,evt_us_bank_holiday_1933,1933-03-15,1933-05-27
+daily and weekly,type_credit_supply,evt_russia_ltcm_1998,1998-08-17,1998-11-11
+daily and weekly,type_credit_supply,evt_bnp_freeze_2007,2007-08-09,2007-11-05
+daily and weekly,type_credit_supply,evt_northern_rock_2007,2007-09-14,2007-10-12
+daily and weekly,type_credit_supply,evt_bear_stearns_2008,2008-03-17,2008-04-14
+daily and weekly,type_credit_supply,evt_lehman_2008,2008-09-15,2008-12-10
+daily and weekly,type_credit_supply,evt_uk_recap_2008,2008-10-13,2008-11-10
+daily and weekly,type_credit_supply,evt_dubai_world_2009,2009-11-26,2009-12-24
+daily and weekly,type_credit_supply,evt_greece_2010,2010-04-23,2010-07-20
+daily and weekly,type_credit_supply,evt_euro_crisis_aug2011,2011-08-18,2011-09-15
+daily and weekly,type_credit_supply,evt_cyprus_2013,2013-03-18,2013-04-15
+daily and weekly,type_credit_supply,evt_credit_trough_2016,2016-02-11,2016-03-10
+daily and weekly,type_credit_supply,evt_uk_minibudget_2022,2022-09-23,2022-12-20
+daily and weekly,type_credit_supply,evt_svb_2023,2023-03-10,2023-06-06
+daily and weekly,type_credit_supply,evt_credit_suisse_2023,2023-03-20,2023-04-17
+daily and weekly,type_demand,evt_opec_nocut_2014,2014-11-27,2014-12-25
+daily and weekly,type_demand,evt_trade_war_2018,2018-04-02,2018-04-30
+daily and weekly,type_demand,evt_covid_2020,2020-02-24,2020-05-20
+daily and weekly,type_demand,evt_oil_price_war_2020,2020-03-09,2020-04-06
+daily and weekly,type_demand,evt_wti_negative_2020,2020-04-20,2020-05-18
+daily and weekly,type_demand,evt_vaccine_day_2020,2020-11-09,2020-12-07
+daily and weekly,type_demand,evt_cpi_shock_2022,2022-06-10,2022-07-08
+daily and weekly,type_demand,evt_cpi_downside_2022,2022-11-10,2022-12-08
+daily and weekly,type_fiscal,evt_tarp_rejection_2008,2008-09-29,2008-10-27
+daily and weekly,type_fiscal,evt_uk_minibudget_2022,2022-09-23,2022-12-20
+daily and weekly,type_fiscal,evt_truss_resignation_2022,2022-10-20,2022-11-17
+daily and weekly,type_fiscal,evt_liberation_day_2025,2025-04-03,2025-05-01
+daily and weekly,type_fiscal,evt_tariff_pause_2025,2025-04-09,2025-05-07
+daily and weekly,type_monetary,evt_uk_gold_exit_1931,1931-09-21,1931-12-05
+daily and weekly,type_monetary,evt_us_bank_holiday_1933,1933-03-15,1933-05-27
+daily and weekly,type_monetary,evt_volcker_1979,1979-10-08,1979-11-05
+daily and weekly,type_monetary,evt_erm_exit_1992,1992-09-16,1992-12-11
+daily and weekly,type_monetary,evt_bond_massacre_1994,1994-02-04,1994-05-03
+daily and weekly,type_monetary,evt_brazil_devaluation_1999,1999-01-13,1999-04-09
+daily and weekly,type_monetary,evt_fed_surprise_cut_2001,2001-01-03,2001-01-31
+daily and weekly,type_monetary,evt_uk_recap_2008,2008-10-13,2008-11-10
+daily and weekly,type_monetary,evt_qe1_expansion_2009,2009-03-18,2009-04-15
+daily and weekly,type_monetary,evt_draghi_2012,2012-07-26,2012-10-22
+daily and weekly,type_monetary,evt_taper_tantrum_2013,2013-05-22,2013-06-19
+daily and weekly,type_monetary,evt_snb_depeg_2015,2015-01-15,2015-02-12
+daily and weekly,type_monetary,evt_ecb_qe_2015,2015-01-22,2015-02-19
+daily and weekly,type_monetary,evt_china_deval_2015,2015-08-11,2015-09-08
+daily and weekly,type_monetary,evt_turkey_lira_2018,2018-08-10,2018-09-07
+daily and weekly,type_monetary,evt_dec2018_hike,2018-12-19,2019-01-16
+daily and weekly,type_monetary,evt_powell_pivot_2019,2019-01-04,2019-02-01
+daily and weekly,type_monetary,evt_fed_emergency_mar2020,2020-03-16,2020-04-13
+daily and weekly,type_monetary,evt_cpi_shock_2022,2022-06-10,2022-07-08
+daily and weekly,type_monetary,evt_fomc_75bp_2022,2022-06-15,2022-07-13
+daily and weekly,type_monetary,evt_boe_intervention_2022,2022-09-28,2022-10-26
+daily and weekly,type_monetary,evt_cpi_downside_2022,2022-11-10,2022-12-08
+daily and weekly,type_monetary,evt_boj_ycc_2022,2022-12-20,2023-01-17
+daily and weekly,type_monetary,evt_boj_hike_2024,2024-07-31,2024-08-28
+daily and weekly,type_monetary,evt_yen_unwind_2024,2024-08-05,2024-09-02
+daily and weekly,type_physical,evt_katrina_2005,2005-08-29,2005-09-26
+daily and weekly,type_physical,evt_tohoku_2011,2011-03-11,2011-04-08
+daily and weekly,type_physical,evt_thailand_floods_2011,2011-10-12,2012-01-06
+daily and weekly,type_physical,evt_harvey_2017,2017-08-28,2017-09-25
+daily and weekly,type_physical,evt_texas_freeze_2021,2021-02-15,2021-03-15
+daily and weekly,type_risk_sentiment,evt_crash_1929,1929-10-28,1930-01-21
+daily and weekly,type_risk_sentiment,evt_pearl_harbor_1941,1941-12-08,1942-01-02
+daily and weekly,type_risk_sentiment,evt_cuban_missile_1962,1962-10-23,1962-11-21
+daily and weekly,type_risk_sentiment,evt_black_monday_1987,1987-10-19,1987-11-16
+daily and weekly,type_risk_sentiment,evt_kuwait_1990,1990-08-02,1990-08-30
+daily and weekly,type_risk_sentiment,evt_desert_storm_1991,1991-01-17,1991-02-14
+daily and weekly,type_risk_sentiment,evt_asian_contagion_1997,1997-10-27,1998-01-21
+daily and weekly,type_risk_sentiment,evt_russia_ltcm_1998,1998-08-17,1998-11-11
+daily and weekly,type_risk_sentiment,evt_dotcom_reversal_2000,2000-03-10,2000-06-06
+daily and weekly,type_risk_sentiment,evt_september11_2001,2001-09-11,2001-10-09
+daily and weekly,type_risk_sentiment,evt_iraq_war_2003,2003-03-20,2003-04-17
+daily and weekly,type_risk_sentiment,evt_lehman_2008,2008-09-15,2008-12-10
+daily and weekly,type_risk_sentiment,evt_tarp_rejection_2008,2008-09-29,2008-10-27
+daily and weekly,type_risk_sentiment,evt_gfc_trough_2009,2009-02-17,2009-03-17
+daily and weekly,type_risk_sentiment,evt_gfc_relapse_2009,2009-04-20,2009-05-18
+daily and weekly,type_risk_sentiment,evt_greece_2010,2010-04-23,2010-07-20
+daily and weekly,type_risk_sentiment,evt_weak_growth_jun2010,2010-06-01,2010-06-29
+daily and weekly,type_risk_sentiment,evt_us_downgrade_2011,2011-08-08,2011-09-05
+daily and weekly,type_risk_sentiment,evt_euro_crisis_aug2011,2011-08-18,2011-09-15
+daily and weekly,type_risk_sentiment,evt_growth_rebound_2011,2011-09-07,2011-10-05
+daily and weekly,type_risk_sentiment,evt_weak_payrolls_2012,2012-06-01,2012-06-29
+daily and weekly,type_risk_sentiment,evt_draghi_2012,2012-07-26,2012-10-22
+daily and weekly,type_risk_sentiment,evt_crimea_2014,2014-03-03,2014-03-31
+daily and weekly,type_risk_sentiment,evt_greek_referendum_2015,2015-06-29,2015-07-27
+daily and weekly,type_risk_sentiment,evt_china_deval_2015,2015-08-11,2015-09-08
+daily and weekly,type_risk_sentiment,evt_credit_trough_2016,2016-02-11,2016-03-10
+daily and weekly,type_risk_sentiment,evt_brexit_2016,2016-06-24,2016-07-22
+daily and weekly,type_risk_sentiment,evt_volmageddon_2018,2018-02-05,2018-03-05
+daily and weekly,type_risk_sentiment,evt_trade_war_2018,2018-04-02,2018-04-30
+daily and weekly,type_risk_sentiment,evt_turkey_lira_2018,2018-08-10,2018-09-07
+daily and weekly,type_risk_sentiment,evt_tariff_tweets_may2019,2019-05-23,2019-06-20
+daily and weekly,type_risk_sentiment,evt_growth_scare_aug2019,2019-08-14,2019-09-11
+daily and weekly,type_risk_sentiment,evt_soleimani_2020,2020-01-03,2020-01-31
+daily and weekly,type_risk_sentiment,evt_covid_2020,2020-02-24,2020-05-20
+daily and weekly,type_risk_sentiment,evt_fed_emergency_mar2020,2020-03-16,2020-04-13
+daily and weekly,type_risk_sentiment,evt_vaccine_day_2020,2020-11-09,2020-12-07
+daily and weekly,type_risk_sentiment,evt_omicron_2021,2021-11-26,2021-12-24
+daily and weekly,type_risk_sentiment,evt_ukraine_2022,2022-02-24,2022-05-23
+daily and weekly,type_risk_sentiment,evt_truss_resignation_2022,2022-10-20,2022-11-17
+daily and weekly,type_risk_sentiment,evt_israel_hamas_2023,2023-10-09,2023-11-06
+daily and weekly,type_risk_sentiment,evt_iran_israel_2024,2024-04-15,2024-05-13
+daily and weekly,type_risk_sentiment,evt_yen_unwind_2024,2024-08-05,2024-09-02
+daily and weekly,type_risk_sentiment,evt_liberation_day_2025,2025-04-03,2025-05-01
+daily and weekly,type_risk_sentiment,evt_tariff_pause_2025,2025-04-09,2025-05-07
+daily and weekly,type_risk_sentiment,evt_israel_iran_2025,2025-06-13,2025-07-11
+daily and weekly,type_risk_sentiment,evt_us_strikes_iran_2025,2025-06-23,2025-07-21
+daily and weekly,type_risk_sentiment,evt_iran_2026,2026-03-02,2026-05-27
+daily and weekly,type_risk_sentiment,evt_iran_ceasefire_2026,2026-04-08,2026-05-06
+daily and weekly,type_supply_scarcity,evt_opec_1973,1973-10-17,1974-01-16
+daily and weekly,type_supply_scarcity,evt_kuwait_1990,1990-08-02,1990-08-30
+daily and weekly,type_supply_scarcity,evt_desert_storm_1991,1991-01-17,1991-02-14
+daily and weekly,type_supply_scarcity,evt_tohoku_2011,2011-03-11,2011-04-08
+daily and weekly,type_supply_scarcity,evt_thailand_floods_2011,2011-10-12,2012-01-06
+daily and weekly,type_supply_scarcity,evt_harvey_2017,2017-08-28,2017-09-25
+daily and weekly,type_supply_scarcity,evt_abqaiq_2019,2019-09-16,2019-10-14
+daily and weekly,type_supply_scarcity,evt_oil_price_war_2020,2020-03-09,2020-04-06
+daily and weekly,type_supply_scarcity,evt_ukraine_2022,2022-02-24,2022-05-23
+daily and weekly,type_supply_scarcity,evt_nordstream_halt_2022,2022-09-05,2022-10-03
+daily and weekly,type_supply_scarcity,evt_redsea_2023,2023-12-18,2024-01-15
+daily and weekly,type_supply_scarcity,evt_israel_iran_2025,2025-06-13,2025-07-11
+daily and weekly,type_supply_scarcity,evt_iran_2026,2026-03-02,2026-05-27
+daily and weekly,type_supply_scarcity,evt_iran_ceasefire_2026,2026-04-08,2026-05-06
+daily and weekly,type_supply_scarcity,evt_hormuz_blockade_2026,2026-04-13,2026-07-08
+daily and weekly,type_symbolic,evt_scottish_ref_2014,2014-09-19,2014-10-17
+daily and weekly,type_symbolic,evt_who_pandemic_2020,2020-03-11,2020-04-08
+daily and weekly,type_uncertainty,evt_september11_2001,2001-09-11,2001-10-09
+daily and weekly,type_uncertainty,evt_flash_crash_2010,2010-05-06,2010-06-03
+daily and weekly,type_uncertainty,evt_brexit_2016,2016-06-24,2016-07-22
+daily and weekly,type_uncertainty,evt_us_election_2016,2016-11-09,2016-12-07
+daily and weekly,type_uncertainty,evt_uk_election_2019,2019-12-13,2020-01-10
+daily and weekly,type_uncertainty,evt_us_election_2020,2020-11-04,2020-12-02
+daily and weekly,type_uncertainty,evt_french_election_2024,2024-06-10,2024-07-08
+daily and weekly,type_uncertainty,evt_us_election_2024,2024-11-06,2024-12-04
+daily and weekly,type_uncertainty,evt_deepseek_2025,2025-01-27,2025-02-24
+monthly,stress,evt_vienna_crash_1873,1873-05-01,1873-07-31
+monthly,type_credit_supply,evt_vienna_crash_1873,1873-05-01,1873-07-31
+monthly,type_risk_sentiment,evt_vienna_crash_1873,1873-05-01,1873-07-31
+monthly,stress,evt_us_panic_1873,1873-09-01,1873-12-31
+monthly,type_credit_supply,evt_us_panic_1873,1873-09-01,1873-12-31
+monthly,stress,evt_crash_1929,1929-11-01,1930-01-31
+monthly,type_risk_sentiment,evt_crash_1929,1929-11-01,1930-01-31
+monthly,stress,evt_creditanstalt_1931,1931-05-01,1931-07-31
+monthly,type_credit_supply,evt_creditanstalt_1931,1931-05-01,1931-07-31
+monthly,type_monetary,evt_uk_gold_exit_1931,1931-09-01,1931-12-31
+monthly,type_credit_supply,evt_us_bank_holiday_1933,1933-03-01,1933-05-31
+monthly,type_monetary,evt_us_bank_holiday_1933,1933-03-01,1933-05-31
+monthly,stress,evt_pearl_harbor_1941,1941-12-01,1941-12-31
+monthly,type_risk_sentiment,evt_pearl_harbor_1941,1941-12-01,1941-12-31
+monthly,stress,evt_cuban_missile_1962,1962-11-01,1962-11-30
+monthly,type_risk_sentiment,evt_cuban_missile_1962,1962-11-01,1962-11-30
+monthly,stress,evt_opec_1973,1973-10-01,1974-01-31
+monthly,type_supply_scarcity,evt_opec_1973,1973-10-01,1974-01-31
+monthly,stress,evt_volcker_1979,1979-10-01,1979-10-31
+monthly,type_monetary,evt_volcker_1979,1979-10-01,1979-10-31
+monthly,stress,evt_black_monday_1987,1987-10-01,1987-11-30
+monthly,type_risk_sentiment,evt_black_monday_1987,1987-10-01,1987-11-30
+monthly,stress,evt_kuwait_1990,1990-08-01,1990-08-31
+monthly,type_risk_sentiment,evt_kuwait_1990,1990-08-01,1990-08-31
+monthly,type_supply_scarcity,evt_kuwait_1990,1990-08-01,1990-08-31
+monthly,type_risk_sentiment,evt_desert_storm_1991,1991-01-01,1991-02-28
+monthly,type_supply_scarcity,evt_desert_storm_1991,1991-01-01,1991-02-28
+monthly,type_monetary,evt_erm_exit_1992,1992-09-01,1992-12-31
+monthly,stress,evt_bond_massacre_1994,1994-02-01,1994-04-30
+monthly,type_monetary,evt_bond_massacre_1994,1994-02-01,1994-04-30
+monthly,stress,evt_asian_contagion_1997,1997-11-01,1998-01-31
+monthly,type_risk_sentiment,evt_asian_contagion_1997,1997-11-01,1998-01-31
+monthly,stress,evt_russia_ltcm_1998,1998-08-01,1998-11-30
+monthly,type_credit_supply,evt_russia_ltcm_1998,1998-08-01,1998-11-30
+monthly,type_risk_sentiment,evt_russia_ltcm_1998,1998-08-01,1998-11-30
+monthly,stress,evt_brazil_devaluation_1999,1999-01-01,1999-04-30
+monthly,type_monetary,evt_brazil_devaluation_1999,1999-01-01,1999-04-30
+monthly,type_risk_sentiment,evt_dotcom_reversal_2000,2000-03-01,2000-05-31
+monthly,type_monetary,evt_fed_surprise_cut_2001,2001-01-01,2001-01-31
+monthly,stress,evt_september11_2001,2001-09-01,2001-10-31
+monthly,type_risk_sentiment,evt_september11_2001,2001-09-01,2001-10-31
+monthly,type_uncertainty,evt_september11_2001,2001-09-01,2001-10-31
+monthly,type_risk_sentiment,evt_iraq_war_2003,2003-03-01,2003-04-30
+monthly,type_physical,evt_katrina_2005,2005-09-01,2005-09-30
+monthly,stress,evt_bnp_freeze_2007,2007-08-01,2007-10-31
+monthly,type_credit_supply,evt_bnp_freeze_2007,2007-08-01,2007-10-31
+monthly,stress,evt_northern_rock_2007,2007-09-01,2007-10-31
+monthly,type_credit_supply,evt_northern_rock_2007,2007-09-01,2007-10-31
+monthly,stress,evt_bear_stearns_2008,2008-03-01,2008-04-30
+monthly,type_credit_supply,evt_bear_stearns_2008,2008-03-01,2008-04-30
+monthly,stress,evt_lehman_2008,2008-09-01,2008-12-31
+monthly,type_credit_supply,evt_lehman_2008,2008-09-01,2008-12-31
+monthly,type_risk_sentiment,evt_lehman_2008,2008-09-01,2008-12-31
+monthly,stress,evt_tarp_rejection_2008,2008-10-01,2008-10-31
+monthly,type_fiscal,evt_tarp_rejection_2008,2008-10-01,2008-10-31
+monthly,type_risk_sentiment,evt_tarp_rejection_2008,2008-10-01,2008-10-31
+monthly,type_credit_supply,evt_uk_recap_2008,2008-10-01,2008-11-30
+monthly,type_monetary,evt_uk_recap_2008,2008-10-01,2008-11-30
+monthly,stress,evt_gfc_trough_2009,2009-02-01,2009-03-31
+monthly,type_risk_sentiment,evt_gfc_trough_2009,2009-02-01,2009-03-31
+monthly,type_monetary,evt_qe1_expansion_2009,2009-03-01,2009-04-30
+monthly,stress,evt_gfc_relapse_2009,2009-04-01,2009-05-31
+monthly,type_risk_sentiment,evt_gfc_relapse_2009,2009-04-01,2009-05-31
+monthly,stress,evt_dubai_world_2009,2009-12-01,2009-12-31
+monthly,type_credit_supply,evt_dubai_world_2009,2009-12-01,2009-12-31
+monthly,stress,evt_greece_2010,2010-05-01,2010-07-31
+monthly,type_credit_supply,evt_greece_2010,2010-05-01,2010-07-31
+monthly,type_risk_sentiment,evt_greece_2010,2010-05-01,2010-07-31
+monthly,stress,evt_flash_crash_2010,2010-05-01,2010-05-31
+monthly,type_uncertainty,evt_flash_crash_2010,2010-05-01,2010-05-31
+monthly,stress,evt_weak_growth_jun2010,2010-06-01,2010-06-30
+monthly,type_risk_sentiment,evt_weak_growth_jun2010,2010-06-01,2010-06-30
+monthly,stress,evt_tohoku_2011,2011-03-01,2011-03-31
+monthly,type_physical,evt_tohoku_2011,2011-03-01,2011-03-31
+monthly,type_supply_scarcity,evt_tohoku_2011,2011-03-01,2011-03-31
+monthly,stress,evt_us_downgrade_2011,2011-08-01,2011-08-31
+monthly,type_risk_sentiment,evt_us_downgrade_2011,2011-08-01,2011-08-31
+monthly,stress,evt_euro_crisis_aug2011,2011-08-01,2011-09-30
+monthly,type_credit_supply,evt_euro_crisis_aug2011,2011-08-01,2011-09-30
+monthly,type_risk_sentiment,evt_euro_crisis_aug2011,2011-08-01,2011-09-30
+monthly,type_risk_sentiment,evt_growth_rebound_2011,2011-09-01,2011-09-30
+monthly,type_physical,evt_thailand_floods_2011,2011-10-01,2012-01-31
+monthly,type_supply_scarcity,evt_thailand_floods_2011,2011-10-01,2012-01-31
+monthly,stress,evt_weak_payrolls_2012,2012-06-01,2012-06-30
+monthly,type_risk_sentiment,evt_weak_payrolls_2012,2012-06-01,2012-06-30
+monthly,type_monetary,evt_draghi_2012,2012-08-01,2012-10-31
+monthly,type_risk_sentiment,evt_draghi_2012,2012-08-01,2012-10-31
+monthly,stress,evt_cyprus_2013,2013-03-01,2013-04-30
+monthly,type_credit_supply,evt_cyprus_2013,2013-03-01,2013-04-30
+monthly,stress,evt_taper_tantrum_2013,2013-05-01,2013-06-30
+monthly,type_monetary,evt_taper_tantrum_2013,2013-05-01,2013-06-30
+monthly,stress,evt_crimea_2014,2014-03-01,2014-03-31
+monthly,type_risk_sentiment,evt_crimea_2014,2014-03-01,2014-03-31
+monthly,type_symbolic,evt_scottish_ref_2014,2014-09-01,2014-10-31
+monthly,type_demand,evt_opec_nocut_2014,2014-12-01,2014-12-31
+monthly,type_monetary,evt_snb_depeg_2015,2015-01-01,2015-02-28
+monthly,type_monetary,evt_ecb_qe_2015,2015-01-01,2015-02-28
+monthly,stress,evt_greek_referendum_2015,2015-07-01,2015-07-31
+monthly,type_risk_sentiment,evt_greek_referendum_2015,2015-07-01,2015-07-31
+monthly,stress,evt_china_deval_2015,2015-08-01,2015-08-31
+monthly,type_monetary,evt_china_deval_2015,2015-08-01,2015-08-31
+monthly,type_risk_sentiment,evt_china_deval_2015,2015-08-01,2015-08-31
+monthly,stress,evt_credit_trough_2016,2016-02-01,2016-03-31
+monthly,type_credit_supply,evt_credit_trough_2016,2016-02-01,2016-03-31
+monthly,type_risk_sentiment,evt_credit_trough_2016,2016-02-01,2016-03-31
+monthly,stress,evt_brexit_2016,2016-07-01,2016-07-31
+monthly,type_risk_sentiment,evt_brexit_2016,2016-07-01,2016-07-31
+monthly,type_uncertainty,evt_brexit_2016,2016-07-01,2016-07-31
+monthly,type_uncertainty,evt_us_election_2016,2016-11-01,2016-11-30
+monthly,type_physical,evt_harvey_2017,2017-09-01,2017-09-30
+monthly,type_supply_scarcity,evt_harvey_2017,2017-09-01,2017-09-30
+monthly,stress,evt_volmageddon_2018,2018-02-01,2018-02-28
+monthly,type_risk_sentiment,evt_volmageddon_2018,2018-02-01,2018-02-28
+monthly,stress,evt_trade_war_2018,2018-04-01,2018-04-30
+monthly,type_demand,evt_trade_war_2018,2018-04-01,2018-04-30
+monthly,type_risk_sentiment,evt_trade_war_2018,2018-04-01,2018-04-30
+monthly,stress,evt_turkey_lira_2018,2018-08-01,2018-08-31
+monthly,type_monetary,evt_turkey_lira_2018,2018-08-01,2018-08-31
+monthly,type_risk_sentiment,evt_turkey_lira_2018,2018-08-01,2018-08-31
+monthly,stress,evt_dec2018_hike,2018-12-01,2019-01-31
+monthly,type_monetary,evt_dec2018_hike,2018-12-01,2019-01-31
+monthly,type_monetary,evt_powell_pivot_2019,2019-01-01,2019-01-31
+monthly,stress,evt_tariff_tweets_may2019,2019-06-01,2019-06-30
+monthly,type_risk_sentiment,evt_tariff_tweets_may2019,2019-06-01,2019-06-30
+monthly,stress,evt_growth_scare_aug2019,2019-08-01,2019-09-30
+monthly,type_risk_sentiment,evt_growth_scare_aug2019,2019-08-01,2019-09-30
+monthly,type_supply_scarcity,evt_abqaiq_2019,2019-09-01,2019-10-31
+monthly,type_uncertainty,evt_uk_election_2019,2019-12-01,2020-01-31
+monthly,stress,evt_soleimani_2020,2020-01-01,2020-01-31
+monthly,type_risk_sentiment,evt_soleimani_2020,2020-01-01,2020-01-31
+monthly,stress,evt_covid_2020,2020-03-01,2020-05-31
+monthly,type_demand,evt_covid_2020,2020-03-01,2020-05-31
+monthly,type_risk_sentiment,evt_covid_2020,2020-03-01,2020-05-31
+monthly,stress,evt_oil_price_war_2020,2020-03-01,2020-03-31
+monthly,type_demand,evt_oil_price_war_2020,2020-03-01,2020-03-31
+monthly,type_supply_scarcity,evt_oil_price_war_2020,2020-03-01,2020-03-31
+monthly,stress,evt_who_pandemic_2020,2020-03-01,2020-03-31
+monthly,type_symbolic,evt_who_pandemic_2020,2020-03-01,2020-03-31
+monthly,stress,evt_fed_emergency_mar2020,2020-03-01,2020-04-30
+monthly,type_monetary,evt_fed_emergency_mar2020,2020-03-01,2020-04-30
+monthly,type_risk_sentiment,evt_fed_emergency_mar2020,2020-03-01,2020-04-30
+monthly,type_demand,evt_wti_negative_2020,2020-04-01,2020-05-31
+monthly,type_uncertainty,evt_us_election_2020,2020-11-01,2020-11-30
+monthly,type_demand,evt_vaccine_day_2020,2020-11-01,2020-11-30
+monthly,type_risk_sentiment,evt_vaccine_day_2020,2020-11-01,2020-11-30
+monthly,type_physical,evt_texas_freeze_2021,2021-02-01,2021-03-31
+monthly,stress,evt_omicron_2021,2021-12-01,2021-12-31
+monthly,type_risk_sentiment,evt_omicron_2021,2021-12-01,2021-12-31
+monthly,stress,evt_ukraine_2022,2022-03-01,2022-05-31
+monthly,type_risk_sentiment,evt_ukraine_2022,2022-03-01,2022-05-31
+monthly,type_supply_scarcity,evt_ukraine_2022,2022-03-01,2022-05-31
+monthly,stress,evt_cpi_shock_2022,2022-06-01,2022-06-30
+monthly,type_demand,evt_cpi_shock_2022,2022-06-01,2022-06-30
+monthly,type_monetary,evt_cpi_shock_2022,2022-06-01,2022-06-30
+monthly,type_monetary,evt_fomc_75bp_2022,2022-06-01,2022-07-31
+monthly,stress,evt_nordstream_halt_2022,2022-09-01,2022-09-30
+monthly,type_supply_scarcity,evt_nordstream_halt_2022,2022-09-01,2022-09-30
+monthly,stress,evt_uk_minibudget_2022,2022-10-01,2022-12-31
+monthly,type_credit_supply,evt_uk_minibudget_2022,2022-10-01,2022-12-31
+monthly,type_fiscal,evt_uk_minibudget_2022,2022-10-01,2022-12-31
+monthly,type_monetary,evt_boe_intervention_2022,2022-10-01,2022-10-31
+monthly,type_fiscal,evt_truss_resignation_2022,2022-10-01,2022-11-30
+monthly,type_risk_sentiment,evt_truss_resignation_2022,2022-10-01,2022-11-30
+monthly,type_demand,evt_cpi_downside_2022,2022-11-01,2022-11-30
+monthly,type_monetary,evt_cpi_downside_2022,2022-11-01,2022-11-30
+monthly,type_monetary,evt_boj_ycc_2022,2022-12-01,2023-01-31
+monthly,stress,evt_svb_2023,2023-03-01,2023-05-31
+monthly,type_credit_supply,evt_svb_2023,2023-03-01,2023-05-31
+monthly,stress,evt_credit_suisse_2023,2023-03-01,2023-04-30
+monthly,type_credit_supply,evt_credit_suisse_2023,2023-03-01,2023-04-30
+monthly,stress,evt_israel_hamas_2023,2023-10-01,2023-10-31
+monthly,type_risk_sentiment,evt_israel_hamas_2023,2023-10-01,2023-10-31
+monthly,type_supply_scarcity,evt_redsea_2023,2023-12-01,2024-01-31
+monthly,stress,evt_iran_israel_2024,2024-04-01,2024-05-31
+monthly,type_risk_sentiment,evt_iran_israel_2024,2024-04-01,2024-05-31
+monthly,stress,evt_french_election_2024,2024-06-01,2024-06-30
+monthly,type_uncertainty,evt_french_election_2024,2024-06-01,2024-06-30
+monthly,type_monetary,evt_boj_hike_2024,2024-08-01,2024-08-31
+monthly,stress,evt_yen_unwind_2024,2024-08-01,2024-08-31
+monthly,type_monetary,evt_yen_unwind_2024,2024-08-01,2024-08-31
+monthly,type_risk_sentiment,evt_yen_unwind_2024,2024-08-01,2024-08-31
+monthly,type_uncertainty,evt_us_election_2024,2024-11-01,2024-11-30
+monthly,type_uncertainty,evt_deepseek_2025,2025-02-01,2025-02-28
+monthly,stress,evt_liberation_day_2025,2025-04-01,2025-04-30
+monthly,type_fiscal,evt_liberation_day_2025,2025-04-01,2025-04-30
+monthly,type_risk_sentiment,evt_liberation_day_2025,2025-04-01,2025-04-30
+monthly,type_fiscal,evt_tariff_pause_2025,2025-04-01,2025-04-30
+monthly,type_risk_sentiment,evt_tariff_pause_2025,2025-04-01,2025-04-30
+monthly,stress,evt_israel_iran_2025,2025-06-01,2025-07-31
+monthly,type_risk_sentiment,evt_israel_iran_2025,2025-06-01,2025-07-31
+monthly,type_supply_scarcity,evt_israel_iran_2025,2025-06-01,2025-07-31
+monthly,type_risk_sentiment,evt_us_strikes_iran_2025,2025-07-01,2025-07-31
+monthly,stress,evt_iran_2026,2026-03-01,2026-05-31
+monthly,type_risk_sentiment,evt_iran_2026,2026-03-01,2026-05-31
+monthly,type_supply_scarcity,evt_iran_2026,2026-03-01,2026-05-31
+monthly,type_risk_sentiment,evt_iran_ceasefire_2026,2026-04-01,2026-04-30
+monthly,type_supply_scarcity,evt_iran_ceasefire_2026,2026-04-01,2026-04-30
+monthly,stress,evt_hormuz_blockade_2026,2026-04-01,2026-07-31
+monthly,type_supply_scarcity,evt_hormuz_blockade_2026,2026-04-01,2026-07-31
