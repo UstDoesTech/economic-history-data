@@ -1,0 +1,199 @@
+{
+ "fixture": "skew_t_valid",
+ "description": "Credit scenario, Baa-Treasury spread, 1 month: the analogues show a longer upside (widening) tail, and the marginal is the one derive.py builds from them. Validates.",
+ "schema_change": "spec distribution block: family value skew_t (df, loc, scale, skew) added alongside t; additive minor version bump",
+ "category": "credit",
+ "factor_id": "CR_US_BAA_10Y",
+ "horizon_window": "1m",
+ "units": "trailing-volatility z (see README)",
+ "marginal": {
+  "family": "skew_t",
+  "df": 5,
+  "loc": 0.849302,
+  "scale": 2.139997,
+  "skew": 0.698763
+ },
+ "evidence": {
+  "method": "weathervane-tail-asymmetry/code/skew_t.py asymmetry_evidence",
+  "seed": 12292581486849111655,
+  "df_for_skew": 5,
+  "analogues": [
+   {
+    "event_id": "evt_archegos_2021",
+    "move_z": -0.821185
+   },
+   {
+    "event_id": "evt_argentina_default_2001",
+    "move_z": -0.057695
+   },
+   {
+    "event_id": "evt_argentina_election_2023",
+    "move_z": -1.21137
+   },
+   {
+    "event_id": "evt_argentina_paso_2019",
+    "move_z": 0.0
+   },
+   {
+    "event_id": "evt_bear_stearns_2008",
+    "move_z": -0.232287
+   },
+   {
+    "event_id": "evt_bnp_freeze_2007",
+    "move_z": 2.27436
+   },
+   {
+    "event_id": "evt_brazil_election_2002",
+    "move_z": -0.405224
+   },
+   {
+    "event_id": "evt_brazil_junk_2015",
+    "move_z": 1.72995
+   },
+   {
+    "event_id": "evt_credit_suisse_2023",
+    "move_z": -0.987771
+   },
+   {
+    "event_id": "evt_credit_trough_2016",
+    "move_z": -2.50047
+   },
+   {
+    "event_id": "evt_cyprus_2013",
+    "move_z": -0.813354
+   },
+   {
+    "event_id": "evt_draghi_2012",
+    "move_z": -0.79823
+   },
+   {
+    "event_id": "evt_dubai_world_2009",
+    "move_z": -1.3945
+   },
+   {
+    "event_id": "evt_euro_crisis_aug2011",
+    "move_z": 1.44071
+   },
+   {
+    "event_id": "evt_fitch_downgrade_2023",
+    "move_z": 0.265349
+   },
+   {
+    "event_id": "evt_french_election_2024",
+    "move_z": 0.666241
+   },
+   {
+    "event_id": "evt_ftx_2022",
+    "move_z": -2.55405
+   },
+   {
+    "event_id": "evt_gfc_relapse_2009",
+    "move_z": -1.97186
+   },
+   {
+    "event_id": "evt_gfc_trough_2009",
+    "move_z": 1.26481
+   },
+   {
+    "event_id": "evt_greece_2010",
+    "move_z": 2.35589
+   },
+   {
+    "event_id": "evt_greek_election_2015",
+    "move_z": -1.38039
+   },
+   {
+    "event_id": "evt_greek_election_jun2012",
+    "move_z": -0.536857
+   },
+   {
+    "event_id": "evt_greek_election_may2012",
+    "move_z": 1.62994
+   },
+   {
+    "event_id": "evt_greek_referendum_2015",
+    "move_z": 0.957304
+   },
+   {
+    "event_id": "evt_italy_election_2013",
+    "move_z": 0.226817
+   },
+   {
+    "event_id": "evt_italy_savona_2018",
+    "move_z": 1.84586
+   },
+   {
+    "event_id": "evt_korea_imf_1997",
+    "move_z": 0.0
+   },
+   {
+    "event_id": "evt_lehman_2008",
+    "move_z": 9.77681
+   },
+   {
+    "event_id": "evt_mexico_peso_1994",
+    "move_z": 0.67509
+   },
+   {
+    "event_id": "evt_moodys_us_2025",
+    "move_z": -0.659014
+   },
+   {
+    "event_id": "evt_northern_rock_2007",
+    "move_z": -2.69121
+   },
+   {
+    "event_id": "evt_russia_ltcm_1998",
+    "move_z": 4.58677
+   },
+   {
+    "event_id": "evt_svb_2023",
+    "move_z": 1.4442
+   },
+   {
+    "event_id": "evt_tarp_rejection_2008",
+    "move_z": 10.3818
+   },
+   {
+    "event_id": "evt_uk_blue_monday_2009",
+    "move_z": -1.17289
+   },
+   {
+    "event_id": "evt_uk_minibudget_2022",
+    "move_z": 1.67846
+   },
+   {
+    "event_id": "evt_uk_recap_2008",
+    "move_z": 2.55324
+   },
+   {
+    "event_id": "evt_us_downgrade_2011",
+    "move_z": 3.16177
+   },
+   {
+    "event_id": "evt_worldcom_2002",
+    "move_z": 1.97029
+   }
+  ],
+  "result": {
+   "n": 39,
+   "center": 0.226817,
+   "downside_scale": 1.512816,
+   "upside_scale": 3.602317,
+   "ratio": 2.3812,
+   "ratio_lo": 1.122148,
+   "ratio_hi": 3.875824,
+   "skew": 0.698763,
+   "sample_skewness": 1.938043,
+   "evidenced": true,
+   "direction": "upside",
+   "n_down": 19,
+   "n_up": 19
+  }
+ },
+ "expected": {
+  "valid": true,
+  "errors": [],
+  "advisories": []
+ }
+}

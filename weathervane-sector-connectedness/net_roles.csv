@@ -1,0 +1,27 @@
+grain,sector,sector_name,role,net,to_others,from_others,window_start,window_end,window_sessions,share_of_rolling_windows_same_sign,rolling_windows,latest_200_net,latest_200_window_start,latest_200_window_end,stability
+sectors14,AGR,"Agriculture, forestry, fishing and hunting",net receiver,-22.5004,32.4969,54.9973,2023-10-30,2026-10-30,754,1.0000,151,-3.5729,2026-01-15,2026-10-30,stable
+sectors14,MNG,Mining,net receiver,-20.4486,38.8576,59.3063,2023-10-30,2026-10-30,754,1.0000,151,-6.6424,2026-01-15,2026-10-30,stable
+sectors14,UTL,Utilities,net receiver,-20.2279,37.1825,57.4104,2023-10-30,2026-10-30,754,1.0000,151,-3.1079,2026-01-15,2026-10-30,stable
+sectors14,CTN,Construction,net receiver,-12.2440,58.2306,70.4747,2023-10-30,2026-10-30,754,0.8609,151,-6.7745,2026-01-15,2026-10-30,stable
+sectors14,MFG,Manufacturing,net transmitter,7.7407,83.9304,76.1897,2023-10-30,2026-10-30,754,0.7417,151,-8.8296,2026-01-15,2026-10-30,mixed
+sectors14,WST,Wholesale trade,net transmitter,14.2619,92.3389,78.0770,2023-10-30,2026-10-30,754,1.0000,151,1.8819,2026-01-15,2026-10-30,stable
+sectors14,RT,Retail trade,net transmitter,0.4436,75.7730,75.3294,2023-10-30,2026-10-30,754,0.4172,151,-8.3187,2026-01-15,2026-10-30,unstable
+sectors14,TPW,Transportation and warehousing,net transmitter,18.6876,98.3702,79.6826,2023-10-30,2026-10-30,754,1.0000,151,11.2014,2026-01-15,2026-10-30,stable
+sectors14,INF,Information,net receiver,-10.0445,62.5104,72.5550,2023-10-30,2026-10-30,754,0.7881,151,-0.4447,2026-01-15,2026-10-30,mixed
+sectors14,FIN,"Finance, insurance, real estate, rental and leasing",net transmitter,29.2068,110.3500,81.1432,2023-10-30,2026-10-30,754,1.0000,151,14.7595,2026-01-15,2026-10-30,stable
+sectors14,PRO,Professional and business services,net transmitter,15.5524,94.8317,79.2793,2023-10-30,2026-10-30,754,1.0000,151,17.5695,2026-01-15,2026-10-30,stable
+sectors14,EH,"Educational services, health care and social assistance",net receiver,-14.7075,53.5846,68.2921,2023-10-30,2026-10-30,754,0.9735,151,-5.6527,2026-01-15,2026-10-30,stable
+sectors14,ES,"Arts, entertainment, recreation, accommodation and food services",net transmitter,5.3073,82.3142,77.0069,2023-10-30,2026-10-30,754,0.6887,151,-0.5291,2026-01-15,2026-10-30,mixed
+sectors14,OS,"Other services, except government",net transmitter,8.9728,86.0104,77.0376,2023-10-30,2026-10-30,754,0.7417,151,-1.5397,2026-01-15,2026-10-30,mixed
+industry12,NoDur,Consumer non-durables,net receiver,-8.4909,50.4688,58.9597,2023-10-30,2026-10-30,754,0.8146,151,9.2305,2026-01-15,2026-10-30,stable
+industry12,Durbl,Consumer durables,net receiver,-12.9880,47.3385,60.3265,2023-10-30,2026-10-30,754,1.0000,151,-5.7421,2026-01-15,2026-10-30,stable
+industry12,Manuf,Manufacturing,net transmitter,5.8643,77.4411,71.5768,2023-10-30,2026-10-30,754,0.8874,151,-2.5141,2026-01-15,2026-10-30,stable
+industry12,Enrgy,"Oil, gas and coal",net receiver,-19.4303,23.7285,43.1588,2023-10-30,2026-10-30,754,1.0000,151,-10.3382,2026-01-15,2026-10-30,stable
+industry12,Chems,Chemicals,net transmitter,9.7170,79.3847,69.6677,2023-10-30,2026-10-30,754,0.8477,151,3.1731,2026-01-15,2026-10-30,stable
+industry12,BusEq,Business equipment,net receiver,-5.3417,62.2437,67.5855,2023-10-30,2026-10-30,754,0.6291,151,15.0237,2026-01-15,2026-10-30,mixed
+industry12,Telcm,Telecommunications,net receiver,-17.2216,34.4735,51.6951,2023-10-30,2026-10-30,754,1.0000,151,-4.3186,2026-01-15,2026-10-30,stable
+industry12,Utils,Utilities,net receiver,-12.2620,42.7258,54.9877,2023-10-30,2026-10-30,754,1.0000,151,-5.9029,2026-01-15,2026-10-30,stable
+industry12,Shops,"Wholesale, retail and some services",net transmitter,7.8307,79.7818,71.9511,2023-10-30,2026-10-30,754,0.9007,151,-7.9249,2026-01-15,2026-10-30,stable
+industry12,Hlth,Healthcare,net receiver,-6.7636,56.8709,63.6345,2023-10-30,2026-10-30,754,0.9934,151,-6.1791,2026-01-15,2026-10-30,stable
+industry12,Money,Finance,net transmitter,18.0305,92.4466,74.4161,2023-10-30,2026-10-30,754,0.9801,151,-1.1314,2026-01-15,2026-10-30,stable
+industry12,Other,Other,net transmitter,41.0556,119.6054,78.5498,2023-10-30,2026-10-30,754,1.0000,151,16.6239,2026-01-15,2026-10-30,stable

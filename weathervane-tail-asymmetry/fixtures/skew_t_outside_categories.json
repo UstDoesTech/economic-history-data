@@ -1,0 +1,153 @@
+{
+ "fixture": "skew_t_outside_categories",
+ "description": "Energy and supply scenario, broad dollar, 1 month: the analogues show upside asymmetry but the category's derived default is symmetric t. A skewed marginal without rationale fails.",
+ "schema_change": "spec distribution block: family value skew_t (df, loc, scale, skew) added alongside t; additive minor version bump",
+ "category": "energy_supply",
+ "factor_id": "FX_USD_BROAD",
+ "horizon_window": "1m",
+ "units": "trailing-volatility z (see README)",
+ "marginal": {
+  "family": "skew_t",
+  "df": 5,
+  "loc": 0.0,
+  "scale": 1.0,
+  "skew": 0.4
+ },
+ "evidence": {
+  "method": "weathervane-tail-asymmetry/code/skew_t.py asymmetry_evidence",
+  "seed": 4277098149363446134,
+  "df_for_skew": 5,
+  "analogues": [
+   {
+    "event_id": "evt_abqaiq_2019",
+    "move_z": 0.047302
+   },
+   {
+    "event_id": "evt_desert_storm_1991",
+    "move_z": -2.00241
+   },
+   {
+    "event_id": "evt_evergiven_2021",
+    "move_z": -0.578661
+   },
+   {
+    "event_id": "evt_harvey_2017",
+    "move_z": -0.007165
+   },
+   {
+    "event_id": "evt_hormuz_blockade_2026",
+    "move_z": -0.501517
+   },
+   {
+    "event_id": "evt_iran_2026",
+    "move_z": 2.12385
+   },
+   {
+    "event_id": "evt_iran_ceasefire_2026",
+    "move_z": -1.37375
+   },
+   {
+    "event_id": "evt_iran_israel_2024",
+    "move_z": -0.153461
+   },
+   {
+    "event_id": "evt_iraq_war_2003",
+    "move_z": -1.14472
+   },
+   {
+    "event_id": "evt_israel_hamas_2023",
+    "move_z": -0.877184
+   },
+   {
+    "event_id": "evt_israel_iran_2025",
+    "move_z": -0.143677
+   },
+   {
+    "event_id": "evt_katrina_2005",
+    "move_z": 0.484879
+   },
+   {
+    "event_id": "evt_kuwait_1990",
+    "move_z": -0.954309
+   },
+   {
+    "event_id": "evt_nordstream_halt_2022",
+    "move_z": 1.78955
+   },
+   {
+    "event_id": "evt_oil_price_war_2020",
+    "move_z": 6.94203
+   },
+   {
+    "event_id": "evt_opec_1973",
+    "move_z": 1.66329
+   },
+   {
+    "event_id": "evt_opec_cut_2020",
+    "move_z": 0.603391
+   },
+   {
+    "event_id": "evt_opec_nocut_2014",
+    "move_z": 3.7885
+   },
+   {
+    "event_id": "evt_redsea_2023",
+    "move_z": -0.120599
+   },
+   {
+    "event_id": "evt_soleimani_2020",
+    "move_z": 0.73062
+   },
+   {
+    "event_id": "evt_taiwan_quake_1999",
+    "move_z": -0.889951
+   },
+   {
+    "event_id": "evt_texas_freeze_2021",
+    "move_z": 0.859705
+   },
+   {
+    "event_id": "evt_thailand_floods_2011",
+    "move_z": -0.13932
+   },
+   {
+    "event_id": "evt_tohoku_2011",
+    "move_z": -1.18893
+   },
+   {
+    "event_id": "evt_ukraine_2022",
+    "move_z": 0.934021
+   },
+   {
+    "event_id": "evt_us_strikes_iran_2025",
+    "move_z": -0.579246
+   },
+   {
+    "event_id": "evt_wti_negative_2020",
+    "move_z": -0.040847
+   }
+  ],
+  "result": {
+   "n": 27,
+   "center": -0.120599,
+   "downside_scale": 0.848894,
+   "upside_scale": 2.445953,
+   "ratio": 2.88134,
+   "ratio_lo": 1.13836,
+   "ratio_hi": 4.799598,
+   "skew": 0.95,
+   "sample_skewness": 2.041109,
+   "evidenced": true,
+   "direction": "upside",
+   "n_down": 13,
+   "n_up": 13
+  }
+ },
+ "expected": {
+  "valid": false,
+  "errors": [
+   "SKEW_OUTSIDE_CATEGORY"
+  ],
+  "advisories": []
+ }
+}

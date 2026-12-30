@@ -1,0 +1,112 @@
+{
+ "fixture": "golden_asymmetric_bands",
+ "description": "The derived skew_t marginal for 1-month Baa-Treasury spread moves in credit scenarios, against the symmetric t with the same df, loc and scale. Mild and severe cases are read at the quantiles below; the bands are visibly asymmetric under skew_t and mirror images under t. Both marginals have the same median (the analogues' median), df and scale. The engine's Monte Carlo must reproduce the analytic quantiles within the tolerance when it samples the marginal by inversion of uniforms.",
+ "factor_id": "CR_US_BAA_10Y",
+ "category": "credit",
+ "units": "trailing-volatility z (see README)",
+ "case_quantiles": {
+  "mild": [
+   0.25,
+   0.75
+  ],
+  "central": [
+   0.5
+  ],
+  "severe": [
+   0.01,
+   0.99
+  ]
+ },
+ "monte_carlo": {
+  "generator": "numpy PCG64, default_rng(seed).random(draws)",
+  "seed": 20261230,
+  "draws": 100000,
+  "relative_tolerance": 0.03
+ },
+ "assertions": {
+  "skew_t_severe_upside_over_downside_min": 1.5,
+  "t_severe_upside_over_downside": [
+   0.999,
+   1.001
+  ]
+ },
+ "skew_t": {
+  "marginal": {
+   "family": "skew_t",
+   "df": 5,
+   "loc": 0.849302,
+   "scale": 2.139997,
+   "skew": 0.698763
+  },
+  "analytic": {
+   "mild": [
+    -1.06724,
+    2.044634
+   ],
+   "central": [
+    0.226818
+   ],
+   "severe": [
+    -2.811967,
+    10.305799
+   ]
+  },
+  "monte_carlo": {
+   "mild": [
+    -1.066935,
+    2.029565
+   ],
+   "central": [
+    0.226556
+   ],
+   "severe": [
+    -2.791928,
+    10.333261
+   ]
+  },
+  "severe_upside": 10.078981,
+  "severe_downside": 3.038785,
+  "mild_upside": 1.817816,
+  "mild_downside": 1.294058,
+  "severe_upside_over_downside": 3.31678
+ },
+ "t": {
+  "marginal": {
+   "family": "t",
+   "df": 5,
+   "loc": 0.226818,
+   "scale": 2.139997
+  },
+  "analytic": {
+   "mild": [
+    -1.32829,
+    1.781926
+   ],
+   "central": [
+    0.226818
+   ],
+   "severe": [
+    -6.974122,
+    7.427758
+   ]
+  },
+  "monte_carlo": {
+   "mild": [
+    -1.327807,
+    1.770235
+   ],
+   "central": [
+    0.226562
+   ],
+   "severe": [
+    -6.884224,
+    7.445564
+   ]
+  },
+  "severe_upside": 7.20094,
+  "severe_downside": 7.20094,
+  "mild_upside": 1.555108,
+  "mild_downside": 1.555108,
+  "severe_upside_over_downside": 1.0
+ }
+}

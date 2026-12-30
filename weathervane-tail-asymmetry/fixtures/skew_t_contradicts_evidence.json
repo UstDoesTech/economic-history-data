@@ -1,0 +1,209 @@
+{
+ "fixture": "skew_t_contradicts_evidence",
+ "description": "Credit scenario, US equity, 1 month: the analogues show a longer downside tail, the marginal is skewed to the upside and there is no rationale. Fails.",
+ "schema_change": "spec distribution block: family value skew_t (df, loc, scale, skew) added alongside t; additive minor version bump",
+ "category": "credit",
+ "factor_id": "EQ_US",
+ "horizon_window": "1m",
+ "units": "trailing-volatility z (see README)",
+ "marginal": {
+  "family": "skew_t",
+  "df": 5,
+  "loc": 0.0,
+  "scale": 1.0,
+  "skew": 0.3
+ },
+ "evidence": {
+  "method": "weathervane-tail-asymmetry/code/skew_t.py asymmetry_evidence",
+  "seed": 575098483305937797,
+  "df_for_skew": 5,
+  "analogues": [
+   {
+    "event_id": "evt_archegos_2021",
+    "move_z": 1.01945
+   },
+   {
+    "event_id": "evt_argentina_default_2001",
+    "move_z": -0.190112
+   },
+   {
+    "event_id": "evt_argentina_election_2023",
+    "move_z": 1.35468
+   },
+   {
+    "event_id": "evt_argentina_paso_2019",
+    "move_z": 0.391942
+   },
+   {
+    "event_id": "evt_bear_stearns_2008",
+    "move_z": 0.628482
+   },
+   {
+    "event_id": "evt_bnp_freeze_2007",
+    "move_z": -0.24485
+   },
+   {
+    "event_id": "evt_brazil_election_2002",
+    "move_z": 1.84731
+   },
+   {
+    "event_id": "evt_brazil_junk_2015",
+    "move_z": 0.694332
+   },
+   {
+    "event_id": "evt_crash_1929",
+    "move_z": -3.99592
+   },
+   {
+    "event_id": "evt_credit_suisse_2023",
+    "move_z": 0.858093
+   },
+   {
+    "event_id": "evt_credit_trough_2016",
+    "move_z": 1.7478
+   },
+   {
+    "event_id": "evt_creditanstalt_1931",
+    "move_z": -1.74518
+   },
+   {
+    "event_id": "evt_cyprus_2013",
+    "move_z": -0.2561
+   },
+   {
+    "event_id": "evt_draghi_2012",
+    "move_z": 0.70317
+   },
+   {
+    "event_id": "evt_dubai_world_2009",
+    "move_z": 0.262174
+   },
+   {
+    "event_id": "evt_euro_crisis_aug2011",
+    "move_z": 0.317129
+   },
+   {
+    "event_id": "evt_fitch_downgrade_2023",
+    "move_z": -0.268507
+   },
+   {
+    "event_id": "evt_french_election_2024",
+    "move_z": 1.25212
+   },
+   {
+    "event_id": "evt_ftx_2022",
+    "move_z": -0.116148
+   },
+   {
+    "event_id": "evt_gfc_relapse_2009",
+    "move_z": 0.359422
+   },
+   {
+    "event_id": "evt_gfc_trough_2009",
+    "move_z": -0.500112
+   },
+   {
+    "event_id": "evt_greece_2010",
+    "move_z": -2.1146
+   },
+   {
+    "event_id": "evt_greek_election_2015",
+    "move_z": 0.999813
+   },
+   {
+    "event_id": "evt_greek_election_jun2012",
+    "move_z": 0.159858
+   },
+   {
+    "event_id": "evt_greek_election_may2012",
+    "move_z": -1.00022
+   },
+   {
+    "event_id": "evt_greek_referendum_2015",
+    "move_z": -0.641484
+   },
+   {
+    "event_id": "evt_italy_election_2013",
+    "move_z": 1.39466
+   },
+   {
+    "event_id": "evt_italy_savona_2018",
+    "move_z": 0.176169
+   },
+   {
+    "event_id": "evt_korea_imf_1997",
+    "move_z": -0.324001
+   },
+   {
+    "event_id": "evt_lehman_2008",
+    "move_z": -3.76748
+   },
+   {
+    "event_id": "evt_mexico_peso_1994",
+    "move_z": 1.3761
+   },
+   {
+    "event_id": "evt_moodys_us_2025",
+    "move_z": 0.248732
+   },
+   {
+    "event_id": "evt_northern_rock_2007",
+    "move_z": 1.5422
+   },
+   {
+    "event_id": "evt_russia_ltcm_1998",
+    "move_z": -1.11212
+   },
+   {
+    "event_id": "evt_svb_2023",
+    "move_z": 0.589716
+   },
+   {
+    "event_id": "evt_tarp_rejection_2008",
+    "move_z": -5.56369
+   },
+   {
+    "event_id": "evt_uk_blue_monday_2009",
+    "move_z": -0.217837
+   },
+   {
+    "event_id": "evt_uk_minibudget_2022",
+    "move_z": 0.01907
+   },
+   {
+    "event_id": "evt_uk_recap_2008",
+    "move_z": 0.231329
+   },
+   {
+    "event_id": "evt_us_downgrade_2011",
+    "move_z": -0.491036
+   },
+   {
+    "event_id": "evt_worldcom_2002",
+    "move_z": -2.63788
+   }
+  ],
+  "result": {
+   "n": 41,
+   "center": 0.176169,
+   "downside_scale": 2.078804,
+   "upside_scale": 0.869313,
+   "ratio": 0.41818,
+   "ratio_lo": 0.299696,
+   "ratio_hi": 0.755316,
+   "skew": -0.704344,
+   "sample_skewness": -1.592092,
+   "evidenced": true,
+   "direction": "downside",
+   "n_down": 20,
+   "n_up": 20
+  }
+ },
+ "expected": {
+  "valid": false,
+  "errors": [
+   "SKEW_CONTRADICTS_EVIDENCE"
+  ],
+  "advisories": []
+ }
+}
