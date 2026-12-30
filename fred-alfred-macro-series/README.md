@@ -11,7 +11,7 @@ Selected US interest rate, yield and macro series from FRED (Federal Reserve Ban
 - `alfred/<ID>_vintages.csv` has every vintage: `realtime_start`, `realtime_end`, `observation_date`, `value`. It shows what the series looked like at any past date, so revisions are visible.
 - `series_metadata.csv` has title, units, frequency, date range and last-updated per series, and `copyright_in_notes` = yes where FRED's notes for the series carry a copyright notice, and `kept_from` = the first date held in the file for `keep_history` series. `MANIFEST.csv` has file sizes and SHA-256. `SKIPPED.csv` lists series that could not be fetched and why.
 
-Groups: Treasury yields (1M to 30Y), corporate yields, yield spreads and breakevens, policy and money-market rates, mortgage rates, inflation, output, labour, money, FX, fiscal and recession dates. Added for Weathervane (see `WEATHERVANE.md` at the repo root): credit spreads, more FX and the dollar indices, oil and gas spot prices, implied volatility indices and financial conditions indices.
+Groups: Treasury yields (1M to 30Y), corporate yields, yield spreads and breakevens, policy and money-market rates, mortgage rates, inflation, output, labour, money, FX, fiscal and recession dates. Added for Weathervane (see `WEATHERVANE.md` at the repo root): credit spreads, more FX and the dollar indices, oil and gas spot prices, implied volatility indices and financial conditions indices, and the Baker-Bloom-Davis daily policy uncertainty index (`USEPUINDXD`) as a second copy of the file in `baker-bloom-davis-economic-policy-uncertainty`.
 
 ## Setup
 

@@ -4,8 +4,9 @@ name: Refresh open sources
 # and the Wikidata elections (wikidata-national-elections/code/fetch_elections.py),
 # rebuilds the Weathervane factor panel from the refreshed folders, rebuilds the
 # Weathervane event corpus from the panel, the covariance references and tail-asymmetry
-# evidence from the corpus, and the sector connectedness from the panel and the Ken French
-# portfolios, and commits any files that changed. Runs after the FRED refresh on Mondays.
+# evidence and the hindcast from the corpus, and the sector connectedness from the panel and the
+# Ken French portfolios, and commits any files that changed. A hindcast outside its baseline's
+# tolerance is not committed and marks the run failed. Runs after the FRED refresh on Mondays.
 
 on:
   schedule:
@@ -73,6 +74,13 @@ jobs:
           python -m pip install --quiet -r weathervane-tail-asymmetry/code/requirements.txt
           python weathervane-tail-asymmetry/code/build_tail_asymmetry.py
           python -m unittest discover -s weathervane-tail-asymmetry/code -p "test_*.py"
+      - name: Build the Weathervane hindcast
+        id: hindcast
+        if: steps.covariances.outcome == 'success'
+        continue-on-error: true
+        run: |
+          python -m pip install --quiet -r weathervane-hindcast/code/requirements.txt
+          python weathervane-hindcast/code/build_hindcast.py
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
@@ -87,6 +95,7 @@ jobs:
           if [ "${{ steps.covariances.outcome }}" = "success" ]; then git add weathervane-covariance-references; fi
           if [ "${{ steps.connectedness.outcome }}" = "success" ]; then git add weathervane-sector-connectedness; fi
           if [ "${{ steps.tails.outcome }}" = "success" ]; then git add weathervane-tail-asymmetry; fi
+          if [ "${{ steps.hindcast.outcome }}" = "success" ]; then git add weathervane-hindcast; fi
           echo "::group::Left unstaged (not committed)"
           git status --short | grep -v '^[AMDR] ' || true
           echo "::endgroup::"
@@ -95,12 +104,12 @@ jobs:
             exit 0
           fi
           git diff --cached --stat
-          git commit -m "Refresh open sources and rebuild the Weathervane panel, corpus, covariance references, tail asymmetry and sector connectedness"
+          git commit -m "Refresh open sources and rebuild the Weathervane panel, corpus, covariance references, tail asymmetry, sector connectedness and hindcast"
           git pull --rebase --autostash
           git push
       - name: Report failures
-        if: steps.fetch.outcome == 'failure' || steps.elections.outcome == 'failure' || steps.build.outcome == 'failure' || steps.corpus.outcome == 'failure' || steps.covariances.outcome == 'failure' || steps.connectedness.outcome == 'failure' || steps.tails.outcome == 'failure'
+        if: steps.fetch.outcome == 'failure' || steps.elections.outcome == 'failure' || steps.build.outcome == 'failure' || steps.corpus.outcome == 'failure' || steps.covariances.outcome == 'failure' || steps.connectedness.outcome == 'failure' || steps.tails.outcome == 'failure' || steps.hindcast.outcome == 'failure'
         run: |
-          echo "Download: ${{ steps.fetch.outcome }}; elections: ${{ steps.elections.outcome }}; panel build: ${{ steps.build.outcome }}; corpus build: ${{ steps.corpus.outcome }}; covariance build: ${{ steps.covariances.outcome }}; connectedness build: ${{ steps.connectedness.outcome }}; tail-asymmetry build: ${{ steps.tails.outcome }}."
+          echo "Download: ${{ steps.fetch.outcome }}; elections: ${{ steps.elections.outcome }}; panel build: ${{ steps.build.outcome }}; corpus build: ${{ steps.corpus.outcome }}; covariance build: ${{ steps.covariances.outcome }}; connectedness build: ${{ steps.connectedness.outcome }}; tail-asymmetry build: ${{ steps.tails.outcome }}; hindcast: ${{ steps.hindcast.outcome }}."
           echo "See the step logs. A failed build leaves the previous outputs of that folder in place."
           exit 1

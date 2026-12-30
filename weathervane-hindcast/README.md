@@ -1,0 +1,83 @@
+# Weathervane hindcast harness
+
+Uplift I of the literature uplifts addendum: a test of whether Weathervane's shock propagation resembles what happened. For each corpus event with daily factor moves, the harness builds the spec the addendum describes. Its primary is the event's realised move in one factor. It propagates that move to every other factor with a realised move, in the way the methodology paper and the worked example specify, and scores the predictions against the realised moves. Errors and band coverage are reported by event group, covariance regime and conditioning method, and checked against a committed baseline.
+
+`code/build_hindcast.py` builds it from the event corpus, the factor panel and the covariance references; `SUMMARY.md` gives the current figures. The "Hindcast" workflow runs it every night and on pull requests that touch its inputs, and the weekly refresh commits the rebuilt results.
+
+The engine repository is not part of this repo, so the harness reimplements the propagation from the methodology paper (section 7) and the worked example (section 2.3) rather than calling the engine. It reuses the covariance build's own estimation code, so the references are those the engine would use. When the engine's harness exists it should reproduce these numbers on the same inputs, and this folder then becomes its reference results.
+
+## Method
+
+**Events.** Every corpus event with daily data anchored on or after 1 January 1992, scored over the 5-session and 1-month windows of `observed/daily_moves.csv`. Earlier events do not have enough daily history before them to estimate a point-in-time stress reference.
+
+**Primary.** One factor per event, as in the compact primary sets the methodology recommends, chosen by `hindcast.yaml` from the event's first shock type and its region. For example, credit-supply events take the Baa–Treasury spread, uncertainty events the VIX, supply-scarcity events Brent, and monetary events the 2-year yield of the region (or its currency where no yield is in the panel). "Equity" means the region's equity factor. If the first choice has no realised move, the next in the list is taken. Per-event overrides go in `primary_overrides`, with a reason. The horizon h is the primary's number of sessions in the window.
+
+**Covariance references.** Two kinds of estimate:
+
+- **Point in time**: for each event, the daily references are re-estimated from the panel's daily changes before the event's anchor session. The masks come from the corpus events anchored before it, and the covariance build's own estimator is used (sparse Stambaugh, Ledoit–Wolf shrinkage, Higham repair). Nothing after the event enters its prediction.
+- **In sample**: the committed references in `weathervane-covariance-references`, estimated on the full history, including the event itself.
+
+Four regimes are scored: full, calm, stress, and the reference for the event's first shock type (`shock_type`). A regime is skipped when its point-in-time mask has fewer than 250 sessions or too few factors.
+
+**Propagation** (p = 1 primary, Σ = h × the daily covariance):
+
+- *Mean conditioning*: μ_j = Σ_jP / Σ_PP × s_P.
+- *Quantile conditioning* (uplift A): μ_j + sign(μ_j) · |T⁻¹_{ν+1}(τ)| · √(α Σ_jj·P) · |ρ_j|. Here τ = F(s_P) under a Student-t fitted to the primary's non-overlapping h-session moves before the event (or over the whole history, in sample), kept within [0.005, 0.995]. The other terms are α = (ν + m)/(ν + 1) and m = s_P² / Σ_PP, with copula degrees of freedom ν = 5.
+- *Band*: μ_j ± T⁻¹_{ν+1}(0.95) · √(α Σ_jj·P), the 90% interval of the conditional t.
+- *No move*: predicts zero for every secondary. This is the benchmark.
+
+**Scores.** Errors are divided by the factor's unconditional h-session standard deviation from the committed full daily reference. This yardstick is not used in any prediction; it only lets errors be averaged across factors. For each group of events, the harness reports:
+
+- the mean and root-mean-square error;
+- the error relative to the no-move benchmark;
+- the share of realised moves inside the band (nominal 0.90);
+- the share of large moves (at least half a standard deviation) whose sign is right;
+- for quantile conditioning, the **overshoot** share: how often the realised move lies beyond the mean prediction in the direction the quantile term pushes. If crisis co-movement is stronger than average, as uplift A assumes, this share should be well above one half.
+
+**Groups.** All events, risk-off events (the corpus's crisis set, the one that defines the stress mask), the scenario categories of `weathervane-tail-asymmetry/groups.yaml`, and shock types.
+
+**Tests of uplifts A and E** (`checks/comparisons.csv`). These use risk-off events and point-in-time references, and also the subset whose primary move was severe (beyond the 5th or 95th percentile). Each test compares two variants paired by event, on the factors both scored, with a 90% bootstrap interval over events:
+
+- quantile against mean conditioning under each reference;
+- stress against calm and full references under each method;
+- the two uplifts together against neither;
+- propagation against no move.
+
+## What it shows
+
+Read with `SUMMARY.md`; the points below hold on the build committed with this folder.
+
+- **Propagation beats no move, modestly.** With mean conditioning, errors on risk-off events are 6–8% below the no-move benchmark at both windows, and 10–15% below on events with a severe primary. Between 58% and 69% of large moves get the right sign, depending on window and reference. For geopolitical events at one month, propagation does no better than no move.
+- **Quantile conditioning (uplift A) does not beat mean conditioning.** It has higher error on risk-off events, under every reference and at both windows, and the gap is largest on the severe events it is meant for. The overshoot share is close to one half: realised moves fall either side of the mean prediction about equally, so the evidence does not support pushing secondaries further into the tail. The worked example calls the construction "deliberately conservative", a per-factor tail case rather than a forecast, and that is a defensible use. The addendum's test, that it should measurably beat mean conditioning on crisis events, is not met.
+- **The stress reference (uplift E) helps a little at one month.** At one month, mean conditioning through the stress reference has slightly lower error than through the calm reference on risk-off events, and more so on severe ones. At five sessions there is no difference. The shock-type references give the lowest errors, but they can be estimated for only about 40 of the 67 risk-off events, so that comparison is not like for like. The stress and shock-type bands are wider than they need to be (0.93 to 0.97 coverage for a 0.90 band), while the calm band is about right.
+- **Look-ahead matters little.** Point-in-time and in-sample references give errors within a few hundredths of each other, so the committed full-history references are not flattering the propagation.
+
+## Baseline
+
+`baseline/events.csv` lists the event-windows scored when the baseline was set, and `baseline/summary.csv` holds the summary for them. Each build recomputes the summary on those event-windows only, so events added to the corpus later do not move it. It fails if any cell's mean error rises by more than 2%, or its band coverage moves by more than 0.02, against the baseline (`checks/baseline_diff.csv`; tolerances in `hindcast.yaml`). Point-in-time results for past events change only if the corpus changes before them or past data are revised. A failure therefore means that a method, the corpus or the data have changed what Weathervane would have predicted. Whoever made the change should look at `checks/baseline_diff.csv` and, if the change is intended, reset the baseline:
+
+```
+python weathervane-hindcast/code/build_hindcast.py --update-baseline
+```
+
+## Files
+
+| File | Content |
+|---|---|
+| `hindcast.yaml` | Windows, copula df, severity cap, band, primary rules and overrides, baseline tolerances |
+| `scores.csv.gz` | Point in time: one row per event, window, regime, method and secondary factor, with the realised and predicted move, band, standardised absolute error, inside-band, sign and overshoot flags (gzip, deterministic) |
+| `events.csv` | Point in time: one row per event, window, regime and method, with the primary, its move, horizon, severity percentile, Mahalanobis m, α, and the event's error and coverage |
+| `summary.csv` | Aggregates by event group, estimation, regime, method and window |
+| `checks/comparisons.csv` | The uplift A and E tests |
+| `checks/baseline_diff.csv` | The current results against the baseline |
+| `baseline/` | The committed baseline |
+| `SUMMARY.md`, `BUILD_INFO.json`, `MANIFEST.csv` | Figures, input checksums and settings, output checksums |
+
+Per-factor and per-event rows are kept for the point-in-time estimates only. The in-sample references change with every weekly refresh, and their aggregates are in `summary.csv`. The build takes about two minutes and is deterministic: the same inputs give byte-identical outputs.
+
+## Limits
+
+- One primary per event. A multi-primary spec, as the interpreter would write for a compound scenario, conditions on more and would score differently.
+- Daily covariances are scaled by h, so autocorrelation in daily changes over the window is ignored, as in the engine's convention.
+- The copula degrees of freedom are fixed at 5; the engine estimates them from tail dependence.
+- The corpus records each event's anchor session and windows, but not what an analyst would have known on the day. The point-in-time references also use the editorial classification (risk-off, shock type) of earlier events as it stands now.

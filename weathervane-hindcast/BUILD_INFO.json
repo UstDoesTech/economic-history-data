@@ -1,0 +1,28 @@
+{
+ "bootstrap_draws": 2000,
+ "copula_df": 5,
+ "inputs": {
+  "weathervane-covariance-references/covariances.csv": "d33e12fb80bb4796b013fbea48e9e68eea682c5600f0a49835eea53b123eed4c",
+  "weathervane-event-corpus/events.csv": "e61da3095991b26948d1d3b6d0b7020e45f63f1a2c0f407f320c6bccdb84b4c7",
+  "weathervane-event-corpus/observed/daily_moves.csv": "c0a5fecde3352fc7c558f90b9a88d6c10d7fc949a83a9da18b497135cba015a1",
+  "weathervane-factor-panel/catalogue.csv": "c06ffaad9e6ab37d07d4f34b9ad34eb445836249e2bb8f89c5033f5d4a37ec30",
+  "weathervane-factor-panel/daily/changes_1920s.csv": "1ab35751ef3db44e2a530c00e797e74b12b53da4dd436bc217a6b7fe5d69deec",
+  "weathervane-factor-panel/daily/changes_1930s.csv": "d732f75e6919e6d562a39e6edc051da3eb3ce211312d9a96ded2e263d601e6f3",
+  "weathervane-factor-panel/daily/changes_1940s.csv": "ed41becf090baa6799aa2e7f2cb1b262e2db3751a7e768b9df6f3be11924fed4",
+  "weathervane-factor-panel/daily/changes_1950s.csv": "4ed9d64b6d538d80e45bc2d9549f6ce58efd4b634190a48cd165da192bf2c947",
+  "weathervane-factor-panel/daily/changes_1960s.csv": "674bd28c75a2e4d87fe56c373646d991e60998f62220b166b1194fa7eb09ea0c",
+  "weathervane-factor-panel/daily/changes_1970s.csv": "ac125db9fc53753550860fe78f1f7eca8d2d4e0efad9bd7f2dd77e49858e69af",
+  "weathervane-factor-panel/daily/changes_1980s.csv": "a2f69af3db10bd0851528c780b9bf0f916448c0239c6f772ba5968f331cc7fa9",
+  "weathervane-factor-panel/daily/changes_1990s.csv": "a759f65a606f9ddc96126be48de9375a2037569c05ea265e833a88e86429a221",
+  "weathervane-factor-panel/daily/changes_2000s.csv": "1c6952191ad1bd49c4efced9a9f1b7e7db9cf3c987864bf7fc7cb96b6b544622",
+  "weathervane-factor-panel/daily/changes_2010s.csv": "fcb5e9d8c08e6dc815036fbc5e43d044303293d6d3540c82a013fbf7d5cabb55",
+  "weathervane-factor-panel/daily/changes_2020s.csv": "0b75e079ebc3d47eba9190b9966913aa888f217e0689d5bf54bdd02bafa367b4",
+  "weathervane-hindcast/baseline/events.csv": "c52973629046503078366ad5ea568088308186cbbd68946179c7f5a7a3b6051b",
+  "weathervane-hindcast/baseline/summary.csv": "7b12ed5ffdfb1dc439b58cd1214340bcb98b4e751df6c87c1d133ec51f36a9c5",
+  "weathervane-hindcast/hindcast.yaml": "7c5763a20da4f6e86482fa7f4f6261e9651781f8686cbb7a879a388782da5e0c",
+  "weathervane-tail-asymmetry/groups.yaml": "315bc975eee9f8d83fb80220ae4eb32ac29eca6d0c0cc89d211cb3e106aa35be"
+ },
+ "numpy": "2.5.3",
+ "pandas": "3.0.5",
+ "script": "weathervane-hindcast/code/build_hindcast.py"
+}

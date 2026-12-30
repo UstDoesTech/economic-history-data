@@ -10,6 +10,12 @@ Each folder that uses this script has a sources.csv with columns:
            the script downloads it, takes the first match of the pattern
            as the file's address, and downloads that. Use it where the
            source changes its file address on every update.
+  max_stale_days  optional. If set, a failed download of this file is a
+           warning rather than a failure for as long as the stored copy was
+           last downloaded successfully no more than this many days ago. The
+           folder then keeps REFRESH_STATUS.csv (file, last_success) to track
+           it. Use only where the file has an independent copy elsewhere in the
+           repo, so that a few days' delay costs nothing.
 
 Files are saved unmodified (a zip member is written byte-for-byte). After a
 full run the script rewrites the folder's MANIFEST.csv (file, bytes, sha256)
@@ -20,7 +26,10 @@ match its file type (zip, xlsx, xls, or text rather than an HTML page for csv),
 and it must be at least MIN_SIZE_RATIO of the stored file's size. A download
 that fails either check is reported as a failure and the stored file is kept.
 Sources sometimes answer with an error page or a truncated file and a success
-status.
+status. Some sit behind a web firewall that now and then answers an automated
+request with a challenge page; a download that fails the checks is therefore
+tried again, up to RECHECK_WAITS times, before it counts as failed, and the log
+shows what came back (HTTP status, content type, server and page title).
 
 Usage:
   python scripts/fetch_sources.py FOLDER [FOLDER ...]
@@ -32,6 +41,7 @@ from datetime import date
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UA = "economic-history-data refresh (https://github.com/UstDoesTech/economic-history-data)"
 MIN_SIZE_RATIO = 0.5
+RECHECK_WAITS = (30, 90, 180)  # seconds before each repeat of a download that failed the checks
 MAGIC = {".zip": b"PK\x03\x04", ".xlsx": b"PK\x03\x04", ".xls": b"\xd0\xcf\x11\xe0"}
 
 
@@ -49,11 +59,23 @@ def check(name, data, base):
             raise ValueError(f"download is {len(data)} bytes against {size} stored; kept the stored file")
 
 
-def download(url):
+def describe(data, info):
+    """One line on what a rejected download was, for the log."""
+    head = data[:4096].decode("utf-8", "replace")
+    m = re.search(r"<title[^>]*>(.*?)</title>", head, re.I | re.S)
+    title = re.sub(r"\s+", " ", m.group(1)).strip()[:120] if m else ""
+    return (f"status {info.get('status')}, content-type {info.get('content_type')}, "
+            f"server {info.get('server')}, {len(data)} bytes" + (f", title {title!r}" if title else ""))
+
+
+def download(url, info=None):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     for attempt in range(4):
         try:
             with urllib.request.urlopen(req, timeout=180) as r:
+                if info is not None:
+                    info.update(status=r.status, content_type=r.headers.get("Content-Type"),
+                                server=r.headers.get("Server"))
                 return r.read()
         except urllib.error.HTTPError as e:
             if e.code in (429, 500, 502, 503, 504) and attempt < 3:
@@ -66,34 +88,76 @@ def download(url):
             time.sleep(10 * (attempt + 1))
 
 
-def refresh(folder):
-    base = os.path.join(ROOT, folder)
-    with open(os.path.join(base, "sources.csv"), newline="") as fh:
-        rows = list(csv.DictReader(fh))
-    failed = []
-    for r in rows:
+def fetch_checked(r, base):
+    """Download one sources.csv row and check it, repeating the download if the check fails."""
+    for attempt in range(len(RECHECK_WAITS) + 1):
+        info = {}
+        url = r["url"]
+        if r.get("link_pattern"):
+            page = download(url).decode("utf-8", "replace")
+            m = re.search(r["link_pattern"], page)
+            if not m:
+                raise ValueError("link_pattern not found on page")
+            url = m.group(0)
+        data = download(url, info)
+        raw = data
         try:
-            url = r["url"]
-            if r.get("link_pattern"):
-                page = download(url).decode("utf-8", "replace")
-                m = re.search(r["link_pattern"], page)
-                if not m:
-                    raise ValueError("link_pattern not found on page")
-                url = m.group(0)
-            data = download(url)
             if r.get("extract"):
                 with zipfile.ZipFile(io.BytesIO(data)) as z:
                     data = z.read(r["extract"])
             if not data:
                 raise ValueError("empty download")
             check(r["file"], data, base)
+            return data
+        except (ValueError, zipfile.BadZipFile, KeyError) as e:
+            print(f"  rejected {r['file']} (attempt {attempt + 1}): {e}; {describe(raw, info)}", flush=True)
+            if attempt == len(RECHECK_WAITS):
+                raise
+            time.sleep(RECHECK_WAITS[attempt])
+
+
+def read_status(base):
+    p = os.path.join(base, "REFRESH_STATUS.csv")
+    if not os.path.exists(p):
+        return {}
+    with open(p, newline="") as fh:
+        return {row["file"]: row["last_success"] for row in csv.DictReader(fh)}
+
+
+def refresh(folder):
+    base = os.path.join(ROOT, folder)
+    with open(os.path.join(base, "sources.csv"), newline="") as fh:
+        rows = list(csv.DictReader(fh))
+    status = read_status(base)
+    tracked = [r["file"] for r in rows if (r.get("max_stale_days") or "").strip()]
+    today = date.today()
+    failed = []
+    for r in rows:
+        try:
+            data = fetch_checked(r, base)
             with open(os.path.join(base, r["file"]), "wb") as out:
                 out.write(data)
+            status[r["file"]] = today.isoformat()
             print("ok", folder, r["file"], len(data), flush=True)
         except Exception as e:  # keep going; report at the end
-            failed.append((r["file"], repr(e)))
-            print("FAILED", folder, r["file"], e, flush=True)
+            limit = (r.get("max_stale_days") or "").strip()
+            last = status.get(r["file"])
+            age = (today - date.fromisoformat(last)).days if last else None
+            if limit and age is not None and age <= int(limit):
+                print(f"::warning::{folder}/{r['file']}: download failed ({e}); stored copy kept, "
+                      f"last downloaded {last} ({age} of {limit} days allowed)", flush=True)
+            else:
+                failed.append((r["file"], repr(e)))
+                print("FAILED", folder, r["file"], e,
+                      f"(stored copy last downloaded {last}, {age} days ago; limit {limit})" if limit else "",
+                      flush=True)
         time.sleep(1)
+    if tracked:
+        with open(os.path.join(base, "REFRESH_STATUS.csv"), "w", newline="") as fh:
+            w = csv.writer(fh)
+            w.writerow(["file", "last_success"])
+            for f in sorted(tracked):
+                w.writerow([f, status.get(f, "")])
 
     names = sorted(r["file"] for r in rows if os.path.exists(os.path.join(base, r["file"])))
     with open(os.path.join(base, "MANIFEST.csv"), "w", newline="") as fh:
