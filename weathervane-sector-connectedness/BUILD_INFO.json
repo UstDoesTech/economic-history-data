@@ -1,0 +1,27 @@
+{
+ "horizon": 10,
+ "inputs": {
+  "kenneth-french-data-library/12_Industry_Portfolios_daily_CSV.zip": "0c26ec29d943a559afe70205947e7053ab5d97687c808dea7da5fb0958c76d08",
+  "kenneth-french-data-library/49_Industry_Portfolios_CSV.zip": "13935b0f6e099f8c37561e111a9c4c4e8658b9be53e52db540f96ff3c8c1522e",
+  "kenneth-french-data-library/49_Industry_Portfolios_daily_CSV.zip": "40f34cf571d1f6ae4aed9474ef4445adfdd06a34f6bd826b5830853d50d68353",
+  "kenneth-french-data-library/F-F_Research_Data_Factors_daily_CSV.zip": "22ddbe90cb8a14084074524f6c5c2b7d64f79ae31c7575143cefc0e68e0199fa",
+  "weathervane-factor-panel/daily/levels_1920s.csv": "050b5b0d666440a5e68bba7ea37309336d8934e8719b6bf1cbec450b12fab75b",
+  "weathervane-factor-panel/daily/levels_1930s.csv": "71a0bf1ed2161f7801bb717630c4ea52bc8ea998bae2697bb45367aacab5f22f",
+  "weathervane-factor-panel/daily/levels_1940s.csv": "d59bbc230b54da2ea9ea5f6dba55d22a69463d498e2835b40b8f2391cf8305cf",
+  "weathervane-factor-panel/daily/levels_1950s.csv": "569d206c3e652bc26ee8f783a812e0eb87d83c503e6ac20320193768ef53325d",
+  "weathervane-factor-panel/daily/levels_1960s.csv": "b42c456abe574c25835b28f323e2764623a81b8a1c5a9840985bfa9626fd6780",
+  "weathervane-factor-panel/daily/levels_1970s.csv": "a7458301b95422e242624d7b148d3fae4e0efd292df81da99a091dfe4705c3b7",
+  "weathervane-factor-panel/daily/levels_1980s.csv": "178ad246ca2096f488a9a3e9cc878ceccd271ada6a32372642485002a3b795b6",
+  "weathervane-factor-panel/daily/levels_1990s.csv": "0c871de3d9f067fdea1a22b2f08f1e609c80f4d1f5c4aefda5cd2d40659a65da",
+  "weathervane-factor-panel/daily/levels_2000s.csv": "afb924760353d8c73da603050702c40b1278cbbf8cededce6f82917327b036fd",
+  "weathervane-factor-panel/daily/levels_2010s.csv": "a73cc124b9f8722a8dde52174e4f1675e65dfbd5b32a59ab998e7c83387f97c8",
+  "weathervane-factor-panel/daily/levels_2020s.csv": "e4f18bb73507f27e06a4a404b818c0a1aeaa530860b202ff2ef734b90f9bf4bd",
+  "weathervane-sector-connectedness/sectors.yaml": "c4473ce2aed46eff4f513afe405757ced41149bd392d0e64bdd3dcf03a33c3c8"
+ },
+ "numpy": "2.5.3",
+ "pandas": "3.0.5",
+ "role_years": 3,
+ "rolling_step": 5,
+ "rolling_window": 200,
+ "script": "weathervane-sector-connectedness/code/build_connectedness.py"
+}

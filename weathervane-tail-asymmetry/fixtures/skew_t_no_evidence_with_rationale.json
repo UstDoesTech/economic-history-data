@@ -1,0 +1,118 @@
+{
+ "fixture": "skew_t_no_evidence_with_rationale",
+ "description": "As skew_t_no_evidence, with a deviation_rationale recorded. Validates with an advisory.",
+ "schema_change": "spec distribution block: family value skew_t (df, loc, scale, skew) added alongside t; additive minor version bump",
+ "category": "geopolitical",
+ "factor_id": "CR_US_BAA_10Y",
+ "horizon_window": "1m",
+ "units": "trailing-volatility z (see README)",
+ "marginal": {
+  "family": "skew_t",
+  "df": 5,
+  "loc": 0.0,
+  "scale": 1.0,
+  "skew": 0.3,
+  "deviation_rationale": "Scenario asserts a sanctions-driven funding squeeze; credit-category analogues (upside spread asymmetry) judged more relevant than the geopolitical set."
+ },
+ "evidence": {
+  "method": "weathervane-tail-asymmetry/code/skew_t.py asymmetry_evidence",
+  "seed": 3337060221908234058,
+  "df_for_skew": 5,
+  "analogues": [
+   {
+    "event_id": "evt_abqaiq_2019",
+    "move_z": 0.100617
+   },
+   {
+    "event_id": "evt_crimea_2014",
+    "move_z": -0.930988
+   },
+   {
+    "event_id": "evt_desert_storm_1991",
+    "move_z": -0.729257
+   },
+   {
+    "event_id": "evt_hormuz_blockade_2026",
+    "move_z": -0.617072
+   },
+   {
+    "event_id": "evt_iran_2026",
+    "move_z": -0.080686
+   },
+   {
+    "event_id": "evt_iran_ceasefire_2026",
+    "move_z": -0.730153
+   },
+   {
+    "event_id": "evt_iran_israel_2024",
+    "move_z": 0.218183
+   },
+   {
+    "event_id": "evt_iraq_war_2003",
+    "move_z": -1.21463
+   },
+   {
+    "event_id": "evt_israel_hamas_2023",
+    "move_z": 0.0
+   },
+   {
+    "event_id": "evt_israel_iran_2025",
+    "move_z": -0.083735
+   },
+   {
+    "event_id": "evt_kuwait_1990",
+    "move_z": -0.47806
+   },
+   {
+    "event_id": "evt_nk_test_2017",
+    "move_z": -2.03707
+   },
+   {
+    "event_id": "evt_nordstream_halt_2022",
+    "move_z": 0.304676
+   },
+   {
+    "event_id": "evt_redsea_2023",
+    "move_z": 0.459126
+   },
+   {
+    "event_id": "evt_september11_2001",
+    "move_z": 2.42851
+   },
+   {
+    "event_id": "evt_soleimani_2020",
+    "move_z": 1.64808
+   },
+   {
+    "event_id": "evt_ukraine_2022",
+    "move_z": -0.825725
+   },
+   {
+    "event_id": "evt_us_strikes_iran_2025",
+    "move_z": -0.244923
+   }
+  ],
+  "result": {
+   "n": 18,
+   "center": -0.164329,
+   "downside_scale": 0.855356,
+   "upside_scale": 1.099157,
+   "ratio": 1.285029,
+   "ratio_lo": 0.545908,
+   "ratio_hi": 3.47352,
+   "skew": 0.169435,
+   "sample_skewness": 0.839759,
+   "evidenced": false,
+   "direction": "none",
+   "n_down": 9,
+   "n_up": 9
+  }
+ },
+ "expected": {
+  "valid": true,
+  "errors": [],
+  "advisories": [
+   "SKEW_DEVIATION_RECORDED"
+  ]
+ }
+}

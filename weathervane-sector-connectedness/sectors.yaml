@@ -1,0 +1,66 @@
+# Sector grains for the connectedness build (code/build_connectedness.py).
+#
+# sectors14: the 14 BEA/NAICS-based sectors of Nguyen, Chevapatrakul and Mateut (2022, Annals of
+# Operations Research, doi:10.1007/s10479-022-04979-8), built here from the Fama-French 49-industry
+# portfolios (SIC-based), value-weighted by the previous month's market capitalisation (number of
+# firms x average firm size). The mapping
+# is approximate: SIC and NAICS boundaries differ, most visibly for publishing and software
+# (Information in NAICS), business services (PRO) and the split of services into EH, ES and OS.
+#
+# industry12: Fama-French 12 industries as published, the grain of the corpus's sector_moves.
+
+sectors14:
+  AGR: {name: "Agriculture, forestry, fishing and hunting", ff49: [Agric]}
+  MNG: {name: "Mining", ff49: [Gold, Mines, Coal, Oil]}
+  UTL: {name: "Utilities", ff49: [Util]}
+  CTN: {name: "Construction", ff49: [Cnstr]}
+  MFG: {name: "Manufacturing", ff49: [Food, Soda, Beer, Smoke, Toys, Hshld, Clths, MedEq, Drugs, Chems, Rubbr, Txtls, BldMt, Steel, FabPr, Mach, ElcEq, Autos, Aero, Ships, Guns, Hardw, Chips, LabEq, Paper, Boxes]}
+  WST: {name: "Wholesale trade", ff49: [Whlsl]}
+  RT:  {name: "Retail trade", ff49: [Rtail]}
+  TPW: {name: "Transportation and warehousing", ff49: [Trans]}
+  INF: {name: "Information", ff49: [Telcm, Books, Softw]}
+  FIN: {name: "Finance, insurance, real estate, rental and leasing", ff49: [Banks, Insur, RlEst, Fin]}
+  PRO: {name: "Professional and business services", ff49: [BusSv]}
+  EH:  {name: "Educational services, health care and social assistance", ff49: [Hlth]}
+  ES:  {name: "Arts, entertainment, recreation, accommodation and food services", ff49: [Fun, Meals]}
+  OS:  {name: "Other services, except government", ff49: [PerSv, Other]}
+
+industry12:
+  NoDur: "Consumer non-durables"
+  Durbl: "Consumer durables"
+  Manuf: "Manufacturing"
+  Enrgy: "Oil, gas and coal"
+  Chems: "Chemicals"
+  BusEq: "Business equipment"
+  Telcm: "Telecommunications"
+  Utils: "Utilities"
+  Shops: "Wholesale, retail and some services"
+  Hlth: "Healthcare"
+  Money: "Finance"
+  Other: "Other"
+
+# Published full-sample results, 3 January 2005 to 31 December 2020 (Table 2 of Nguyen,
+# Chevapatrakul and Mateut 2022: VARX(1), 10-day horizon), used by the replication check.
+published_2005_2020:
+  total_spillover: 85.80
+  to_others: {AGR: 53.80, MNG: 60.02, UTL: 61.88, CTN: 81.94, MFG: 115.25, WST: 104.78, RT: 86.57,
+              TPW: 96.00, INF: 97.38, FIN: 90.59, PRO: 113.04, EH: 74.58, ES: 88.41, OS: 77.03}
+  net: {AGR: -26.51, MNG: -21.54, UTL: -20.11, CTN: -3.86, MFG: 26.20, WST: 16.42, RT: -0.13,
+        TPW: 8.44, INF: 9.72, FIN: 3.80, PRO: 24.08, EH: -10.07, ES: 1.58, OS: -8.02}
+  top_transmitters: [MFG, PRO, WST]   # the three largest TO others
+  smallest_transmitter: AGR           # the smallest TO others
+
+# Sub-period results (Table 6, panels A-D). Reported in checks/replication_subperiods.csv; not gated.
+published_subperiods:
+  - {start: "2005-01-03", end: "2006-12-31", total_spillover: 82.32,
+     net: {AGR: -21.03, MNG: -31.46, UTL: -15.31, CTN: -4.07, MFG: 34.01, WST: 22.77, RT: 4.24,
+           TPW: 3.11, INF: -1.54, FIN: 16.02, PRO: 30.41, EH: -16.92, ES: 0.06, OS: -20.29}}
+  - {start: "2007-01-02", end: "2008-12-31", total_spillover: 88.00,
+     net: {AGR: -19.64, MNG: -21.88, UTL: -11.69, CTN: -7.25, MFG: 20.75, WST: 14.32, RT: 4.29,
+           TPW: 5.31, INF: 10.65, FIN: -3.82, PRO: 20.60, EH: -8.95, ES: 4.55, OS: -7.26}}
+  - {start: "2009-01-02", end: "2019-12-31", total_spillover: 84.31,
+     net: {AGR: -29.01, MNG: -19.56, UTL: -28.95, CTN: -1.74, MFG: 29.10, WST: 16.06, RT: 4.75,
+           TPW: 9.33, INF: 12.21, FIN: 3.42, PRO: 24.80, EH: -14.97, ES: 4.80, OS: -10.25}}
+  - {start: "2020-01-02", end: "2020-12-31", total_spillover: 85.67,
+     net: {AGR: -28.32, MNG: -22.51, UTL: -16.68, CTN: -7.63, MFG: 23.83, WST: 14.34, RT: -20.29,
+           TPW: 12.50, INF: 2.03, FIN: 23.04, PRO: 27.67, EH: 6.76, ES: -11.43, OS: -3.30}}

@@ -1,0 +1,57 @@
+# Groups of corpus events over which tail asymmetry is measured.
+#
+# scenario_categories maps Weathervane's scenario categories to the corpus's thematic categories
+# (weathervane-event-corpus/taxonomy.yaml). An event belongs to every scenario category that any of
+# its corpus categories maps to. skew_default marks the categories for which derive.py may set a
+# skew_t marginal (financial, credit and geopolitical, per uplift F); elsewhere the derived default
+# stays symmetric t whatever the evidence says, and the evidence is reported for comparison only.
+scenario_categories:
+  financial:
+    corpus_categories: [banking, market_structure, crypto, fx]
+    skew_default: true
+  credit:
+    corpus_categories: [credit_event, sovereign]
+    skew_default: true
+  geopolitical:
+    corpus_categories: [conflict, terrorism, sanctions]
+    skew_default: true
+  energy_supply:
+    corpus_categories: [energy, supply_chain, trade]
+    skew_default: false
+  policy:
+    corpus_categories: [monetary_policy, fiscal_policy, trade_policy, policy, policy_symbolic, election]
+    skew_default: false
+  macro_physical:
+    corpus_categories: [macro_surprise, inflation, pandemic, disaster]
+    skew_default: false
+
+# Also measured, for reference: each structural shock type, and all corpus events together.
+include_shock_types: true
+include_all: true
+
+windows: [d1, d5, 1m, 3m, 12m, 24m]
+
+# Degrees of freedom at which a measured downside/upside scale ratio is converted to Hansen's skew
+# parameter. The conversion depends weakly on df; derive.py should convert at the df of the
+# marginal it is building (skew_t.skew_from_ratio).
+df_for_skew: 5
+
+# Which way is adverse for each factor class, used for the pooled check (checks/pooled_adverse.csv):
+# moves are signed so that adverse is positive, then pooled across the class. Classes not listed
+# (rates, FX, commodities) have no single adverse direction and are left out of the pooled check.
+adverse_direction:
+  EQ_: down
+  VOL_: up
+  CR_: up
+
+# NFCI check. Corsello and Nispi Landi (2017, "Labor market and financial shocks: a time-varying
+# analysis", SSRN 3006609, footnote 17) report that the skewness of the NFCI is 1.77 in their
+# quarterly sample, 1973Q1-2016Q3 (of which 1973Q1-1980Q4 is a training sample). The uplift addendum
+# quotes it as about 1.8. The figure is for the index level, not for its innovations; the check
+# reports both. The NFCI is re-estimated every week, so the current vintage will not match exactly;
+# the build fails only if the quarterly level over the paper's sample is not clearly right-skewed
+# (below min_skewness).
+nfci_check:
+  published_skewness: 1.77
+  samples: [["1973-01-01", "2016-09-30"], ["1981-01-01", "2016-09-30"]]
+  min_skewness: 1.0

@@ -1,0 +1,7 @@
+series,sample,n,skewness,published
+"NFCI level, quarterly mean",1973-01-01 to 2016-09-30,175,1.8416,1.7700
+"NFCI level, quarterly mean",1981-01-01 to 2016-09-30,143,2.2682,1.7700
+"NFCI level, weekly",1973-01-01 to 2016-09-30,2283,1.9514,
+NFCI quarterly change,1973-01-01 to 2016-09-30,174,-0.0581,
+NFCI quarterly AR(1) innovation,1973-01-01 to 2016-09-30,174,1.1751,
+"NFCI level, weekly",1971-01-08 to 2026-12-18,2920,2.1629,
