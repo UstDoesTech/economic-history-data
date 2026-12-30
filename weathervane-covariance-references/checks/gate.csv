@@ -1,4 +1,4 @@
 frequency,factor_i,factor_j,calm,stress,difference,required,enforced,result
-daily,EQ_US,CR_US_BAA_10Y,-0.0729551,-0.272069,-0.199114,-0.1,True,pass
-weekly,EQ_US,CR_US_BAA_10Y,-0.180895,-0.397124,-0.216229,-0.1,True,pass
-monthly,EQ_US_SP_COMPOSITE,CR_US_BAA_GS10,-0.393485,-0.49213,-0.0986449,-0.1,False,fail
+daily,EQ_US,CR_US_BAA_10Y,-0.0721404,-0.24556,-0.17342,-0.1,True,pass
+weekly,EQ_US,CR_US_BAA_10Y,-0.180574,-0.397818,-0.217244,-0.1,True,pass
+monthly,EQ_US_SP_COMPOSITE,CR_US_BAA_GS10,-0.390768,-0.496722,-0.105954,-0.1,False,pass

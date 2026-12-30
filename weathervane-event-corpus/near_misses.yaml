@@ -169,3 +169,89 @@ near_misses:
     notes: >
       Turkey's central bank raised rates sharply in September 2018.
     source_refs: []
+
+  - near_miss_id: NM-0013
+    source_event_id: evt_italy_savona_2018
+    mechanism_type: confidence_sentiment_contagion
+    expected_cascade: >
+      Renewed pressure on other euro-area sovereigns and banks, as in 2011-12.
+    checks:
+      - {factor: EQ_EUROPE, window: 1m, adverse: down}
+      - {factor: FX_EURUSD, window: 1m, adverse: down}
+      - {factor: VOL_US_EQUITY, window: 1m, adverse: up}
+    policy_response_tag: central_bank_asset_purchases
+    notes: >
+      A government was agreed on 31 May; the ECB was still buying bonds under its purchase
+      programme.
+    source_refs: []
+
+  - near_miss_id: NM-0014
+    source_event_id: evt_greek_election_2015
+    mechanism_type: sudden_stop
+    expected_cascade: >
+      Pressure on other euro-area periphery sovereigns and banks after a vote against the bailout
+      terms.
+    checks:
+      - {factor: EQ_EUROPE, window: 1m, adverse: down}
+      - {factor: VOL_US_EQUITY, window: 1m, adverse: up}
+    policy_response_tag: central_bank_asset_purchases
+    notes: >
+      The ECB had announced its purchase programme four days earlier.
+    source_refs: []
+
+  - near_miss_id: NM-0015
+    source_event_id: evt_brazil_junk_2015
+    mechanism_type: common_holder_forced_selling
+    expected_cascade: >
+      Selling of Brazilian and other emerging-market debt by investment-grade-only mandates.
+    checks:
+      - {factor: FX_USD_EMERGING, window: d5, adverse: up}
+      - {factor: VOL_EM_EQUITY, window: d5, adverse: up}
+    policy_response_tag: none
+    notes: >
+      Forced selling needed a second agency's cut; Fitch and Moody's followed only in December
+      2015 and February 2016.
+    source_refs: []
+
+  - near_miss_id: NM-0016
+    source_event_id: evt_nene_firing_2015
+    mechanism_type: sudden_stop
+    expected_cascade: >
+      Capital flight from other emerging markets with large external financing needs.
+    checks:
+      - {factor: FX_USD_EMERGING, window: d5, adverse: up}
+      - {factor: VOL_EM_EQUITY, window: d5, adverse: up}
+    policy_response_tag: none
+    notes: >
+      Zuma reversed course four days later. The Fed's first rise (evt_fed_liftoff_2015) falls
+      inside the five-session window.
+    source_refs: []
+
+  - near_miss_id: NM-0017
+    source_event_id: evt_argentina_paso_2019
+    mechanism_type: sudden_stop
+    expected_cascade: >
+      Capital flight from other emerging-market sovereigns with IMF programmes or large dollar
+      debts.
+    checks:
+      - {factor: FX_USD_EMERGING, window: 1m, adverse: up}
+      - {factor: VOL_EM_EQUITY, window: 1m, adverse: up}
+    policy_response_tag: imf_programme
+    notes: >
+      evt_growth_scare_aug2019 falls inside the window, so a materialised check would need
+      reading against it.
+    source_refs: []
+
+  - near_miss_id: NM-0018
+    source_event_id: evt_moodys_us_2025
+    mechanism_type: confidence_sentiment_contagion
+    expected_cascade: >
+      A repeat of the risk-off move that followed the S&P downgrade of 2011.
+    checks:
+      - {factor: EQ_US, window: d5, adverse: down}
+      - {factor: VOL_US_EQUITY, window: d5, adverse: up}
+      - {factor: RATE_US_30Y, window: d5, adverse: up}
+    policy_response_tag: none
+    notes: >
+      Compare NM-0009 (Fitch, 2023).
+    source_refs: []

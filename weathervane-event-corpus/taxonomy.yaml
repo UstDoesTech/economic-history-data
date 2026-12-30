@@ -37,6 +37,7 @@ region:  # where the shock originates
   em_latam: Latin America
   em_europe: Russia, Ukraine, Turkey and other emerging Europe
   middle_east: Middle East and North Africa, including the Gulf and the Suez and Red Sea routes
+  africa: Sub-Saharan Africa
   oceania: Australia and New Zealand
   global: No single origin
 

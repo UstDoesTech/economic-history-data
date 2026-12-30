@@ -28,3 +28,17 @@ NM-0011,evt_dubai_world_2009,sudden_stop,fiscal_backstop,VOL_US_EQUITY,d5,up,0.0
 NM-0011,evt_dubai_world_2009,sudden_stop,fiscal_backstop,EQ_EUROPE,d5,down,-0.0106953,-0.26977,0.26977,no,confirmed by data
 NM-0012,evt_turkey_lira_2018,sudden_stop,rate_rise,FX_USD_EMERGING,1m,up,0.0185218,1.41383,1.41383,no,confirmed by data
 NM-0012,evt_turkey_lira_2018,sudden_stop,rate_rise,EQ_EUROPE,1m,down,-0.0347442,-1.16276,1.16276,no,confirmed by data
+NM-0013,evt_italy_savona_2018,confidence_sentiment_contagion,central_bank_asset_purchases,EQ_EUROPE,1m,down,-0.0245514,-0.892468,0.892468,no,confirmed by data
+NM-0013,evt_italy_savona_2018,confidence_sentiment_contagion,central_bank_asset_purchases,FX_EURUSD,1m,down,0.000771175,0.0386585,-0.0386585,no,confirmed by data
+NM-0013,evt_italy_savona_2018,confidence_sentiment_contagion,central_bank_asset_purchases,VOL_US_EQUITY,1m,up,0.185845,0.44316,0.44316,no,confirmed by data
+NM-0014,evt_greek_election_2015,sudden_stop,central_bank_asset_purchases,EQ_EUROPE,1m,down,0.0547561,1.5562,-1.5562,no,confirmed by data
+NM-0014,evt_greek_election_2015,sudden_stop,central_bank_asset_purchases,VOL_US_EQUITY,1m,up,-0.134733,-0.394552,-0.394552,no,confirmed by data
+NM-0015,evt_brazil_junk_2015,common_holder_forced_selling,none,FX_USD_EMERGING,d5,up,-0.00662984,-1.01533,-1.01533,no,confirmed by data
+NM-0015,evt_brazil_junk_2015,common_holder_forced_selling,none,VOL_EM_EQUITY,d5,up,-0.104033,-0.620338,-0.620338,no,confirmed by data
+NM-0016,evt_nene_firing_2015,sudden_stop,none,FX_USD_EMERGING,d5,up,0.00687942,0.959099,0.959099,no,confirmed by data
+NM-0016,evt_nene_firing_2015,sudden_stop,none,VOL_EM_EQUITY,d5,up,-0.105361,-0.647715,-0.647715,no,confirmed by data
+NM-0017,evt_argentina_paso_2019,sudden_stop,imf_programme,FX_USD_EMERGING,1m,up,0.00567775,0.41645,0.41645,no,confirmed by data
+NM-0017,evt_argentina_paso_2019,sudden_stop,imf_programme,VOL_EM_EQUITY,1m,up,-0.185543,-0.694881,-0.694881,no,confirmed by data
+NM-0018,evt_moodys_us_2025,confidence_sentiment_contagion,none,EQ_US,d5,down,-0.0264712,-0.930974,0.930974,no,confirmed by data
+NM-0018,evt_moodys_us_2025,confidence_sentiment_contagion,none,VOL_US_EQUITY,d5,up,0.256906,1.13468,1.13468,no,confirmed by data
+NM-0018,evt_moodys_us_2025,confidence_sentiment_contagion,none,RATE_US_30Y,d5,up,0.15,1.21818,1.21818,no,confirmed by data
