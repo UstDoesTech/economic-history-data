@@ -153,7 +153,7 @@ def load_items(iso):
     f = p("wikidata-national-elections", "raw", f"{iso}.csv")
     d = pd.read_csv(f, dtype=str).fillna("")
     items = {}
-    for e, g in d.groupby("e", sort=False):
+    for e, g in d.groupby("e", sort=True):  # Wikidata returns rows in no fixed order
         items[qid(e)] = dict(
             wikidata=qid(e), label=g.label.iloc[0],
             dates=sorted({t[:10] for t in g.t if t}),
@@ -297,7 +297,12 @@ def build(curated_events):
             by_day[v["vote_date"]].append(v)
         prev_pres_parties = None
         for day in sorted(by_day):
-            vs = sorted(by_day[day], key=lambda v: VOTE_PRIORITY.index(v["vote_type"]))
+            # the main item: highest-priority vote type, then one that records a winner, then the
+            # lowest Wikidata id, so the result does not depend on the order Wikidata returns rows in
+            vs = sorted(by_day[day], key=lambda v: (VOTE_PRIORITY.index(v["vote_type"]),
+                                                    not (v["item"]["successful"] or v["item"]["winners"]),
+                                                    int(v["item"]["wikidata"][1:]) if v["item"]["wikidata"][1:].isdigit() else 0,
+                                                    v["item"]["wikidata"]))
             if cr.get("midterms"):
                 vs = [v for v in vs if not (v["vote_type"] == "legislative" and day in pres_days)] or vs
             main = vs[0]
@@ -431,7 +436,7 @@ def build(curated_events):
         m["election_id"] = renamed.get(m["election_id"], m["election_id"])
     EL = pd.DataFrame(rows).sort_values(["vote_date", "country", "election_id"]).reset_index(drop=True)
     MV = pd.DataFrame(moves)
-    RV = pd.DataFrame(review).sort_values(["country", "dates", "label"]) if review else pd.DataFrame(
+    RV = pd.DataFrame(review).sort_values(["country", "dates", "label", "wikidata"]) if review else pd.DataFrame(
         columns=["country", "wikidata", "label", "dates", "reason"])
     os.makedirs(OUT, exist_ok=True)
     w = dict(index=False, float_format="%.6g", lineterminator="\n")

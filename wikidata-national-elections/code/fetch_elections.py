@@ -2,7 +2,7 @@
 """Download national elections, referendums and their results from Wikidata.
 
 For each country in countries.csv the script runs one SPARQL query and saves the
-answer, unmodified, as raw/<iso2>.csv. A query returns every item dated from
+answer as raw/<iso2>.csv, with its rows sorted and otherwise unmodified. A query returns every item dated from
 1926 that belongs to the country (Wikidata property P17, including the
 historical states listed for it) and whose class is a general election or
 referendum class, or a direct subclass of a presidential, legislative, general
@@ -117,6 +117,19 @@ def validate(data, path):
     return n
 
 
+def sort_rows(data):
+    """The answer with its rows sorted. Wikidata returns rows in no fixed order, so sorting
+    keeps a file unchanged between runs unless its content changed. Nothing else is altered."""
+    text = data.decode("utf-8")
+    eol = "\r\n" if "\r\n" in text else "\n"
+    rows = list(csv.reader(io.StringIO(text)))
+    out = io.StringIO()
+    w = csv.writer(out, lineterminator=eol)
+    w.writerow(rows[0])
+    w.writerows(sorted(rows[1:]))
+    return out.getvalue().encode("utf-8")
+
+
 def fetch(row):
     path = os.path.join(RAW, row["iso2"] + ".csv")
     errors = []
@@ -126,7 +139,7 @@ def fetch(row):
                 data = post(url, query_for(row))
                 n = validate(data, path)
                 with open(path, "wb") as f:
-                    f.write(data)
+                    f.write(sort_rows(data))
                 return f"ok {row['iso2']} {n} rows ({engine})"
             except urllib.error.HTTPError as e:
                 errors.append(f"{engine} HTTP {e.code}")

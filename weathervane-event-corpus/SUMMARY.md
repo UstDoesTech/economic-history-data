@@ -195,9 +195,9 @@ Votes with a significant impact (curated_event_id is blank where the vote has no
 | el_mx_20000702 | Mexican general election, 2000 | presidential | single | 2000-07-03 | risk_on | 6.51 | evt_mexico_election_2000 |
 | el_us_19481102 | 1948 United States presidential election | presidential | single | 1948-11-03 | risk_off | 6.44 | evt_us_election_1948 |
 | el_ca_19951030 | 1995 Quebec referendum | referendum | single | 1995-10-31 | risk_on | 5.12 | evt_quebec_ref_1995 |
-| el_mx_20240602 | 2024 Mexican general election + 2024 Mexican presidential election + 2024 Mexican legislative election | presidential | single | 2024-06-03 | risk_off | 5.10 | evt_mexico_election_2024 |
+| el_mx_20240602 | 2024 Mexican presidential election + 2024 Mexican general election + 2024 Mexican legislative election | presidential | single | 2024-06-03 | risk_off | 5.10 | evt_mexico_election_2024 |
 | el_ca_19800520 | Quebec referendum, 1980 | referendum | single | 1980-05-21 | risk_on | 5.10 |  |
-| el_br_20141005_first_round | 2014 Brazilian general election + Brazilian presidential election, 2014 + 2014 Brazilian legislative election | presidential | first_round | 2014-10-06 | risk_on | 4.89 | evt_brazil_election_r1_2014 |
+| el_br_20141005_first_round | Brazilian presidential election, 2014 + 2014 Brazilian general election + 2014 Brazilian legislative election | presidential | first_round | 2014-10-06 | risk_on | 4.89 | evt_brazil_election_r1_2014 |
 | el_ca_20081014 | 2008 Canadian federal election | legislative | single | 2008-10-15 | risk_off | 4.81 |  |
 | el_gb_20150507 | 2015 United Kingdom general election | legislative | single | 2015-05-08 | risk_on | 4.79 | evt_uk_election_2015 |
 | el_in_20090416 | 2009 Indian general election | legislative | single | 2009-05-18 | risk_on | 4.63 | evt_india_election_2009 |
@@ -205,8 +205,8 @@ Votes with a significant impact (curated_event_id is blank where the vote has no
 | el_br_20181007_first_round | 2018 Brazilian general election + Brazilian presidential election, 2018 + 2018 Brazilian legislative election | presidential | first_round | 2018-10-08 | risk_on | 4.44 | evt_brazil_election_r1_2018 |
 | el_us_20161108 | 2016 United States presidential election | presidential | single | 2016-11-09 | risk_on | 4.40 | evt_us_election_2016 |
 | el_us_19541102 | 1954 United States House of Representatives elections | midterm | single | 1954-11-03 | risk_on | 4.37 |  |
-| el_br_20141026_runoff | 2014 Brazilian general election + Brazilian presidential election, 2014 | presidential | runoff | 2014-10-27 | risk_off | 4.23 | evt_brazil_election_2014 |
-| el_br_20221002_first_round | 2022 Brazilian general election + 2022 Brazilian presidential election + 2022 Brazilian parliamentary election | presidential | first_round | 2022-10-03 | risk_on | 4.14 | evt_brazil_election_r1_2022 |
+| el_br_20141026_runoff | Brazilian presidential election, 2014 + 2014 Brazilian general election | presidential | runoff | 2014-10-27 | risk_off | 4.23 | evt_brazil_election_2014 |
+| el_br_20221002_first_round | 2022 Brazilian presidential election + 2022 Brazilian general election + 2022 Brazilian parliamentary election | presidential | first_round | 2022-10-03 | risk_on | 4.14 | evt_brazil_election_r1_2022 |
 | el_mx_20180701 | 2018 Mexican general election + 2018 Mexican presidential election | presidential | single | 2018-07-02 | risk_off | 4.06 | evt_mexico_election_2018 |
 | el_fr_19810510_runoff | 1981 French presidential election | presidential | runoff | 1981-05-11 | risk_off | 3.86 | evt_mitterrand_1981 |
 | el_ie_19970606 | 1997 Irish general election | legislative | single | 1997-06-09 | risk_on | 3.85 |  |

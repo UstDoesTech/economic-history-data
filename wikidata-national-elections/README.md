@@ -4,7 +4,7 @@ Elections and referendums for 25 countries, with dates and results, as returned 
 
 Countries: the US, the UK, France, Germany, Italy, Spain, Japan, Canada, Brazil, Mexico, India, Turkey, South Africa, Argentina, Indonesia, South Korea, Greece, the Netherlands, Portugal, Ireland, Austria, Belgium, Finland, Australia and Switzerland (`countries.csv`, which also lists the historical states counted for each, such as West Germany and the Weimar Republic).
 
-- **`raw/<ISO2>.csv`:** One query answer per country, unmodified. Columns:
+- **`raw/<ISO2>.csv`:** One query answer per country, with rows sorted and otherwise unmodified. Wikidata returns rows in no fixed order, so the sort keeps a file unchanged between refreshes unless its content changed. Columns:
   - `e`, `label`: the Wikidata item and its English label.
   - `country`: the country item.
   - `t`, `prec`: the date (P585) and its precision: 11 is a day, 10 a month, 9 a year.
