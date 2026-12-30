@@ -1,0 +1,36 @@
+{
+ "fixture": "persistence_financial_3m_no_type",
+ "description": "Financial scenario, 3 months, no shock type stated: advisory from the category.",
+ "spec": {
+  "category": "financial",
+  "horizon_months": 3
+ },
+ "advisory_config": {
+  "categories": [
+   "credit",
+   "financial"
+  ],
+  "shortfall_ratio": 0.5,
+  "never_for_shock_types": [
+   "symbolic"
+  ]
+ },
+ "durations": {
+  "category:financial": {
+   "group": "category:financial",
+   "event_months": 15,
+   "persistence_month": 11,
+   "unrate_change_last_significant_month": 11,
+   "indpro_gap_last_significant_month": 2
+  }
+ },
+ "expected": {
+  "valid": true,
+  "advisory": {
+   "code": "PERSISTENCE_HORIZON_SHORT",
+   "persistence_month": 11,
+   "group": "category:financial",
+   "note": "Horizon 3 months. After past financial events, US unemployment was still significantly above its usual path 11 months later and industrial production was still significantly below trend 2 months later (15 event months, against random months)."
+  }
+ }
+}
