@@ -8,9 +8,9 @@ Paired by event on the factors both variants score; 90% bootstrap interval over 
 
 | events | window | comparison | n | MAE first | MAE second | difference (90% interval) | verdict |
 |---|---|---|---|---|---|---|---|
-| risk-off | d5 | quantile vs mean, stress reference | 63 | 1.23 | 1.05 | +0.186 (+0.108 to +0.270) | first higher error |
+| risk-off | d5 | quantile vs mean, stress reference | 63 | 1.23 | 1.05 | +0.186 (+0.109 to +0.270) | first higher error |
 | risk-off | d5 | quantile vs mean, full reference | 67 | 1.12 | 1.03 | +0.091 (+0.045 to +0.141) | first higher error |
-| risk-off | d5 | quantile vs mean, calm reference | 67 | 1.09 | 1.02 | +0.073 (+0.036 to +0.114) | first higher error |
+| risk-off | d5 | quantile vs mean, calm reference | 67 | 1.09 | 1.02 | +0.073 (+0.036 to +0.115) | first higher error |
 | risk-off | d5 | stress vs calm reference, mean conditioning | 63 | 1.05 | 1.06 | -0.010 (-0.040 to +0.021) | no clear difference |
 | risk-off | d5 | stress vs calm reference, quantile conditioning | 63 | 1.23 | 1.13 | +0.104 (+0.036 to +0.182) | first higher error |
 | risk-off | d5 | stress vs full reference, mean conditioning | 63 | 1.05 | 1.05 | -0.002 (-0.021 to +0.019) | no clear difference |
@@ -49,76 +49,223 @@ Paired by event on the factors both variants score; 90% bootstrap interval over 
 | risk-off, severe primary | 1m | mean + stress vs no move | 15 | 1.17 | 1.37 | -0.200 (-0.394 to -0.042) | first lower error |
 | risk-off, severe primary | 1m | mean + full vs no move | 17 | 1.19 | 1.36 | -0.169 (-0.333 to -0.010) | first lower error |
 
+## Gates
+
+| gate | window | regime | value | required | result |
+|---|---|---|---|---|---|
+| A1 adverse-quantile exceedance | d5 | full | 0.041 | 0.020 to 0.080 | pass |
+| A2 severe-primary band coverage | d5 | full | 0.907 | >= 0.870 | pass |
+| A1 adverse-quantile exceedance | d5 | stress | 0.042 | 0.020 to 0.080 | pass |
+| A2 severe-primary band coverage | d5 | stress | 0.909 | >= 0.870 | pass |
+| A1 adverse-quantile exceedance | 1m | full | 0.039 | 0.020 to 0.080 | pass |
+| A2 severe-primary band coverage | 1m | full | 0.967 | >= 0.870 | pass |
+| A1 adverse-quantile exceedance | 1m | stress | 0.032 | 0.020 to 0.080 | pass |
+| A2 severe-primary band coverage | 1m | stress | 0.969 | >= 0.870 | pass |
+
+## Uplift A diagnostics (risk-off events, point-in-time references)
+
+Calibration slope of realised on conditional-mean moves (1 = propagation right on average):
+
+| window | regime | severity | events | slope | correlation |
+|---|---|---|---|---|---|
+| 1m | calm | other | 50 | 1.39 | 0.23 |
+| 1m | calm | severe | 17 | 0.66 | 0.37 |
+| 1m | full | other | 50 | 1.53 | 0.25 |
+| 1m | full | severe | 17 | 0.76 | 0.43 |
+| 1m | shock_type | other | 35 | 1.52 | 0.32 |
+| 1m | shock_type | severe | 5 | 1.81 | 0.70 |
+| 1m | stress | other | 48 | 1.45 | 0.25 |
+| 1m | stress | severe | 15 | 0.88 | 0.53 |
+| d5 | calm | other | 43 | 0.84 | 0.14 |
+| d5 | calm | severe | 24 | 1.10 | 0.39 |
+| d5 | full | other | 43 | 0.78 | 0.13 |
+| d5 | full | severe | 24 | 1.11 | 0.41 |
+| d5 | shock_type | other | 26 | 2.17 | 0.30 |
+| d5 | shock_type | severe | 14 | 1.39 | 0.61 |
+| d5 | stress | other | 40 | 1.40 | 0.23 |
+| d5 | stress | severe | 23 | 1.02 | 0.43 |
+
+Scaling of the severity-matched push that minimises error (0 = no push, 1 = uplift A as written):
+
+| window | regime | severity | best kappa | MAE at best | MAE at 1 |
+|---|---|---|---|---|---|
+| 1m | calm | other | +0.25 | 0.79 | 0.79 |
+| 1m | calm | severe | -0.25 | 1.24 | 1.56 |
+| 1m | full | other | +0.50 | 0.78 | 0.79 |
+| 1m | full | severe | +0.00 | 1.21 | 1.53 |
+| 1m | shock_type | other | +0.50 | 0.69 | 0.71 |
+| 1m | shock_type | severe | +0.50 | 1.40 | 1.53 |
+| 1m | stress | other | +0.25 | 0.78 | 0.81 |
+| 1m | stress | severe | +0.00 | 1.17 | 1.62 |
+| d5 | calm | other | -0.25 | 0.79 | 0.81 |
+| d5 | calm | severe | +0.00 | 1.41 | 1.57 |
+| d5 | full | other | +0.00 | 0.81 | 0.83 |
+| d5 | full | severe | +0.00 | 1.40 | 1.62 |
+| d5 | shock_type | other | +0.00 | 0.75 | 0.78 |
+| d5 | shock_type | severe | +0.25 | 0.94 | 1.27 |
+| d5 | stress | other | +0.00 | 0.79 | 0.82 |
+| d5 | stress | severe | +0.00 | 1.43 | 1.89 |
+
+Coverage of the 90% band with and without the Mahalanobis scale alpha:
+
+| window | regime | severity | with alpha | alpha = 1 |
+|---|---|---|---|---|
+| 1m | calm | other | 0.90 | 0.90 |
+| 1m | calm | severe | 0.96 | 0.77 |
+| 1m | full | other | 0.91 | 0.92 |
+| 1m | full | severe | 0.97 | 0.82 |
+| 1m | shock_type | other | 0.97 | 0.97 |
+| 1m | shock_type | severe | 0.96 | 0.88 |
+| 1m | stress | other | 0.94 | 0.95 |
+| 1m | stress | severe | 0.97 | 0.90 |
+| d5 | calm | other | 0.89 | 0.90 |
+| d5 | calm | severe | 0.90 | 0.71 |
+| d5 | full | other | 0.91 | 0.91 |
+| d5 | full | severe | 0.91 | 0.75 |
+| d5 | shock_type | other | 0.95 | 0.95 |
+| d5 | shock_type | severe | 0.95 | 0.92 |
+| d5 | stress | other | 0.94 | 0.94 |
+| d5 | stress | severe | 0.91 | 0.81 |
+
+Case calibration: exceedance claimed by each case construction against exceedance observed:
+
+| window | regime | severity | method | claimed | observed | pinball |
+|---|---|---|---|---|---|---|
+| 1m | calm | other | adverse_quantile | 0.050 | 0.056 | 0.141 |
+| 1m | calm | severe | adverse_quantile | 0.050 | 0.027 | 0.201 |
+| 1m | calm | other | quantile | 0.456 | 0.484 | 0.389 |
+| 1m | calm | severe | quantile | 0.369 | 0.377 | 0.542 |
+| 1m | full | other | adverse_quantile | 0.050 | 0.044 | 0.146 |
+| 1m | full | severe | adverse_quantile | 0.050 | 0.025 | 0.194 |
+| 1m | full | other | quantile | 0.446 | 0.469 | 0.388 |
+| 1m | full | severe | quantile | 0.347 | 0.344 | 0.523 |
+| 1m | shock_type | other | adverse_quantile | 0.050 | 0.018 | 0.123 |
+| 1m | shock_type | severe | adverse_quantile | 0.050 | 0.029 | 0.248 |
+| 1m | shock_type | other | quantile | 0.426 | 0.446 | 0.336 |
+| 1m | shock_type | severe | quantile | 0.304 | 0.394 | 0.637 |
+| 1m | stress | other | adverse_quantile | 0.050 | 0.035 | 0.155 |
+| 1m | stress | severe | adverse_quantile | 0.050 | 0.021 | 0.204 |
+| 1m | stress | other | quantile | 0.425 | 0.432 | 0.383 |
+| 1m | stress | severe | quantile | 0.301 | 0.291 | 0.494 |
+| d5 | calm | other | adverse_quantile | 0.050 | 0.045 | 0.147 |
+| d5 | calm | severe | adverse_quantile | 0.050 | 0.050 | 0.232 |
+| d5 | calm | other | quantile | 0.454 | 0.443 | 0.387 |
+| d5 | calm | severe | quantile | 0.375 | 0.373 | 0.624 |
+| d5 | full | other | adverse_quantile | 0.050 | 0.036 | 0.155 |
+| d5 | full | severe | adverse_quantile | 0.050 | 0.049 | 0.227 |
+| d5 | full | other | quantile | 0.446 | 0.440 | 0.390 |
+| d5 | full | severe | quantile | 0.339 | 0.302 | 0.606 |
+| d5 | shock_type | other | adverse_quantile | 0.050 | 0.037 | 0.175 |
+| d5 | shock_type | severe | adverse_quantile | 0.050 | 0.031 | 0.189 |
+| d5 | shock_type | other | quantile | 0.437 | 0.424 | 0.375 |
+| d5 | shock_type | severe | quantile | 0.291 | 0.235 | 0.402 |
+| d5 | stress | other | adverse_quantile | 0.050 | 0.034 | 0.172 |
+| d5 | stress | severe | adverse_quantile | 0.050 | 0.054 | 0.254 |
+| d5 | stress | other | quantile | 0.432 | 0.404 | 0.386 |
+| d5 | stress | severe | quantile | 0.272 | 0.210 | 0.573 |
+
 ## All events and risk-off events
 
 Overshoot is the share of secondaries whose realised move lies beyond the mean-conditioned prediction in the direction quantile conditioning pushes it; 0.5 means the push has no support.
 
 | window | events | estimation | regime | method | MAE | vs no move | band coverage | sign hit | overshoot |
 |---|---|---|---|---|---|---|---|---|---|
+| 1m | all (158) | in_sample | calm | adverse_quantile | 1.85 | 2.18 | 0.92 | 0.65 |  |
 | 1m | all (158) | in_sample | calm | mean | 0.79 | 0.94 | 0.92 | 0.64 |  |
-| 1m | all (158) | in_sample | calm | quantile | 0.84 | 0.99 | 0.92 | 0.64 | 0.54 |
+| 1m | all (158) | in_sample | calm | quantile | 0.84 | 0.99 | 0.92 | 0.65 | 0.54 |
+| 1m | all (158) | in_sample | full | adverse_quantile | 1.97 | 2.32 | 0.94 | 0.65 |  |
 | 1m | all (158) | in_sample | full | mean | 0.78 | 0.92 | 0.94 | 0.65 |  |
 | 1m | all (158) | in_sample | full | quantile | 0.84 | 0.98 | 0.94 | 0.65 | 0.53 |
+| 1m | all (158) | in_sample | shock_type | adverse_quantile | 2.39 | 2.82 | 0.96 | 0.65 |  |
 | 1m | all (158) | in_sample | shock_type | mean | 0.79 | 0.93 | 0.96 | 0.64 |  |
-| 1m | all (158) | in_sample | shock_type | quantile | 0.89 | 1.05 | 0.96 | 0.64 | 0.52 |
+| 1m | all (158) | in_sample | shock_type | quantile | 0.89 | 1.05 | 0.96 | 0.65 | 0.52 |
+| 1m | all (158) | in_sample | stress | adverse_quantile | 2.35 | 2.77 | 0.96 | 0.65 |  |
 | 1m | all (158) | in_sample | stress | mean | 0.78 | 0.92 | 0.96 | 0.64 |  |
-| 1m | all (158) | in_sample | stress | quantile | 0.88 | 1.04 | 0.96 | 0.64 | 0.52 |
+| 1m | all (158) | in_sample | stress | quantile | 0.88 | 1.04 | 0.96 | 0.65 | 0.52 |
+| 1m | all (158) | point_in_time | calm | adverse_quantile | 1.91 | 2.25 | 0.92 | 0.63 |  |
 | 1m | all (158) | point_in_time | calm | mean | 0.80 | 0.94 | 0.92 | 0.62 |  |
 | 1m | all (158) | point_in_time | calm | quantile | 0.86 | 1.01 | 0.92 | 0.62 | 0.53 |
+| 1m | all (158) | point_in_time | full | adverse_quantile | 2.00 | 2.36 | 0.93 | 0.64 |  |
 | 1m | all (158) | point_in_time | full | mean | 0.79 | 0.93 | 0.93 | 0.63 |  |
 | 1m | all (158) | point_in_time | full | quantile | 0.86 | 1.01 | 0.93 | 0.63 | 0.52 |
+| 1m | all (77) | point_in_time | shock_type | adverse_quantile | 2.21 | 2.70 | 0.96 | 0.69 |  |
 | 1m | all (77) | point_in_time | shock_type | mean | 0.75 | 0.92 | 0.96 | 0.69 |  |
 | 1m | all (77) | point_in_time | shock_type | quantile | 0.81 | 0.98 | 0.96 | 0.69 | 0.54 |
+| 1m | all (147) | point_in_time | stress | adverse_quantile | 2.34 | 2.74 | 0.96 | 0.66 |  |
 | 1m | all (147) | point_in_time | stress | mean | 0.80 | 0.93 | 0.96 | 0.65 |  |
-| 1m | all (147) | point_in_time | stress | quantile | 0.92 | 1.07 | 0.96 | 0.65 | 0.52 |
+| 1m | all (147) | point_in_time | stress | quantile | 0.92 | 1.07 | 0.96 | 0.66 | 0.52 |
+| 1m | risk_off (67) | in_sample | calm | adverse_quantile | 2.00 | 2.08 | 0.91 | 0.67 |  |
 | 1m | risk_off (67) | in_sample | calm | mean | 0.89 | 0.93 | 0.91 | 0.67 |  |
 | 1m | risk_off (67) | in_sample | calm | quantile | 0.94 | 0.98 | 0.91 | 0.67 | 0.56 |
+| 1m | risk_off (67) | in_sample | full | adverse_quantile | 2.06 | 2.15 | 0.93 | 0.68 |  |
 | 1m | risk_off (67) | in_sample | full | mean | 0.87 | 0.91 | 0.93 | 0.68 |  |
 | 1m | risk_off (67) | in_sample | full | quantile | 0.91 | 0.95 | 0.93 | 0.68 | 0.56 |
+| 1m | risk_off (67) | in_sample | shock_type | adverse_quantile | 2.42 | 2.52 | 0.95 | 0.69 |  |
 | 1m | risk_off (67) | in_sample | shock_type | mean | 0.86 | 0.90 | 0.95 | 0.69 |  |
 | 1m | risk_off (67) | in_sample | shock_type | quantile | 0.95 | 1.00 | 0.95 | 0.69 | 0.55 |
+| 1m | risk_off (67) | in_sample | stress | adverse_quantile | 2.37 | 2.47 | 0.95 | 0.69 |  |
 | 1m | risk_off (67) | in_sample | stress | mean | 0.86 | 0.90 | 0.95 | 0.69 |  |
 | 1m | risk_off (67) | in_sample | stress | quantile | 0.93 | 0.97 | 0.95 | 0.69 | 0.56 |
+| 1m | risk_off (67) | point_in_time | calm | adverse_quantile | 2.09 | 2.17 | 0.91 | 0.63 |  |
 | 1m | risk_off (67) | point_in_time | calm | mean | 0.90 | 0.94 | 0.91 | 0.63 |  |
 | 1m | risk_off (67) | point_in_time | calm | quantile | 0.98 | 1.02 | 0.91 | 0.63 | 0.53 |
+| 1m | risk_off (67) | point_in_time | full | adverse_quantile | 2.14 | 2.23 | 0.93 | 0.64 |  |
 | 1m | risk_off (67) | point_in_time | full | mean | 0.89 | 0.93 | 0.93 | 0.64 |  |
 | 1m | risk_off (67) | point_in_time | full | quantile | 0.97 | 1.01 | 0.93 | 0.64 | 0.53 |
+| 1m | risk_off (40) | point_in_time | shock_type | adverse_quantile | 2.25 | 2.54 | 0.97 | 0.69 |  |
 | 1m | risk_off (40) | point_in_time | shock_type | mean | 0.79 | 0.90 | 0.97 | 0.69 |  |
 | 1m | risk_off (40) | point_in_time | shock_type | quantile | 0.81 | 0.91 | 0.97 | 0.69 | 0.56 |
+| 1m | risk_off (63) | point_in_time | stress | adverse_quantile | 2.40 | 2.52 | 0.95 | 0.68 |  |
 | 1m | risk_off (63) | point_in_time | stress | mean | 0.88 | 0.92 | 0.95 | 0.68 |  |
 | 1m | risk_off (63) | point_in_time | stress | quantile | 0.99 | 1.04 | 0.95 | 0.68 | 0.53 |
+| d5 | all (158) | in_sample | calm | adverse_quantile | 2.02 | 2.15 | 0.91 | 0.61 |  |
 | d5 | all (158) | in_sample | calm | mean | 0.88 | 0.94 | 0.91 | 0.61 |  |
 | d5 | all (158) | in_sample | calm | quantile | 0.93 | 0.99 | 0.91 | 0.61 | 0.51 |
+| d5 | all (158) | in_sample | full | adverse_quantile | 2.14 | 2.28 | 0.93 | 0.62 |  |
 | d5 | all (158) | in_sample | full | mean | 0.87 | 0.93 | 0.93 | 0.61 |  |
-| d5 | all (158) | in_sample | full | quantile | 0.94 | 1.00 | 0.93 | 0.61 | 0.51 |
+| d5 | all (158) | in_sample | full | quantile | 0.94 | 1.00 | 0.93 | 0.62 | 0.51 |
+| d5 | all (158) | in_sample | shock_type | adverse_quantile | 2.55 | 2.73 | 0.95 | 0.62 |  |
 | d5 | all (158) | in_sample | shock_type | mean | 0.87 | 0.93 | 0.95 | 0.62 |  |
-| d5 | all (158) | in_sample | shock_type | quantile | 1.03 | 1.10 | 0.95 | 0.62 | 0.50 |
+| d5 | all (158) | in_sample | shock_type | quantile | 1.03 | 1.10 | 0.95 | 0.62 | 0.49 |
+| d5 | all (158) | in_sample | stress | adverse_quantile | 2.51 | 2.67 | 0.95 | 0.62 |  |
 | d5 | all (158) | in_sample | stress | mean | 0.87 | 0.93 | 0.95 | 0.62 |  |
 | d5 | all (158) | in_sample | stress | quantile | 1.01 | 1.07 | 0.95 | 0.62 | 0.50 |
+| d5 | all (158) | point_in_time | calm | adverse_quantile | 2.07 | 2.21 | 0.91 | 0.61 |  |
 | d5 | all (158) | point_in_time | calm | mean | 0.88 | 0.94 | 0.91 | 0.61 |  |
 | d5 | all (158) | point_in_time | calm | quantile | 0.95 | 1.01 | 0.91 | 0.61 | 0.51 |
+| d5 | all (158) | point_in_time | full | adverse_quantile | 2.18 | 2.32 | 0.92 | 0.62 |  |
 | d5 | all (158) | point_in_time | full | mean | 0.88 | 0.94 | 0.92 | 0.61 |  |
-| d5 | all (158) | point_in_time | full | quantile | 0.96 | 1.02 | 0.92 | 0.61 | 0.51 |
+| d5 | all (158) | point_in_time | full | quantile | 0.96 | 1.02 | 0.92 | 0.62 | 0.51 |
+| d5 | all (77) | point_in_time | shock_type | adverse_quantile | 2.42 | 2.72 | 0.95 | 0.64 |  |
 | d5 | all (77) | point_in_time | shock_type | mean | 0.80 | 0.90 | 0.95 | 0.64 |  |
 | d5 | all (77) | point_in_time | shock_type | quantile | 0.92 | 1.04 | 0.95 | 0.64 | 0.51 |
+| d5 | all (147) | point_in_time | stress | adverse_quantile | 2.52 | 2.66 | 0.95 | 0.62 |  |
 | d5 | all (147) | point_in_time | stress | mean | 0.88 | 0.93 | 0.95 | 0.62 |  |
 | d5 | all (147) | point_in_time | stress | quantile | 1.05 | 1.11 | 0.95 | 0.62 | 0.50 |
+| d5 | risk_off (67) | in_sample | calm | adverse_quantile | 2.28 | 2.08 | 0.90 | 0.60 |  |
 | d5 | risk_off (67) | in_sample | calm | mean | 1.01 | 0.93 | 0.90 | 0.60 |  |
 | d5 | risk_off (67) | in_sample | calm | quantile | 1.07 | 0.98 | 0.90 | 0.60 | 0.50 |
+| d5 | risk_off (67) | in_sample | full | adverse_quantile | 2.34 | 2.14 | 0.91 | 0.61 |  |
 | d5 | risk_off (67) | in_sample | full | mean | 1.00 | 0.92 | 0.91 | 0.61 |  |
-| d5 | risk_off (67) | in_sample | full | quantile | 1.08 | 0.99 | 0.91 | 0.61 | 0.51 |
+| d5 | risk_off (67) | in_sample | full | quantile | 1.08 | 0.99 | 0.91 | 0.61 | 0.50 |
+| d5 | risk_off (67) | in_sample | shock_type | adverse_quantile | 2.66 | 2.45 | 0.93 | 0.63 |  |
 | d5 | risk_off (67) | in_sample | shock_type | mean | 1.00 | 0.92 | 0.93 | 0.62 |  |
-| d5 | risk_off (67) | in_sample | shock_type | quantile | 1.16 | 1.07 | 0.93 | 0.62 | 0.51 |
+| d5 | risk_off (67) | in_sample | shock_type | quantile | 1.16 | 1.07 | 0.93 | 0.63 | 0.50 |
+| d5 | risk_off (67) | in_sample | stress | adverse_quantile | 2.63 | 2.40 | 0.94 | 0.62 |  |
 | d5 | risk_off (67) | in_sample | stress | mean | 1.00 | 0.92 | 0.94 | 0.61 |  |
-| d5 | risk_off (67) | in_sample | stress | quantile | 1.14 | 1.05 | 0.94 | 0.61 | 0.50 |
+| d5 | risk_off (67) | in_sample | stress | quantile | 1.14 | 1.05 | 0.94 | 0.62 | 0.50 |
+| d5 | risk_off (67) | point_in_time | calm | adverse_quantile | 2.34 | 2.16 | 0.90 | 0.59 |  |
 | d5 | risk_off (67) | point_in_time | calm | mean | 1.02 | 0.94 | 0.90 | 0.58 |  |
-| d5 | risk_off (67) | point_in_time | calm | quantile | 1.09 | 1.00 | 0.90 | 0.58 | 0.50 |
+| d5 | risk_off (67) | point_in_time | calm | quantile | 1.09 | 1.00 | 0.90 | 0.59 | 0.49 |
+| d5 | risk_off (67) | point_in_time | full | adverse_quantile | 2.41 | 2.20 | 0.91 | 0.60 |  |
 | d5 | risk_off (67) | point_in_time | full | mean | 1.02 | 0.93 | 0.91 | 0.59 |  |
-| d5 | risk_off (67) | point_in_time | full | quantile | 1.11 | 1.02 | 0.91 | 0.59 | 0.50 |
+| d5 | risk_off (67) | point_in_time | full | quantile | 1.11 | 1.02 | 0.91 | 0.60 | 0.49 |
+| d5 | risk_off (40) | point_in_time | shock_type | adverse_quantile | 2.48 | 2.64 | 0.95 | 0.64 |  |
 | d5 | risk_off (40) | point_in_time | shock_type | mean | 0.83 | 0.88 | 0.95 | 0.64 |  |
 | d5 | risk_off (40) | point_in_time | shock_type | quantile | 0.95 | 1.01 | 0.95 | 0.64 | 0.53 |
+| d5 | risk_off (63) | point_in_time | stress | adverse_quantile | 2.68 | 2.44 | 0.93 | 0.61 |  |
 | d5 | risk_off (63) | point_in_time | stress | mean | 1.02 | 0.93 | 0.93 | 0.61 |  |
-| d5 | risk_off (63) | point_in_time | stress | quantile | 1.21 | 1.10 | 0.93 | 0.61 | 0.50 |
+| d5 | risk_off (63) | point_in_time | stress | quantile | 1.21 | 1.10 | 0.93 | 0.61 | 0.49 |
 
 ## By scenario category (point in time, mean conditioning, 1 month)
 
@@ -133,4 +280,4 @@ Overshoot is the share of secondaries whose realised move lies beyond the mean-c
 
 ## Baseline
 
-804 of 804 cells within tolerance on the baseline's events (MAE within +2%, coverage within ±0.02). Details in `checks/baseline_diff.csv`.
+1072 of 1072 cells within tolerance on the baseline's events (MAE within +2%, coverage within ±0.02). Details in `checks/baseline_diff.csv`.

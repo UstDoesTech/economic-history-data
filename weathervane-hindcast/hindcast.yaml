@@ -13,6 +13,10 @@ severity_cap: 0.995
 # Two-sided coverage of the predicted band scored by share_inside_band.
 band: 0.90
 
+# Level of the adverse conditional quantile (uplift A as revised in addendum v0.7): the secondary case
+# value sits at this conditional quantile on the side the conditional mean points to.
+adverse_level: 0.95
+
 # Moves smaller than this many unconditional standard deviations do not count towards sign_hit.
 sign_min_sd: 0.5
 
@@ -47,6 +51,12 @@ primary_by_shock_type:
 
 # Per-event overrides of the primary factor, where the rule above picks the wrong one. Each needs a reason.
 primary_overrides: {}
+
+# Gates for uplift A as revised in addendum v0.7 (checks/gates.csv; the build fails if one fails).
+# Risk-off events, point-in-time references, full and stress regimes, every window.
+gates:
+  exceedance_tolerance: 0.03   # A1: adverse-quantile exceedance within this of 1 - adverse_level
+  coverage_shortfall: 0.03     # A2: severe-primary band coverage at least band - this
 
 # Regression check against the committed baseline (baseline/summary.csv). On the events present in
 # both, the build fails if any cell's mean absolute error rises by more than mae_rel, or its band

@@ -1,12 +1,12 @@
 subset,comparison,window,events,mae_first,mae_second,difference,ci_lo,ci_hi,verdict
-risk-off,"quantile vs mean, stress reference",d5,63,1.23218,1.04649,0.185685,0.108431,0.270094,first higher error
-risk-off,"quantile vs mean, full reference",d5,67,1.11576,1.02502,0.0907398,0.0446392,0.140916,first higher error
-risk-off,"quantile vs mean, calm reference",d5,67,1.09487,1.0215,0.0733746,0.0356265,0.114483,first higher error
+risk-off,"quantile vs mean, stress reference",d5,63,1.23227,1.04649,0.18578,0.108612,0.270307,first higher error
+risk-off,"quantile vs mean, full reference",d5,67,1.1158,1.02502,0.0907773,0.0446993,0.140917,first higher error
+risk-off,"quantile vs mean, calm reference",d5,67,1.09491,1.0215,0.0734076,0.0356382,0.114506,first higher error
 risk-off,"stress vs calm reference, mean conditioning",d5,63,1.04649,1.05622,-0.00972668,-0.0398224,0.0214475,no clear difference
-risk-off,"stress vs calm reference, quantile conditioning",d5,63,1.23218,1.12801,0.104162,0.0356181,0.181682,first higher error
+risk-off,"stress vs calm reference, quantile conditioning",d5,63,1.23227,1.12806,0.104208,0.0356628,0.181727,first higher error
 risk-off,"stress vs full reference, mean conditioning",d5,63,1.04649,1.04829,-0.00179666,-0.0213187,0.0188784,no clear difference
-risk-off,"stress vs full reference, quantile conditioning",d5,63,1.23218,1.13444,0.0977343,0.0507459,0.150796,first higher error
-risk-off,quantile + stress vs mean + calm,d5,63,1.23218,1.05622,0.175959,0.0787267,0.286105,first higher error
+risk-off,"stress vs full reference, quantile conditioning",d5,63,1.23227,1.1345,0.0977737,0.0507606,0.150846,first higher error
+risk-off,quantile + stress vs mean + calm,d5,63,1.23227,1.05622,0.176053,0.0789098,0.286139,first higher error
 risk-off,mean + stress vs no move,d5,63,1.04649,1.12361,-0.0771249,-0.130288,-0.0302364,first lower error
 risk-off,mean + full vs no move,d5,67,1.02502,1.09844,-0.0734181,-0.111236,-0.0375835,first lower error
 risk-off,"quantile vs mean, stress reference",1m,63,1.01656,0.89189,0.124672,0.0502256,0.210538,first higher error

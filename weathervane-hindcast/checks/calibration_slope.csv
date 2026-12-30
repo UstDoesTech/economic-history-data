@@ -1,0 +1,17 @@
+window,regime,severity,events,pairs,slope,correlation
+1m,calm,other,50,1466,1.38853,0.231945
+1m,calm,severe,17,477,0.657773,0.371671
+1m,full,other,50,1485,1.53176,0.248835
+1m,full,severe,17,479,0.755504,0.428825
+1m,shock_type,other,35,1023,1.52355,0.315687
+1m,shock_type,severe,5,137,1.81433,0.703274
+1m,stress,other,48,1405,1.45462,0.253046
+1m,stress,severe,15,419,0.877147,0.534164
+d5,calm,other,43,1237,0.844111,0.144125
+d5,calm,severe,24,705,1.10264,0.390465
+d5,full,other,43,1251,0.784539,0.129832
+d5,full,severe,24,711,1.11186,0.409666
+d5,shock_type,other,26,747,2.16895,0.297689
+d5,shock_type,severe,14,413,1.38733,0.61415
+d5,stress,other,40,1161,1.39612,0.234738
+d5,stress,severe,23,662,1.01748,0.430771
