@@ -16,6 +16,10 @@ multivariate t with nu + 1 degrees of freedom, location mu and scale alpha x Sig
   alpha     = (nu + m) / (nu + 1)                          dispersion grows with severity
   rho_j     = Sigma_jP / sqrt(Sigma_jj Sigma_PP)
 
+conditional_joint does the same for several primaries: mu = Sigma_SP Sigma_PP^-1 s, Sigma_SS.P =
+Sigma_SS - Sigma_SP Sigma_PP^-1 Sigma_PS, m = s' Sigma_PP^-1 s, alpha = (nu + m) / (nu + p), nu + p degrees
+of freedom.
+
 Secondary values for a deterministic case:
 
   conditional_mean      mu_j. The central estimate.
@@ -49,6 +53,21 @@ def conditional(S, p, s, secs, h, nu):
     alpha = (nu + m) / (nu + 1)
     rho = Sjp / np.sqrt(Sjj * Spp)
     return dict(mu=mu, scale=np.sqrt(alpha * cond), m=m, alpha=alpha, rho=rho, dof=nu + 1)
+
+
+def conditional_joint(S, ps, s, secs, h, nu):
+    """As conditional(), with several primary factors ps and their moves s (same order)."""
+    s = np.asarray(s, dtype=float)
+    Spp = h * S.loc[ps, ps].to_numpy(dtype=float)
+    Ssp = h * S.loc[secs, ps].to_numpy(dtype=float)
+    Sjj = h * np.diag(S.loc[secs, secs].to_numpy(dtype=float))
+    inv = np.linalg.inv(Spp)
+    mu = Ssp @ inv @ s
+    cond = np.maximum(Sjj - np.einsum("ij,jk,ik->i", Ssp, inv, Ssp), 0.0)
+    m = float(s @ inv @ s)
+    p = len(ps)
+    alpha = (nu + m) / (nu + p)
+    return dict(mu=mu, scale=np.sqrt(alpha * cond), m=m, alpha=alpha, rho=np.full(len(secs), np.nan), dof=nu + p)
 
 
 def side(c):

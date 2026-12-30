@@ -1,9 +1,10 @@
 {
  "bootstrap_draws": 2000,
- "copula_df": 5,
+ "copula_df": "estimated",
  "inputs": {
   "weathervane-covariance-references/covariances.csv": "d33e12fb80bb4796b013fbea48e9e68eea682c5600f0a49835eea53b123eed4c",
-  "weathervane-event-corpus/events.csv": "e61da3095991b26948d1d3b6d0b7020e45f63f1a2c0f407f320c6bccdb84b4c7",
+  "weathervane-covariance-references/references.csv": "7996f943c4ffff5e8c1d7a06c2a2f676564ba226e351876a526bfbc1f1b0ea16",
+  "weathervane-event-corpus/events.csv": "8f37842f87e1bcba70d334790ef2813c936edfdb16a675a29aa74b4a367f3840",
   "weathervane-event-corpus/observed/daily_moves.csv": "c0a5fecde3352fc7c558f90b9a88d6c10d7fc949a83a9da18b497135cba015a1",
   "weathervane-factor-panel/catalogue.csv": "c06ffaad9e6ab37d07d4f34b9ad34eb445836249e2bb8f89c5033f5d4a37ec30",
   "weathervane-factor-panel/daily/changes_1920s.csv": "1ab35751ef3db44e2a530c00e797e74b12b53da4dd436bc217a6b7fe5d69deec",
@@ -18,8 +19,8 @@
   "weathervane-factor-panel/daily/changes_2010s.csv": "fcb5e9d8c08e6dc815036fbc5e43d044303293d6d3540c82a013fbf7d5cabb55",
   "weathervane-factor-panel/daily/changes_2020s.csv": "0b75e079ebc3d47eba9190b9966913aa888f217e0689d5bf54bdd02bafa367b4",
   "weathervane-hindcast/baseline/events.csv": "c52973629046503078366ad5ea568088308186cbbd68946179c7f5a7a3b6051b",
-  "weathervane-hindcast/baseline/summary.csv": "5e7879b72f04745bbaf04b51b48385bd89ddeb9d7df40fd3e8c4da0636082877",
-  "weathervane-hindcast/hindcast.yaml": "69c8536eb7134579ac4e59e7e07940eb30f24cd7e71820370e211229382605a5",
+  "weathervane-hindcast/baseline/summary.csv": "306bbbf09369dddadf2dd04b769bc3bce4cacdf4408c03d4ed3265c1af4de072",
+  "weathervane-hindcast/hindcast.yaml": "169a289202d2586f8b3b02cfedd46e7d59e9ddc46736ad0240b43d8384b97099",
   "weathervane-tail-asymmetry/groups.yaml": "315bc975eee9f8d83fb80220ae4eb32ac29eca6d0c0cc89d211cb3e106aa35be"
  },
  "numpy": "2.5.3",

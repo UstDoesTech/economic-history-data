@@ -3,7 +3,7 @@
  "evidence_level": 0.9,
  "inputs": {
   "fred-alfred-macro-series/fred/NFCI.csv": "7e4dfcaf446e2c674b8175d4e8797d2ef5827edbcce3e1b4545f3acb4429701d",
-  "weathervane-event-corpus/events.csv": "e61da3095991b26948d1d3b6d0b7020e45f63f1a2c0f407f320c6bccdb84b4c7",
+  "weathervane-event-corpus/events.csv": "8f37842f87e1bcba70d334790ef2813c936edfdb16a675a29aa74b4a367f3840",
   "weathervane-event-corpus/observed/daily_moves.csv": "c0a5fecde3352fc7c558f90b9a88d6c10d7fc949a83a9da18b497135cba015a1",
   "weathervane-tail-asymmetry/groups.yaml": "315bc975eee9f8d83fb80220ae4eb32ac29eca6d0c0cc89d211cb3e106aa35be"
  },

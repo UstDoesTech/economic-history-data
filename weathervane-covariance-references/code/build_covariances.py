@@ -37,6 +37,9 @@ import csv, glob, hashlib, json, os, sys
 import numpy as np
 import pandas as pd
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import copula_df  # noqa: E402
+
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ROOT = os.path.dirname(HERE)
 PANEL = os.path.join(ROOT, "weathervane-factor-panel")
@@ -475,12 +478,13 @@ def main():
                 continue
             idx = m[m].index
             first, last = idx.min(), idx.max()
+            nu = copula_df.estimate(data[freq], m, facs) if freq == "daily" else {}
             refs.append(dict(reference_id=ref_id, frequency=freq,
                              regime=regime if not regime.startswith("type_") else "shock_type",
                              shock_type=regime[5:] if regime.startswith("type_") else "",
                              periods=n, first_period=pd.Timestamp(first).date(), last_period=pd.Timestamp(last).date(),
                              events=len(in_sample) if regime not in ("full", "calm") else "",
-                             **info))
+                             **info, **nu))
             cov_rows += rows
             fac_rows += frows
 

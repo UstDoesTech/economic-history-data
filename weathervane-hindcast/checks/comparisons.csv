@@ -1,41 +1,59 @@
 subset,comparison,window,events,mae_first,mae_second,difference,ci_lo,ci_hi,verdict
-risk-off,"quantile vs mean, stress reference",d5,63,1.23227,1.04649,0.18578,0.108612,0.270307,first higher error
-risk-off,"quantile vs mean, full reference",d5,67,1.1158,1.02502,0.0907773,0.0446993,0.140917,first higher error
-risk-off,"quantile vs mean, calm reference",d5,67,1.09491,1.0215,0.0734076,0.0356382,0.114506,first higher error
+all events,"shock-type vs stress reference, mean conditioning",d5,77,0.793139,0.803521,-0.0103824,-0.0236085,0.00282306,no clear difference
+all events,"shock-type vs full reference, mean conditioning",d5,77,0.792932,0.805127,-0.0121943,-0.0231401,-0.00190315,first lower error
+all events,"shock-type vs calm reference, mean conditioning",d5,77,0.792932,0.815672,-0.0227395,-0.0420159,-0.00454393,first lower error
+all events,"shock-type vs stress reference, mean conditioning",1m,77,0.753481,0.767478,-0.0139974,-0.0239421,-0.00479451,first lower error
+all events,"shock-type vs full reference, mean conditioning",1m,77,0.753322,0.76159,-0.00826751,-0.0188417,0.00197867,no clear difference
+all events,"shock-type vs calm reference, mean conditioning",1m,77,0.753322,0.767886,-0.0145634,-0.0322827,0.00131751,no clear difference
+risk-off,"quantile vs mean, stress reference",d5,63,1.24079,1.04649,0.194301,0.114235,0.281248,first higher error
+risk-off,"quantile vs mean, full reference",d5,67,1.09653,1.02502,0.0715027,0.0298068,0.115556,first higher error
+risk-off,"quantile vs mean, calm reference",d5,67,1.06295,1.0215,0.0414511,0.0132908,0.0707021,first higher error
 risk-off,"stress vs calm reference, mean conditioning",d5,63,1.04649,1.05622,-0.00972668,-0.0398224,0.0214475,no clear difference
-risk-off,"stress vs calm reference, quantile conditioning",d5,63,1.23227,1.12806,0.104208,0.0356628,0.181727,first higher error
+risk-off,"stress vs calm reference, quantile conditioning",d5,63,1.24079,1.09541,0.145384,0.0669563,0.236263,first higher error
 risk-off,"stress vs full reference, mean conditioning",d5,63,1.04649,1.04829,-0.00179666,-0.0213187,0.0188784,no clear difference
-risk-off,"stress vs full reference, quantile conditioning",d5,63,1.23227,1.1345,0.0977737,0.0507606,0.150846,first higher error
-risk-off,quantile + stress vs mean + calm,d5,63,1.23227,1.05622,0.176053,0.0789098,0.286139,first higher error
+risk-off,"stress vs full reference, quantile conditioning",d5,63,1.24079,1.11485,0.12594,0.0707219,0.188395,first higher error
+risk-off,"shock-type vs stress reference, mean conditioning",d5,40,0.822918,0.838235,-0.0153166,-0.0327682,-0.000628889,first lower error
+risk-off,"shock-type vs full reference, mean conditioning",d5,40,0.822918,0.838636,-0.0157184,-0.0327404,0.000244603,no clear difference
+risk-off,"shock-type vs calm reference, mean conditioning",d5,40,0.822918,0.849537,-0.0266187,-0.0553845,-0.000503634,first lower error
+risk-off,quantile + stress vs mean + calm,d5,63,1.24079,1.05622,0.184575,0.0874991,0.296705,first higher error
 risk-off,mean + stress vs no move,d5,63,1.04649,1.12361,-0.0771249,-0.130288,-0.0302364,first lower error
 risk-off,mean + full vs no move,d5,67,1.02502,1.09844,-0.0734181,-0.111236,-0.0375835,first lower error
-risk-off,"quantile vs mean, stress reference",1m,63,1.01656,0.89189,0.124672,0.0502256,0.210538,first higher error
-risk-off,"quantile vs mean, full reference",1m,67,0.982971,0.894668,0.0883025,0.0311747,0.163439,first higher error
-risk-off,"quantile vs mean, calm reference",1m,67,0.993788,0.902655,0.0911337,0.0286849,0.170512,first higher error
+risk-off,"quantile vs mean, stress reference",1m,63,1.02177,0.89189,0.129881,0.0526523,0.21998,first higher error
+risk-off,"quantile vs mean, full reference",1m,67,0.96615,0.894668,0.0714815,0.0231735,0.13447,first higher error
+risk-off,"quantile vs mean, calm reference",1m,67,0.959328,0.902655,0.0566739,0.0149734,0.108475,first higher error
 risk-off,"stress vs calm reference, mean conditioning",1m,63,0.89189,0.916265,-0.0243752,-0.0507253,-0.00018726,first lower error
-risk-off,"stress vs calm reference, quantile conditioning",1m,63,1.01656,0.98025,0.0363121,-0.0124049,0.0877599,no clear difference
+risk-off,"stress vs calm reference, quantile conditioning",1m,63,1.02177,0.954164,0.0676071,0.0126923,0.125825,first higher error
 risk-off,"stress vs full reference, mean conditioning",1m,63,0.89189,0.902401,-0.0105108,-0.0268558,0.00381522,no clear difference
-risk-off,"stress vs full reference, quantile conditioning",1m,63,1.01656,0.965956,0.0506064,0.0155327,0.0911368,first higher error
-risk-off,quantile + stress vs mean + calm,1m,63,1.01656,0.916265,0.100297,0.0304393,0.182495,first higher error
+risk-off,"stress vs full reference, quantile conditioning",1m,63,1.02177,0.952747,0.0690238,0.0295672,0.113806,first higher error
+risk-off,"shock-type vs stress reference, mean conditioning",1m,40,0.797579,0.808547,-0.0109675,-0.0209824,-0.00268867,first lower error
+risk-off,"shock-type vs full reference, mean conditioning",1m,40,0.797579,0.813107,-0.0155279,-0.0326211,-0.000286204,first lower error
+risk-off,"shock-type vs calm reference, mean conditioning",1m,40,0.797579,0.825348,-0.0277686,-0.0590732,-0.00166126,first lower error
+risk-off,quantile + stress vs mean + calm,1m,63,1.02177,0.916265,0.105505,0.0330447,0.190977,first higher error
 risk-off,mean + stress vs no move,1m,63,0.89189,0.968703,-0.0768127,-0.126376,-0.0347099,first lower error
 risk-off,mean + full vs no move,1m,67,0.894668,0.966103,-0.0714349,-0.115239,-0.0272969,first lower error
-"risk-off, severe primary","quantile vs mean, stress reference",d5,23,1.93861,1.48462,0.453985,0.271681,0.639134,first higher error
-"risk-off, severe primary","quantile vs mean, full reference",d5,24,1.64544,1.42911,0.216329,0.103496,0.340475,first higher error
-"risk-off, severe primary","quantile vs mean, calm reference",d5,24,1.60026,1.43537,0.164888,0.0645176,0.2693,first higher error
+"risk-off, severe primary","quantile vs mean, stress reference",d5,23,1.96153,1.48462,0.476911,0.290555,0.667631,first higher error
+"risk-off, severe primary","quantile vs mean, full reference",d5,24,1.59355,1.42911,0.164445,0.0618983,0.274116,first higher error
+"risk-off, severe primary","quantile vs mean, calm reference",d5,24,1.51627,1.43537,0.080898,0.00656899,0.154786,first higher error
 "risk-off, severe primary","stress vs calm reference, mean conditioning",d5,23,1.48462,1.47947,0.00514607,-0.077779,0.0815325,no clear difference
-"risk-off, severe primary","stress vs calm reference, quantile conditioning",d5,23,1.93861,1.63454,0.304067,0.138738,0.468613,first higher error
+"risk-off, severe primary","stress vs calm reference, quantile conditioning",d5,23,1.96153,1.54982,0.411711,0.22872,0.598983,first higher error
 "risk-off, severe primary","stress vs full reference, mean conditioning",d5,23,1.48462,1.47118,0.0134364,-0.0393882,0.0647796,no clear difference
-"risk-off, severe primary","stress vs full reference, quantile conditioning",d5,23,1.93861,1.67239,0.266217,0.156239,0.382973,first higher error
-"risk-off, severe primary",quantile + stress vs mean + calm,d5,23,1.93861,1.47947,0.459131,0.205229,0.707113,first higher error
+"risk-off, severe primary","stress vs full reference, quantile conditioning",d5,23,1.96153,1.6202,0.341334,0.216912,0.474059,first higher error
+"risk-off, severe primary","shock-type vs stress reference, mean conditioning",d5,14,0.973865,1.02304,-0.0491713,-0.0920377,-0.011622,first lower error
+"risk-off, severe primary","shock-type vs full reference, mean conditioning",d5,14,0.973865,1.01007,-0.0362019,-0.0832643,0.00916459,no clear difference
+"risk-off, severe primary","shock-type vs calm reference, mean conditioning",d5,14,0.973865,1.02877,-0.0549013,-0.133547,0.0194588,no clear difference
+"risk-off, severe primary",quantile + stress vs mean + calm,d5,23,1.96153,1.47947,0.482057,0.224483,0.733728,first higher error
 "risk-off, severe primary",mean + stress vs no move,d5,23,1.48462,1.64988,-0.165259,-0.299082,-0.0360122,first lower error
 "risk-off, severe primary",mean + full vs no move,d5,24,1.42911,1.58835,-0.159237,-0.251753,-0.0690615,first lower error
-"risk-off, severe primary","quantile vs mean, stress reference",1m,15,1.63987,1.17096,0.468904,0.210018,0.780045,first higher error
-"risk-off, severe primary","quantile vs mean, full reference",1m,17,1.53468,1.18853,0.346152,0.141673,0.608248,first higher error
-"risk-off, severe primary","quantile vs mean, calm reference",1m,17,1.57003,1.22643,0.343592,0.121172,0.636851,first higher error
+"risk-off, severe primary","quantile vs mean, stress reference",1m,15,1.66091,1.17096,0.489952,0.219712,0.814549,first higher error
+"risk-off, severe primary","quantile vs mean, full reference",1m,17,1.4701,1.18853,0.281574,0.110247,0.504858,first higher error
+"risk-off, severe primary","quantile vs mean, calm reference",1m,17,1.43973,1.22643,0.213292,0.0673451,0.402587,first higher error
 "risk-off, severe primary","stress vs calm reference, mean conditioning",1m,15,1.17096,1.26759,-0.0966322,-0.19531,-0.00715459,first lower error
-"risk-off, severe primary","stress vs calm reference, quantile conditioning",1m,15,1.63987,1.52321,0.116659,-0.0695444,0.293252,no clear difference
+"risk-off, severe primary","stress vs calm reference, quantile conditioning",1m,15,1.66091,1.41986,0.24105,0.0516104,0.418813,first higher error
 "risk-off, severe primary","stress vs full reference, mean conditioning",1m,15,1.17096,1.21813,-0.0471698,-0.105865,0.00866661,no clear difference
-"risk-off, severe primary","stress vs full reference, quantile conditioning",1m,15,1.63987,1.48519,0.154678,0.0312474,0.28266,first higher error
-"risk-off, severe primary",quantile + stress vs mean + calm,1m,15,1.63987,1.26759,0.372272,0.107373,0.658205,first higher error
+"risk-off, severe primary","stress vs full reference, quantile conditioning",1m,15,1.66091,1.43177,0.22914,0.0972078,0.365356,first higher error
+"risk-off, severe primary","shock-type vs stress reference, mean conditioning",1m,5,1.43453,1.47407,-0.039533,-0.115358,0.00674334,no clear difference
+"risk-off, severe primary","shock-type vs full reference, mean conditioning",1m,5,1.43453,1.54917,-0.114638,-0.184214,-0.0354001,first lower error
+"risk-off, severe primary","shock-type vs calm reference, mean conditioning",1m,5,1.43453,1.63328,-0.198745,-0.366899,-0.047774,first lower error
+"risk-off, severe primary",quantile + stress vs mean + calm,1m,15,1.66091,1.26759,0.39332,0.121013,0.691979,first higher error
 "risk-off, severe primary",mean + stress vs no move,1m,15,1.17096,1.3707,-0.199738,-0.394342,-0.041984,first lower error
 "risk-off, severe primary",mean + full vs no move,1m,17,1.18853,1.35732,-0.168789,-0.333034,-0.0099046,first lower error

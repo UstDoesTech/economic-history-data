@@ -11,7 +11,7 @@ Rebuilt every week by the "Refresh open sources" workflow, after the panel and t
 | File | Contents |
 |---|---|
 | `SUMMARY.md` | Generated on every build: the current references, gate, volatility ratios, selected correlations, thin factors and candidate events |
-| `references.csv` | One row per reference: frequency, regime, periods, first and last period, events contributing, factors, shrinkage intensity, smallest eigenvalue, condition number |
+| `references.csv` | One row per reference: frequency, regime, periods, first and last period, events contributing, factors, shrinkage intensity, smallest eigenvalue, condition number; for daily references, the t-copula degrees of freedom estimated from the sample (`copula_df`), the number of factor pairs behind it, their median absolute correlation, and the tail dependence those imply |
 | `covariances.csv` | Reference × factor × factor (both triangles): covariance, correlation, pairwise sample correlation, pairwise observations |
 | `factors.csv` | Reference × factor: whether it is in the reference, observations, observations its estimation step used, corpus events its sample spans, the factors it was regressed on, standard deviation used, own-sample standard deviation, annualised volatility, mean |
 | `exclusions.csv` | Factors left out of every reference and observations set to missing, with the reason; exact combinations come with their formula |
@@ -56,6 +56,10 @@ Daily and weekly references are estimated from 29 June 1990, the first day of `E
 2. **Shrinkage.** The resulting correlation matrix is shrunk toward a constant correlation by Ledoit and Wolf's (2004) analytic intensity, computed on the correlation scale (so units do not matter) with each pair's own observations. Intensities are listed in `references.csv`; they are smallest for the long daily samples and largest for the short monthly ones.
 3. **Repair.** If the shrunk matrix had an eigenvalue below 10⁻⁶, it would be replaced by the nearest correlation matrix (Higham 2002). No reference has needed it so far; `references.csv` records whether each one did, and its condition number.
 4. **Covariance.** Correlation × the two factors' standard deviations from step 1.
+5. **Copula degrees of freedom** (daily references only; `code/copula_df.py`). The engine couples factor marginals with a t copula, whose degrees of freedom ν set how often factors are extreme together. For each daily reference, ν is estimated by pairwise composite likelihood over 14 core factors: equities, VIX, Baa and high-yield spreads, US and UK yields, the dollar, euro, yen, Brent and US gas. Each pair with at least 250 joint sessions in the mask contributes its rank pseudo-observations, with its correlation fixed at sin(πτ/2) from Kendall's τ. ν maximises the summed bivariate t-copula log density, searched between 2.05 and 60.
+   - **Estimates.** On the build of 30 December 2026, ν is 6.3 for the full reference, 9.3 for calm, 4.7 for stress, and 3.9 to 5.1 for the shock-type references. Extremes coincide more often in stressed samples.
+   - **Caveat.** Daily changes carry volatility clustering, which a single copula reads as tail dependence, so these values mix the two.
+   - **Use.** `weathervane-hindcast` uses them, and reports its gates at fixed ν as well.
 
 Covariances are per period, in the panel's units: log change for prices, indices and volatility; percentage points for yields and spreads. Annualised volatility in `factors.csv` uses 252, 52 and 12 periods a year.
 
