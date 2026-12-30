@@ -9,12 +9,15 @@ and scores the predicted secondary moves against the realised ones.
 
 Propagation (methodology paper section 7; worked example section 2.3), with p = 1 primary:
   Sigma = h x daily covariance, h = the primary's number of sessions in the window
-  mean conditioning      mu_j = Sigma_jP / Sigma_PP x s_P
-  quantile conditioning  mu_j + sign(mu_j) |T^-1_{nu+1}(tau)| sqrt(alpha Sigma_jj.P) |rho_j|,
+  mean                   conditional mean, mu_j = Sigma_jP / Sigma_PP x s_P
+  quantile               uplift A as written in v0.5/v0.6 (severity-matched push):
+                         mu_j + side_j |T^-1_{nu+1}(tau)| sqrt(alpha Sigma_jj.P) |rho_j|,
                          tau = F(s_P) under a Student-t fitted to h-session moves of the primary,
                          kept within [1 - cap, cap]; alpha = (nu + m) / (nu + 1), m = s_P^2 / Sigma_PP
+  adverse_quantile       uplift A as revised in v0.7: mu_j + side_j T^-1_{nu+1}(q) sqrt(alpha Sigma_jj.P)
   band                   mu_j +/- T^-1_{nu+1}((1 + band) / 2) sqrt(alpha Sigma_jj.P)
   zero                   predicts no move (benchmark)
+The formulas are in code/propagation.py.
 
 Covariance references, each estimated with the covariance build's own code
 (weathervane-covariance-references/code/build_covariances.py):
@@ -32,10 +35,12 @@ Outputs (in this folder):
   summary.csv          aggregates by estimation, regime, method, window and event group
   checks/comparisons.csv   the uplift A and E tests on risk-off events, paired by event, with bootstrap intervals
   checks/baseline_diff.csv the current results against the committed baseline on the baseline's events
+  checks/gates.csv     the revised uplift A gates (the build fails if one fails)
+  checks/calibration_slope.csv, push_scaling.csv, band_scale.csv, case_calibration.csv   uplift A diagnostics
   baseline/summary.csv, baseline/events.csv   the committed baseline (written only with --update-baseline)
   SUMMARY.md, BUILD_INFO.json, MANIFEST.csv
 
-Fails if the results on the baseline's events move outside the tolerance in hindcast.yaml.
+Fails if a gate fails or the results on the baseline's events move outside the tolerance in hindcast.yaml.
   python weathervane-hindcast/code/build_hindcast.py [--update-baseline]
 """
 import csv, gzip, hashlib, io, json, math, os, sys
@@ -51,6 +56,8 @@ COVDIR = os.path.join(ROOT, "weathervane-covariance-references")
 CORPUS = os.path.join(ROOT, "weathervane-event-corpus")
 sys.path.insert(0, os.path.join(COVDIR, "code"))
 import build_covariances as bc  # noqa: E402
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import propagation as pg  # noqa: E402
 
 INPUTS = bc.INPUTS            # the covariance module's tracker records the panel files it reads
 BOOT = 2000
@@ -121,21 +128,6 @@ class Severity:
         return float(np.clip(stats.t.cdf(s, *p), 1 - cap, cap))
 
 
-def propagate(S, p, s, secs, h, nu, tau, band):
-    Spp = h * S.loc[p, p]
-    Sjp = h * S.loc[secs, p].to_numpy()
-    Sjj = h * np.diag(S.loc[secs, secs].to_numpy())
-    mu = Sjp / Spp * s
-    cond = np.maximum(Sjj - Sjp ** 2 / Spp, 0.0)
-    m = s ** 2 / Spp
-    alpha = (nu + m) / (nu + 1)
-    rho = Sjp / np.sqrt(Sjj * Spp)
-    q = abs(stats.t.ppf(tau, nu + 1)) if np.isfinite(tau) else np.nan
-    quant = mu + np.sign(mu) * q * np.sqrt(alpha * cond) * np.abs(rho)
-    half = stats.t.ppf((1 + band) / 2, nu + 1) * np.sqrt(alpha * cond)
-    return mu, quant, mu - half, mu + half, m, alpha
-
-
 # ── main ─────────────────────────────────────────────────────────────────────
 
 def pick_primary(cfg, event, moves, available):
@@ -183,7 +175,10 @@ def summarise(scores, groups, keep=None):
                              mae_vs_zero=x.abs_err.mean() / x.zero_abs_err.mean(),
                              band_coverage=x.inside.mean() if meth != "zero" else np.nan,
                              sign_hit=sig.signed_ok.mean() if len(sig) and meth != "zero" else np.nan,
-                             overshoot_share=x.overshoot.mean() if meth == "quantile" else np.nan))
+                             overshoot_share=x.overshoot.mean() if meth == "quantile" else np.nan,
+                             claimed_exceedance=(1 - x.claimed_level).mean() if meth != "zero" else np.nan,
+                             exceedance=x.exceeded.mean() if meth != "zero" else np.nan,
+                             pinball_sd=x.pinball.mean() if meth != "zero" else np.nan))
     return pd.DataFrame(rows)
 
 
@@ -200,13 +195,90 @@ def compare(per_event, label, window):
                 mae_second=per_event.b.mean(), difference=d.mean(), ci_lo=lo, ci_hi=hi, verdict=verdict)
 
 
+def diagnostics(scores, evdf, G, cfg):
+    """Evidence for the uplift A revision, on risk-off events with point-in-time references.
+
+    calibration_slope: least-squares slope b of realised on the conditional mean (both in standard
+      deviations, no intercept). b = 1: linear propagation is right on average; b > 1: secondaries
+      move more than the reference implies; b < 1: less.
+    push_scaling: mean absolute error of mean + kappa x (severity-matched push), for kappa from -0.5 to 1.
+    band_scale: band coverage with the Mahalanobis scale alpha and with alpha = 1.
+    case_calibration: for each case construction, the exceedance rate it claims against the rate
+      observed (the realised move beyond the case value, on the side of the conditional mean).
+    """
+    ro = {k for k, v in G.items() if "risk_off" in v}
+    x = scores[(scores.estimation == "point_in_time") & scores.event_id.isin(ro)]
+    ev = evdf[(evdf.estimation == "point_in_time") & (evdf.method == "mean")]
+    tau = ev.drop_duplicates(["event_id", "window"]).set_index(["event_id", "window"]).severity_tau
+    alpha = ev.set_index(["event_id", "window", "regime"]).alpha
+    k = ["event_id", "window", "regime", "factor_id"]
+    mean = x[x.method == "mean"].set_index(k)
+    q = x[x.method == "quantile"].set_index(k).predicted.rename("push_pred")
+    j = mean.join(q).reset_index()
+    j["sd"] = (j.predicted - j.realised).abs() / j.abs_err
+    j = j[np.isfinite(j.sd) & (j.sd > 0)].copy()
+    j = j.join(tau, on=["event_id", "window"]).join(alpha, on=["event_id", "window", "regime"])
+    j["severity"] = np.where((j.severity_tau - 0.5).abs() >= SEVERE, "severe", "other")
+    j["y"], j["x"] = j.realised / j.sd, j.predicted / j.sd
+    j["push"] = (j.push_pred - j.predicted) / j.sd
+    slope, scal, bands = [], [], []
+    for (w, r, sv), d in j.groupby(["window", "regime", "severity"], sort=True):
+        slope.append(dict(window=w, regime=r, severity=sv, events=d.event_id.nunique(), pairs=len(d),
+                          slope=float((d.x * d.y).sum() / (d.x ** 2).sum()), correlation=float(np.corrcoef(d.x, d.y)[0, 1])))
+        for kap in (-0.5, -0.25, 0.0, 0.25, 0.5, 0.75, 1.0):
+            scal.append(dict(window=w, regime=r, severity=sv, kappa=kap,
+                             mae_sd=float(np.abs(d.x + kap * d.push - d.y).mean())))
+        mid, half = (d.band_hi + d.band_lo) / 2, (d.band_hi - d.band_lo) / 2
+        for lab, hh in (("with alpha", half), ("alpha = 1", half / np.sqrt(d.alpha))):
+            bands.append(dict(window=w, regime=r, severity=sv, band=lab, nominal=cfg["band"],
+                              coverage=float(((d.realised >= mid - hh) & (d.realised <= mid + hh)).mean())))
+    cal = []
+    xs = x[x.method != "zero"].merge(j[["event_id", "window", "severity"]].drop_duplicates(), on=["event_id", "window"])
+    for (w, r, meth, sv), d in xs.groupby(["window", "regime", "method", "severity"], sort=True):
+        cal.append(dict(window=w, regime=r, method=meth, severity=sv, pairs=len(d),
+                        claimed_exceedance=float((1 - d.claimed_level).mean()), exceedance=float(d.exceeded.mean()),
+                        pinball_sd=float(d.pinball.mean())))
+    out = {"calibration_slope": pd.DataFrame(slope), "push_scaling": pd.DataFrame(scal),
+           "band_scale": pd.DataFrame(bands), "case_calibration": pd.DataFrame(cal)}
+    for name, df in out.items():
+        df.to_csv(os.path.join(HERE, "checks", f"{name}.csv"), index=False, float_format="%.6g", lineterminator="\n")
+    return out
+
+
+def gate_checks(summary, dg, cfg):
+    """Uplift A (revised in addendum v0.7) gates, on risk-off events with point-in-time references,
+    under the full and stress references, at every scored window:
+      A1  the adverse-quantile case is exceeded at a rate within gate_exceedance_tolerance of 1 - adverse_level
+      A2  on events with a severe primary, the band (with the Mahalanobis scale) covers at least
+          band - gate_coverage_shortfall of realised moves
+    """
+    g = cfg["gates"]
+    rows = []
+    s = summary[(summary.group == "risk_off") & (summary.estimation == "point_in_time")]
+    for w in cfg["windows"]:
+        for r in ("full", "stress"):
+            x = s[(s.window == w) & (s.regime == r) & (s.method == "adverse_quantile")]
+            if len(x):
+                v, nom = float(x.exceedance.iloc[0]), 1 - cfg["adverse_level"]
+                rows.append(dict(gate="A1 adverse-quantile exceedance", window=w, regime=r, value=v,
+                                 required=f"{nom - g['exceedance_tolerance']:.3f} to {nom + g['exceedance_tolerance']:.3f}",
+                                 result="pass" if abs(v - nom) <= g["exceedance_tolerance"] else "fail"))
+            b = dg["band_scale"]
+            b = b[(b.window == w) & (b.regime == r) & (b.severity == "severe") & (b.band == "with alpha")]
+            if len(b):
+                v, need = float(b.coverage.iloc[0]), cfg["band"] - g["coverage_shortfall"]
+                rows.append(dict(gate="A2 severe-primary band coverage", window=w, regime=r, value=v,
+                                 required=f">= {need:.3f}", result="pass" if v >= need else "fail"))
+    return pd.DataFrame(rows)
+
+
 def bc_seed(*parts):
     return int.from_bytes(hashlib.sha256("|".join(map(str, parts)).encode()).digest()[:8], "big")
 
 
 def main(update_baseline=False):
     cfg = yaml.safe_load(open(track(os.path.join(HERE, "hindcast.yaml"))))
-    nu, cap, band = cfg["copula_df"], cfg["severity_cap"], cfg["band"]
+    nu, cap, band, aq = cfg["copula_df"], cfg["severity_cap"], cfg["band"], cfg["adverse_level"]
     cat = pd.read_csv(track(os.path.join(bc.PANEL, "catalogue.csv")))
     events = pd.read_csv(track(os.path.join(CORPUS, "events.csv")))
     events["shock_types"] = events.shock_type.str.split(";")
@@ -250,21 +322,32 @@ def main(update_baseline=False):
                     secs = sorted(f for f in mv if f != p and f in S.index and f in yard.index)
                     if not secs:
                         continue
-                    mu, quant, lo, hi, m, alpha = propagate(S, p, s, secs, h, nu, tau, band)
+                    c = pg.conditional(S, p, s, secs, h, nu)
+                    mu, m, alpha = c["mu"], c["m"], c["alpha"]
+                    lo, hi = pg.band(c, band)
                     real = np.array([mv[f][0] for f in secs])
                     sd = np.sqrt(h * np.diag(yard.loc[secs, secs].to_numpy()))
                     reg = "shock_type" if regime.startswith("type_") else regime
+                    quant = pg.severity_matched(c, tau)
                     push = np.sign(quant - mu)
                     over = np.where(push != 0, np.sign(real - mu) == push, np.nan)
-                    for meth, pred in (("mean", mu), ("quantile", quant), ("zero", np.zeros(len(secs)))):
+                    inside = (real >= lo) & (real <= hi)
+                    big = np.abs(real) >= cfg["sign_min_sd"] * sd
+                    side = pg.side(c)
+                    for meth, pred in (("mean", mu), ("quantile", quant), ("adverse_quantile", pg.adverse_quantile(c, aq)),
+                                       ("zero", np.zeros(len(secs)))):
                         err = (pred - real) / sd
                         ovr = over if meth == "quantile" else np.full(len(secs), np.nan)
-                        inside = (real >= lo) & (real <= hi)
-                        big = np.abs(real) >= cfg["sign_min_sd"] * sd
                         ok = np.where(big, np.sign(pred) == np.sign(real), np.nan)
+                        if meth == "zero":
+                            lev = exc = pin = np.full(len(secs), np.nan)
+                        else:
+                            lev = pg.claimed_level(c, pred)
+                            exc = (side * (real - pred) > 0).astype(float)
+                            pin = pg.pinball(real, pred, lev, side) / sd
                         for i, f in enumerate(secs):
                             rows.append((e.event_id, w, est, reg, meth, f, real[i], pred[i], lo[i], hi[i],
-                                         abs(err[i]), bool(inside[i]), ok[i], ovr[i]))
+                                         abs(err[i]), bool(inside[i]), ok[i], ovr[i], lev[i], exc[i], pin[i]))
                         erows.append(dict(event_id=e.event_id, window=w, estimation=est, regime=reg, method=meth,
                                           reference=regime, primary=p, primary_move=s, sessions=h, severity_tau=tau,
                                           mahalanobis_m=m, alpha=alpha, secondaries=len(secs),
@@ -273,7 +356,7 @@ def main(update_baseline=False):
 
     scores = pd.DataFrame(rows, columns=["event_id", "window", "estimation", "regime", "method", "factor_id",
                                          "realised", "predicted", "band_lo", "band_hi", "abs_err", "inside",
-                                         "signed_ok", "overshoot"])
+                                         "signed_ok", "overshoot", "claimed_level", "exceeded", "pinball"])
     evdf = pd.DataFrame(erows)
     G = groups_for(scored)
     summary = summarise(scores, G)
@@ -337,21 +420,31 @@ def main(update_baseline=False):
     tol = cfg["baseline_tolerance"]
     d["mae_change_rel"] = d.mae_sd_now / d.mae_sd_baseline - 1
     d["coverage_change"] = d.band_coverage_now - d.band_coverage_baseline
-    d["status"] = np.where(d.mae_sd_now.isna() | d.mae_sd_baseline.isna(), "missing",
+    d["status"] = np.where(d.mae_sd_baseline.isna(), "new",
+                  np.where(d.mae_sd_now.isna(), "missing",
                            np.where((d.mae_change_rel > tol["mae_rel"]) |
-                                    (d.coverage_change.abs() > tol["coverage_abs"]), "outside tolerance", "ok"))
+                                    (d.coverage_change.abs() > tol["coverage_abs"]), "outside tolerance", "ok")))
     d = d[cell + ["events_baseline", "events_now", "mae_sd_baseline", "mae_sd_now", "mae_change_rel",
                   "band_coverage_baseline", "band_coverage_now", "coverage_change", "status"]]
     d.to_csv(os.path.join(HERE, "checks", "baseline_diff.csv"), index=False, float_format="%.6g", lineterminator="\n")
-    bad = d[d.status != "ok"]
+    bad = d[~d.status.isin(["ok", "new"])]
 
-    write_summary(summary, comps, evdf, d, cfg)
+    dg = diagnostics(scores, evdf, G, cfg)
+    gates = gate_checks(summary, dg, cfg)
+    dg["gates"] = gates
+    gates.to_csv(os.path.join(HERE, "checks", "gates.csv"), index=False, float_format="%.6g", lineterminator="\n")
+    write_summary(summary, comps, evdf, d, cfg, dg)
     finish(cfg)
     pit_events = evdf[evdf.estimation == "point_in_time"].event_id.nunique()
     print(f"{scored.shape[0]} events in range; scored {evdf.event_id.nunique()} ({pit_events} point in time); "
           f"{len(scores)} factor scores; baseline: {len(d) - len(bad)} of {len(d)} cells within tolerance")
+    failed_gates = gates[gates.result != "pass"]
+    print(f"gates: {int((gates.result == 'pass').sum())} of {len(gates)} pass")
+    if len(failed_gates):
+        print(failed_gates.to_string())
     if len(bad):
         print(bad.head(20).to_string())
+    if len(bad) or len(failed_gates):
         sys.exit(1)
 
 
@@ -359,7 +452,7 @@ def f2(v):
     return "" if pd.isna(v) else f"{v:.2f}"
 
 
-def write_summary(summary, comps, evdf, diff, cfg):
+def write_summary(summary, comps, evdf, diff, cfg, dg):
     L = ["# Hindcast: current build", "",
          "Generated by `code/build_hindcast.py`. The README explains the method. Errors are in units of each "
          "factor's unconditional standard deviation over the window; band coverage is the share of realised "
@@ -373,6 +466,32 @@ def write_summary(summary, comps, evdf, diff, cfg):
     for r in comps.itertuples():
         L.append(f"| {r.subset} | {r.window} | {r.comparison} | {r.events} | {f2(r.mae_first)} | {f2(r.mae_second)} | "
                  f"{r.difference:+.3f} ({r.ci_lo:+.3f} to {r.ci_hi:+.3f}) | {r.verdict} |")
+    L += ["", "## Gates", "", "| gate | window | regime | value | required | result |", "|---|---|---|---|---|---|"]
+    for r in dg["gates"].itertuples():
+        L.append(f"| {r.gate} | {r.window} | {r.regime} | {r.value:.3f} | {r.required} | {r.result} |")
+    L += ["", "## Uplift A diagnostics (risk-off events, point-in-time references)", "",
+          "Calibration slope of realised on conditional-mean moves (1 = propagation right on average):", "",
+          "| window | regime | severity | events | slope | correlation |", "|---|---|---|---|---|---|"]
+    for r in dg["calibration_slope"].itertuples():
+        L.append(f"| {r.window} | {r.regime} | {r.severity} | {r.events} | {r.slope:.2f} | {r.correlation:.2f} |")
+    ps = dg["push_scaling"]
+    best = ps.loc[ps.groupby(["window", "regime", "severity"]).mae_sd.idxmin()]
+    L += ["", "Scaling of the severity-matched push that minimises error (0 = no push, 1 = uplift A as written):", "",
+          "| window | regime | severity | best kappa | MAE at best | MAE at 1 |", "|---|---|---|---|---|---|"]
+    for r in best.itertuples():
+        at1 = ps[(ps.window == r.window) & (ps.regime == r.regime) & (ps.severity == r.severity) & (ps.kappa == 1.0)].mae_sd.iloc[0]
+        L.append(f"| {r.window} | {r.regime} | {r.severity} | {r.kappa:+.2f} | {r.mae_sd:.2f} | {at1:.2f} |")
+    bs = dg["band_scale"].pivot_table(index=["window", "regime", "severity"], columns="band", values="coverage").reset_index()
+    L += ["", f"Coverage of the {cfg['band']:.0%} band with and without the Mahalanobis scale alpha:", "",
+          "| window | regime | severity | with alpha | alpha = 1 |", "|---|---|---|---|---|"]
+    for _, r in bs.iterrows():
+        L.append(f"| {r['window']} | {r['regime']} | {r['severity']} | {r['with alpha']:.2f} | {r['alpha = 1']:.2f} |")
+    cc = dg["case_calibration"]
+    L += ["", "Case calibration: exceedance claimed by each case construction against exceedance observed:", "",
+          "| window | regime | severity | method | claimed | observed | pinball |", "|---|---|---|---|---|---|---|"]
+    for r in cc[cc.method != "mean"].itertuples():
+        L.append(f"| {r.window} | {r.regime} | {r.severity} | {r.method} | {r.claimed_exceedance:.3f} | "
+                 f"{r.exceedance:.3f} | {r.pinball_sd:.3f} |")
     L += ["", "## All events and risk-off events", "",
           "Overshoot is the share of secondaries whose realised move lies beyond the mean-conditioned prediction "
           "in the direction quantile conditioning pushes it; 0.5 means the push has no support.", "",
@@ -407,7 +526,7 @@ def finish(cfg):
         fh.write("\n")
     rows = []
     for dp, _, fs in os.walk(HERE):
-        if os.path.relpath(dp, HERE).split(os.sep)[0] == "code":
+        if os.path.relpath(dp, HERE).split(os.sep)[0] in ("code", "fixtures"):
             continue
         for f in fs:
             if f == "MANIFEST.csv":

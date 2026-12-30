@@ -18,8 +18,8 @@
   "weathervane-factor-panel/daily/changes_2010s.csv": "fcb5e9d8c08e6dc815036fbc5e43d044303293d6d3540c82a013fbf7d5cabb55",
   "weathervane-factor-panel/daily/changes_2020s.csv": "0b75e079ebc3d47eba9190b9966913aa888f217e0689d5bf54bdd02bafa367b4",
   "weathervane-hindcast/baseline/events.csv": "c52973629046503078366ad5ea568088308186cbbd68946179c7f5a7a3b6051b",
-  "weathervane-hindcast/baseline/summary.csv": "7b12ed5ffdfb1dc439b58cd1214340bcb98b4e751df6c87c1d133ec51f36a9c5",
-  "weathervane-hindcast/hindcast.yaml": "7c5763a20da4f6e86482fa7f4f6261e9651781f8686cbb7a879a388782da5e0c",
+  "weathervane-hindcast/baseline/summary.csv": "5e7879b72f04745bbaf04b51b48385bd89ddeb9d7df40fd3e8c4da0636082877",
+  "weathervane-hindcast/hindcast.yaml": "69c8536eb7134579ac4e59e7e07940eb30f24cd7e71820370e211229382605a5",
   "weathervane-tail-asymmetry/groups.yaml": "315bc975eee9f8d83fb80220ae4eb32ac29eca6d0c0cc89d211cb3e106aa35be"
  },
  "numpy": "2.5.3",

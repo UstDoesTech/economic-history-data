@@ -2,7 +2,8 @@ name: Hindcast
 
 # Runs the Weathervane hindcast harness (weathervane-hindcast/code/build_hindcast.py) over the
 # whole corpus against the committed panel, corpus and covariance references, and fails if the
-# results on the baseline's events move outside the tolerance in weathervane-hindcast/hindcast.yaml.
+# results on the baseline's events move outside the tolerance in weathervane-hindcast/hindcast.yaml,
+# or if a revised uplift A gate fails. Also runs the propagation tests.
 # Nightly, and on pull requests that change the harness or its inputs. Commits nothing; the weekly
 # "Refresh open sources" workflow commits rebuilt results.
 
@@ -32,10 +33,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
-      - name: Run the hindcast against the baseline
+      - name: Test the propagation reference and fixture
         run: |
           python -m pip install --quiet -r weathervane-hindcast/code/requirements.txt
-          python weathervane-hindcast/code/build_hindcast.py
+          python -m unittest discover -s weathervane-hindcast/code -p "test_*.py"
+      - name: Run the hindcast against the gates and the baseline
+        run: python weathervane-hindcast/code/build_hindcast.py
       - name: Show the uplift tests
         if: always()
-        run: sed -n '/## Uplift A and E tests/,/## All events/p' weathervane-hindcast/SUMMARY.md
+        run: sed -n '/## Gates/,/## Uplift A diagnostics/p;/## Uplift A and E tests/,/## Gates/p' weathervane-hindcast/SUMMARY.md
