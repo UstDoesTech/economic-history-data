@@ -1,0 +1,4 @@
+file,url,extract
+view_election.csv,https://www.parlgov.org/data/parlgov-development_csv-utf-8/view_election.csv,
+view_cabinet.csv,https://www.parlgov.org/data/parlgov-development_csv-utf-8/view_cabinet.csv,
+view_party.csv,https://www.parlgov.org/data/parlgov-development_csv-utf-8/view_party.csv,

@@ -1,6 +1,7 @@
 name: Refresh open sources
 
-# Re-downloads every folder that has a sources.csv (see scripts/fetch_sources.py),
+# Re-downloads every folder that has a sources.csv (see scripts/fetch_sources.py)
+# and the Wikidata elections (wikidata-national-elections/code/fetch_elections.py),
 # rebuilds the Weathervane factor panel from the refreshed folders, rebuilds the
 # Weathervane event corpus from the panel, and commits any files that changed. Runs
 # after the FRED refresh on Mondays.
@@ -20,7 +21,7 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v5
         with:
@@ -32,6 +33,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
+      - name: Download elections from Wikidata
+        id: elections
+        continue-on-error: true
+        run: python wikidata-national-elections/code/fetch_elections.py
       - name: Build the Weathervane factor panel
         id: build
         continue-on-error: true
@@ -60,6 +65,7 @@ jobs:
           git status --short
           echo "::endgroup::"
           for f in */sources.csv; do git add "$(dirname "$f")"; done
+          git add wikidata-national-elections
           if [ "${{ steps.build.outcome }}" = "success" ]; then git add weathervane-factor-panel; fi
           if [ "${{ steps.corpus.outcome }}" = "success" ]; then git add weathervane-event-corpus; fi
           if [ "${{ steps.covariances.outcome }}" = "success" ]; then git add weathervane-covariance-references; fi
@@ -75,8 +81,8 @@ jobs:
           git pull --rebase --autostash
           git push
       - name: Report failures
-        if: steps.fetch.outcome == 'failure' || steps.build.outcome == 'failure' || steps.corpus.outcome == 'failure' || steps.covariances.outcome == 'failure'
+        if: steps.fetch.outcome == 'failure' || steps.elections.outcome == 'failure' || steps.build.outcome == 'failure' || steps.corpus.outcome == 'failure' || steps.covariances.outcome == 'failure'
         run: |
-          echo "Download: ${{ steps.fetch.outcome }}; panel build: ${{ steps.build.outcome }}; corpus build: ${{ steps.corpus.outcome }}; covariance build: ${{ steps.covariances.outcome }}."
+          echo "Download: ${{ steps.fetch.outcome }}; elections: ${{ steps.elections.outcome }}; panel build: ${{ steps.build.outcome }}; corpus build: ${{ steps.corpus.outcome }}; covariance build: ${{ steps.covariances.outcome }}."
           echo "See the step logs. A failed build leaves the previous panel, corpus or covariance references in place."
           exit 1

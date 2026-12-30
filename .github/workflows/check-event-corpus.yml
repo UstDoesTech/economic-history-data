@@ -3,7 +3,7 @@ name: Check event corpus
 # Validates the editorial files of the Weathervane event corpus and runs its build against
 # the committed factor panel, then builds the covariance references from the result (which
 # fails if the stress/calm gate fails), on any pull request that changes the corpus, the
-# covariance references or the panel code. The weekly "Refresh open sources" workflow
+# covariance references, the panel code or the election sources. The weekly "Refresh open sources" workflow
 # commits the rebuilt outputs after merge.
 
 on:
@@ -12,6 +12,8 @@ on:
       - "weathervane-event-corpus/**"
       - "weathervane-covariance-references/**"
       - "weathervane-factor-panel/code/**"
+      - "wikidata-national-elections/**"
+      - "parlgov-elections-and-cabinets/**"
   workflow_dispatch:
 
 permissions:

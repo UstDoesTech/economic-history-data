@@ -1,0 +1,90 @@
+# Corrections and editorial fields for the election layer (code/build_elections.py).
+#
+# overrides: keyed by Wikidata id.
+#   drop: true            leave the item out (note says why)
+#   vote_type             replace the type the rules give
+#   vote_dates            replace the item's dates
+#   market_date           the first date markets could price the result, where it is
+#                         not the day after the vote (counting days, results known
+#                         during trading)
+#   winner, winner_party, result, incumbent_outcome (held, lost, open,
+#   not_applicable, unknown), poll_surprise (yes, no, unknown), note
+#   confounded_by         another event that drove the market moves in the vote's
+#                         window; the measured impact should not be read as the vote's
+# additions: votes missing from Wikidata or without the country, class or date the
+#   query needs. Same fields, plus country, label, vote_dates, vote_type and enwiki.
+#
+# Curated events in events.yaml with an `election` block take precedence over both.
+
+overrides:
+  # India: votes are cast in phases over several weeks and counted on one day,
+  # during market hours. The market date is the counting day.
+  - {wikidata: Q65042773, market_date: 2024-06-04, note: "Counting day 4 June 2024."}
+  - {wikidata: Q28164181, market_date: 2019-05-23, note: "Counting day 23 May 2019."}
+  - {wikidata: Q3587169, market_date: 2014-05-16, note: "Counting day 16 May 2014."}
+  - {wikidata: Q1134751, market_date: 2009-05-18, note: "Counted on Saturday 16 May 2009; first session Monday 18 May."}
+  - {wikidata: Q10968265, market_date: 1999-10-06, note: "Counting began 6 October 1999."}
+  # Planned referendums that were never held
+  - {wikidata: Q6070719, drop: true, note: "Irish European Constitution referendum: cancelled after the treaty's rejection in France and the Netherlands."}
+  - {wikidata: Q3454840, drop: true, note: "UK European Constitution referendum: never held."}
+  - {wikidata: Q3454893, drop: true, note: "Portuguese European Constitution referendum: never held."}
+  # Dates missing or wrong in Wikidata
+  - {wikidata: Q16913860, vote_dates: [2015-10-25, 2015-11-22], note: "Argentine presidential election: first round 25 October, runoff 22 November 2015."}
+  - {wikidata: Q110160074, vote_dates: [2023-10-22], note: "Argentine legislative election held with the presidential first round on 22 October 2023."}
+  - {wikidata: Q131007945, vote_dates: [2025-10-26], note: "Argentine legislative election, 26 October 2025; Wikidata gives only the year."}
+  - {wikidata: Q55636316, vote_dates: [2023-05-14, 2023-05-28], note: "Turkish presidential election: first round 14 May, runoff 28 May 2023."}
+  - {wikidata: Q48855007, vote_dates: [2002-10-06, 2002-10-27], note: "2002 Brazilian presidential election: Wikidata carries the 2014 dates on this item. First round 6 October, runoff 27 October 2002."}
+  - {wikidata: Q97203214, drop: true, note: "Dated 9 August 2007; the parliamentary election was on 22 July 2007 (Q2053599)."}
+  - {wikidata: Q4226, winner: Barack Obama, winner_party: Democratic Party, incumbent_outcome: held, note: "Wikidata's successful-candidate statement for this item is wrong."}
+  - {wikidata: Q334745, incumbent_outcome: held, note: "Roh Tae-woo was the ruling Democratic Justice Party's candidate."}
+  - {wikidata: Q421762, vote_dates: [1997-12-18], confounded_by: evt_korea_imf_1997, note: "Held on 18 December 1997, in the IMF crisis; the won's moves that month reflect the crisis."}
+  # Votes whose measured impact belongs to another event in the same window
+  - {wikidata: Q673208, confounded_by: evt_tarp_rejection_2008, note: "Market date 29 September 2008, the day the US House rejected the bank rescue."}
+  - {wikidata: Q1466815, confounded_by: evt_lehman_2008, note: "Market date 15 October 2008, one of the largest falls of the post-Lehman crash."}
+  - {wikidata: Q1472632, confounded_by: "FOMC QE2 announcement, 3 November 2010", note: "The Fed announced its second asset-purchase programme on the market date."}
+  - {wikidata: Q22812047, confounded_by: evt_brexit_2016, note: "Repeat election held two days after the Brexit vote; the market date is the second session after it."}
+
+additions:
+  - country: IN
+    label: 2004 Indian general election
+    vote_dates: [2004-05-10]
+    vote_type: legislative
+    market_date: 2004-05-13
+    enwiki: https://en.wikipedia.org/wiki/2004_Indian_general_election
+    note: "Not in the Wikidata query (no point-in-time date). Last phase 10 May 2004, counted 13 May. The largest move came on 17 May, after the Left parties' statements on economic policy."
+  - country: US
+    label: 2026 United States House of Representatives elections
+    vote_dates: [2026-11-03]
+    vote_type: legislative
+    enwiki: https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections
+    note: "Not yet dated in Wikidata."
+  - country: JP
+    label: 2024 Japanese general election
+    vote_dates: [2024-10-27]
+    vote_type: legislative
+    enwiki: https://en.wikipedia.org/wiki/2024_Japanese_general_election
+    note: "Not in the Wikidata query."
+  - country: AR
+    label: 2017 Argentine primary elections
+    vote_dates: [2017-08-13]
+    vote_type: primary
+    enwiki: https://en.wikipedia.org/wiki/2017_Argentine_legislative_election
+    note: "PASO primaries; not in the Wikidata query."
+  - country: AR
+    label: 2019 Argentine primary elections
+    vote_dates: [2019-08-11]
+    vote_type: primary
+    enwiki: https://en.wikipedia.org/wiki/2019_Argentine_general_election
+    note: "PASO primaries; not in the Wikidata query."
+  - country: AR
+    label: 2021 Argentine primary elections
+    vote_dates: [2021-09-12]
+    vote_type: primary
+    enwiki: https://en.wikipedia.org/wiki/2021_Argentine_legislative_election
+    note: "PASO primaries; not in the Wikidata query."
+  - country: AR
+    label: 2023 Argentine primary elections
+    vote_dates: [2023-08-13]
+    vote_type: primary
+    enwiki: https://en.wikipedia.org/wiki/2023_Argentine_primary_elections
+    note: "PASO primaries; not in the Wikidata query with a date."

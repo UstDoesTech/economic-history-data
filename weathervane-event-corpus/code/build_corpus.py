@@ -25,6 +25,8 @@ import numpy as np
 import pandas as pd
 import yaml
 
+import build_elections
+
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ROOT = os.path.dirname(HERE)
 PANEL = os.path.join(ROOT, "weathervane-factor-panel")
@@ -98,6 +100,15 @@ def validate(tax, refs, events, edges, nms, adapt, daily_ids, industries):
             vocab("categories", c, w)
         st = e.get("shock_type") or []
         chk(len(st) <= 2, f"{w}: more than two shock types")
+        el = e.get("election")
+        if el is not None:
+            for k in ("country", "vote_type", "wikidata", "incumbent_outcome", "poll_surprise"):
+                chk(k in el and el[k] not in (None, ""), f"{w}: election block missing {k}")
+            vocab("vote_type", el.get("vote_type"), w)
+            vocab("election_round", el.get("round", "single"), w)
+            vocab("incumbent_outcome", el.get("incumbent_outcome"), w)
+            vocab("poll_surprise", {True: "yes", False: "no"}.get(el.get("poll_surprise"), el.get("poll_surprise")), w)
+            chk("election" in (e.get("categories") or []), f"{w}: election block without the election category")
         for s in st:
             vocab("shock_type", s, w)
         for r in e.get("references") or []:
@@ -236,7 +247,29 @@ def md_table(df, floatfmt="{:.2f}"):
     return "\n".join([head, rule] + ["| " + " | ".join(cell(v) for v in row) + " |" for row in df.itertuples(index=False)])
 
 
-def write_summary(path, EV, DC, AC, NM, CO, n_edges, n_nms, n_adapt):
+def election_summary(EL):
+    imp = EL.observed_impact.value_counts().rename_axis("observed_impact").reset_index(name="votes")
+    by = EL.pivot_table(index="country", columns="observed_impact", values="election_id", aggfunc="count",
+                        fill_value=0).reset_index()
+    by.columns.name = None
+    by.insert(1, "votes", EL.groupby("country").size().values)
+    top = EL[EL.observed_impact == "significant"].copy()
+    top["max_abs_z"] = top[["max_abs_z_d1", "max_abs_z_d5"]].max(axis=1)
+    top = top.sort_values("max_abs_z", ascending=False)[
+        ["election_id", "title", "vote_type", "round", "market_date", "observed_direction", "max_abs_z",
+         "curated_event_id"]]
+    return [
+        "## Elections", "",
+        f"{len(EL)} national votes in {EL.country.nunique()} countries, {EL.vote_date.min()} to {EL.vote_date.max()} "
+        f"(`elections/elections.csv`). Impact is the largest |z| of the country's factors over one or five "
+        "sessions from the market date: significant from 3, notable from 2.", "",
+        md_table(imp), "", md_table(by), "",
+        "Votes with a significant impact (curated_event_id is blank where the vote has no curated event):", "",
+        md_table(top) if len(top) else "None.", "",
+    ]
+
+
+def write_summary(path, EV, DC, AC, NM, CO, n_edges, n_nms, n_adapt, EL=None):
     title = dict(zip(EV.event_id, EV.title))
     verdicts = DC.verdict.value_counts().rename_axis("verdict").reset_index(name="events")
     odd = DC[DC.verdict.isin(["disagree", "weak"])][["event_id", "market_direction", "risk_off_score_d1",
@@ -260,7 +293,7 @@ def write_summary(path, EV, DC, AC, NM, CO, n_edges, n_nms, n_adapt):
         md_table(rev) if len(rev) else "None.", "",
         "## Near-misses", "", md_table(nm), "",
         "## Composition", "", md_table(comp), "",
-    ]
+    ] + (election_summary(EL) if EL is not None else [])
     with open(path, "w") as fh:
         fh.write("\n".join(parts))
 
@@ -544,7 +577,9 @@ def main():
     AC.to_csv(os.path.join(HERE, "checks/anchor_check.csv"), **w)
     DC.to_csv(os.path.join(HERE, "checks/direction_check.csv"), **w)
 
-    write_summary(os.path.join(HERE, "SUMMARY.md"), EV, DC, AC, NM, CO, len(edges), len(nms), len(adapt))
+    build_elections.TRACK = lambda rel: path(rel)
+    EL = build_elections.build(events)
+    write_summary(os.path.join(HERE, "SUMMARY.md"), EV, DC, AC, NM, CO, len(edges), len(nms), len(adapt), EL)
 
     with open(os.path.join(HERE, "BUILD_INFO.json"), "w") as fh:
         json.dump(dict(script="weathervane-event-corpus/code/build_corpus.py", pandas=pd.__version__,
@@ -566,7 +601,8 @@ def main():
     print(f"events {len(events)}, edges {len(edges)}, near-misses {len(nms)}, adaptation {len(adapt)}; "
           f"daily rows {len(D)}, sector rows {len(S)}, monthly rows {len(Mo)}; "
           f"anchor reviews {int(AC.review.sum())}; direction disagreements {int((DC.verdict == 'disagree').sum())}; "
-          f"near-misses flagged {NM[NM.near_miss_status.str.startswith('review')].near_miss_id.nunique()}")
+          f"near-misses flagged {NM[NM.near_miss_status.str.startswith('review')].near_miss_id.nunique()}; "
+          f"elections {len(EL)} ({int((EL.observed_impact == 'significant').sum())} significant)")
 
 
 if __name__ == "__main__":

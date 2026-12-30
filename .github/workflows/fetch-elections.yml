@@ -1,0 +1,46 @@
+name: Fetch elections from Wikidata
+
+# Downloads national elections, referendums and their results from Wikidata into
+# wikidata-national-elections/raw/ (see that folder's code/fetch_elections.py) and
+# commits the files that changed. The Monday refresh runs the same script; this
+# workflow also runs when the fetch code or country list changes, and on demand.
+
+on:
+  push:
+    paths:
+      - "wikidata-national-elections/code/**"
+      - "wikidata-national-elections/countries.csv"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-elections-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Download elections
+        id: fetch
+        continue-on-error: true
+        run: python wikidata-national-elections/code/fetch_elections.py
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add wikidata-national-elections
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git diff --cached --stat
+          git commit -m "Fetch elections from Wikidata"
+          git pull --rebase --autostash
+          git push
