@@ -38,6 +38,7 @@ BAD_PRINTS = {
     "VXEEMCLS": {"2021-04-22": "53.51 between 20.16 and 19.42, with no matching move in other volatility indices"},
 }
 MASKED = []  # rows for checks/masked_observations.csv
+EPU_FILL = {}  # how many days of the daily EPU came from FRED's copy (recorded in BUILD_INFO.json)
 FLOAT = "%.10g"
 
 
@@ -371,6 +372,15 @@ def build_conditioning():
     ep = pd.read_csv(_path("baker-bloom-davis-economic-policy-uncertainty/All_Daily_Policy_Data.csv"))
     ep = pd.Series(ep["daily_policy_index"].values,
                    index=pd.to_datetime(dict(year=ep.year, month=ep.month, day=ep.day)), name="EPU_US_DAILY")
+    # FRED republishes the same index as USEPUINDXD. If the source's own file is older (its download
+    # failed and the stored copy was kept), extend it with FRED's later days. The source file wins
+    # wherever both have a value, since the authors revise recent days and FRED catches up later.
+    if os.path.exists(os.path.join(ROOT, "fred-alfred-macro-series/fred/USEPUINDXD.csv")):
+        fr = fred("USEPUINDXD")
+        later = fr[fr.index > ep.index.max()].rename("EPU_US_DAILY")
+        EPU_FILL["days_from_fred"] = int(len(later))
+        EPU_FILL["source_last_date"] = str(ep.index.max().date())
+        ep = pd.concat([ep, later])
     daily = pd.concat([ofr, g, ep], axis=1, sort=True).sort_index()
 
     gm = pd.read_excel(_path("caldara-iacoviello-geopolitical-risk/data_gpr_export.xls"))
@@ -512,6 +522,8 @@ def main():
     info = dict(script="weathervane-factor-panel/code/build_panel.py",
                 pandas=pd.__version__, numpy=np.__version__,
                 inputs=dict(sorted(INPUTS.items())))
+    if EPU_FILL:
+        info["epu_us_daily_fill"] = EPU_FILL
     with open(os.path.join(HERE, "BUILD_INFO.json"), "w") as fh:
         json.dump(info, fh, indent=1)
         fh.write("\n")

@@ -1,0 +1,56 @@
+# Settings for the hindcast harness (code/build_hindcast.py), uplift I.
+
+# Windows scored. Each is a corpus window in observed/daily_moves.csv; the horizon h in sessions is
+# the primary factor's n_obs for the event.
+windows: [d5, 1m]
+
+# Degrees of freedom of the t copula (the engine estimates it from tail dependence; the harness fixes it).
+copula_df: 5
+
+# Severity percentile cap, as in the worked example: tau is kept within [1 - cap, cap].
+severity_cap: 0.995
+
+# Two-sided coverage of the predicted band scored by share_inside_band.
+band: 0.90
+
+# Moves smaller than this many unconditional standard deviations do not count towards sign_hit.
+sign_min_sd: 0.5
+
+# Earliest event scored. Point-in-time references need enough history before the event: the daily
+# covariance references start in mid-1990, and a stress reference needs 250 stress sessions.
+first_event: "1992-01-01"
+
+# Primary factor of each event's hindcast spec, by the event's first shock type and its region.
+# The harness takes the first factor in the list that has a realised move for the event and the
+# window; "equity" stands for the equity factor of the region (equity_by_region).
+equity_by_region:
+  europe: EQ_EUROPE
+  uk: EQ_EUROPE
+  japan: EQ_DEVELOPED
+  default: EQ_US
+primary_by_shock_type:
+  credit_supply: [CR_US_BAA_10Y, equity]
+  risk_sentiment: [equity, VOL_US_EQUITY]
+  uncertainty: [VOL_US_EQUITY, equity]
+  monetary:
+    uk: [RATE_UK_5Y, RATE_US_2Y]
+    europe: [FX_EURUSD, RATE_US_2Y]
+    japan: [FX_USDJPY, RATE_US_2Y]
+    default: [RATE_US_2Y, RATE_US_10Y]
+  fiscal:
+    uk: [RATE_UK_10Y, RATE_US_10Y]
+    default: [RATE_US_10Y, equity]
+  supply_scarcity: [CM_BRENT, CM_WTI, equity]
+  demand: [equity]
+  physical: [equity]
+  symbolic: [equity]
+
+# Per-event overrides of the primary factor, where the rule above picks the wrong one. Each needs a reason.
+primary_overrides: {}
+
+# Regression check against the committed baseline (baseline/summary.csv). On the events present in
+# both, the build fails if any cell's mean absolute error rises by more than mae_rel, or its band
+# coverage moves by more than coverage_abs. Cells are method x regime x estimation x window x group.
+baseline_tolerance:
+  mae_rel: 0.02
+  coverage_abs: 0.02
