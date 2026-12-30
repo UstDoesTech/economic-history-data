@@ -75,6 +75,15 @@ def matrix(rows):
     return df.pivot(index="a", columns="b", values="cov")
 
 
+def copula_dfs(cfg):
+    """Copula degrees of freedom by regime: estimated per daily reference (references.csv), or a fixed number."""
+    if cfg["copula_df"] != "estimated":
+        return lambda regime: float(cfg["copula_df"])
+    R = pd.read_csv(track(os.path.join(COVDIR, "references.csv")))
+    R = R[R.reference_id.str.startswith("daily_")].set_index("reference_id").copula_df.dropna()
+    return lambda regime: float(R.get(f"daily_{regime}", R["daily_full"]))
+
+
 def in_sample_refs():
     C = pd.read_csv(track(os.path.join(COVDIR, "covariances.csv")))
     C = C[C.reference_id.str.startswith("daily_")]
@@ -142,6 +151,27 @@ def pick_primary(cfg, event, moves, available):
         cands = [eq.get(event.region, eq["default"]) if c == "equity" else c for c in rule]
     for c in cands:
         if c in moves and c in available:
+            return c
+    return None
+
+
+def second_primary(cfg, event, p1, moves, available):
+    """Second primary for the two-primary hindcast: the primary of the event's second shock type if it
+    has one and it differs, else the complement of the first primary's class (hindcast.yaml)."""
+    types = event.shock_type.split(";")
+    cands = []
+    if len(types) > 1:
+        e2 = event.copy()
+        e2["shock_type"] = types[1]
+        c = pick_primary(cfg, e2, moves, available)
+        if c is not None:
+            cands.append(c)
+    eq = cfg["equity_by_region"]
+    for prefix, comp in cfg["second_primary_by_class"].items():
+        if p1.startswith(prefix):
+            cands.append(eq.get(event.region, eq["default"]) if comp == "equity" else comp)
+    for c in cands:
+        if c != p1 and c in moves and c in available:
             return c
     return None
 
@@ -245,6 +275,80 @@ def diagnostics(scores, evdf, G, cfg):
     return out
 
 
+def nu_sensitivity(sens, cfg):
+    """A1 and A2 at fixed copula degrees of freedom (risk-off events, point in time, full and stress)."""
+    d = pd.DataFrame(sens)
+    rows = []
+    for (w, r, nu), g in d.groupby(["window", "regime", "copula_df"], sort=True):
+        sv = g[g.severe]
+        rows.append(dict(window=w, regime=r, copula_df=nu, events=g.event_id.nunique(),
+                         adverse_exceedance=g.exceeded.sum() / g.pairs.sum(),
+                         severe_band_coverage=sv.inside.sum() / sv.pairs.sum() if len(sv) else np.nan))
+    return pd.DataFrame(rows)
+
+
+def slope(x, y):
+    return float((x * y).sum() / (x * x).sum())
+
+
+def two_primary_analysis(two, G, cfg):
+    """Single primary against two primaries, and the super-additivity test (addendum v0.6 section 9).
+
+    two_primary_comparisons: paired by event, mean absolute error (sd units) of (a) the first primary
+      alone, (b) the two primaries jointly, (c) the sum of the two single-primary predictions (adding
+      two specs' shock vectors).
+    super_additivity: the slope of realised on the joint conditional mean, for compound events (both
+      primaries beyond the 10th/90th percentile of their own history) and for the others; a slope above
+      1 on compound events, and above the others', would mean joint shocks do more than the linear
+      joint propagation implies. Bootstrap over events.
+    """
+    t = pd.DataFrame(two, columns=["event_id", "window", "regime", "primary", "second_primary", "tau1", "tau2",
+                                   "factor_id", "realised", "mu_first", "mu_second", "mu_joint", "band_lo", "band_hi",
+                                   "sd"])
+    for c in ("realised", "mu_first", "mu_second", "mu_joint"):
+        t[c + "_sd"] = t[c] / t.sd
+    t["mu_sum_sd"] = t.mu_first_sd + t.mu_second_sd
+    t["compound"] = ((t.tau1 - 0.5).abs() >= cfg["compound_threshold"]) & ((t.tau2 - 0.5).abs() >= cfg["compound_threshold"])
+    ro = {k for k, v in G.items() if "risk_off" in v}
+    comps, sup = [], []
+    for subset, ids in (("all events", set(t.event_id)), ("risk-off", ro)):
+        x = t[t.event_id.isin(ids)]
+        for (w, r), g in x.groupby(["window", "regime"], sort=True):
+            per = g.assign(first=(g.mu_first_sd - g.realised_sd).abs(), joint=(g.mu_joint_sd - g.realised_sd).abs(),
+                           summed=(g.mu_sum_sd - g.realised_sd).abs()).groupby("event_id")[["first", "joint", "summed"]].mean()
+            for lab, a, b in (("two primaries vs first alone", "joint", "first"),
+                              ("sum of single-primary predictions vs two primaries", "summed", "joint")):
+                res = compare(per.rename(columns={a: "a", b: "b"})[["a", "b"]], f"two|{subset}|{lab}|{r}", w)
+                if res:
+                    res["comparison"] = lab
+                    comps.append(dict(subset=subset, regime=r, **res))
+            cov = ((g.realised >= g.band_lo) & (g.realised <= g.band_hi)).mean()
+            ev = sorted(g.event_id.unique())
+            comp_ids = sorted(g[g.compound].event_id.unique())
+            bc_ = slope(g[g.compound].mu_joint_sd, g[g.compound].realised_sd) if comp_ids else np.nan
+            bo = slope(g[~g.compound].mu_joint_sd, g[~g.compound].realised_sd)
+            diff_lo = diff_hi = np.nan
+            if len(comp_ids) >= 5:
+                rng = np.random.default_rng(bc_seed("super", subset, w, r))
+                q = g.assign(xy=g.mu_joint_sd * g.realised_sd, xx=g.mu_joint_sd ** 2)
+                agg = q.groupby(["event_id", "compound"])[["xy", "xx"]].sum().unstack("compound", fill_value=0.0)
+                agg = agg.reindex(ev).fillna(0.0)
+                xyc, xxc = agg[("xy", True)].to_numpy() if ("xy", True) in agg else 0, agg[("xx", True)].to_numpy()
+                xyo, xxo = agg[("xy", False)].to_numpy(), agg[("xx", False)].to_numpy()
+                idx = rng.integers(0, len(ev), (BOOT, len(ev)))
+                with np.errstate(invalid="ignore", divide="ignore"):
+                    diffs = xyc[idx].sum(1) / xxc[idx].sum(1) - xyo[idx].sum(1) / xxo[idx].sum(1)
+                diffs = diffs[np.isfinite(diffs)]
+                diff_lo, diff_hi = np.quantile(diffs, [0.05, 0.95])
+            sup.append(dict(subset=subset, window=w, regime=r, events=len(ev), compound_events=len(comp_ids),
+                            slope_compound=bc_, slope_other=bo, difference=bc_ - bo, ci_lo=diff_lo, ci_hi=diff_hi,
+                            joint_band_coverage=cov,
+                            verdict=("no test (fewer than 5 compound events)" if len(comp_ids) < 5 else
+                                     "compound responses larger" if diff_lo > 0 else
+                                     "compound responses smaller" if diff_hi < 0 else "no clear difference")))
+    return t, pd.DataFrame(comps), pd.DataFrame(sup)
+
+
 def gate_checks(summary, dg, cfg):
     """Uplift A (revised in addendum v0.7) gates, on risk-off events with point-in-time references,
     under the full and stress references, at every scored window:
@@ -278,7 +382,8 @@ def bc_seed(*parts):
 
 def main(update_baseline=False):
     cfg = yaml.safe_load(open(track(os.path.join(HERE, "hindcast.yaml"))))
-    nu, cap, band, aq = cfg["copula_df"], cfg["severity_cap"], cfg["band"], cfg["adverse_level"]
+    cap, band, aq = cfg["severity_cap"], cfg["band"], cfg["adverse_level"]
+    nu_of = copula_dfs(cfg)
     cat = pd.read_csv(track(os.path.join(bc.PANEL, "catalogue.csv")))
     events = pd.read_csv(track(os.path.join(CORPUS, "events.csv")))
     events["shock_types"] = events.shock_type.str.split(";")
@@ -300,7 +405,7 @@ def main(update_baseline=False):
     scored = events[(events.data_coverage != "monthly_only") &
                     (pd.to_datetime(events.anchor_session) >= cfg["first_event"])].sort_values(["anchor_session", "event_id"])
     by_ev = {k: g for k, g in moves.groupby(["event_id", "window"])}
-    rows, erows = [], []
+    rows, erows, sens, two = [], [], [], []
     for _, e in scored.iterrows():
         anchor = pd.Timestamp(e.anchor_session)
         refsets = {"in_sample": insample, "point_in_time": pit.refs(anchor, e.shock_types[:1])}
@@ -322,6 +427,7 @@ def main(update_baseline=False):
                     secs = sorted(f for f in mv if f != p and f in S.index and f in yard.index)
                     if not secs:
                         continue
+                    nu = nu_of(regime)
                     c = pg.conditional(S, p, s, secs, h, nu)
                     mu, m, alpha = c["mu"], c["m"], c["alpha"]
                     lo, hi = pg.band(c, band)
@@ -349,10 +455,34 @@ def main(update_baseline=False):
                             rows.append((e.event_id, w, est, reg, meth, f, real[i], pred[i], lo[i], hi[i],
                                          abs(err[i]), bool(inside[i]), ok[i], ovr[i], lev[i], exc[i], pin[i]))
                         erows.append(dict(event_id=e.event_id, window=w, estimation=est, regime=reg, method=meth,
-                                          reference=regime, primary=p, primary_move=s, sessions=h, severity_tau=tau,
+                                          reference=regime, copula_df=nu, primary=p, primary_move=s, sessions=h, severity_tau=tau,
                                           mahalanobis_m=m, alpha=alpha, secondaries=len(secs),
                                           mae_sd=float(np.mean(np.abs(err))),
                                           band_coverage=float(inside.mean()) if meth != "zero" else np.nan))
+                    if est == "point_in_time" and e.market_direction == "risk_off" and reg in ("full", "stress"):
+                        sev_flag = bool(np.isfinite(tau) and abs(tau - 0.5) >= SEVERE)
+                        for nu_s in cfg["copula_df_sensitivity"]:
+                            cs = pg.conditional(S, p, s, secs, h, nu_s)
+                            lo_s, hi_s = pg.band(cs, band)
+                            adv_s = pg.adverse_quantile(cs, aq)
+                            sens.append(dict(event_id=e.event_id, window=w, regime=reg, copula_df=nu_s, severe=sev_flag,
+                                             pairs=len(secs), exceeded=int((pg.side(cs) * (real - adv_s) > 0).sum()),
+                                             inside=int(((real >= lo_s) & (real <= hi_s)).sum())))
+                    p2 = second_primary(cfg, e, p, mv, set(S.index))
+                    if est == "point_in_time" and p2 is not None:
+                        s2 = mv[p2][0]
+                        secs2 = [f for f in secs if f != p2]
+                        if secs2:
+                            c1 = pg.conditional(S, p, s, secs2, h, nu)
+                            c2 = pg.conditional(S, p2, s2, secs2, h, nu)
+                            cj = pg.conditional_joint(S, [p, p2], [s, s2], secs2, h, nu)
+                            loj, hij = pg.band(cj, band)
+                            tau2 = sev.tau(p2, h, s2, cutoff, cap)
+                            real2 = np.array([mv[f][0] for f in secs2])
+                            sd2 = np.sqrt(h * np.diag(yard.loc[secs2, secs2].to_numpy()))
+                            for i, f in enumerate(secs2):
+                                two.append((e.event_id, w, reg, p, p2, tau, tau2, f, real2[i], c1["mu"][i], c2["mu"][i],
+                                            cj["mu"][i], loj[i], hij[i], sd2[i]))
 
     scores = pd.DataFrame(rows, columns=["event_id", "window", "estimation", "regime", "method", "factor_id",
                                          "realised", "predicted", "band_lo", "band_hi", "abs_err", "inside",
@@ -360,6 +490,8 @@ def main(update_baseline=False):
     evdf = pd.DataFrame(erows)
     G = groups_for(scored)
     summary = summarise(scores, G)
+    nus = nu_sensitivity(sens, cfg)
+    two_t, two_c, two_s = two_primary_analysis(two, G, cfg)
 
     # uplift A and E tests: risk-off events, point-in-time, paired by event on common factors
     comps = []
@@ -375,12 +507,20 @@ def main(update_baseline=False):
             return x.set_index(["event_id", "factor_id"]).abs_err
         return f
 
-    for subset, wnd in [(sub, w) for sub in ("risk-off", "risk-off, severe primary") for w in cfg["windows"]]:
-        pt = pt_all if subset == "risk-off" else pt_all[[(e_, wnd) in severe for e_ in pt_all.event_id]]
+    pt_every = scores[scores.estimation == "point_in_time"]
+    for subset, wnd in [(sub, w) for sub in ("all events", "risk-off", "risk-off, severe primary") for w in cfg["windows"]]:
+        pt = (pt_every if subset == "all events" else pt_all if subset == "risk-off"
+              else pt_all[[(e_, wnd) in severe for e_ in pt_all.event_id]])
         specs = [(f"quantile vs mean, {r} reference", ("quantile", r), ("mean", r)) for r in ("stress", "full", "calm")]
         specs += [(f"stress vs calm reference, {m} conditioning", (m, "stress"), (m, "calm")) for m in ("mean", "quantile")]
         specs += [(f"stress vs full reference, {m} conditioning", (m, "stress"), (m, "full")) for m in ("mean", "quantile")]
-        specs += [("quantile + stress vs mean + calm", ("quantile", "stress"), ("mean", "calm")),
+        type_specs = [(f"shock-type vs {r} reference, mean conditioning", ("mean", "shock_type"), ("mean", r))
+                      for r in ("stress", "full", "calm")]
+        if subset == "all events":
+            specs = type_specs
+        else:
+            specs += type_specs
+        specs += [] if subset == "all events" else [("quantile + stress vs mean + calm", ("quantile", "stress"), ("mean", "calm")),
                   ("mean + stress vs no move", ("mean", "stress"), ("zero", "stress")),
                   ("mean + full vs no move", ("mean", "full"), ("zero", "full"))]
         for label, A, B in specs:
@@ -405,6 +545,16 @@ def main(update_baseline=False):
     evdf[evdf.estimation == "point_in_time"].to_csv(os.path.join(HERE, "events.csv"), index=False, float_format="%.6g", lineterminator="\n")
     summary.to_csv(os.path.join(HERE, "summary.csv"), index=False, float_format="%.6g", lineterminator="\n")
     comps.to_csv(os.path.join(HERE, "checks", "comparisons.csv"), index=False, float_format="%.6g", lineterminator="\n")
+    nus.to_csv(os.path.join(HERE, "checks", "copula_df_sensitivity.csv"), index=False, float_format="%.6g", lineterminator="\n")
+    two_c.to_csv(os.path.join(HERE, "checks", "two_primary_comparisons.csv"), index=False, float_format="%.6g",
+                 lineterminator="\n")
+    two_s.to_csv(os.path.join(HERE, "checks", "super_additivity.csv"), index=False, float_format="%.6g", lineterminator="\n")
+    buf2 = io.StringIO()
+    two_t.drop(columns=[c for c in two_t.columns if c.endswith("_sd") and c != "sd"]).to_csv(
+        buf2, index=False, float_format="%.6g", lineterminator="\n")
+    with open(os.path.join(HERE, "two_primary_scores.csv.gz"), "wb") as fh:
+        with gzip.GzipFile(fileobj=fh, mode="wb", mtime=0, filename="") as gz:
+            gz.write(buf2.getvalue().encode())
 
     bdir = os.path.join(HERE, "baseline")
     keys = evdf[["event_id", "window"]].drop_duplicates().sort_values(["event_id", "window"])
@@ -432,6 +582,7 @@ def main(update_baseline=False):
     dg = diagnostics(scores, evdf, G, cfg)
     gates = gate_checks(summary, dg, cfg)
     dg["gates"] = gates
+    dg["nu"], dg["two_c"], dg["two_s"] = nus, two_c, two_s
     gates.to_csv(os.path.join(HERE, "checks", "gates.csv"), index=False, float_format="%.6g", lineterminator="\n")
     write_summary(summary, comps, evdf, d, cfg, dg)
     finish(cfg)
@@ -469,6 +620,25 @@ def write_summary(summary, comps, evdf, diff, cfg, dg):
     L += ["", "## Gates", "", "| gate | window | regime | value | required | result |", "|---|---|---|---|---|---|"]
     for r in dg["gates"].itertuples():
         L.append(f"| {r.gate} | {r.window} | {r.regime} | {r.value:.3f} | {r.required} | {r.result} |")
+    L += ["", "## Copula degrees of freedom", "",
+          "The main results use the degrees of freedom estimated for each daily reference "
+          "(weathervane-covariance-references/references.csv, copula_df). The gate quantities at fixed values:", "",
+          "| window | regime | df | adverse exceedance (A1) | severe band coverage (A2) |", "|---|---|---|---|---|"]
+    for r in dg["nu"].itertuples():
+        L.append(f"| {r.window} | {r.regime} | {r.copula_df:g} | {r.adverse_exceedance:.3f} | {r.severe_band_coverage:.3f} |")
+    L += ["", "## Two primaries", "", "Paired by event (sd units); a negative difference means the first variant has the lower error.", "",
+          "| events | window | regime | comparison | n | MAE first | MAE second | difference (90% interval) | verdict |",
+          "|---|---|---|---|---|---|---|---|---|"]
+    for r in dg["two_c"].itertuples():
+        L.append(f"| {r.subset} | {r.window} | {r.regime} | {r.comparison} | {r.events} | {f2(r.mae_first)} | {f2(r.mae_second)} | "
+                 f"{r.difference:+.3f} ({r.ci_lo:+.3f} to {r.ci_hi:+.3f}) | {r.verdict} |")
+    L += ["", "Super-additivity: slope of realised on the joint conditional mean, compound events (both primaries beyond "
+          f"their {50 - 100 * cfg['compound_threshold']:.0f}th/{50 + 100 * cfg['compound_threshold']:.0f}th percentile) against the rest.", "",
+          "| events | window | regime | events (compound) | slope compound | slope other | difference (90% interval) | joint band coverage | verdict |",
+          "|---|---|---|---|---|---|---|---|---|"]
+    for r in dg["two_s"].itertuples():
+        L.append(f"| {r.subset} | {r.window} | {r.regime} | {r.events} ({r.compound_events}) | {f2(r.slope_compound)} | "
+                 f"{f2(r.slope_other)} | {r.difference:+.2f} ({f2(r.ci_lo)} to {f2(r.ci_hi)}) | {f2(r.joint_band_coverage)} | {r.verdict} |")
     L += ["", "## Uplift A diagnostics (risk-off events, point-in-time references)", "",
           "Calibration slope of realised on conditional-mean moves (1 = propagation right on average):", "",
           "| window | regime | severity | events | slope | correlation |", "|---|---|---|---|---|---|"]

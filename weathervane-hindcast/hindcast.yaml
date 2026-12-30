@@ -4,8 +4,12 @@
 # the primary factor's n_obs for the event.
 windows: [d5, 1m]
 
-# Degrees of freedom of the t copula (the engine estimates it from tail dependence; the harness fixes it).
-copula_df: 5
+# Degrees of freedom of the t copula: "estimated" takes each daily reference's estimate from
+# weathervane-covariance-references/references.csv (copula_df; the point-in-time references use the
+# in-sample estimate for their regime), or give a number. The gate quantities are also reported at
+# each value of copula_df_sensitivity (checks/copula_df_sensitivity.csv).
+copula_df: estimated
+copula_df_sensitivity: [3, 5, 8, 12, 30]
 
 # Severity percentile cap, as in the worked example: tau is kept within [1 - cap, cap].
 severity_cap: 0.995
@@ -48,6 +52,19 @@ primary_by_shock_type:
   demand: [equity]
   physical: [equity]
   symbolic: [equity]
+
+# Second primary for the two-primary hindcast (checks/two_primary_comparisons.csv, super_additivity.csv):
+# the primary of the event's second shock type if it has one and it differs from the first; otherwise
+# by the class of the first primary ("equity" as above). Compound events have both primaries' severity
+# percentiles beyond 0.5 +/- compound_threshold.
+second_primary_by_class:
+  EQ_: CR_US_BAA_10Y
+  CR_: equity
+  VOL_: CR_US_BAA_10Y
+  CM_: equity
+  RATE_: equity
+  FX_: equity
+compound_threshold: 0.40
 
 # Per-event overrides of the primary factor, where the rule above picks the wrong one. Each needs a reason.
 primary_overrides: {}

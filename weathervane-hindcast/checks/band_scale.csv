@@ -1,33 +1,33 @@
 window,regime,severity,band,nominal,coverage
-1m,calm,other,with alpha,0.9,0.899045
-1m,calm,other,alpha = 1,0.9,0.901774
-1m,calm,severe,with alpha,0.9,0.955975
-1m,calm,severe,alpha = 1,0.9,0.769392
-1m,full,other,with alpha,0.9,0.913805
-1m,full,other,alpha = 1,0.9,0.924579
-1m,full,severe,with alpha,0.9,0.966597
-1m,full,severe,alpha = 1,0.9,0.822547
+1m,calm,other,with alpha,0.9,0.882674
+1m,calm,other,alpha = 1,0.9,0.884038
+1m,calm,severe,with alpha,0.9,0.899371
+1m,calm,severe,alpha = 1,0.9,0.75891
+1m,full,other,with alpha,0.9,0.907071
+1m,full,other,alpha = 1,0.9,0.915825
+1m,full,severe,with alpha,0.9,0.947808
+1m,full,severe,alpha = 1,0.9,0.814196
 1m,shock_type,other,with alpha,0.9,0.965787
-1m,shock_type,other,alpha = 1,0.9,0.97263
+1m,shock_type,other,alpha = 1,0.9,0.973607
 1m,shock_type,severe,with alpha,0.9,0.963504
 1m,shock_type,severe,alpha = 1,0.9,0.883212
 1m,stress,other,with alpha,0.9,0.94306
-1m,stress,other,alpha = 1,0.9,0.951601
+1m,stress,other,alpha = 1,0.9,0.953737
 1m,stress,severe,with alpha,0.9,0.968974
 1m,stress,severe,alpha = 1,0.9,0.897375
-d5,calm,other,with alpha,0.9,0.894099
-d5,calm,other,alpha = 1,0.9,0.9038
-d5,calm,severe,with alpha,0.9,0.903546
-d5,calm,severe,alpha = 1,0.9,0.710638
-d5,full,other,with alpha,0.9,0.91207
-d5,full,other,alpha = 1,0.9,0.914468
-d5,full,severe,with alpha,0.9,0.907173
-d5,full,severe,alpha = 1,0.9,0.748242
-d5,shock_type,other,with alpha,0.9,0.945114
-d5,shock_type,other,alpha = 1,0.9,0.953146
-d5,shock_type,severe,with alpha,0.9,0.953995
+d5,calm,other,with alpha,0.9,0.882781
+d5,calm,other,alpha = 1,0.9,0.886015
+d5,calm,severe,with alpha,0.9,0.851064
+d5,calm,severe,alpha = 1,0.9,0.680851
+d5,full,other,with alpha,0.9,0.908074
+d5,full,other,alpha = 1,0.9,0.910472
+d5,full,severe,with alpha,0.9,0.893108
+d5,full,severe,alpha = 1,0.9,0.739803
+d5,shock_type,other,with alpha,0.9,0.946452
+d5,shock_type,other,alpha = 1,0.9,0.954485
+d5,shock_type,severe,with alpha,0.9,0.956416
 d5,shock_type,severe,alpha = 1,0.9,0.922518
 d5,stress,other,with alpha,0.9,0.937984
 d5,stress,other,alpha = 1,0.9,0.943152
-d5,stress,severe,with alpha,0.9,0.909366
-d5,stress,severe,alpha = 1,0.9,0.811178
+d5,stress,severe,with alpha,0.9,0.913897
+d5,stress,severe,alpha = 1,0.9,0.812689

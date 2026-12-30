@@ -1,0 +1,33 @@
+subset,regime,comparison,window,events,mae_first,mae_second,difference,ci_lo,ci_hi,verdict
+all events,calm,two primaries vs first alone,1m,158,0.757239,0.784567,-0.0273281,-0.0508747,-0.0021689,first lower error
+all events,calm,sum of single-primary predictions vs two primaries,1m,158,0.767556,0.757239,0.0103167,0.00630249,0.0146665,first higher error
+all events,full,two primaries vs first alone,1m,158,0.73807,0.778382,-0.0403115,-0.0596592,-0.0189462,first lower error
+all events,full,sum of single-primary predictions vs two primaries,1m,158,0.749166,0.73807,0.0110961,0.00674894,0.0156914,first higher error
+all events,shock_type,two primaries vs first alone,1m,77,0.675417,0.737033,-0.0616165,-0.0822945,-0.0419683,first lower error
+all events,shock_type,sum of single-primary predictions vs two primaries,1m,77,0.685527,0.675417,0.0101101,0.00416651,0.0166937,first higher error
+all events,stress,two primaries vs first alone,1m,147,0.727233,0.789755,-0.0625215,-0.0805127,-0.0444327,first lower error
+all events,stress,sum of single-primary predictions vs two primaries,1m,147,0.748065,0.727233,0.0208317,0.0143273,0.0279075,first higher error
+all events,calm,two primaries vs first alone,d5,158,0.834794,0.873725,-0.038931,-0.0620881,-0.0133033,first lower error
+all events,calm,sum of single-primary predictions vs two primaries,d5,158,0.840286,0.834794,0.00549183,0.00162789,0.00990766,first higher error
+all events,full,two primaries vs first alone,d5,158,0.822941,0.870564,-0.0476237,-0.0696546,-0.0243128,first lower error
+all events,full,sum of single-primary predictions vs two primaries,d5,158,0.829559,0.822941,0.00661783,0.00177109,0.0113904,first higher error
+all events,shock_type,two primaries vs first alone,d5,77,0.716741,0.78158,-0.064839,-0.0869355,-0.0434488,first lower error
+all events,shock_type,sum of single-primary predictions vs two primaries,d5,77,0.723143,0.716741,0.00640223,-0.00102248,0.0132313,no clear difference
+all events,stress,two primaries vs first alone,d5,147,0.826156,0.88174,-0.0555842,-0.0787982,-0.0310447,first lower error
+all events,stress,sum of single-primary predictions vs two primaries,d5,147,0.839834,0.826156,0.0136782,0.0058329,0.0213251,first higher error
+risk-off,calm,two primaries vs first alone,1m,67,0.863499,0.881232,-0.0177338,-0.0613122,0.0316347,no clear difference
+risk-off,calm,sum of single-primary predictions vs two primaries,1m,67,0.872166,0.863499,0.0086673,0.00331586,0.0155357,first higher error
+risk-off,full,two primaries vs first alone,1m,67,0.842987,0.874246,-0.0312588,-0.0671571,0.00833284,no clear difference
+risk-off,full,sum of single-primary predictions vs two primaries,1m,67,0.851805,0.842987,0.00881822,0.00269924,0.0158961,first higher error
+risk-off,shock_type,two primaries vs first alone,1m,40,0.704586,0.774866,-0.07028,-0.10071,-0.042228,first lower error
+risk-off,shock_type,sum of single-primary predictions vs two primaries,1m,40,0.713594,0.704586,0.00900798,-0.000953108,0.0211557,no clear difference
+risk-off,stress,two primaries vs first alone,1m,63,0.813194,0.870745,-0.0575511,-0.0806745,-0.0335784,first lower error
+risk-off,stress,sum of single-primary predictions vs two primaries,1m,63,0.834132,0.813194,0.020938,0.0101511,0.0326544,first higher error
+risk-off,calm,two primaries vs first alone,d5,67,0.961011,1.00684,-0.0458277,-0.0811425,-0.00650622,first lower error
+risk-off,calm,sum of single-primary predictions vs two primaries,d5,67,0.966672,0.961011,0.00566083,-0.00069355,0.0133691,no clear difference
+risk-off,full,two primaries vs first alone,d5,67,0.950547,1.01058,-0.0600326,-0.0912971,-0.0258306,first lower error
+risk-off,full,sum of single-primary predictions vs two primaries,d5,67,0.958132,0.950547,0.00758495,-0.00060476,0.0163349,no clear difference
+risk-off,shock_type,two primaries vs first alone,d5,40,0.73469,0.805567,-0.0708777,-0.103613,-0.0384462,first lower error
+risk-off,shock_type,sum of single-primary predictions vs two primaries,d5,40,0.74281,0.73469,0.00812092,-0.00452577,0.0193589,no clear difference
+risk-off,stress,two primaries vs first alone,d5,63,0.954541,1.03207,-0.077534,-0.109506,-0.0484836,first lower error
+risk-off,stress,sum of single-primary predictions vs two primaries,d5,63,0.967693,0.954541,0.0131528,-0.000741135,0.0271491,no clear difference

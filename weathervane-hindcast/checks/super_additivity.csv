@@ -1,0 +1,17 @@
+subset,window,regime,events,compound_events,slope_compound,slope_other,difference,ci_lo,ci_hi,joint_band_coverage,verdict
+all events,1m,calm,158,31,0.529051,0.803678,-0.274627,-0.562481,0.0396677,0.922971,no clear difference
+all events,1m,full,158,31,0.611184,0.933221,-0.322037,-0.614796,-0.026417,0.94628,compound responses smaller
+all events,1m,shock_type,77,15,1.00709,1.15421,-0.147117,-0.334898,0.191202,0.961272,no clear difference
+all events,1m,stress,147,30,0.751222,1.08414,-0.332914,-0.579341,-0.0862587,0.962628,compound responses smaller
+all events,d5,calm,158,33,0.773847,0.789305,-0.0154584,-0.326278,0.40098,0.91013,no clear difference
+all events,d5,full,158,33,0.889399,0.872402,0.0169969,-0.283173,0.418421,0.930274,no clear difference
+all events,d5,shock_type,77,18,1.30872,1.20921,0.0995141,-0.214073,0.355276,0.961272,no clear difference
+all events,d5,stress,147,31,0.953239,0.95325,-1.05354e-05,-0.273853,0.286681,0.950904,no clear difference
+risk-off,1m,calm,67,20,0.504428,0.851444,-0.347016,-0.698251,0.103099,0.913113,no clear difference
+risk-off,1m,full,67,20,0.58954,0.977228,-0.387688,-0.753032,0.0701842,0.939905,no clear difference
+risk-off,1m,shock_type,40,10,1.00777,1.13437,-0.126605,-0.479396,0.38303,0.963393,no clear difference
+risk-off,1m,stress,63,19,0.742952,1.15333,-0.41038,-0.737336,-0.0275386,0.961953,compound responses smaller
+risk-off,d5,calm,67,21,0.823086,0.791802,0.0312842,-0.350845,0.526497,0.908849,no clear difference
+risk-off,d5,full,67,21,0.948586,0.895583,0.0530034,-0.302906,0.469378,0.928797,no clear difference
+risk-off,d5,shock_type,40,10,1.26202,1.33718,-0.0751614,-0.48862,0.21563,0.965179,no clear difference
+risk-off,d5,stress,63,19,1.03468,1.02675,0.00792237,-0.327349,0.357297,0.942078,no clear difference

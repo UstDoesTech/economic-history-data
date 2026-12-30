@@ -1,9 +1,9 @@
 gate,window,regime,value,required,result
-A1 adverse-quantile exceedance,d5,full,0.0407539,0.020 to 0.080,pass
-A2 severe-primary band coverage,d5,full,0.907173,>= 0.870,pass
-A1 adverse-quantile exceedance,d5,stress,0.0416667,0.020 to 0.080,pass
-A2 severe-primary band coverage,d5,stress,0.909366,>= 0.870,pass
-A1 adverse-quantile exceedance,1m,full,0.0392057,0.020 to 0.080,pass
-A2 severe-primary band coverage,1m,full,0.966597,>= 0.870,pass
+A1 adverse-quantile exceedance,d5,full,0.0463576,0.020 to 0.080,pass
+A2 severe-primary band coverage,d5,full,0.893108,>= 0.870,pass
+A1 adverse-quantile exceedance,d5,stress,0.0400219,0.020 to 0.080,pass
+A2 severe-primary band coverage,d5,stress,0.913897,>= 0.870,pass
+A1 adverse-quantile exceedance,1m,full,0.0473523,0.020 to 0.080,pass
+A2 severe-primary band coverage,1m,full,0.947808,>= 0.870,pass
 A1 adverse-quantile exceedance,1m,stress,0.0317982,0.020 to 0.080,pass
 A2 severe-primary band coverage,1m,stress,0.968974,>= 0.870,pass
