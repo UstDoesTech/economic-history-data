@@ -1,0 +1,28 @@
+# Retrieval evaluations (uplift G, WS5 gate). Each query is scored against every corpus event by a
+# deterministic lexical similarity (TF-IDF cosine over title and description; code/build_retrieval.py),
+# standing in for the interpreter's embedding. The gate: among the top_k events by similarity, an event
+# whose types are compatible with the hypothesised type must rank, after re-ranking, above every
+# incompatible event whose similarity is at most close_ratio times its own ("close"). With the floor of
+# 0.5 in compatibility.yaml, the re-rank guarantees this for ratios below 2. exclude lists events that
+# are the query itself.
+top_k: 20
+close_ratio: 1.5
+queries:
+  - id: hormuz_closure
+    text: >
+      Iran closes the Strait of Hormuz to tanker traffic after strikes on its territory; Gulf oil
+      exports are cut off, tanker insurance is withdrawn and the conflict in the Gulf escalates.
+    hypothesised: [supply_scarcity]
+    exclude: [evt_hormuz_blockade_2026]
+  - id: regional_bank_run
+    text: >
+      A mid-sized US bank fails after a run on uninsured deposits; bank shares fall and depositors
+      move funds to the largest banks and money-market funds.
+    hypothesised: [credit_supply]
+    exclude: []
+  - id: growth_scare
+    text: >
+      Weak Chinese and US data spark a global growth scare; equities, oil and copper fall together
+      and bond yields drop.
+    hypothesised: [demand, risk_sentiment]
+    exclude: []

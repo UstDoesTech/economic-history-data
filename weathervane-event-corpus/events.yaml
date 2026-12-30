@@ -1049,6 +1049,11 @@ events:
     description: >
       The US House votes down the bank rescue package (TARP); a sharp one-day equity fall, a
       policy-failure shock inside a credit crisis.
+    notes: >
+      Two ECB-identified risk dates fall within this event's one-month window and are not split
+      out, since their windows overlap this one: 2008-09-30 (rescue package hopes, a risk-on day)
+      and 2008-10-06 (global growth fears, risk-off).
+    references: [venditti_veronese_2020]
     sources:
       - "https://www.npr.org/2008/09/29/95180529/house-rejects-bailout-bill-wall-street-shudders"
       - "https://money.cnn.com/2008/09/29/markets/markets_newyork/"

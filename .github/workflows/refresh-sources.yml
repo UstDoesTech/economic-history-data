@@ -74,6 +74,14 @@ jobs:
           python -m pip install --quiet -r weathervane-tail-asymmetry/code/requirements.txt
           python weathervane-tail-asymmetry/code/build_tail_asymmetry.py
           python -m unittest discover -s weathervane-tail-asymmetry/code -p "test_*.py"
+      - name: Build Weathervane persistence and retrieval checks
+        id: gh_uplifts
+        if: steps.corpus.outcome == 'success'
+        continue-on-error: true
+        run: |
+          python -m pip install --quiet -r weathervane-persistence/code/requirements.txt
+          python weathervane-persistence/code/build_persistence.py
+          python weathervane-retrieval/code/build_retrieval.py
       - name: Build the Weathervane hindcast
         id: hindcast
         if: steps.covariances.outcome == 'success'
@@ -96,6 +104,7 @@ jobs:
           if [ "${{ steps.connectedness.outcome }}" = "success" ]; then git add weathervane-sector-connectedness; fi
           if [ "${{ steps.tails.outcome }}" = "success" ]; then git add weathervane-tail-asymmetry; fi
           if [ "${{ steps.hindcast.outcome }}" = "success" ]; then git add weathervane-hindcast; fi
+          if [ "${{ steps.gh_uplifts.outcome }}" = "success" ]; then git add weathervane-persistence weathervane-retrieval; fi
           echo "::group::Left unstaged (not committed)"
           git status --short | grep -v '^[AMDR] ' || true
           echo "::endgroup::"
@@ -104,12 +113,12 @@ jobs:
             exit 0
           fi
           git diff --cached --stat
-          git commit -m "Refresh open sources and rebuild the Weathervane panel, corpus, covariance references, tail asymmetry, sector connectedness and hindcast"
+          git commit -m "Refresh open sources and rebuild the Weathervane panel, corpus, covariance references, tail asymmetry, sector connectedness, persistence, retrieval and hindcast"
           git pull --rebase --autostash
           git push
       - name: Report failures
-        if: steps.fetch.outcome == 'failure' || steps.elections.outcome == 'failure' || steps.build.outcome == 'failure' || steps.corpus.outcome == 'failure' || steps.covariances.outcome == 'failure' || steps.connectedness.outcome == 'failure' || steps.tails.outcome == 'failure' || steps.hindcast.outcome == 'failure'
+        if: steps.fetch.outcome == 'failure' || steps.elections.outcome == 'failure' || steps.build.outcome == 'failure' || steps.corpus.outcome == 'failure' || steps.covariances.outcome == 'failure' || steps.connectedness.outcome == 'failure' || steps.tails.outcome == 'failure' || steps.hindcast.outcome == 'failure' || steps.gh_uplifts.outcome == 'failure'
         run: |
-          echo "Download: ${{ steps.fetch.outcome }}; elections: ${{ steps.elections.outcome }}; panel build: ${{ steps.build.outcome }}; corpus build: ${{ steps.corpus.outcome }}; covariance build: ${{ steps.covariances.outcome }}; connectedness build: ${{ steps.connectedness.outcome }}; tail-asymmetry build: ${{ steps.tails.outcome }}; hindcast: ${{ steps.hindcast.outcome }}."
+          echo "Download: ${{ steps.fetch.outcome }}; elections: ${{ steps.elections.outcome }}; panel build: ${{ steps.build.outcome }}; corpus build: ${{ steps.corpus.outcome }}; covariance build: ${{ steps.covariances.outcome }}; connectedness build: ${{ steps.connectedness.outcome }}; tail-asymmetry build: ${{ steps.tails.outcome }}; hindcast: ${{ steps.hindcast.outcome }}; persistence and retrieval: ${{ steps.gh_uplifts.outcome }}."
           echo "See the step logs. A failed build leaves the previous outputs of that folder in place."
           exit 1

@@ -1,0 +1,46 @@
+{
+ "fixture": "persistence_credit_3m",
+ "description": "Credit scenario with a 3-month horizon: validates, with the persistence advisory.",
+ "spec": {
+  "category": "credit",
+  "horizon_months": 3,
+  "shock_types": [
+   "credit_supply"
+  ]
+ },
+ "advisory_config": {
+  "categories": [
+   "credit",
+   "financial"
+  ],
+  "shortfall_ratio": 0.5,
+  "never_for_shock_types": [
+   "symbolic"
+  ]
+ },
+ "durations": {
+  "category:credit": {
+   "group": "category:credit",
+   "event_months": 11,
+   "persistence_month": 13,
+   "unrate_change_last_significant_month": 13,
+   "indpro_gap_last_significant_month": 0
+  },
+  "shock_type:credit_supply": {
+   "group": "shock_type:credit_supply",
+   "event_months": 8,
+   "persistence_month": 25,
+   "unrate_change_last_significant_month": 25,
+   "indpro_gap_last_significant_month": 14
+  }
+ },
+ "expected": {
+  "valid": true,
+  "advisory": {
+   "code": "PERSISTENCE_HORIZON_SHORT",
+   "persistence_month": 25,
+   "group": "shock_type:credit_supply",
+   "note": "Horizon 3 months. After past credit supply events, US unemployment was still significantly above its usual path 25 months later and industrial production was still significantly below trend 14 months later (8 event months, against random months)."
+  }
+ }
+}

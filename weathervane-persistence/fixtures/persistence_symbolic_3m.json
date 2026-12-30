@@ -1,0 +1,34 @@
+{
+ "fixture": "persistence_symbolic_3m",
+ "description": "Financial scenario hypothesised as symbolic, 3 months: no advisory (WS7).",
+ "spec": {
+  "category": "financial",
+  "horizon_months": 3,
+  "shock_types": [
+   "symbolic"
+  ]
+ },
+ "advisory_config": {
+  "categories": [
+   "credit",
+   "financial"
+  ],
+  "shortfall_ratio": 0.5,
+  "never_for_shock_types": [
+   "symbolic"
+  ]
+ },
+ "durations": {
+  "category:financial": {
+   "group": "category:financial",
+   "event_months": 15,
+   "persistence_month": 11,
+   "unrate_change_last_significant_month": 11,
+   "indpro_gap_last_significant_month": 2
+  }
+ },
+ "expected": {
+  "valid": true,
+  "advisory": null
+ }
+}

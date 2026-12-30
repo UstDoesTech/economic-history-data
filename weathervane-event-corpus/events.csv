@@ -51,7 +51,7 @@ evt_bnp_freeze_2007,BNP Paribas freezes subprime funds,2007-08-09,2007-08-09,eur
 evt_northern_rock_2007,Northern Rock bank run,2007-09-14,2007-09-14,uk,credit_event;banking;uk,credit_supply,risk_off,standard,daily_all_groups,,33,,2,draft
 evt_bear_stearns_2008,Bear Stearns rescue,2008-03-17,2008-03-17,us,credit_event;banking,credit_supply,risk_off,standard,daily_all_groups,,33,,2,draft
 evt_lehman_2008,Lehman Brothers bankruptcy,2008-09-15,2008-09-15,us,credit_event;banking,credit_supply;risk_sentiment,risk_off,long,daily_all_groups,,34,jermann_quadrini_2012;corsello_nispi_landi_2017;caldara_2016_ifdp1166;zhang_2026_rand_typology,2,draft
-evt_tarp_rejection_2008,House rejects TARP,2008-09-29,2008-09-29,us,credit_event;fiscal_policy,fiscal;risk_sentiment,risk_off,standard,daily_all_groups,,34,,2,draft
+evt_tarp_rejection_2008,House rejects TARP,2008-09-29,2008-09-29,us,credit_event;fiscal_policy,fiscal;risk_sentiment,risk_off,standard,daily_all_groups,,34,venditti_veronese_2020,2,draft
 evt_uk_recap_2008,UK bank recapitalisation announced,2008-10-13,2008-10-13,uk,credit_event;banking;uk,monetary;credit_supply,risk_on,standard,daily_all_groups,,34,,2,draft
 evt_uk_blue_monday_2009,RBS loss and second UK bank rescue,2009-01-19,2009-01-19,uk,banking;credit_event;uk,credit_supply,risk_off,standard,daily_all_groups,,34,,3,draft
 evt_geithner_plan_2009,Financial Stability Plan disappoints,2009-02-10,2009-02-10,us,banking;fiscal_policy,fiscal;credit_supply,risk_off,standard,daily_all_groups,,34,,3,draft

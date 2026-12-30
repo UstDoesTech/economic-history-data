@@ -1,0 +1,37 @@
+# Compatibility between structural shock types (uplift G), for re-ranking analogue retrieval and for
+# the validator's type-mismatch rule. Symmetric. 1 = same type; 0.5 = partly compatible (the types
+# share a transmission channel or are hard to separate by co-movement); 0 = incompatible (the types
+# move key factors in opposite directions, or share no channel). Pairs not listed are 0.
+#
+# Each 0.5 carries its reason. The zeros that matter most are those of supply_scarcity: the
+# oil-market decomposition (Venditti and Veronese 2020) shows that an oil price rise from scarcity
+# comes with equities falling and the dollar and gold mixed, while a risk-sentiment or demand move
+# takes oil and equities in the same direction. checks/signature_similarity.csv tests the matrix
+# against the corpus's own co-movement.
+types: [credit_supply, uncertainty, risk_sentiment, demand, supply_scarcity, monetary, fiscal, physical, symbolic]
+partial:
+  - [credit_supply, risk_sentiment, "financial and sentiment shocks share the VIX-and-spreads signature"]
+  - [credit_supply, uncertainty, "uncertainty and financial shocks are nearly indistinguishable by co-movement"]
+  - [credit_supply, monetary, "funding stress and policy response travel together through rates and bank funding"]
+  - [credit_supply, fiscal, "sovereign-bank loops and state-financed rescues"]
+  - [credit_supply, demand, "credit contractions transmit through spending"]
+  - [uncertainty, risk_sentiment, "both raise volatility and lift safe assets"]
+  - [uncertainty, fiscal, "policy uncertainty is mostly fiscal and trade policy"]
+  - [uncertainty, monetary, "monetary-policy uncertainty"]
+  - [uncertainty, symbolic, "symbolic events move uncertainty measures without fundamentals"]
+  - [risk_sentiment, demand, "growth scares move sentiment and demand together; oil and equities in the same direction"]
+  - [risk_sentiment, symbolic, "symbolic events act through sentiment only"]
+  - [risk_sentiment, physical, "large disasters carry a sentiment component"]
+  - [demand, monetary, "monetary policy acts on demand"]
+  - [demand, fiscal, "fiscal policy acts on demand"]
+  - [demand, physical, "pandemics and disasters cut demand"]
+  - [monetary, fiscal, "policy mix; sovereign and currency regimes"]
+  - [supply_scarcity, physical, "physical disruption of supply (storms, earthquakes, canal blockages)"]
+
+# Re-ranking (code/rerank.py): score = similarity x (floor + (1 - floor) x compatibility), where an
+# analogue's compatibility with the scenario is the best over its types and the hypothesised types.
+floor: 0.5
+# Validator (code/rerank.py validate_citations): citing an analogue whose compatibility is at or below
+# mismatch_at needs a type_rationale (error ANALOGUE_TYPE_MISMATCH without one); partial compatibility
+# raises the advisory ANALOGUE_TYPE_PARTIAL.
+mismatch_at: 0.0

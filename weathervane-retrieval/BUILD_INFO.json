@@ -1,0 +1,12 @@
+{
+ "inputs": {
+  "weathervane-event-corpus/events.csv": "8f37842f87e1bcba70d334790ef2813c936edfdb16a675a29aa74b4a367f3840",
+  "weathervane-event-corpus/events.yaml": "cbabb7232ade93d34db2ee2d57368c5521e77d8d03bcef016caf99a15896f76a",
+  "weathervane-event-corpus/observed/daily_moves.csv": "c0a5fecde3352fc7c558f90b9a88d6c10d7fc949a83a9da18b497135cba015a1",
+  "weathervane-retrieval/compatibility.yaml": "b34544e73ead075304b330928720a1e1e958849c2fa9b237131242a78019a861",
+  "weathervane-retrieval/evals.yaml": "47e5e02e7bacfdffda5c83e98de472d33d475a6e6f0fda3fa1843668f31549d8"
+ },
+ "numpy": "2.5.3",
+ "pandas": "3.0.5",
+ "script": "weathervane-retrieval/code/build_retrieval.py"
+}

@@ -5,7 +5,9 @@ name: Check event corpus
 # fails if the stress/calm gate fails), the tail-asymmetry evidence with the skew_t tests and
 # fixtures, and the sector connectedness (which fails if the replication gate fails), on any
 # pull request that changes the corpus, the covariance references, the tail asymmetry, the
-# sector connectedness, the panel code, the Ken French files or the election sources. The weekly "Refresh open sources" workflow
+# sector connectedness, persistence, retrieval, the panel code, the Ken French files or the
+# election sources. Also builds persistence (uplift H) and the retrieval checks (uplift G), which
+# fail if a retrieval evaluation gate fails. The weekly "Refresh open sources" workflow
 # commits the rebuilt outputs after merge.
 
 on:
@@ -18,6 +20,9 @@ on:
       - "parlgov-elections-and-cabinets/**"
       - "weathervane-tail-asymmetry/**"
       - "weathervane-sector-connectedness/**"
+      - "weathervane-persistence/**"
+      - "weathervane-retrieval/**"
+      - "weathervane-hindcast/hindcast.yaml"
       - "kenneth-french-data-library/**"
   workflow_dispatch:
 
@@ -52,3 +57,13 @@ jobs:
         run: |
           python -m pip install --quiet -r weathervane-sector-connectedness/code/requirements.txt
           python weathervane-sector-connectedness/code/build_connectedness.py
+      - name: Build persistence and run the advisory tests
+        run: |
+          python -m pip install --quiet -r weathervane-persistence/code/requirements.txt
+          python weathervane-persistence/code/build_persistence.py
+          python -m unittest discover -s weathervane-persistence/code -p "test_*.py"
+      - name: Build the retrieval checks and run the re-rank tests
+        run: |
+          python -m pip install --quiet -r weathervane-retrieval/code/requirements.txt
+          python weathervane-retrieval/code/build_retrieval.py
+          python -m unittest discover -s weathervane-retrieval/code -p "test_*.py"
