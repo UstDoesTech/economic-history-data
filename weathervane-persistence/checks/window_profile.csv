@@ -1,0 +1,4 @@
+group,events,market_n,retention_3m_median,reversed_3m_share,compounded_3m_share,retention_12m_median,reversed_12m_share,compounded_12m_share,retention_24m_median,reversed_24m_share,compounded_24m_share,event_months,indpro_gap_peak_excess_month,indpro_gap_peak_excess,indpro_gap_last_significant_month,indpro_gap_significant_months,unrate_change_peak_excess_month,unrate_change_peak_excess,unrate_change_last_significant_month,unrate_change_significant_months,persistence_month
+window_profile:long,26,21,0.96518,0.19048,0.47619,0.90000,0.42105,0.47368,1.71053,0.31579,0.57895,5.00000,4.00000,-0.04729,6.00000,4.00000,3.00000,2.36000,15.00000,13.00000,15.00000
+window_profile:slow,3,3,1.75472,0.33333,0.66667,5.08994,0.33333,0.66667,2.24766,0.33333,0.66667,,,,,,,,,,
+window_profile:standard,153,146,1.25662,0.34507,0.45070,0.91331,0.46809,0.41844,0.59079,0.49265,0.44118,46.00000,2.00000,-0.00920,3.00000,3.00000,2.00000,0.42826,9.00000,5.00000,9.00000

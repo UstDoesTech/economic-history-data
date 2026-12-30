@@ -1,0 +1,25 @@
+# Settings for weathervane-persistence (uplift H).
+
+# Market retention: the event's primary factor (same rule as weathervane-hindcast/hindcast.yaml); its
+# 3-, 12- and 24-month moves in the corpus divided by its 1-month move.
+
+# Real economy: US industrial production (log, deviation from its linear trend over the trend_months
+# before the event) and the US unemployment rate (change from the month before the event), followed
+# for max_months. A group's mean path is compared with the mean path after the same number of months
+# drawn at random (null_draws draws, seeded by group name); each event month counts once per group.
+max_months: 36
+trend_months: 60
+null_draws: 2000
+min_events: 5
+report_months: [6, 12, 24, 36]
+# The real-economy series are US, so only events whose region is one of these enter the group paths.
+us_relevant_regions: [us, global, canada]
+
+# The persistence advisory (validator, uplift H): raised when the spec's category is listed here and
+# its horizon is shorter than shortfall_ratio times the category's persistence month (the last month in
+# which its real-economy path is significantly worse than random months). Symbolic shock types never
+# raise it.
+advisory:
+  categories: [credit, financial]
+  shortfall_ratio: 0.5
+  never_for_shock_types: [symbolic]

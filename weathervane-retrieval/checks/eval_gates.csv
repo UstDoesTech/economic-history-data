@@ -1,0 +1,4 @@
+query,hypothesised,compatible_in_top,incompatible_in_top,close_pairs,close_pairs_reordered,violations,result,detail
+hormuz_closure,supply_scarcity,9,10,15,15,0,pass,
+regional_bank_run,credit_supply,10,0,0,0,0,pass,
+growth_scare,demand;risk_sentiment,14,1,0,0,0,pass,
