@@ -4,7 +4,7 @@
  "inputs": {
   "weathervane-covariance-references/covariances.csv": "d33e12fb80bb4796b013fbea48e9e68eea682c5600f0a49835eea53b123eed4c",
   "weathervane-covariance-references/references.csv": "7996f943c4ffff5e8c1d7a06c2a2f676564ba226e351876a526bfbc1f1b0ea16",
-  "weathervane-event-corpus/events.csv": "e61da3095991b26948d1d3b6d0b7020e45f63f1a2c0f407f320c6bccdb84b4c7",
+  "weathervane-event-corpus/events.csv": "8f37842f87e1bcba70d334790ef2813c936edfdb16a675a29aa74b4a367f3840",
   "weathervane-event-corpus/observed/daily_moves.csv": "c0a5fecde3352fc7c558f90b9a88d6c10d7fc949a83a9da18b497135cba015a1",
   "weathervane-factor-panel/catalogue.csv": "c06ffaad9e6ab37d07d4f34b9ad34eb445836249e2bb8f89c5033f5d4a37ec30",
   "weathervane-factor-panel/daily/changes_1920s.csv": "1ab35751ef3db44e2a530c00e797e74b12b53da4dd436bc217a6b7fe5d69deec",
