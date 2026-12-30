@@ -38,6 +38,7 @@ region:  # where the shock originates
   em_europe: Russia, Ukraine, Turkey and other emerging Europe
   middle_east: Middle East and North Africa, including the Gulf and the Suez and Red Sea routes
   africa: Sub-Saharan Africa
+  canada: Canada
   oceania: Australia and New Zealand
   global: No single origin
 
@@ -102,6 +103,31 @@ policy_response_tag:  # the policy response in place while the transmission ran 
   capital_controls: Restrictions on withdrawals or capital movements.
   military_or_diplomatic: A military deployment, ceasefire or diplomatic intervention.
   none: No material policy response during the transmission window.
+
+vote_type:  # election blocks in events.yaml, and elections/elections.csv
+  presidential: Direct election of a head of state, or a general election that elects one.
+  legislative: Election of a national parliament, lower or upper house.
+  midterm: US House elections in a year without a presidential election.
+  referendum: National referendum; also Quebec's and Scotland's independence referendums.
+  primary: Party primaries, including Argentina's compulsory PASO.
+
+election_round:
+  single: The vote decided the result in one round.
+  first_round: The first round of a two-round vote.
+  round_2: A middle round, or a re-run (Austria's annulled 2016 runoff).
+  runoff: The final round of a two-round vote.
+
+incumbent_outcome:
+  held: The head of government's (or president's) party kept office.
+  lost: The head of government's (or president's) party lost office.
+  open: Office changed hands without the incumbent's party standing as such (for example a new party formed by the incumbent).
+  not_applicable: Referendums and votes that do not decide who governs.
+  unknown: Not recorded.
+
+poll_surprise:
+  "yes": The result differed materially from the final week's polls - a different winner or referendum outcome, or a margin that changed the outcome markets expected (a majority, a supermajority, a first-round win or its absence).
+  "no": The result was in line with the final polls.
+  unknown: Not recorded, or the final polls had no clear leader.
 
 curation_status:
   draft: Entered from the literature and the data; not yet reviewed by a second editor.

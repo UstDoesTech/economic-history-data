@@ -840,6 +840,13 @@ events:
     categories: [election, sovereign, emerging_markets, fx]
     shock_type: [uncertainty, fiscal]
     market_direction: negligible
+    election:
+      country: AR
+      vote_type: primary
+      wikidata: "add:2019 Argentine primary elections"
+      winner: "Alberto Fernández (Frente de Todos)"
+      incumbent_outcome: "not_applicable"
+      poll_surprise: "yes"
     description: >
       Alberto Fernandez, with Cristina Fernandez de Kirchner as running mate, beats President
       Macri in the PASO primary by a margin far beyond the polls. The peso, equities and dollar
@@ -2374,6 +2381,13 @@ events:
     categories: [election, uk]
     shock_type: [symbolic]
     market_direction: risk_on
+    election:
+      country: GB
+      vote_type: referendum
+      wikidata: Q1458570
+      result: "No (55%)"
+      incumbent_outcome: "not_applicable"
+      poll_surprise: "no"
     description: >
       Scotland votes to remain in the UK; sterling and gilts rally modestly as the break-up
       tail closes — anticipated-event resolution.
@@ -2389,6 +2403,13 @@ events:
     categories: [election, policy, uk]
     shock_type: [risk_sentiment, uncertainty]
     market_direction: risk_off
+    election:
+      country: GB
+      vote_type: referendum
+      wikidata: Q21812812
+      result: "Leave (51.9%)"
+      incumbent_outcome: "not_applicable"
+      poll_surprise: "yes"
     description: >
       The UK votes to leave the EU; sterling falls sharply, gilts rally, domestically focused
       UK equities and European banks drop while the FTSE 100 is cushioned by overseas
@@ -2408,6 +2429,14 @@ events:
     categories: [election]
     shock_type: [uncertainty]
     market_direction: sector_rotation
+    election:
+      country: US
+      vote_type: presidential
+      wikidata: Q699872
+      winner: "Donald Trump"
+      winner_party: "Republican Party"
+      incumbent_outcome: lost
+      poll_surprise: "yes"
     description: >
       Trump wins against polling expectations; futures crash overnight then reverse into a
       reflation rally — banks, small caps and yields up, an intraday sign flip ending as
@@ -2424,6 +2453,13 @@ events:
     categories: [election, uk]
     shock_type: [uncertainty]
     market_direction: risk_on
+    election:
+      country: GB
+      vote_type: legislative
+      wikidata: Q30173038
+      winner: "Conservative Party (majority)"
+      incumbent_outcome: held
+      poll_surprise: "no"
     description: >
       Decisive Conservative majority ends Brexit-deadlock uncertainty; sterling and domestic
       UK equities rally sharply.
@@ -2439,6 +2475,14 @@ events:
     categories: [election]
     shock_type: [uncertainty]
     market_direction: risk_on
+    election:
+      country: US
+      vote_type: presidential
+      wikidata: Q22923830
+      winner: "Joe Biden"
+      winner_party: "Democratic Party"
+      incumbent_outcome: lost
+      poll_surprise: "no"
     description: >
       Contested-count risk resolves into a divided-government rally; equities up strongly
       through the week — anticipated tail risk failing to materialise.
@@ -2504,6 +2548,13 @@ events:
     categories: [election, uk]
     shock_type: [symbolic]
     market_direction: negligible
+    election:
+      country: GB
+      vote_type: legislative
+      wikidata: Q78851988
+      winner: "Labour Party (majority)"
+      incumbent_outcome: lost
+      poll_surprise: "no"
     description: >
       Labour wins a large anticipated majority; gilts and sterling barely move — a fully
       priced political transition.
@@ -2519,6 +2570,14 @@ events:
     categories: [election]
     shock_type: [uncertainty]
     market_direction: sector_rotation
+    election:
+      country: US
+      vote_type: presidential
+      wikidata: Q101110072
+      winner: "Donald Trump"
+      winner_party: "Republican Party"
+      incumbent_outcome: lost
+      poll_surprise: unknown
     description: >
       A decisive result lands overnight; the dollar, Treasury yields, banks and small caps
       rise, repeating the 2016 sector pattern in compressed form.
@@ -2535,6 +2594,12 @@ events:
     categories: [election, tech]
     shock_type: [uncertainty, risk_sentiment]
     market_direction: risk_off
+    election:
+      country: US
+      vote_type: midterm
+      wikidata: "add:2026 United States House of Representatives elections"
+      incumbent_outcome: "not_applicable"
+      poll_surprise: unknown
     description: >
       Two sessions after the midterm elections, chip and data-centre stocks lead a broad selloff
       as investors weigh Democratic gains, including candidates who campaigned against
@@ -2556,6 +2621,14 @@ events:
     categories: [election, fiscal_policy]
     shock_type: [uncertainty, fiscal]
     market_direction: risk_off
+    election:
+      country: US
+      vote_type: presidential
+      wikidata: Q4226
+      winner: "Barack Obama"
+      winner_party: "Democratic Party"
+      incumbent_outcome: held
+      poll_surprise: "no"
     description: >
       Obama is re-elected with a Republican House, setting up a confrontation over the fiscal
       cliff of tax rises and spending cuts due in January. US equities have their worst day of the
@@ -2579,6 +2652,13 @@ events:
     categories: [election, sovereign, europe]
     shock_type: [uncertainty]
     market_direction: negligible
+    election:
+      country: GR
+      vote_type: legislative
+      wikidata: Q17091742
+      winner: SYRIZA
+      incumbent_outcome: lost
+      poll_surprise: "no"
     description: >
       The anti-austerity Syriza party wins a snap election and forms a coalition pledged to end
       the bailout terms. Greek bank shares and bonds fall, while euro-area stocks and the euro
@@ -2601,6 +2681,14 @@ events:
     categories: [election, europe]
     shock_type: [uncertainty]
     market_direction: risk_on
+    election:
+      country: FR
+      vote_type: presidential
+      round: first_round
+      wikidata: Q7020999
+      winner: "Emmanuel Macron and Marine Le Pen to the runoff"
+      incumbent_outcome: "not_applicable"
+      poll_surprise: "no"
     description: >
       Macron and Le Pen go through to the run-off, ruling out a contest between two anti-EU
       candidates. French and euro-area equities jump, led by banks; the euro rises, French spreads
@@ -2637,6 +2725,808 @@ events:
       - "https://money.cnn.com/2017/05/17/investing/stocks-trump-comey/index.html?iid=EL"
       - "https://investing.com/news/stock-market-news/futures-slide-as-concerns-over-trump-spook-investors-485323"
       - "https://www.ktvu.com/news/stocks-bond-yields-drop-as-d-c-turmoil-roils-wall-street"
+    curation_status: draft
+
+  - event_id: evt_us_election_1948
+    title: "Truman beats Dewey"
+    event_date: 1948-11-03
+    region: us
+    categories: [election]
+    shock_type: [uncertainty]
+    market_direction: risk_off
+    election:
+      country: US
+      vote_type: presidential
+      wikidata: "Q568973"
+      winner: "Harry S. Truman"
+      winner_party: "Democratic Party"
+      incumbent_outcome: "held"
+      poll_surprise: "yes"
+    description: >
+      Truman wins against polls that had Dewey well ahead, and the Democrats regain both houses
+      of Congress. Stocks slump on the first session and recover part of the loss the next day;
+      the S&P 500 keeps falling through November.
+    anchor_note: >
+      Election on Tuesday 2 November; the result was clear by the morning of Wednesday 3
+      November, the first session.
+    notes: >
+      The largest polling miss in the corpus's US elections, and the outlier among incumbent
+      re-elections, after which US stocks usually rise.
+    sources:
+      - "https://constitutioncenter.org/blog/behind-the-biggest-upset-in-presidential-history-truman-beats-dewey"
+      - "https://www.newspapers.com/newspage/138830047/"
+      - "https://wealthmanagement.com/node/33271"
+    curation_status: draft
+
+  - event_id: evt_france_election_1978
+    title: "French left falls short in the 1978 first round"
+    event_date: 1978-03-13
+    region: europe
+    categories: [election, europe]
+    shock_type: [uncertainty]
+    market_direction: risk_on
+    election:
+      country: FR
+      vote_type: legislative
+      round: first_round
+      wikidata: "Q2731803"
+      winner: "Governing centre-right (RPR and UDF), confirmed in the runoff"
+      incumbent_outcome: "held"
+      poll_surprise: "yes"
+    description: >
+      The Union of the Left, favourite in the polls, does worse than expected in the first
+      round, and the centre-right majority holds its seats in the runoff a week later. The franc
+      and the Paris Bourse, held down before the vote by the prospect of a left-wing government,
+      recover; money-market rates raised to defend the franc come back down.
+    anchor_note: >
+      First round on Sunday 12 March; first session Monday 13 March. The runoff on 19 March
+      falls inside the window.
+    notes: >
+      A risk-on election: the removal of a feared outcome. Compare evt_mitterrand_1981, when the
+      left won.
+    sources:
+      - "https://en.wikipedia.org/wiki/1978_French_legislative_election"
+      - "https://paperspast.natlib.govt.nz/newspapers/CHP19780314.2.74.1"
+      - "https://www.larousse.fr/archives/journaux_annee/1979/64/bourse"
+    curation_status: draft
+
+  - event_id: evt_mitterrand_1981
+    title: "Mitterrand elected President of France"
+    event_date: 1981-05-11
+    region: europe
+    categories: [election, europe, fx]
+    shock_type: [uncertainty, fiscal]
+    market_direction: risk_off
+    election:
+      country: FR
+      vote_type: presidential
+      round: runoff
+      wikidata: "Q930869"
+      winner: "François Mitterrand"
+      winner_party: "Socialist Party"
+      incumbent_outcome: "lost"
+      poll_surprise: "no"
+    description: >
+      The Socialist candidate beats President Giscard d'Estaing. The Bourse cannot open on time
+      for lack of buyers and shares fall steeply, the franc drops to the floor of the European
+      Monetary System, the Bank of France sells marks and raises rates, and capital flees to
+      Switzerland. Exchange controls are tightened.
+    anchor_note: >
+      Runoff on Sunday 10 May; first session Monday 11 May. Shares and the franc had already
+      fallen before the vote on the prospect of a Socialist win.
+    notes: >
+      Nationalisations and a reflation that ended in devaluations followed; the June legislative
+      elections confirmed the result. Compare evt_france_election_1978.
+    sources:
+      - "https://content.time.com/time/subscriber/article/0,33009,924754-3,00.html"
+      - "https://csmonitor.com/1981/0512/051231.html"
+      - "https://paperspast.natlib.govt.nz/newspapers/CHP19810513.2.73.7"
+      - "https://www.larousse.fr/archives/journaux_annee/1982/56/bourse"
+    curation_status: draft
+
+  - event_id: evt_australia_election_1983
+    title: "Hawke elected; Australian dollar devalued"
+    event_date: 1983-03-07
+    region: oceania
+    categories: [election, fx]
+    shock_type: [uncertainty, monetary]
+    market_direction: negligible
+    election:
+      country: AU
+      vote_type: legislative
+      wikidata: "Q3586902"
+      winner: "Australian Labor Party (Bob Hawke)"
+      incumbent_outcome: "lost"
+      poll_surprise: "no"
+    description: >
+      Labor under Bob Hawke defeats the Fraser government. After capital left the country in the
+      week before the vote, the incoming government devalues the pegged Australian dollar by 10
+      per cent on 8 March; it floats the currency in December.
+    anchor_note: >
+      Election on Saturday 5 March; first session Monday 7 March. The devaluation was announced
+      on Tuesday 8 March.
+    notes: >
+      The vote's market effect ran through a policy decision taken days later. market_direction
+      describes broad factors; the move was in the Australian dollar.
+    sources:
+      - "https://csmonitor.com/1983/0309/030921.html"
+      - "https://nma.gov.au/defining-moments/resources/australian-dollar-floated"
+      - "https://laborhistory.org.au/category/the-hawke-years/the-first-term/"
+    curation_status: draft
+
+  - event_id: evt_quebec_ref_1995
+    title: "Quebec votes narrowly to stay in Canada"
+    event_date: 1995-10-31
+    region: canada
+    categories: [election, fx]
+    shock_type: [uncertainty]
+    market_direction: negligible
+    election:
+      country: CA
+      vote_type: referendum
+      wikidata: "Q943044"
+      result: "No (50.6%)"
+      incumbent_outcome: "not_applicable"
+      poll_surprise: "unknown"
+    description: >
+      Quebec rejects sovereignty by about 50,000 votes. The Canadian dollar, Canadian bonds and
+      Toronto stocks rally, though analysts expect the constitutional uncertainty to keep a
+      premium in Canadian rates.
+    anchor_note: >
+      Referendum on Monday 30 October, counted that evening; first session Tuesday 31 October.
+    notes: >
+      A secession tail that closed. Compare evt_scottish_ref_2014. market_direction describes
+      broad factors; the moves were in Canadian assets.
+    sources:
+      - "https://csmonitor.com/1995/1101/01071.html"
+      - "https://groups.google.com/g/clari.world.americas.canada/c/sYVrkMEnEME"
+      - "https://amp.cbc.ca/news/canada/montreal/multimedia/timeline-the-1995-quebec-referendum-20-years-later-1.3294512"
+    curation_status: draft
+
+  - event_id: evt_uk_election_1997
+    title: "Labour landslide, 1997"
+    event_date: 1997-05-02
+    region: uk
+    categories: [election, uk]
+    shock_type: [uncertainty]
+    market_direction: mixed
+    election:
+      country: GB
+      vote_type: legislative
+      wikidata: "Q918503"
+      winner: "Labour Party (majority)"
+      incumbent_outcome: "lost"
+      poll_surprise: "no"
+    description: >
+      Labour under Tony Blair ends 18 years of Conservative government with a 179-seat majority.
+      Sterling and gilts dip early and recover by midday, and the FTSE 100, at a record the day
+      before, holds steady. On 6 May the new Chancellor gives the Bank of England control of
+      interest rates.
+    anchor_note: >
+      Election on Thursday 1 May; first session Friday 2 May. Bank of England independence on
+      Tuesday 6 May falls inside the window.
+    notes: >
+      An expected change of government that markets had priced; the larger move in gilts came
+      with the Bank's independence.
+    sources:
+      - "https://www.business-standard.com/article/specials/pound-shares-rally-after-election-blues-197050301029_1.html"
+      - "https://www.rferl.org/a/1084684.html"
+      - "https://spectator.co.uk/article/how-to-ed-proof-your-portfolio"
+    curation_status: draft
+
+  - event_id: evt_mexico_election_2000
+    title: "Fox ends PRI rule in Mexico"
+    event_date: 2000-07-03
+    region: em_latam
+    categories: [election, emerging_markets]
+    shock_type: [uncertainty]
+    market_direction: negligible
+    election:
+      country: MX
+      vote_type: presidential
+      wikidata: "Q3645480"
+      winner: "Vicente Fox"
+      winner_party: "National Action Party"
+      incumbent_outcome: "lost"
+      poll_surprise: "yes"
+    description: >
+      Vicente Fox wins decisively, ending 71 years of one-party rule after polls had shown a
+      close race, and the PRI concedes. Mexican stocks and the peso rally in Mexico City and New
+      York.
+    anchor_note: >
+      Election on Sunday 2 July; first session Monday 3 July.
+    notes: >
+      A peaceful transfer of power read as a positive. market_direction describes broad factors;
+      the moves were in Mexican assets.
+    sources:
+      - "https://csmonitor.com/2000/0705/p1s1.html"
+      - "https://www.deseret.com/2000/7/3/19516234/voters-end-71-years-of-pri-rule-in-mexico/"
+      - "https://www.salon.com/2000/07/07/mexico_7"
+    curation_status: draft
+
+  - event_id: evt_brazil_election_2002
+    title: "Lula wins Brazil's 2002 first round"
+    event_date: 2002-10-07
+    region: em_latam
+    categories: [election, emerging_markets, sovereign]
+    shock_type: [uncertainty]
+    market_direction: negligible
+    election:
+      country: BR
+      vote_type: presidential
+      round: first_round
+      wikidata: "Q48855007"
+      winner: "Lula da Silva leads José Serra into the runoff"
+      incumbent_outcome: "not_applicable"
+      poll_surprise: "no"
+    description: >
+      Lula takes nearly half the vote, short of the majority that would avoid a runoff. In the
+      run-up, fear of a defeat for the government's candidate had driven the real and Brazil's
+      dollar bonds down on doubts about servicing the foreign debt; Lula's pledges to keep
+      IMF-backed policies steady the markets before his runoff win on 27 October.
+    anchor_note: >
+      First round on Sunday 6 October; first session Monday 7 October.
+    notes: >
+      The market stress came before the vote; compare the 2002 entries with the 2014 and 2026
+      runoffs, where the surprise came on the day.
+    sources:
+      - "https://en.mercopress.com/2002/10/07/brazil-yet-another-battle"
+      - "https://www.voanews.com/a/a-13-a-2002-10-07-12-brazil-s/296100.html"
+      - "https://en.mercopress.com/2002/10/24/confidence-in-da-silva-policy-lifts-markets"
+    curation_status: draft
+
+  - event_id: evt_france_eu_ref_2005
+    title: "France rejects the EU constitution"
+    event_date: 2005-05-30
+    region: europe
+    categories: [election, europe, fx]
+    shock_type: [uncertainty]
+    market_direction: negligible
+    election:
+      country: FR
+      vote_type: referendum
+      wikidata: "Q2276449"
+      result: "No (54.7%)"
+      incumbent_outcome: "not_applicable"
+      poll_surprise: "no"
+    description: >
+      French voters reject the European constitutional treaty, the first country to do so; the
+      Netherlands follows days later. The euro falls to a seven-month low against the dollar.
+    anchor_note: >
+      Referendum on Sunday 29 May; first session Monday 30 May, a UK and US holiday.
+    notes: >
+      A political shock to European integration with a currency move and little else; polls had
+      shown No ahead for weeks.
+    sources:
+      - "https://www.rte.ie/news/business/2005/0531/63752-euro-business"
+      - "https://www.dawn.com/news/amp/141382"
+      - "https://www.brookings.edu/articles/the-french-political-landscape-after-the-non/"
+    curation_status: draft
+
+  - event_id: evt_india_election_2009
+    title: "Congress-led alliance wins India's 2009 election"
+    event_date: 2009-05-18
+    region: em_asia
+    categories: [election, emerging_markets]
+    shock_type: [uncertainty]
+    market_direction: negligible
+    election:
+      country: IN
+      vote_type: legislative
+      wikidata: "Q1134751"
+      winner: "Indian National Congress (United Progressive Alliance)"
+      incumbent_outcome: "held"
+      poll_surprise: "yes"
+    description: >
+      The governing Congress-led alliance wins far more seats than expected and no longer needs
+      the Left parties. The Sensex rises so fast that trading is halted for the day for the
+      first time; the rupee has its largest gain in two decades and bond yields fall.
+    anchor_note: >
+      Counted on Saturday 16 May; first session Monday 18 May.
+    notes: >
+      The mirror of May 2004, when a Congress win that depended on the Left triggered limit-down
+      falls. market_direction describes broad factors; the moves were in Indian assets.
+    sources:
+      - "https://content.time.com/time/world/article/0,8599,1899178,00.html"
+      - "https://today.thefinancialexpress.com.bd/print/indian-stocks-rupee-bonds-surge-on-congress-win-share-trading-halted"
+      - "https://www.businesstoday.in/magazine/cover-story/story/bulls-back-the-right-horse-245152-2009-05-28"
+    curation_status: draft
+
+  - event_id: evt_greek_election_may2012
+    title: "Greek election leaves no pro-bailout majority"
+    event_date: 2012-05-07
+    region: europe
+    categories: [election, sovereign, europe]
+    shock_type: [uncertainty]
+    market_direction: risk_off
+    election:
+      country: GR
+      vote_type: legislative
+      wikidata: "Q429958"
+      winner: "New Democracy (largest party, no majority)"
+      incumbent_outcome: "unknown"
+      poll_surprise: "yes"
+    description: >
+      The parties backing Greece's bailout lose their majority as anti-austerity parties surge,
+      Syriza to second place. Athens stocks fall sharply, led by banks, and the euro drops to a
+      three-month low; coalition talks fail and a second election is called for June.
+    anchor_note: >
+      Election on Sunday 6 May, the same day as the French presidential runoff; first session
+      Monday 7 May.
+    notes: >
+      Hollande's expected win in France is a confound on the same day. Opens the episode that
+      evt_greek_election_jun2012 closes. The direction check rates it weak: European equities
+      recovered on the day, and the fall was in Greek assets and the euro.
+    sources:
+      - "https://www.rferl.org/a/greece_vote_euro_austerity/24572882.html"
+      - "https://www.csmonitor.com/World/Latest-News-Wires/2012/0507/No-government-yet-for-Greece-after-Sunday-s-election"
+      - "https://www.aljazeera.com/amp/economy/2012/5/7/world-markets-plunge-after-european-elections"
+    curation_status: draft
+
+  - event_id: evt_greek_election_jun2012
+    title: "Greek repeat election: pro-bailout parties win"
+    event_date: 2012-06-18
+    region: europe
+    categories: [election, sovereign, europe]
+    shock_type: [uncertainty]
+    market_direction: negligible
+    election:
+      country: GR
+      vote_type: legislative
+      wikidata: "Q751553"
+      winner: "New Democracy (largest party; coalition with PASOK)"
+      incumbent_outcome: "unknown"
+      poll_surprise: "no"
+    description: >
+      New Democracy narrowly beats Syriza and forms a pro-bailout coalition. An early relief
+      rally in Asia and Europe fades within hours as Spanish ten-year yields rise to euro-era
+      records.
+    anchor_note: >
+      Election on Sunday 17 June; first session Monday 18 June.
+    notes: >
+      A feared outcome avoided with little lasting effect: the euro crisis moved on to Spain.
+      Compare evt_draghi_2012 for what did change the course.
+    sources:
+      - "https://money.cnn.com/2012/06/17/investing/world-markets-greece/index.htm"
+      - "https://www.brecorder.com/news/amp/62884"
+      - "https://www.aljazeera.com/news/2012/6/18/pro-bailout-party-set-to-lead-greek-coalition"
+    curation_status: draft
+
+  - event_id: evt_italy_election_2013
+    title: "Italian election produces a hung parliament"
+    event_date: 2013-02-26
+    region: europe
+    categories: [election, sovereign, europe]
+    shock_type: [uncertainty, fiscal]
+    market_direction: risk_off
+    election:
+      country: IT
+      vote_type: legislative
+      wikidata: "Q579144"
+      winner: "Centre-left (largest; no Senate majority)"
+      incumbent_outcome: "lost"
+      poll_surprise: "yes"
+    description: >
+      No group wins control of both houses, and Beppe Grillo's Five Star Movement, campaigning
+      against austerity, takes a quarter of the vote. Italian stocks have their worst day in
+      nearly a year led by banks, Italian yields and CDS jump, Spain's bonds weaken and Bunds
+      rally.
+    anchor_note: >
+      Voting ended on the afternoon of Monday 25 February, when exit polls first pointed the
+      other way; the full result was priced on Tuesday 26 February.
+    notes: >
+      The election layer measures Italy through European equities and the euro, which moved less
+      than Italian assets; see measured_on in elections/elections.csv. The direction check
+      disagrees: the broad US fall came on 25 February, while results were still arriving during
+      US trading, and European equities rebounded within the week. The Italian moves are in the
+      sources.
+    sources:
+      - "https://www.bloomberg.com/news/articles/2013-02-26/italian-stocks-sink-most-in-six-months-after-election"
+      - "https://bbc.in/ZzUDpO"
+      - "https://www.spglobal.com/marketintelligence/en/mi/research-analysis/26022013112755italy-spreads-contagion.html"
+    curation_status: draft
+
+  - event_id: evt_brazil_election_r1_2014
+    title: "Neves surges into Brazil's 2014 runoff"
+    event_date: 2014-10-06
+    region: em_latam
+    categories: [election, emerging_markets]
+    shock_type: [uncertainty]
+    market_direction: negligible
+    election:
+      country: BR
+      vote_type: presidential
+      round: first_round
+      wikidata: "Q17320127"
+      winner: "Dilma Rousseff leads Aécio Neves into the runoff"
+      incumbent_outcome: "not_applicable"
+      poll_surprise: "yes"
+    description: >
+      The pro-business Aécio Neves overtakes Marina Silva and goes to a runoff against President
+      Rousseff, who wins the round by a narrower margin than polls had suggested. The Bovespa
+      has its biggest gain since 2008 at one point, led by Petrobras, and the real rises the
+      most in a year.
+    anchor_note: >
+      First round on Sunday 5 October; first session Monday 6 October.
+    notes: >
+      Reversed by evt_brazil_election_2014. market_direction describes broad factors; the moves
+      were in Brazilian assets.
+    sources:
+      - "https://en.mercopress.com/2014/10/07/brazilian-markets-clearly-support-challenger-neves-bovespa-up-4.7"
+      - "https://www.euro2day.gr/ftcom_en/article-ft-en/1261238/dilma-rousseff-expected-to-win-brazil-presidential.html"
+      - "https://fortune.com/2014/10/06/brazils-rousseff-to-face-pro-business-neves-in-presidential-run-off/"
+    curation_status: draft
+
+  - event_id: evt_brazil_election_2014
+    title: "Rousseff re-elected"
+    event_date: 2014-10-27
+    region: em_latam
+    categories: [election, emerging_markets]
+    shock_type: [uncertainty]
+    market_direction: negligible
+    election:
+      country: BR
+      vote_type: presidential
+      round: runoff
+      wikidata: "Q17320127"
+      winner: "Dilma Rousseff"
+      winner_party: "Workers' Party"
+      incumbent_outcome: "held"
+      poll_surprise: "no"
+    description: >
+      Rousseff narrowly beats Neves. The real falls to a nine-year low and the Bovespa drops,
+      led by state-controlled companies such as Petrobras and Banco do Brasil, as investors give
+      up hopes of a change in economic policy.
+    anchor_note: >
+      Runoff on Sunday 26 October; first session Monday 27 October. Polls in the final week had
+      shown Rousseff edging ahead.
+    notes: >
+      The rally after evt_brazil_election_r1_2014 had already been unwinding as polls turned.
+      market_direction describes broad factors; the moves were in Brazilian assets.
+    sources:
+      - "https://m.investing.com/news/world-news/brazil-presidential-campaign-ends-in-slugfest-over-corruption-314236?ampMode=1"
+      - "https://reuters.screenocean.com/record/708193"
+      - "https://fortune.com/2014/10/22/fear-returns-to-brazils-markets-as-rousseff-edges-ahead-in-poll/"
+    curation_status: draft
+
+  - event_id: evt_uk_election_2015
+    title: "Conservatives win a surprise majority"
+    event_date: 2015-05-08
+    region: uk
+    categories: [election, uk]
+    shock_type: [uncertainty]
+    market_direction: risk_on
+    election:
+      country: GB
+      vote_type: legislative
+      wikidata: "Q3586935"
+      winner: "Conservative Party (majority)"
+      incumbent_outcome: "held"
+      poll_surprise: "yes"
+    description: >
+      Polls had pointed to a hung parliament; the exit poll and then the results give the
+      Conservatives a majority. Sterling has its biggest daily rise against the dollar and euro
+      since 2009, and UK stocks rally, led by banks, utilities and housebuilders.
+    anchor_note: >
+      The exit poll was published at 22:00 on Thursday 7 May, when sterling first jumped; first
+      stock-market session Friday 8 May.
+    notes: >
+      The majority made the 2016 EU referendum certain: see evt_brexit_2016. Strong US payrolls
+      the same day are a confound for broad factors.
+    sources:
+      - "https://www.cityam.com/its-ftse-100-surges-open-election-result/"
+      - "https://uk.finance.yahoo.com/news/uk-markets-rally-conservatives-head-060054567.html"
+      - "https://fortune.com/2015/05/08/u-k-s-conservatives-surge-to-surprise-triumph/"
+    curation_status: draft
+
+  - event_id: evt_japan_upper_house_2016
+    title: "Abe coalition wins Japan's upper house election"
+    event_date: 2016-07-11
+    region: japan
+    categories: [election, japan]
+    shock_type: [uncertainty, fiscal]
+    market_direction: negligible
+    election:
+      country: JP
+      vote_type: legislative
+      wikidata: "Q20982907"
+      winner: "LDP-Komeito coalition"
+      incumbent_outcome: "held"
+      poll_surprise: "no"
+    description: >
+      The governing coalition wins a landslide, giving Abe a free hand on economic policy; he
+      orders a new fiscal stimulus package on the Monday. The Nikkei has its biggest gain in
+      three months and the yen weakens.
+    anchor_note: >
+      Election on Sunday 10 July; first session Monday 11 July, after strong US payrolls on the
+      Friday.
+    notes: >
+      A fiscal-expectations election. market_direction describes broad factors; the moves were
+      in Japanese equities and the yen.
+    sources:
+      - "https://www.cnbc.com/2016/07/11/japans-abe-orders-new-stimulus-after-election-win-as-machinery-orders-stall.html"
+      - "https://investing.com/news/economy-news/yen-slips-as-tokyo-stocks-soar-after-japan-elections-413502"
+      - "https://www.ft.lk/international/abe-orders-new-stimulus-package-after-election-win/49-554103"
+    curation_status: draft
+
+  - event_id: evt_mexico_election_2018
+    title: "López Obrador elected in Mexico"
+    event_date: 2018-07-02
+    region: em_latam
+    categories: [election, emerging_markets]
+    shock_type: [uncertainty]
+    market_direction: negligible
+    election:
+      country: MX
+      vote_type: presidential
+      wikidata: "Q24961165|Q52634085"
+      winner: "Andrés Manuel López Obrador"
+      winner_party: "Morena"
+      incumbent_outcome: "lost"
+      poll_surprise: "no"
+    description: >
+      López Obrador wins by the widest margin since the 1980s, as polls had indicated. The peso
+      firms overnight on the conciliatory tone, then Mexican stocks and the peso fall on Monday
+      as his coalition heads for a congressional majority; the peso rebounds the next day.
+    anchor_note: >
+      Election on Sunday 1 July; first session Monday 2 July.
+    notes: >
+      An expected anti-establishment win priced mostly in advance. Compare
+      evt_mexico_election_2024, where the size of the majority was the surprise.
+    sources:
+      - "https://en.mercopress.com/2018/07/03/mexican-peso-weakens-and-stock-market-sheds-2-after-lopez-obrador-sweeping-sunday-victory"
+      - "https://business-standard.com/amp/article/reuters/mexican-peso-rallies-as-exit-polls-show-lopez-obrador-win-118070200140_1.html"
+      - "https://think.ing.com/downloads/pdf/article/mexico-a-new-era-begins"
+    curation_status: draft
+
+  - event_id: evt_brazil_election_r1_2018
+    title: "Bolsonaro nearly wins Brazil's 2018 first round"
+    event_date: 2018-10-08
+    region: em_latam
+    categories: [election, emerging_markets]
+    shock_type: [uncertainty]
+    market_direction: negligible
+    election:
+      country: BR
+      vote_type: presidential
+      round: first_round
+      wikidata: "Q28220142|Q30753034|Q56351812"
+      winner: "Jair Bolsonaro leads Fernando Haddad into the runoff"
+      incumbent_outcome: "not_applicable"
+      poll_surprise: "yes"
+    description: >
+      Bolsonaro takes 46 per cent, well above the final polls, and his allies win many
+      congressional seats. Brazilian stocks, bonds and the real rally on a day most
+      emerging-market assets fall, led by Petrobras and state power companies.
+    anchor_note: >
+      First round on Sunday 7 October; first session Monday 8 October. Polls in the preceding
+      week had already lifted Brazilian assets. The largest broad-market day in the anchor
+      check's range, 10 October, was a US equity selloff unrelated to Brazil.
+    notes: >
+      market_direction describes broad factors; the moves were in Brazilian assets.
+    sources:
+      - "https://www.bloombergquint.com/politics/brazil-markets-seen-rallying-after-bolsonaro-s-smashing-lead"
+      - "https://think.ing.com/articles/brazil-anti-establishment-wave-prevails"
+      - "https://m.uk.investing.com/news/world-news/farright-brazil-candidate-snubs-peace-and-love-after-winning-first-round-1336442?ampMode=1"
+    curation_status: draft
+
+  - event_id: evt_brazil_election_r1_2022
+    title: "Bolsonaro outperforms polls in Brazil's 2022 first round"
+    event_date: 2022-10-03
+    region: em_latam
+    categories: [election, emerging_markets]
+    shock_type: [uncertainty]
+    market_direction: negligible
+    election:
+      country: BR
+      vote_type: presidential
+      round: first_round
+      wikidata: "Q65053343|Q83975602|Q84078351"
+      winner: "Lula da Silva leads Jair Bolsonaro into the runoff"
+      incumbent_outcome: "not_applicable"
+      poll_surprise: "yes"
+    description: >
+      Lula falls short of a first-round win and President Bolsonaro does better than polls
+      expected, with a stronger right in Congress. The real and the Bovespa jump, led by
+      Petrobras, on bets that a Lula government would be constrained.
+    anchor_note: >
+      First round on Sunday 2 October; first session Monday 3 October. Lula won the runoff on
+      30 October. The largest broad-market day in the anchor check's range, 28 September, was
+      the Bank of England's gilt intervention (evt_boe_intervention_2022).
+    notes: >
+      market_direction describes broad factors; the moves were in Brazilian assets.
+    sources:
+      - "https://news.yahoo.com/brazil-presidential-race-heads-runoff-001106003.html"
+      - "https://www.yahoo.com/now/emerging-markets-brazils-real-jumps-150658086.html"
+      - "https://www.yahoo.com/now/1-markets-open-bolsonaros-strong-124013530.html"
+    curation_status: draft
+
+  - event_id: evt_turkey_election_2023
+    title: "Erdogan leads Turkey's 2023 first round"
+    event_date: 2023-05-15
+    region: em_europe
+    categories: [election, emerging_markets, fx]
+    shock_type: [uncertainty]
+    market_direction: negligible
+    election:
+      country: TR
+      vote_type: presidential
+      round: first_round
+      wikidata: "Q55636316"
+      winner: "Recep Tayyip Erdogan leads Kemal Kilicdaroglu into the runoff"
+      incumbent_outcome: "not_applicable"
+      poll_surprise: "yes"
+    description: >
+      The opposition, ahead in many polls, does worse than expected and Erdogan nearly wins
+      outright. Istanbul stocks fall, banks most, credit default swaps jump and the managed lira
+      sets a record low; Erdogan wins the runoff on 28 May.
+    anchor_note: >
+      First round on Sunday 14 May; first session Monday 15 May.
+    notes: >
+      The runoff was expected and moved markets less. The election layer measures Turkey through
+      emerging-market aggregates only; see measured_on in elections/elections.csv.
+    sources:
+      - "https://amp.cnn.com/cnn/2023/05/15/investing/turkey-election-lira-markets-fall"
+      - "https://news.yahoo.com/turkish-lira-falls-erdogan-wins-035251854.html"
+      - "https://ca.finance.yahoo.com/news/quotes-turkeys-lira-hits-record-085954929.html"
+    curation_status: draft
+
+  - event_id: evt_argentina_election_2023
+    title: "Milei wins Argentina's presidency"
+    event_date: 2023-11-20
+    region: em_latam
+    categories: [election, emerging_markets, sovereign]
+    shock_type: [uncertainty, fiscal]
+    market_direction: negligible
+    election:
+      country: AR
+      vote_type: presidential
+      round: runoff
+      wikidata: "Q83975277"
+      winner: "Javier Milei"
+      winner_party: "La Libertad Avanza"
+      incumbent_outcome: "lost"
+      poll_surprise: "yes"
+    description: >
+      The libertarian Javier Milei beats the government's candidate by a wider margin than
+      projected, promising deep spending cuts. US-listed Argentine shares soar, YPF most since
+      it listed, and dollar bonds rise, while the peso weakens in parallel markets.
+    anchor_note: >
+      Runoff on Sunday 19 November. Monday 20 November was a holiday in Argentina, so the first
+      reaction came in New York and London; local markets opened on Tuesday 21 November.
+    notes: >
+      The election layer measures Argentina through emerging-market aggregates only; see
+      measured_on in elections/elections.csv.
+    sources:
+      - "https://www.investing.com/news/stock-market-news/stocks-bonds-rally-over-argentinas-president-elect-chainsaw-change-pledges-3238489"
+      - "https://latinfinance.com/daily-brief/2023/11/20/investors-cheer-as-milei-promises-to-reboot-argentina/"
+      - "https://investing.com/news/economy/argentina-markets-buckle-up-for-reopening-after-milei-election-triumph-3239924"
+    curation_status: draft
+
+  - event_id: evt_mexico_election_2024
+    title: "Sheinbaum wins with a near supermajority"
+    event_date: 2024-06-03
+    region: em_latam
+    categories: [election, emerging_markets, fx]
+    shock_type: [uncertainty]
+    market_direction: negligible
+    election:
+      country: MX
+      vote_type: presidential
+      wikidata: "Q113317928|Q106751136|Q107134355"
+      winner: "Claudia Sheinbaum"
+      winner_party: "Morena"
+      incumbent_outcome: "held"
+      poll_surprise: "yes"
+    description: >
+      Sheinbaum's win was expected, but her coalition comes close to two-thirds of Congress,
+      enough to change the constitution. The peso has its worst week in four years and Mexican
+      stocks fall on fears of a judicial reform and other constitutional changes.
+    anchor_note: >
+      Election on Sunday 2 June; first session Monday 3 June. Comments on the judicial reform
+      kept the peso falling through the week.
+    notes: >
+      The surprise was the size of the majority, not the winner. market_direction describes
+      broad factors; the moves were in Mexican assets.
+    sources:
+      - "https://www.kitco.com/news/off-the-wire/2024-06-03/mexico-peso-drops-more-3-jitters-over-morena-supermajority"
+      - "https://bnnbloomberg.ca/investors-caught-off-guard-as-sweep-in-mexico-vote-tanks-peso-1.2080378"
+      - "https://au.news.yahoo.com/worst-week-four-years-makes-150140830.html"
+    curation_status: draft
+
+  - event_id: evt_india_election_2024
+    title: "BJP loses its majority in India"
+    event_date: 2024-06-04
+    region: em_asia
+    categories: [election, emerging_markets]
+    shock_type: [uncertainty]
+    market_direction: negligible
+    election:
+      country: IN
+      vote_type: legislative
+      wikidata: "Q65042773"
+      winner: "BJP-led National Democratic Alliance (BJP without a majority)"
+      incumbent_outcome: "held"
+      poll_surprise: "yes"
+    description: >
+      Exit polls had predicted a large majority and lifted Indian stocks to records the day
+      before; the count leaves the BJP short of a majority on its own. The Sensex and Nifty have
+      their worst day since March 2020, foreign investors sell a record amount, and the rupee
+      and bonds weaken. Stocks recover the next day.
+    anchor_note: >
+      Votes were counted during trading on Tuesday 4 June, the market date. The exit-poll rally
+      on Monday 3 June falls just before it.
+    notes: >
+      An exit-poll miss with a fast reversal. market_direction describes broad factors; the
+      moves were in Indian assets.
+    sources:
+      - "https://businesslive.co.za/bd/world/asia/2024-06-04-indian-market-panics-over-narrow-modi-win-as-bjp-loses-majority"
+      - "https://www.aljazeera.com/economy/2024/6/5/india-election-why-modis-narrow-win-has-the-stock-market-in-a-spin"
+      - "https://www.outlookindia.com/national/sensex-nifty-stock-market-june-5-lok-sabha-election-result-modi-nda-govt"
+    curation_status: draft
+
+  - event_id: evt_brazil_election_r1_2026
+    title: "Flávio Bolsonaro tops Brazil's 2026 first round"
+    event_date: 2026-10-05
+    region: em_latam
+    categories: [election, emerging_markets]
+    shock_type: [uncertainty]
+    market_direction: negligible
+    election:
+      country: BR
+      vote_type: presidential
+      round: first_round
+      wikidata: "Q115632204|Q115632178|Q115632184"
+      winner: "Flávio Bolsonaro leads Lula da Silva into the runoff"
+      incumbent_outcome: "not_applicable"
+      poll_surprise: "yes"
+    description: >
+      Senator Flávio Bolsonaro finishes first against polls that had President Lula ahead. The
+      Ibovespa opens at a record and the real strengthens sharply, as investors price a change
+      of government.
+    anchor_note: >
+      First round on Sunday 4 October; first session Monday 5 October.
+    notes: >
+      Reversed three weeks later by evt_brazil_election_2026. market_direction describes broad
+      factors; the moves were in Brazilian assets.
+    sources:
+      - "https://www.latintimes.com/beyond-ballot-how-flavio-bolsonaros-unexpected-lead-triggered-biggest-market-day-brazils-599840"
+      - "https://www.euronews.com/2026/10/05/sao-paulo-stock-exchange-surges-after-flavio-bolsonaro-election-result"
+      - "https://www.riotimesonline.com/?p=745409"
+    curation_status: draft
+
+  - event_id: evt_brazil_election_2026
+    title: "Lula wins Brazil's 2026 runoff"
+    event_date: 2026-10-26
+    region: em_latam
+    categories: [election, emerging_markets, fx]
+    shock_type: [uncertainty]
+    market_direction: negligible
+    election:
+      country: BR
+      vote_type: presidential
+      round: runoff
+      wikidata: "Q115632204|Q115632178"
+      winner: "Lula da Silva"
+      winner_party: "Workers' Party"
+      incumbent_outcome: "held"
+      poll_surprise: "yes"
+    description: >
+      Lula wins a fourth term after losing the first round, against final polls and prediction
+      markets that favoured Flávio Bolsonaro. The real collapses at the open, B3 halts trading
+      on a circuit breaker for the first time since 2020, and the Ibovespa has its worst day in
+      years.
+    anchor_note: >
+      Runoff on Sunday 25 October, called that evening; first session Monday 26 October.
+    notes: >
+      The largest move in the election layer's Brazilian votes, and the reversal of
+      evt_brazil_election_r1_2026. Flávio Bolsonaro disputed the result. market_direction
+      describes broad factors; the moves were in Brazilian assets.
+    sources:
+      - "https://kalshi.com/research/insights/brazil-election-retrospective"
+      - "https://www.intellinews.com/brazilian-markets-tumble-as-lula-wins-fourth-term-478919"
+      - "https://newsletters.brazilian.report/p/election-observatory-oct-26"
+      - "https://financefeeds.com/brazilian-real-falls-12-percent-to-r-5-60-ibovespa-circuit-breaker-after-lula-wins-runoff/"
     curation_status: draft
 
   # ──────────────────── TRADE POLICY ────────────────────────────────────────────────

@@ -34,7 +34,7 @@ Reference ids are `<frequency>_<regime>`: for example `daily_stress`, `weekly_ca
 | weekly | full, calm, stress | supply_scarcity, credit_supply, monetary, risk_sentiment, uncertainty | from 29 June 1990 |
 | monthly | full, calm, stress | monetary, risk_sentiment | from 1871 |
 
-A reference is estimated when its mask has at least 250 sessions, 52 weeks or 36 months, and at least half the frequency's factors have enough history in it. Demand, fiscal, physical and symbolic shocks fall short at every frequency, and uncertainty, supply_scarcity and credit_supply at monthly frequency. Uncertainty crossed the daily and weekly thresholds when 18 events were added to the corpus on 29 December 2026; of the rest, demand (239 daily sessions since 1990) and fiscal (193) are closest. `SUMMARY.md` gives the current periods, events and factors for each reference, and `checks/not_estimated.csv` the reasons for each one left out.
+A reference is estimated when its mask has at least 250 sessions, 52 weeks or 36 months, and at least half the frequency's factors have enough history in it. Demand, fiscal, physical and symbolic shocks fall short at every frequency, and uncertainty, supply_scarcity and credit_supply at monthly frequency. Uncertainty crossed the daily and weekly thresholds when 18 events were added to the corpus on 29 December 2026, and the 26 curated election events of 30 December took it to 395 daily sessions since 1990. Of the rest, demand (239 daily sessions) and fiscal (214) are closest. `SUMMARY.md` gives the current periods, events and factors for each reference, and `checks/not_estimated.csv` the reasons for each one left out.
 
 ## How the masks are built
 
@@ -71,17 +71,17 @@ Covariances are per period, in the panel's units: log change for prices, indices
 
 ## Findings
 
-Figures in this section are from the build of 29 December 2026. `SUMMARY.md` has the current ones.
+Figures in this section are from the build of 30 December 2026. `SUMMARY.md` has the current ones.
 
 **Gate (uplift E, WS2).** Stress must show an equity–credit correlation at least 0.10 more negative than calm. Enforced for daily and weekly; reported for monthly, where both series are monthly averages and the calm correlation is already strong.
 
 | Frequency | Pair | Calm | Stress | Difference | Result |
 |---|---|---|---|---|---|
-| daily | EQ_US, CR_US_BAA_10Y | −0.07 | −0.25 | −0.17 | pass |
-| weekly | EQ_US, CR_US_BAA_10Y | −0.18 | −0.40 | −0.22 | pass |
-| monthly | EQ_US_SP_COMPOSITE, CR_US_BAA_GS10 | −0.39 | −0.50 | −0.106 | pass (not enforced) |
+| daily | EQ_US, CR_US_BAA_10Y | −0.07 | −0.27 | −0.20 | pass |
+| weekly | EQ_US, CR_US_BAA_10Y | −0.19 | −0.40 | −0.21 | pass |
+| monthly | EQ_US_SP_COMPOSITE, CR_US_BAA_GS10 | −0.40 | −0.50 | −0.104 | pass (not enforced) |
 
-**Volatility in stress relative to calm** (daily / weekly): US equity 2.07 / 2.08, European equity 1.88 / 2.06, Baa spread 1.71 / 2.22, Brent 1.62 / 1.61, VIX 1.54 / 1.60, US 10-year 1.29 / 1.27, broad dollar 1.18 / 1.24.
+**Volatility in stress relative to calm** (daily / weekly): US equity 2.05 / 2.08, European equity 1.87 / 2.05, Baa spread 1.69 / 2.19, Brent 1.60 / 1.60, VIX 1.53 / 1.60, US 10-year 1.28 / 1.27, broad dollar 1.17 / 1.24.
 
 **Oil and equities under the scarcity mask.** The model and worked-example paper's synthetic illustration has the oil–equity correlation positive in calm and pooled stress and negative under the scarcity mask. On the real data:
 
@@ -89,14 +89,14 @@ Figures in this section are from the build of 29 December 2026. `SUMMARY.md` has
 |---|---|---|---|---|---|---|
 | US equity, Brent | 0.04 | 0.17 | 0.06 | 0.10 | 0.18 | 0.06 |
 | Brent, VIX | −0.03 | −0.14 | 0.08 | −0.04 | −0.18 | 0.05 |
-| US equity, broad dollar | −0.05 | −0.28 | −0.37 | −0.13 | −0.44 | −0.48 |
-| US equity, US 10-year | 0.07 | 0.28 | 0.13 | 0.08 | 0.17 | −0.06 |
+| US equity, broad dollar | −0.04 | −0.24 | −0.37 | −0.12 | −0.45 | −0.48 |
+| US equity, US 10-year | 0.07 | 0.28 | 0.13 | 0.09 | 0.18 | −0.06 |
 
 The pooled stress reference does carry the positive oil–equity correlation that turns an oil spike into an equity rally, and the scarcity mask removes it, but to about zero rather than below it. The scarcity mask's distinct sign is in oil against volatility: oil up with VIX up. Under the scarcity reference, an oil shock propagates to equities mainly through the dollar, yields and volatility, not directly.
 
 **Calm days that look stressed** (`checks/unlisted_stress.csv`). Sessions in the calm mask with VIX at 35 or more, or US equity realised volatility at 35% or more, grouped into episodes: candidate events for the corpus. The first build (24 December 2026) found 26 episodes. Thirteen of the events behind them were added to the corpus on 29 December (Smoot–Hawley, the 1937 panic, Munich, the outbreak of war in 1939, the invasion of France, the 1946 break, the 1962 flash crash, WorldCom, the second UK bank rescue, the Financial Stability Plan, the 2020 European lockdowns and the two November 2026 AI selloffs), and the GameStop squeeze was recoded as risk-off, leaving 17. What remains is mostly the persistent stress of 1932–34, which no single event explains; run-ups to dated events (late September 1937, mid-January 1991 before the Gulf War deadline, mid-January 2009 before the RBS loss); and stress that outlasted an event's window (after the 1987 crash, October 2002).
 
-The monthly gate result moved from just passing (−0.101) to just failing (−0.099) with those additions, and back to passing (−0.106) with the 18 events added later the same day. It is reported, not enforced, for the reason given above. The daily stress correlation eased from −0.27 to −0.25 with that second batch, most of whose events are local or moderate.
+The monthly gate result moved from just passing (−0.101) to just failing (−0.099) with those additions, and back to passing (−0.106) with the 18 events added later the same day. It is reported, not enforced, for the reason given above. The daily stress correlation eased from −0.27 to −0.25 with that second batch, most of whose events are local or moderate, and returned to −0.27 with the election events of 30 December, which add risk-off windows for Greece in May 2012 and Italy in 2013.
 
 ## Limitations
 

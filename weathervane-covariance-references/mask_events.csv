@@ -6,10 +6,12 @@ daily and weekly,stress,evt_crash_1937,1937-10-18,1938-01-04
 daily and weekly,stress,evt_france_invasion_1940,1940-05-10,1940-06-04
 daily and weekly,stress,evt_pearl_harbor_1941,1941-12-08,1942-01-02
 daily and weekly,stress,evt_crash_1946,1946-09-03,1946-10-01
+daily and weekly,stress,evt_us_election_1948,1948-11-03,1948-11-29
 daily and weekly,stress,evt_kennedy_slide_1962,1962-05-28,1962-06-26
 daily and weekly,stress,evt_cuban_missile_1962,1962-10-23,1962-11-21
 daily and weekly,stress,evt_opec_1973,1973-10-17,1974-01-16
 daily and weekly,stress,evt_volcker_1979,1979-10-08,1979-11-05
+daily and weekly,stress,evt_mitterrand_1981,1981-05-11,1981-06-09
 daily and weekly,stress,evt_black_monday_1987,1987-10-19,1987-11-16
 daily and weekly,stress,evt_kuwait_1990,1990-08-02,1990-08-30
 daily and weekly,stress,evt_bond_massacre_1994,1994-02-04,1994-05-03
@@ -34,8 +36,10 @@ daily and weekly,stress,evt_weak_growth_jun2010,2010-06-01,2010-06-29
 daily and weekly,stress,evt_tohoku_2011,2011-03-11,2011-04-08
 daily and weekly,stress,evt_us_downgrade_2011,2011-08-08,2011-09-05
 daily and weekly,stress,evt_euro_crisis_aug2011,2011-08-18,2011-09-15
+daily and weekly,stress,evt_greek_election_may2012,2012-05-07,2012-06-04
 daily and weekly,stress,evt_weak_payrolls_2012,2012-06-01,2012-06-29
 daily and weekly,stress,evt_us_election_2012,2012-11-07,2012-12-05
+daily and weekly,stress,evt_italy_election_2013,2013-02-26,2013-03-26
 daily and weekly,stress,evt_cyprus_2013,2013-03-18,2013-04-15
 daily and weekly,stress,evt_taper_tantrum_2013,2013-05-22,2013-06-19
 daily and weekly,stress,evt_crimea_2014,2014-03-03,2014-03-31
@@ -109,10 +113,12 @@ daily and weekly,type_demand,evt_cpi_shock_2022,2022-06-10,2022-07-08
 daily and weekly,type_demand,evt_cpi_downside_2022,2022-11-10,2022-12-08
 daily and weekly,type_demand,evt_china_stimulus_2024,2024-09-24,2024-10-22
 daily and weekly,type_fiscal,evt_smoot_hawley_1930,1930-06-16,1930-07-11
+daily and weekly,type_fiscal,evt_mitterrand_1981,1981-05-11,1981-06-09
 daily and weekly,type_fiscal,evt_tarp_rejection_2008,2008-09-29,2008-10-27
 daily and weekly,type_fiscal,evt_geithner_plan_2009,2009-02-10,2009-03-10
 daily and weekly,type_fiscal,evt_us_election_2012,2012-11-07,2012-12-05
 daily and weekly,type_fiscal,evt_fiscal_cliff_deal_2013,2013-01-02,2013-01-30
+daily and weekly,type_fiscal,evt_italy_election_2013,2013-02-26,2013-03-26
 daily and weekly,type_fiscal,evt_italy_savona_2018,2018-05-29,2018-06-26
 daily and weekly,type_fiscal,evt_uk_minibudget_2022,2022-09-23,2022-12-20
 daily and weekly,type_fiscal,evt_truss_resignation_2022,2022-10-20,2022-11-17
@@ -229,10 +235,17 @@ daily and weekly,type_supply_scarcity,evt_hormuz_blockade_2026,2026-04-13,2026-0
 daily and weekly,type_symbolic,evt_scottish_ref_2014,2014-09-19,2014-10-17
 daily and weekly,type_symbolic,evt_who_pandemic_2020,2020-03-11,2020-04-08
 daily and weekly,type_uncertainty,evt_smoot_hawley_1930,1930-06-16,1930-07-11
+daily and weekly,type_uncertainty,evt_us_election_1948,1948-11-03,1948-11-29
+daily and weekly,type_uncertainty,evt_france_election_1978,1978-03-13,1978-04-10
+daily and weekly,type_uncertainty,evt_mitterrand_1981,1981-05-11,1981-06-09
+daily and weekly,type_uncertainty,evt_uk_election_1997,1997-05-02,1997-05-30
 daily and weekly,type_uncertainty,evt_september11_2001,2001-09-11,2001-10-09
 daily and weekly,type_uncertainty,evt_flash_crash_2010,2010-05-06,2010-06-03
+daily and weekly,type_uncertainty,evt_greek_election_may2012,2012-05-07,2012-06-04
 daily and weekly,type_uncertainty,evt_us_election_2012,2012-11-07,2012-12-05
 daily and weekly,type_uncertainty,evt_fiscal_cliff_deal_2013,2013-01-02,2013-01-30
+daily and weekly,type_uncertainty,evt_italy_election_2013,2013-02-26,2013-03-26
+daily and weekly,type_uncertainty,evt_uk_election_2015,2015-05-08,2015-06-05
 daily and weekly,type_uncertainty,evt_brexit_2016,2016-06-24,2016-07-22
 daily and weekly,type_uncertainty,evt_us_election_2016,2016-11-09,2016-12-07
 daily and weekly,type_uncertainty,evt_french_election_2017,2017-04-24,2017-05-22
@@ -269,14 +282,20 @@ monthly,stress,evt_pearl_harbor_1941,1941-12-01,1941-12-31
 monthly,type_risk_sentiment,evt_pearl_harbor_1941,1941-12-01,1941-12-31
 monthly,stress,evt_crash_1946,1946-09-01,1946-09-30
 monthly,type_risk_sentiment,evt_crash_1946,1946-09-01,1946-09-30
+monthly,stress,evt_us_election_1948,1948-11-01,1948-11-30
+monthly,type_uncertainty,evt_us_election_1948,1948-11-01,1948-11-30
 monthly,stress,evt_kennedy_slide_1962,1962-06-01,1962-06-30
 monthly,type_risk_sentiment,evt_kennedy_slide_1962,1962-06-01,1962-06-30
 monthly,stress,evt_cuban_missile_1962,1962-11-01,1962-11-30
 monthly,type_risk_sentiment,evt_cuban_missile_1962,1962-11-01,1962-11-30
 monthly,stress,evt_opec_1973,1973-10-01,1974-01-31
 monthly,type_supply_scarcity,evt_opec_1973,1973-10-01,1974-01-31
+monthly,type_uncertainty,evt_france_election_1978,1978-03-01,1978-04-30
 monthly,stress,evt_volcker_1979,1979-10-01,1979-10-31
 monthly,type_monetary,evt_volcker_1979,1979-10-01,1979-10-31
+monthly,stress,evt_mitterrand_1981,1981-05-01,1981-05-31
+monthly,type_fiscal,evt_mitterrand_1981,1981-05-01,1981-05-31
+monthly,type_uncertainty,evt_mitterrand_1981,1981-05-01,1981-05-31
 monthly,stress,evt_black_monday_1987,1987-10-01,1987-11-30
 monthly,type_risk_sentiment,evt_black_monday_1987,1987-10-01,1987-11-30
 monthly,stress,evt_kuwait_1990,1990-08-01,1990-08-31
@@ -287,6 +306,7 @@ monthly,type_supply_scarcity,evt_desert_storm_1991,1991-01-01,1991-02-28
 monthly,type_monetary,evt_erm_exit_1992,1992-09-01,1992-12-31
 monthly,stress,evt_bond_massacre_1994,1994-02-01,1994-04-30
 monthly,type_monetary,evt_bond_massacre_1994,1994-02-01,1994-04-30
+monthly,type_uncertainty,evt_uk_election_1997,1997-05-01,1997-05-31
 monthly,stress,evt_asian_contagion_1997,1997-11-01,1998-01-31
 monthly,type_risk_sentiment,evt_asian_contagion_1997,1997-11-01,1998-01-31
 monthly,stress,evt_russia_ltcm_1998,1998-08-01,1998-11-30
@@ -349,6 +369,8 @@ monthly,type_risk_sentiment,evt_euro_crisis_aug2011,2011-08-01,2011-09-30
 monthly,type_risk_sentiment,evt_growth_rebound_2011,2011-09-01,2011-09-30
 monthly,type_physical,evt_thailand_floods_2011,2011-10-01,2012-01-31
 monthly,type_supply_scarcity,evt_thailand_floods_2011,2011-10-01,2012-01-31
+monthly,stress,evt_greek_election_may2012,2012-05-01,2012-05-31
+monthly,type_uncertainty,evt_greek_election_may2012,2012-05-01,2012-05-31
 monthly,stress,evt_weak_payrolls_2012,2012-06-01,2012-06-30
 monthly,type_risk_sentiment,evt_weak_payrolls_2012,2012-06-01,2012-06-30
 monthly,type_monetary,evt_draghi_2012,2012-08-01,2012-10-31
@@ -358,6 +380,9 @@ monthly,type_fiscal,evt_us_election_2012,2012-11-01,2012-11-30
 monthly,type_uncertainty,evt_us_election_2012,2012-11-01,2012-11-30
 monthly,type_fiscal,evt_fiscal_cliff_deal_2013,2013-01-01,2013-01-31
 monthly,type_uncertainty,evt_fiscal_cliff_deal_2013,2013-01-01,2013-01-31
+monthly,stress,evt_italy_election_2013,2013-03-01,2013-03-31
+monthly,type_fiscal,evt_italy_election_2013,2013-03-01,2013-03-31
+monthly,type_uncertainty,evt_italy_election_2013,2013-03-01,2013-03-31
 monthly,stress,evt_cyprus_2013,2013-03-01,2013-04-30
 monthly,type_credit_supply,evt_cyprus_2013,2013-03-01,2013-04-30
 monthly,stress,evt_taper_tantrum_2013,2013-05-01,2013-06-30
@@ -368,6 +393,7 @@ monthly,type_symbolic,evt_scottish_ref_2014,2014-09-01,2014-10-31
 monthly,type_demand,evt_opec_nocut_2014,2014-12-01,2014-12-31
 monthly,type_monetary,evt_snb_depeg_2015,2015-01-01,2015-02-28
 monthly,type_monetary,evt_ecb_qe_2015,2015-01-01,2015-02-28
+monthly,type_uncertainty,evt_uk_election_2015,2015-05-01,2015-05-31
 monthly,stress,evt_greek_referendum_2015,2015-07-01,2015-07-31
 monthly,type_risk_sentiment,evt_greek_referendum_2015,2015-07-01,2015-07-31
 monthly,stress,evt_china_deval_2015,2015-08-01,2015-08-31

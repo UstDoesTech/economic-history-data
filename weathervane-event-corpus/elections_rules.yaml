@@ -1,0 +1,261 @@
+# Which Wikidata items are national votes, and which market series measure each
+# country's reaction. Read by code/build_elections.py.
+#
+# For each country:
+#   wikidata_ids  the country's Wikidata items, including historical states, as in
+#                 wikidata-national-elections/countries.csv
+#   region        corpus region (taxonomy.yaml)
+#   parlgov       ParlGov country code, for parliamentary results and cabinets
+#   include       regular expressions on the item's English label, each with the
+#                 vote type it marks (presidential, legislative, referendum, primary).
+#                 The first match wins.
+#   exclude       labels to leave out even if an include pattern matches
+#   jurisdictions_ok  sub-national jurisdictions whose votes count (Scotland, Quebec);
+#                 items with any other jurisdiction outside the country are left out
+#   multi_date    what several dates on one item mean: rounds (default; first round
+#                 and runoff), phases (a vote held in phases: one row, dated on the
+#                 last day unless an override gives the market date) or first (only
+#                 the first date is the national vote)
+#                 An include rule can also carry `dates`, a pattern the vote date must
+#                 match (the US House: general elections only, in November of even years).
+#   midterms      true for the US: House elections in years without a presidential
+#                 election are typed midterm
+#   factors       market series and the sign that makes an adverse move positive:
+#                 -1 when a fall is adverse (equities, the currency quoted in US
+#                 dollars), 1 when a rise is adverse (volatility, credit spreads,
+#                 local currency per US dollar), 0 when the sign is ambiguous (yields,
+#                 safe-haven currencies): counted in the size of the move only.
+#                 FX_<code> series are local currency per US dollar: FRED for CAD,
+#                 AUD, BRL, MXN, INR, KRW and ZAR, and the Bank of England's sterling
+#                 rates crossed through the dollar for the pre-euro currencies
+#                 (1975-2001). Other names are factor panel series.
+#
+# Indirect presidential elections (by parliament or an electoral college) are left
+# out: Germany after 1945, Italy, India, Greece, South Africa from 1994, France
+# before 1965, Switzerland's Federal Council, Brazil 1964-1985, South Korea
+# 1960 (August) and 1972-1981, Turkey before 2014, Finland before 1994, Portugal
+# 1965 and 1972, Indonesia 1999. Quebec's sovereignty referendums and
+# Scotland's independence referendum are included as votes of national weight.
+
+countries:
+  US:
+    wikidata_ids: [Q30]
+    region: us
+    midterms: true
+    include:
+      - {pattern: '^\d{4} United States presidential election$', vote_type: presidential}
+      - {pattern: '^\d{4} United States House of Representatives elections$', vote_type: legislative, dates: '^\d{3}[02468]-11-'}
+    factors: [{EQ_US: -1}, {VOL_US_EQUITY: 1}, {CR_US_BAA_10Y: 1}, {RATE_US_10Y: 0}, {FX_USD_BROAD: 0}]
+  GB:
+    wikidata_ids: [Q145]
+    region: uk
+    parlgov: GBR
+    jurisdictions_ok: [Q22]   # Scotland, for the independence referendum
+    include:
+      - {pattern: '^(February |October )?\d{4} United Kingdom general election$', vote_type: legislative}
+      - {pattern: 'United Kingdom .*referendum|Scottish independence referendum$', vote_type: referendum}
+    exclude: [' in (England|Scotland|Wales|Northern Ireland)$']
+    factors: [{EQ_EUROPE: -1}, {FX_GBPUSD: -1}, {FX_GBP_EFFECTIVE: -1}, {RATE_UK_10Y: 0}]
+  FR:
+    wikidata_ids: [Q142]
+    region: europe
+    parlgov: FRA
+    include:
+      - {pattern: '^\d{4} French presidential election$', vote_type: presidential}
+      - {pattern: '^(\w+ )?\d{4} French legislative election$', vote_type: legislative}
+      - {pattern: '^French (constitutional )?referendum|^\d{4} French .*referendum$|^French .*referendum, ', vote_type: referendum}
+      - {pattern: 'presidential primary', vote_type: primary}
+    exclude: ['^(1947|1953|1958) French presidential election$', 'New Caledonia|Polynesia|Mahor|Somaliland|Comoros|Algeria']
+    factors: [{EQ_EUROPE: -1}, {FX_EURUSD: -1}, {FX_FRF: 1}]
+  DE:
+    wikidata_ids: [Q183, Q41304, Q7318, Q713750]
+    region: europe
+    parlgov: DEU
+    include:
+      - {pattern: '^(\w+ )?\d{4} (West )?German federal election$', vote_type: legislative}
+      - {pattern: '^1932 German presidential election$', vote_type: presidential}
+      - {pattern: '^German referendum|^\d{4} German .*referendum$|^German .*referendum, \d{4}$', vote_type: referendum}
+    exclude: ['Prussian|Saar|Berlin|Hamburg|Stuttgart|Bavarian']
+    factors: [{EQ_EUROPE: -1}, {FX_EURUSD: -1}, {FX_DEM: 1}]
+  IT:
+    wikidata_ids: [Q38, Q172579]
+    region: europe
+    parlgov: ITA
+    include:
+      - {pattern: '^\d{4} Italian general election$', vote_type: legislative}
+      - {pattern: '^Italian .*referendum, \d{4}$|^\d{4} Italian .*referendum$|^\d{4} Italian referendum$|^Italian referendum, \d{4}$', vote_type: referendum}
+    exclude: ['Venetian|Lombard|Sardinian|Sicilian']
+    factors: [{EQ_EUROPE: -1}, {FX_EURUSD: -1}, {FX_ITL: 1}]
+  ES:
+    wikidata_ids: [Q29, Q178038]
+    region: europe
+    parlgov: ESP
+    include:
+      - {pattern: '^(\w+ )?\d{4} Spanish general election$', vote_type: legislative}
+      - {pattern: '^Spanish .*referendum, \d{4}$|^\d{4} Spanish .*referendum$', vote_type: referendum}
+    factors: [{EQ_EUROPE: -1}, {FX_EURUSD: -1}, {FX_ESP: 1}]
+  JP:
+    wikidata_ids: [Q17, Q188712]
+    region: japan
+    parlgov: JPN
+    include:
+      - {pattern: '^\d{4} Japanese general election$', vote_type: legislative}
+      - {pattern: '^\d{4} Japanese House of Councillors election$', vote_type: legislative}
+    factors: [{EQ_DEVELOPED: -1}, {FX_USDJPY: 0}]
+  CA:
+    wikidata_ids: [Q16]
+    region: canada
+    parlgov: CAN
+    jurisdictions_ok: [Q176]   # Quebec, for the sovereignty referendums
+    include:
+      - {pattern: '^\d{4} Canadian federal election$', vote_type: legislative}
+      - {pattern: '^(\d{4} )?Quebec (independence |sovereignty )?referendum(, \d{4})?$|Canadian .*(referendum|plebiscite)', vote_type: referendum}
+    factors: [{EQ_DEVELOPED: -1}, {FX_CAD: 1}]
+  AU:
+    wikidata_ids: [Q408]
+    region: oceania
+    parlgov: AUS
+    include:
+      - {pattern: '^\d{4} Australian federal election$', vote_type: legislative}
+      - {pattern: '^Australian referendum, \d{4}$|^\d{4} Australian referendum$', vote_type: referendum}
+    factors: [{EQ_DEVELOPED: -1}, {FX_AUD: 1}]
+  CH:
+    wikidata_ids: [Q39]
+    region: europe
+    parlgov: CHE
+    multi_date: first   # later dates are cantonal second ballots for the Council of States
+    include:
+      - {pattern: '^\d{4} Swiss federal election$', vote_type: legislative}
+      - {pattern: '^\d{4} Swiss .*referendum$|^Swiss .*referendum', vote_type: referendum}
+    exclude: ['Basel|Zürich|Geneva']
+    factors: [{EQ_EUROPE: -1}, {FX_USDCHF: 0}]
+  NL:
+    wikidata_ids: [Q55]
+    region: europe
+    parlgov: NLD
+    include:
+      - {pattern: '^\d{4} Dutch general election$', vote_type: legislative}
+      - {pattern: '^Dutch .*referendum, \d{4}$', vote_type: referendum}
+    factors: [{EQ_EUROPE: -1}, {FX_EURUSD: -1}, {FX_NLG: 1}]
+  BE:
+    wikidata_ids: [Q31]
+    region: europe
+    parlgov: BEL
+    include:
+      - {pattern: '^\d{4} Belgian (general|federal) election$', vote_type: legislative}
+      - {pattern: '^Belgian .*referendum|^\d{4} Belgian .*referendum$', vote_type: referendum}
+    factors: [{EQ_EUROPE: -1}, {FX_EURUSD: -1}, {FX_BEF: 1}]
+  AT:
+    wikidata_ids: [Q40, Q518101]
+    region: europe
+    parlgov: AUT
+    include:
+      - {pattern: '^\d{4} Austrian (legislative|National Council) election$', vote_type: legislative}
+      - {pattern: '^\d{4} Austrian presidential election$', vote_type: presidential}
+      - {pattern: '^Austrian .*referendum|^\d{4} Austrian .*referendum$', vote_type: referendum}
+    factors: [{EQ_EUROPE: -1}, {FX_EURUSD: -1}, {FX_ATS: 1}]
+  IE:
+    wikidata_ids: [Q27, Q31747]
+    region: europe
+    parlgov: IRL
+    include:
+      - {pattern: '^(\w+ )?\d{4} Irish general election$', vote_type: legislative}
+      - {pattern: '^(\d{4} Irish presidential election|Irish presidential election, \d{4})$', vote_type: presidential}
+      - {pattern: 'Irish .*referendum|^Referendum on ', vote_type: referendum}
+    factors: [{EQ_EUROPE: -1}, {FX_EURUSD: -1}, {FX_IEP: 1}]
+  PT:
+    wikidata_ids: [Q45]
+    region: europe
+    parlgov: PRT
+    include:
+      - {pattern: '^\d{4} Portuguese legislative election$', vote_type: legislative}
+      - {pattern: '^\d{4} Portuguese presidential election$', vote_type: presidential}
+      - {pattern: '^Portuguese .*referendum|^\d{4} Portuguese .*referendum$', vote_type: referendum}
+    exclude: ['^(1965|1972) Portuguese presidential']
+    factors: [{EQ_EUROPE: -1}, {FX_EURUSD: -1}, {FX_PTE: 1}]
+  FI:
+    wikidata_ids: [Q33]
+    region: europe
+    parlgov: FIN
+    include:
+      - {pattern: '^\d{4} Finnish parliamentary election$', vote_type: legislative}
+      - {pattern: '^\d{4} Finnish presidential election$', vote_type: presidential}
+      - {pattern: '^Finnish .*referendum', vote_type: referendum}
+    exclude: ['^(19[2-8]\d) Finnish presidential']
+    factors: [{EQ_EUROPE: -1}, {FX_EURUSD: -1}, {FX_FIM: 1}]
+  GR:
+    wikidata_ids: [Q41]
+    region: europe
+    parlgov: GRC
+    include:
+      - {pattern: '^(\w+ )?\d{4} Greek (legislative|parliamentary) election$', vote_type: legislative}
+      - {pattern: '^Greek (republic|bailout|monarchy|constitutional)? ?referendum', vote_type: referendum}
+    factors: [{EQ_EUROPE: -1}, {FX_EURUSD: -1}, {FX_GRD: 1}]
+  TR:
+    wikidata_ids: [Q43]
+    region: em_europe
+    parlgov: TUR
+    include:
+      - {pattern: '^(\w+ )?\d{4} Turkish (general|parliamentary) election$', vote_type: legislative}
+      - {pattern: '^\d{4} Turkish presidential election$', vote_type: presidential}
+      - {pattern: '^\d{4} Turkish .*referendum$|^Turkish .*referendum', vote_type: referendum}
+    exclude: ['^(19\d\d|200\d|201[0-3]) Turkish presidential']
+    factors: [{FX_USD_EMERGING: 1}, {VOL_EM_EQUITY: 1}]
+  BR:
+    wikidata_ids: [Q155]
+    region: em_latam
+    include:
+      - {pattern: '^\d{4} Brazilian (presidential|general) election$|^Brazilian (presidential|general) election, \d{4}$', vote_type: presidential}
+      - {pattern: '^\d{4} Brazilian (legislative|parliamentary) election$', vote_type: legislative}
+      - {pattern: '^Brazilian .*referendum', vote_type: referendum}
+    exclude: ['^(1964|1965|1966|1969|1974|1978|1985) Brazilian presidential', '^Brazilian presidential election, (1964|1965|1966|1969|1974|1978|1985)$']
+    factors: [{FX_BRL: 1}, {FX_USD_EMERGING: 1}, {VOL_EM_EQUITY: 1}]
+  MX:
+    wikidata_ids: [Q96]
+    region: em_latam
+    include:
+      - {pattern: '^\d{4} Mexican (presidential|general) election$|^Mexican general election, \d{4}$', vote_type: presidential}
+      - {pattern: '^\d{4} Mexican legislative election$', vote_type: legislative}
+      - {pattern: '^Mexican referendum, \d{4}$', vote_type: referendum}
+    factors: [{FX_MXN: 1}, {FX_USD_EMERGING: 1}, {VOL_EM_EQUITY: 1}]
+  AR:
+    wikidata_ids: [Q414]
+    region: em_latam
+    include:
+      - {pattern: '^(\w+ )?\d{4} Argentine (presidential|general) election$|^Argentine (presidential|general) election(,| of) \d{4}$', vote_type: presidential}
+      - {pattern: '^\d{4} Argentine (legislative|parliamentary) elections?$|^Argentine (legislative|parliamentary) elections?, \d{4}$', vote_type: legislative}
+      - {pattern: '^\d{4} Argentine primary elections?$', vote_type: primary}
+      - {pattern: '^Argentine .*referendum', vote_type: referendum}
+    factors: [{FX_USD_EMERGING: 1}, {VOL_EM_EQUITY: 1}]
+  IN:
+    wikidata_ids: [Q668]
+    region: em_asia
+    multi_date: phases
+    include:
+      - {pattern: '^\d{4} Indian general election$', vote_type: legislative}
+    exclude: ['^(1926|1930|1934|1945) Indian']   # British India's Central Legislative Assembly
+    factors: [{FX_INR: 1}, {FX_USD_EMERGING: 1}, {VOL_EM_EQUITY: 1}]
+  ID:
+    wikidata_ids: [Q252]
+    region: em_asia
+    include:
+      - {pattern: '^\d{4} Indonesian presidential election$', vote_type: presidential}
+      - {pattern: '^\d{4} Indonesian (legislative|general) election$', vote_type: legislative}
+    exclude: ['^1999 Indonesian presidential']
+    factors: [{FX_USD_EMERGING: 1}, {VOL_EM_EQUITY: 1}]
+  KR:
+    wikidata_ids: [Q884]
+    region: em_asia
+    include:
+      - {pattern: '^(\w+ )?\d{4} South Korean presidential election$', vote_type: presidential}
+      - {pattern: '^\d{4} South Korean legislative election$', vote_type: legislative}
+      - {pattern: '^South Korean constitutional referendum, \d{4}$', vote_type: referendum}
+    exclude: ['^(August 1960|1960|1972|1978|1979|1980|1981) South Korean presidential']
+    factors: [{FX_KRW: 1}, {FX_USD_EMERGING: 1}, {VOL_EM_EQUITY: 1}]
+  ZA:
+    wikidata_ids: [Q258, Q193619]
+    region: africa
+    include:
+      - {pattern: '^\d{4} South African general election$', vote_type: legislative}
+      - {pattern: '^South African .*referendum, \d{4}$', vote_type: referendum}
+    factors: [{FX_ZAR: 1}, {FX_USD_EMERGING: 1}, {VOL_EM_EQUITY: 1}]
