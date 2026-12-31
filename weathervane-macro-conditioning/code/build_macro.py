@@ -203,10 +203,14 @@ def main():
     P = build_panel()
     os.makedirs(os.path.join(HERE, "checks"), exist_ok=True)
     os.makedirs(os.path.join(HERE, "fixtures"), exist_ok=True)
-    num = [c for c in P.columns if c not in ("regime_realtime",)]
-    out = P.copy()
-    out[num] = out[num].round(6)
-    out.to_csv(os.path.join(HERE, "realtime_panel.csv"), date_format="%Y-%m-%d", float_format="%.6g", lineterminator="\n")
+    # Write the numbers at six significant figures, read them back, and tag the regime from the values
+    # as written, so the file, the checks, the fixtures and the engine all see the same numbers.
+    path = os.path.join(HERE, "realtime_panel.csv")
+    P.drop(columns=["regime_realtime"]).to_csv(path, date_format="%Y-%m-%d", float_format="%.6g", lineterminator="\n")
+    P = pd.read_csv(path, parse_dates=["date"], index_col="date")
+    P.insert(len(P.columns) - 1, "regime_realtime", [regime(s, p) for s, p in zip(P.sahm, P.payems_3m_change)])
+    P.to_csv(path, date_format="%Y-%m-%d", float_format="%.6g", lineterminator="\n")
+    P = pd.read_csv(path, parse_dates=["date"], index_col="date")
 
     # Regime against NBER, by day.
     known = P[(P.regime_realtime != "unknown") & P.usrec_expost.notna()]
@@ -229,7 +233,7 @@ def main():
                    state_date=None if sd is None else sd.date().isoformat())
         for c in cols:
             v = None if sd is None else P.at[sd, c]
-            row[c] = None if v is None or (not isinstance(v, str) and pd.isna(v)) else (v if isinstance(v, str) else round(float(v), 6))
+            row[c] = None if v is None or (not isinstance(v, str) and pd.isna(v)) else (v if isinstance(v, str) else float(v))
         if sd is None:
             row["regime_realtime"] = "unknown"
         rows.append(row)
@@ -267,7 +271,7 @@ def main():
             res = evaluate_rule(P, rule, dates[eid], before=True)
             val_rows.append(dict(rule_id=rule["rule_id"], instance=kind, instance_id=iid, event_id=eid,
                                  event_date=dates[eid], state_date=res["state_date"],
-                                 value=None if res["value"] is None else round(res["value"], 6),
+                                 value=res["value"],
                                  fired=res["fired"]))
         vr = [v for v in val_rows if v["rule_id"] == rule["rule_id"] and v["fired"] is not None]
         pos = [v for v in vr if v["instance"] == "positive"]
