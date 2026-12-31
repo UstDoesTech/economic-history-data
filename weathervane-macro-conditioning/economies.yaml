@@ -1,0 +1,42 @@
+# The economies of the real-time macro panel, and which corpus events belong to each.
+#
+# An event belongs to the economy whose regions list holds its region in events.csv. Regions listed under
+# no economy (the Middle East, emerging markets, Asia, Japan, China, Oceania, Africa) go to the default,
+# the United States, as the best open proxy for the global financial cycle; the US state at those events
+# is the world's largest economy and the dollar funding cycle, not the local economy.
+#
+# activity is the panel column whose fall marks the recessionary regime alongside the Sahm-type
+# unemployment indicator (macro_rules.regime): US payrolls over three months; UK and euro-area GDP
+# over the last quarter.
+
+default: us
+
+economies:
+  us:
+    name: United States
+    panel: realtime_panel.csv
+    regions: [us, canada, global]
+    activity: payems_3m_change
+    recession_dating: NBER business cycle dates (FRED USREC), monthly
+  uk:
+    name: United Kingdom
+    panel: realtime_panel_uk.csv
+    regions: [uk]
+    activity: gdp_qoq_saar
+    recession_dating: >
+      Two or more consecutive quarters of falling real GDP in the latest OECD edition (there is no
+      official UK dating committee)
+  ea:
+    name: Euro area
+    panel: realtime_panel_ea.csv
+    regions: [europe]
+    activity: gdp_qoq_saar
+    recession_dating: CEPR-EABCN Euro Area Business Cycle Dating Committee, quarterly
+    # Peak and trough quarters. A recession runs from the quarter after the peak to the trough.
+    recessions:
+      - {peak: 1974Q3, trough: 1975Q1}
+      - {peak: 1980Q1, trough: 1982Q3}
+      - {peak: 1992Q1, trough: 1993Q3}
+      - {peak: 2008Q1, trough: 2009Q2}
+      - {peak: 2011Q3, trough: 2013Q1}
+      - {peak: 2019Q4, trough: 2020Q2}

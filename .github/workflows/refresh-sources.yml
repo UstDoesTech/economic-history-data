@@ -82,6 +82,10 @@ jobs:
           python -m pip install --quiet -r weathervane-persistence/code/requirements.txt
           python weathervane-persistence/code/build_persistence.py
           python weathervane-retrieval/code/build_retrieval.py
+      - name: Download UK and euro-area real-time vintages (OECD, ECB)
+        id: realtime
+        continue-on-error: true
+        run: python oecd-ecb-real-time-macro/fetch_realtime.py
       - name: Build the Weathervane real-time macro conditioning
         id: macro
         if: steps.corpus.outcome == 'success'
@@ -112,6 +116,7 @@ jobs:
           if [ "${{ steps.tails.outcome }}" = "success" ]; then git add weathervane-tail-asymmetry; fi
           if [ "${{ steps.hindcast.outcome }}" = "success" ]; then git add weathervane-hindcast; fi
           if [ "${{ steps.gh_uplifts.outcome }}" = "success" ]; then git add weathervane-persistence weathervane-retrieval; fi
+          if [ "${{ steps.realtime.outcome }}" = "success" ]; then git add oecd-ecb-real-time-macro; fi
           if [ "${{ steps.macro.outcome }}" = "success" ]; then git add weathervane-macro-conditioning; fi
           echo "::group::Left unstaged (not committed)"
           git status --short | grep -v '^[AMDR] ' || true
