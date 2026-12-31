@@ -12,6 +12,7 @@ in this folder, validates them, and computes from weathervane-factor-panel:
   edges.csv                     edges with lag_days computed from the two events' dates
   near_misses.csv               each near-miss check measured, and whether it materialised
   composition.csv               counts by region, shock type, decade and mechanism
+  edge_candidates.csv           pairs of events within 400 days sharing a region or shock type, and whether linked
   checks/anchor_check.csv       the day around each anchor with the largest cross-factor move
   checks/direction_check.csv    editorial market_direction against the measured moves
   SUMMARY.md (current counts, check results and composition, generated on every build)
@@ -38,6 +39,7 @@ TRAIL_DAILY, MIN_TRAIL_DAILY = 252, 120
 TRAIL_MONTHLY, MIN_TRAIL_MONTHLY = 36, 24
 MAX_GAP = 10          # business days allowed between a factor's last observation and the anchor
 Z_MATERIAL = 2.0      # near-miss threshold
+CANDIDATE_MAX_DAYS = 400   # edge candidates: events at most this far apart that share a region or shock type
 CORE = ["EQ_US", "EQ_EUROPE", "RATE_US_10Y", "CR_US_BAA_10Y", "FX_USD_BROAD", "CM_BRENT", "VOL_US_EQUITY"]
 GROUPS = {
     "equity": ["EQ_US", "EQ_DEVELOPED", "EQ_EUROPE"],
@@ -511,6 +513,26 @@ def main():
                           source_refs=";".join(x.get("source_refs") or [])))
     XE = pd.DataFrame(xrows)
 
+    # ── edge candidates: pairs of events close in time that share a region or a shock type, so that
+    # related events can be checked for a link (an edge exists, or the pair is left unlinked)
+    linked = {(x["source_event_id"], x["target_event_id"]) for x in edges}
+    ce = sorted((e for e in events if e.get("market_direction") != "negligible"), key=lambda e: e["_date"])
+    crows = []
+    for i, a in enumerate(ce):
+        ta = set(str(a["shock_type"]).split(";"))
+        for b in ce[i + 1:]:
+            lag = int((b["_date"] - a["_date"]).days)
+            if lag > CANDIDATE_MAX_DAYS:
+                break
+            shared = sorted(ta & set(str(b["shock_type"]).split(";")))
+            same_region = a["region"] == b["region"]
+            if not (shared or same_region):
+                continue
+            crows.append(dict(source_event_id=a["event_id"], target_event_id=b["event_id"], lag_days=lag,
+                              same_region=same_region, shared_shock_types=";".join(shared),
+                              linked=(a["event_id"], b["event_id"]) in linked))
+    EC = pd.DataFrame(crows)
+
     # ── near-misses
     nrows = []
     for x in nms:
@@ -572,6 +594,7 @@ def main():
     Mo.sort_values(["event_id", "factor_id", "window"]).to_csv(os.path.join(HERE, "observed/monthly_moves.csv"), **w)
     CX.to_csv(os.path.join(HERE, "context.csv"), **w)
     XE.to_csv(os.path.join(HERE, "edges.csv"), **w)
+    EC.to_csv(os.path.join(HERE, "edge_candidates.csv"), **w)
     NM.to_csv(os.path.join(HERE, "near_misses.csv"), **w)
     CO.to_csv(os.path.join(HERE, "composition.csv"), **w)
     AC.to_csv(os.path.join(HERE, "checks/anchor_check.csv"), **w)

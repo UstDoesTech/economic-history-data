@@ -606,3 +606,281 @@ edges:
       notes: ""
     policy_response_tag: military_or_diplomatic
     source_refs: []
+
+  - edge_id: E-0033
+    source_event_id: evt_northern_rock_2007
+    target_event_id: evt_bear_stearns_2008
+    mechanism_type: funding_channel_contagion
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        Wholesale and repo funding for institutions holding mortgage assets kept shrinking after the
+        run on Northern Rock; Bear Stearns, dependent on short-term secured funding, lost it in
+        March 2008.
+    evidence_strength: recurring_pattern
+    regime_adjustment:
+      applicable: true
+      notes: >
+        Repo markets now have central clearing for much of their volume and standing central bank
+        facilities, which shorten such a run.
+    policy_response_tag: lender_of_last_resort
+    source_refs: [fed_history_great_recession, fcic_2011]
+
+  - edge_id: E-0034
+    source_event_id: evt_uk_recap_2008
+    target_event_id: evt_uk_blue_monday_2009
+    mechanism_type: funding_channel_contagion
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        Losses at the recapitalised UK banks, RBS above all, kept growing after the October 2008
+        package; a second rescue package followed in January 2009.
+    evidence_strength: single_instance
+    regime_adjustment:
+      applicable: true
+      notes: >
+        UK banks now hold more capital and liquidity, and a resolution regime replaces ad hoc
+        recapitalisation.
+    policy_response_tag: fiscal_backstop
+    source_refs: []
+
+  - edge_id: E-0035
+    source_event_id: evt_us_downgrade_2011
+    target_event_id: evt_euro_crisis_aug2011
+    mechanism_type: confidence_sentiment_contagion
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        The US downgrade and the August 2011 equity rout came as euro-area sovereign spreads were
+        widening; bank funding stress in Europe deepened over the following days.
+    evidence_strength: single_instance
+    regime_adjustment:
+      applicable: true
+      notes: >
+        The ECB now has OMT and other instruments that limit sovereign spread spirals.
+    policy_response_tag: central_bank_asset_purchases
+    source_refs: [ecb_monthly_bulletin_sep2011]
+
+  - edge_id: E-0036
+    source_event_id: evt_greece_2010
+    target_event_id: evt_cyprus_2013
+    mechanism_type: funding_channel_contagion
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        Cypriot banks held large amounts of Greek government bonds and lost heavily in the 2012
+        Greek debt restructuring, which led to the 2013 rescue.
+    evidence_strength: single_instance
+    regime_adjustment:
+      applicable: true
+      notes: >
+        Euro-area bank regulation now limits concentrated sovereign exposures less than it limits
+        other large exposures, so a similar channel remains possible.
+    policy_response_tag: imf_programme
+    source_refs: [imf_cyprus_2013]
+
+  - edge_id: E-0037
+    source_event_id: evt_opec_nocut_2014
+    target_event_id: evt_credit_trough_2016
+    mechanism_type: common_holder_forced_selling
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        Falling oil prices after OPEC's decision drove defaults among US energy issuers; outflows
+        from high-yield funds spread the losses to other high-yield credit until spreads peaked in
+        February 2016.
+    evidence_strength: single_instance
+    regime_adjustment:
+      applicable: true
+      notes: >
+        The energy sector is a smaller share of the US high-yield market than in 2014-2016.
+    policy_response_tag: central_bank_communication
+    source_refs: [bis_qr_mar2016]
+
+  - edge_id: E-0038
+    source_event_id: evt_trade_war_2018
+    target_event_id: evt_tariff_tweets_may2019
+    mechanism_type: trade_linkage
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        The tariff rounds that began in 2018 escalated in May 2019 with higher US tariffs on Chinese
+        goods and restrictions on Huawei.
+    evidence_strength: recurring_pattern
+    regime_adjustment:
+      applicable: true
+      notes: ""
+    policy_response_tag: none
+    source_refs: [amiti_redding_weinstein_2019]
+
+  - edge_id: E-0039
+    source_event_id: evt_tariff_tweets_may2019
+    target_event_id: evt_growth_scare_aug2019
+    mechanism_type: trade_linkage
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        Further tariff escalation in August 2019 added to slowing global growth; the US yield curve
+        inverted and equities fell.
+    evidence_strength: recurring_pattern
+    regime_adjustment:
+      applicable: true
+      notes: ""
+    policy_response_tag: central_bank_communication
+    source_refs: [amiti_redding_weinstein_2019]
+
+  - edge_id: E-0040
+    source_event_id: evt_ukraine_2022
+    target_event_id: evt_cpi_shock_2022
+    mechanism_type: trade_linkage
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        Energy and food prices that rose with the invasion fed into US and global consumer price
+        inflation, which surprised upwards in June 2022.
+    evidence_strength: recurring_pattern
+    regime_adjustment:
+      applicable: true
+      notes: >
+        Europe's dependence on Russian gas has fallen since 2022, so the energy channel is weaker
+        for a similar shock.
+    policy_response_tag: rate_rise
+    source_refs: [bis_aer_2022]
+
+  - edge_id: E-0041
+    source_event_id: evt_munich_1938
+    target_event_id: evt_ww2_outbreak_1939
+    mechanism_type: conflict_escalation
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        The Munich agreement deferred the conflict; Germany occupied the rest of Czechoslovakia in
+        March 1939 and invaded Poland in September.
+    evidence_strength: single_instance
+    regime_adjustment:
+      applicable: true
+      notes: >
+        Inter-war markets had no international policy coordination of the post-war kind.
+    policy_response_tag: military_or_diplomatic
+    source_refs: []
+
+  - edge_id: E-0042
+    source_event_id: evt_ww2_outbreak_1939
+    target_event_id: evt_france_invasion_1940
+    mechanism_type: conflict_escalation
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        After the months of the Phoney War, the conflict widened to the west with the invasion of
+        the Low Countries and France.
+    evidence_strength: single_instance
+    regime_adjustment:
+      applicable: true
+      notes: >
+        Wartime capital controls and exchange closures limit what these market moves say about a
+        modern conflict.
+    policy_response_tag: military_or_diplomatic
+    source_refs: []
+
+  - edge_id: E-0043
+    source_event_id: evt_ww2_outbreak_1939
+    target_event_id: evt_pearl_harbor_1941
+    mechanism_type: conflict_escalation
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        The European war widened into a global one when Japan attacked the United States, after the
+        US oil embargo on Japan in 1941.
+    evidence_strength: single_instance
+    regime_adjustment:
+      applicable: true
+      notes: >
+        Wartime capital controls and exchange closures limit what these market moves say about a
+        modern conflict.
+    policy_response_tag: military_or_diplomatic
+    source_refs: []
+
+  - edge_id: E-0044
+    source_event_id: evt_uk_gold_exit_1931
+    target_event_id: evt_us_bank_holiday_1933
+    mechanism_type: currency_peg_break_spillover
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        After sterling left gold, speculation turned to the dollar; the Federal Reserve raised its
+        discount rate to stem gold outflows, and bank failures continued until the 1933 bank
+        holiday.
+    evidence_strength: single_instance
+    regime_adjustment:
+      applicable: true
+      notes: >
+        Fixed exchange rates, gold convertibility and the absence of deposit insurance are not
+        features of current US markets.
+    policy_response_tag: peg_or_gold_defence
+    source_refs: [fed_history_great_depression]
+
+  - edge_id: E-0045
+    source_event_id: evt_fomc_75bp_2022
+    target_event_id: evt_svb_2023
+    mechanism_type: funding_channel_contagion
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        The fastest rise in US policy rates in four decades cut the value of long-dated securities
+        held by banks and drew deposits towards higher-yielding alternatives; at Silicon Valley Bank
+        the unrealised losses and an uninsured deposit base ended in a run.
+    evidence_strength: single_instance
+    regime_adjustment:
+      applicable: true
+      notes: >
+        Supervision of interest rate risk and liquidity at mid-sized US banks was tightened after
+        2023, and the Federal Reserve set up a term funding facility.
+    policy_response_tag: none
+    source_refs: [fed_2023_svb_review]
+
+  - edge_id: E-0046
+    source_event_id: evt_us_strikes_iran_2025
+    target_event_id: evt_iran_2026
+    mechanism_type: conflict_escalation
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        US involvement in the 2025 conflict with Iran was followed by joint US-Israeli strikes on
+        Iran in March 2026.
+    evidence_strength: recurring_pattern
+    regime_adjustment:
+      applicable: true
+      notes: ""
+    policy_response_tag: military_or_diplomatic
+    source_refs: []
+
+  - edge_id: E-0047
+    source_event_id: evt_abqaiq_2019
+    target_event_id: evt_soleimani_2020
+    mechanism_type: conflict_escalation
+    conditional_magnitude:
+      basis: narrative
+      value: null
+      description: >
+        The attack on Saudi oil facilities, attributed by the US to Iran, was part of the escalation
+        between the US and Iran that led to the killing of Qassem Soleimani in January 2020.
+    evidence_strength: single_instance
+    regime_adjustment:
+      applicable: true
+      notes: ""
+    policy_response_tag: military_or_diplomatic
+    source_refs: []
