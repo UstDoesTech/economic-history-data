@@ -29,6 +29,7 @@ The editorial files say what happened and when. The build computes how markets m
 | `observed/monthly_moves.csv` | Each event × monthly factor × window, back to 1871. |
 | `context.csv` | Conditions at each event: NFCI, STLFSI4 and OFR stress indices before the anchor; daily geopolitical risk and US policy uncertainty on the anchor with their percentile in the prior year; excess bond premium and its 3-month change; GZ spread; NBER recession indicator. |
 | `edges.csv` | Edges with `lag_days` computed from the two events' dates, and source and target regions. |
+| `edge_candidates.csv` | Pairs of events within 400 days sharing a region or shock type, and whether an edge links them. |
 | `near_misses.csv` | Each near-miss check measured, whether it materialised, and the near-miss's status. |
 | `composition.csv` | Counts by region, shock type, decade, market direction and mechanism type. |
 | `checks/anchor_check.csv` | For each event, the session within three of the anchor with the largest cross-factor move. |
@@ -57,7 +58,11 @@ Changes follow the panel's conventions: log changes for prices, indices and vola
 
 ## Graph: edges and near-misses
 
-The schema follows the corpus graph addendum (draft v0.1), with two changes: `lag_days` is computed rather than entered, and the mechanism list gains `conflict_escalation` for the 2023-2026 Middle East sequence. The addendum's worked fixture, Vienna 1873 to the US Panic of 1873, is edge E-0001; its computed lag is 132 days, as in the addendum. The 32 edges span 8 mechanism types, which meets the addendum's fixture gate (at least 10 edges across at least 3 mechanisms).
+The schema follows the corpus graph addendum (draft v0.1), with two changes: `lag_days` is computed rather than entered, and the mechanism list gains `conflict_escalation` for the 2023-2026 Middle East sequence. The addendum's worked fixture, Vienna 1873 to the US Panic of 1873, is edge E-0001; its computed lag is 132 days, as in the addendum. The 47 edges span 8 mechanism types, which meets the addendum's fixture gate (at least 10 edges across at least 3 mechanisms).
+
+Following edges from an event until no new event is reached gives its cascade: for example the 2023 Israel-Hamas war reaches the Red Sea attacks, the 2024 and 2025 Iran-Israel exchanges, the 2025 US strikes, the 2026 strikes on Iran and the Hormuz blockade; the BNP Paribas fund freeze reaches Northern Rock, Bear Stearns, Lehman and both UK bank rescues. The engine uses these chains to model secondary shocks (Weathervane `cascade`).
+
+`edge_candidates.csv` lists pairs of events at most 400 days apart that share a region or a shock type (events with negligible market moves left out), with whether an edge links them, so that related events can be checked for a link as the corpus grows. Most unlinked pairs are coincidences of timing, or a shock followed by a policy response, which is not an edge.
 
 `conditional_magnitude` is narrative on every edge: no magnitude has yet been derived from data. `regime_adjustment` is filled in on every edge; an empty note means not yet reviewed. `evidence_strength` is `recurring_pattern` where the same mechanism links several pairs in the corpus or the literature.
 

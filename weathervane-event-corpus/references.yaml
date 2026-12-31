@@ -4,6 +4,29 @@
 # adaptation.yaml (references).
 
 references:
+  amiti_redding_weinstein_2019:
+    citation: "Amiti, M., Redding, S. J. and Weinstein, D. E. (2019). The Impact of the 2018 Tariffs on Prices and Welfare. Journal of Economic Perspectives 33(4), 187-210."
+    url: "https://doi.org/10.1257/jep.33.4.187"
+  bis_aer_2022:
+    citation: "Bank for International Settlements (2022). Annual Economic Report 2022."
+    url: "https://www.bis.org/publ/arpdf/ar2022e.htm"
+  bis_qr_mar2016:
+    citation: "Bank for International Settlements (2016). BIS Quarterly Review, March 2016."
+    url: "https://www.bis.org/publ/qtrpdf/r_qt1603.htm"
+  ecb_monthly_bulletin_sep2011:
+    citation: "European Central Bank (2011). Monthly Bulletin, September 2011."
+    url: "https://www.ecb.europa.eu/pub/pdf/other/mb201109_focus05.en.pdf"
+  fed_2023_svb_review:
+    citation: "Board of Governors of the Federal Reserve System (2023). Review of the Federal Reserve's Supervision and Regulation of Silicon Valley Bank. April 2023."
+    url: "https://www.federalreserve.gov/publications/files/svb-review-20230428.pdf"
+  fed_history_great_depression:
+    citation: "Federal Reserve History. The Great Depression. Federal Reserve Bank of St. Louis and partner Reserve Banks."
+    url: "https://www.federalreservehistory.org/essays/great-depression"
+  fed_history_great_recession:
+    citation: "Federal Reserve History. The Great Recession and Its Aftermath. Federal Reserve Bank of St. Louis and partner Reserve Banks."
+    url: "https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath"
+  imf_cyprus_2013:
+    citation: "International Monetary Fund (2013). Cyprus: Request for Arrangement Under the Extended Fund Facility. IMF Country Report No. 13/125."
   allen_carletti_2008:
     citation: "Allen, F. and Carletti, E. (2008). Financial system: shock absorber or amplifier? BIS Working Papers No 257, Bank for International Settlements."
   alotaibi_morales_2022:
