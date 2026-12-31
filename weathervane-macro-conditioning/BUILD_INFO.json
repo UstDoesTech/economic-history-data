@@ -1,0 +1,21 @@
+{
+ "inputs": {
+  "fred-alfred-macro-series/alfred/CPIAUCSL_vintages.csv": "8e62755a496629367ce1e95539fb2760c34f1cb1664ee034214fc04a1da4f0ca",
+  "fred-alfred-macro-series/alfred/GDPC1_vintages.csv": "eba4b654b3d7a36c6cbc0bf834d78b90bf727961555e39291cb3df4844452dfb",
+  "fred-alfred-macro-series/alfred/INDPRO_vintages.csv": "5d3800a9f92a27a28d519473d69a4fd4dc2f581df6728c104224aebe12174b26",
+  "fred-alfred-macro-series/alfred/PAYEMS_vintages.csv": "771ab40dcad774fea81f6a7cb3abb8a1e53b3ed63d0d6f336b7206a2cc429d12",
+  "fred-alfred-macro-series/alfred/UNRATE_vintages.csv": "d7be6d5e276622b3570e8d90a25207692908097099283d8707d79f7b2fdb950b",
+  "fred-alfred-macro-series/fred/DFF.csv": "8a8c1deee60e3bf26585dab5fb58bfc3c9d02cd4ca26f535127caf51daeebe3b",
+  "fred-alfred-macro-series/fred/ICSA.csv": "7fe10d372479fe055cc35652d44a34b9fb5afc28fcacdef8e3a216b82daf799f",
+  "fred-alfred-macro-series/fred/T10Y3M.csv": "0977c3f8200dc31b62f6fb21e99b0162a8a2c10fdba868f0186587bf8597f41e",
+  "fred-alfred-macro-series/fred/USREC.csv": "57a620eed5641696775f2b91bacef4b7860223931a46066371a5893ffdd12899",
+  "weathervane-event-corpus/edges.csv": "c914cc6f60713a39a701a34a5853b3221d5d100e376c189f693b6b639e08fcf4",
+  "weathervane-event-corpus/events.csv": "8f37842f87e1bcba70d334790ef2813c936edfdb16a675a29aa74b4a367f3840",
+  "weathervane-event-corpus/near_misses.csv": "ce0d70d7394d5f26ce8b8e7721389007d2268eda96c1c27a4dbf138befc88a5f",
+  "weathervane-macro-conditioning/cascade_rules.yaml": "5e97a331136c158bba2b62c009ac87095257d4dc936abbe2d85f6a3b6cec7596"
+ },
+ "numpy": "2.5.3",
+ "pandas": "3.0.5",
+ "pyyaml": "6.0.3",
+ "script": "weathervane-macro-conditioning/code/build_macro.py"
+}

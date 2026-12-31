@@ -1,0 +1,90 @@
+# Cascade-detection rules (corpus graph addendum B.3).
+#
+# Each rule flags whether corpus edges in its scope should be considered active for a scenario run,
+# from the US macro state known at the run's as-of date (realtime_panel.csv). The indicators and
+# thresholds were chosen from the economics of each mechanism before the validation below was run;
+# they are not fitted to the corpus.
+#
+# Status: candidate | validated | deprecated. A candidate rule is evaluated and logged on every run and
+# changes nothing. A validated rule gates its edges when a scenario runs with contagion: an edge in its
+# scope is followed only if the rule fires. A rule is set to validated by hand, and only after
+# build_macro.py reports that it passes the gate below. The build fails if a rule marked validated
+# does not pass. The gate's thresholds are a proposal awaiting sign-off (addendum D).
+
+gate:
+  min_positive: 3            # source events of edges in scope with the indicator known
+  min_negative: 2            # source events of near-misses in scope with the indicator known
+  min_hit_rate: 2/3          # share of positives at which the rule fires
+  max_false_alarm_rate: 1/3  # share of negatives at which it fires
+
+# Addendum B.3 ingestion gate: the real-time regime tag must reproduce these before any rule can be
+# validated. One recessionary and one non-recessionary corpus event.
+reconciliation:
+  - event_id: evt_lehman_2008
+    expected_regime: recessionary
+  - event_id: evt_abqaiq_2019
+    expected_regime: non_recessionary
+
+rules:
+  - rule_id: CR-0001
+    scope: {mechanism_type: funding_channel_contagion}
+    trigger_type: threshold
+    indicator: t10y3m_min_18m
+    condition: {op: "<", value: 0}
+    confirmation_window_days: 21
+    status: candidate
+    vintage_source: FRED daily (not revised)
+    rationale: >
+      Funding strain passes from one institution to the next when policy has been tight: an inverted
+      10-year to 3-month Treasury curve at any point in the last 18 months squeezes maturity
+      transformation and marks the funding market as fragile.
+
+  - rule_id: CR-0002
+    scope: {mechanism_type: confidence_sentiment_contagion}
+    trigger_type: threshold
+    indicator: claims_4wk_change_z
+    condition: {op: ">", value: 1.5}
+    confirmation_window_days: 21
+    status: candidate
+    vintage_source: FRED current vintage (ALFRED vintages not fetched for ICSA)
+    rationale: >
+      The addendum's example rule. A loss of confidence spreads further when the labour market is
+      already turning: the four-week average of initial claims up more than 1.5 standard deviations
+      (20-year window) over four weeks.
+
+  - rule_id: CR-0003
+    scope: {mechanism_type: trade_linkage}
+    trigger_type: threshold
+    indicator: indpro_yoy
+    condition: {op: "<", value: 0}
+    confirmation_window_days: 30
+    status: candidate
+    vintage_source: ALFRED
+    rationale: >
+      A supply or trade disruption turns into a second shock when industry is already contracting:
+      real-time industrial production below its level a year earlier.
+
+  - rule_id: CR-0004
+    scope: {edge_ids: [E-0040]}
+    trigger_type: threshold
+    indicator: cpi_yoy
+    condition: {op: ">", value: 4}
+    confirmation_window_days: 30
+    status: candidate
+    vintage_source: ALFRED
+    rationale: >
+      An energy supply shock becomes an inflation shock when inflation is already high: real-time CPI
+      inflation above 4 per cent.
+
+  - rule_id: CR-0005
+    scope: {mechanism_type: correlated_collateral_channel}
+    trigger_type: threshold
+    indicator: fedfunds_change_24m
+    condition: {op: ">", value: 1.5}
+    confirmation_window_days: 21
+    status: candidate
+    vintage_source: FRED daily (not revised)
+    rationale: >
+      Leveraged positions financed against the same collateral unwind together after a fast rise in
+      funding costs: the effective federal funds rate more than 1.5 percentage points above its level
+      24 months earlier.
