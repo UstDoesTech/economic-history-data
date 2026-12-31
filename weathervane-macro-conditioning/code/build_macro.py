@@ -13,8 +13,8 @@ Macro series have three roles in Weathervane, and are excluded from a fourth:
 Every value is what was known at the end of that business day (addendum B.2):
   - revised series come from vintages. United States: ALFRED, a vintage counting from its release
     date. United Kingdom: OECD revisions editions from February 1999. Euro area: the ECB Real Time
-    Database from January 2001 and OECD editions from February 2015, the latest vintage of either
-    counting. An ECB vintage counts from its timestamp; an OECD edition YYYYMM counts from the first
+    Database from January 2001 and OECD editions from February 2015; at each date the source whose
+    latest vintage reaches the most recent observation counts. An ECB vintage counts from its timestamp; an OECD edition YYYYMM counts from the first
     day of the following month, a conservative date since the OECD does not publish the day an
     edition's data were compiled. Each indicator is computed on the series as its vintage held it.
   - series that are not revised come with a publication lag: daily rates from the next day, US weekly
@@ -105,19 +105,37 @@ def ecb(key):
 
 
 def vintage_indicator(sources, fn):
-    """fn(series as a vintage held it) at every vintage date of every source. Where sources share a
-    date, the later one in the list wins. A frame indexed by vintage date: value, obs."""
-    rows = []
+    """fn(series as a vintage held it) at every vintage date of every source. With several sources, the
+    value at each date comes from the source whose latest vintage by then reaches the most recent
+    observation; on a tie, the source with the more recent vintage, then the later one in the list. So a
+    source that has stopped updating a series, or stopped publishing it, does not displace a current
+    one. A frame indexed by vintage date: value, obs."""
+    per = []
     for k, src in enumerate(sources):
+        rows = []
         for v, s in src:
             if not len(s):
                 continue
             s = s.sort_index()
             s = s[~s.index.duplicated(keep="last")]
             value, last = fn(s)
-            rows.append((v, k, value, last))
-    f = pd.DataFrame(rows, columns=["vintage", "k", "value", "obs"]).sort_values(["vintage", "k"])
-    return f.drop_duplicates("vintage", keep="last").set_index("vintage")[["value", "obs"]]
+            rows.append((v, value, last))
+        if rows:
+            f = pd.DataFrame(rows, columns=["vintage", "value", "obs"]).drop_duplicates("vintage", keep="last")
+            per.append(f.set_index("vintage"))
+    if len(per) == 1:
+        return per[0]
+    dates = sorted(set().union(*[f.index for f in per]))
+    best = []
+    for d in dates:
+        cands = []
+        for k, f in enumerate(per):
+            pos = f.index.searchsorted(d, side="right") - 1
+            if pos >= 0:
+                cands.append((f["obs"].iloc[pos], f.index[pos], k, f["value"].iloc[pos]))
+        o, _, _, val = max(cands)
+        best.append((d, val, o))
+    return pd.DataFrame(best, columns=["vintage", "value", "obs"]).set_index("vintage")
 
 
 def _last(s):

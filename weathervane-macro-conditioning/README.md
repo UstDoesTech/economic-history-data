@@ -30,7 +30,7 @@ Every value in the panels is what was known at the end of that business day.
 - **Revised series** (unemployment, industrial production, consumer prices, real GDP, and US payrolls) come from vintages, and each indicator is computed on the series as its vintage held it.
   - United States: ALFRED, a vintage counting from its release date. The real-time Sahm indicator is therefore the Sahm rule applied to the unemployment rates published at the time.
   - United Kingdom: OECD revisions editions. An edition `YYYYMM` counts from the first day of the following month. The OECD publishes no release day, so this is a conservative date: it never uses data before publication, but can be several weeks late.
-  - Euro area: the ECB Real Time Database, each vintage from its timestamp, and the OECD editions from 2015. At any date the latest vintage of either counts. The ECB's industrial production stops in 2025 and the OECD's consumer prices at the end of 2025, so the union keeps both series current.
+  - Euro area: the ECB Real Time Database, each vintage from its timestamp, and the OECD editions from 2015. At any date the source whose latest vintage reaches the most recent observation counts (on a tie, the more recent vintage). The ECB's industrial production stops in 2025 and the OECD's consumer prices at the end of 2025, so taking the newest vintage alone would let a source that has stopped displace one that has not.
 - **Series that are not revised** come with a publication lag:
   - daily rates count from the next day;
   - US weekly initial claims count from five days after the week ends (the Thursday release), though they are revised a little when seasonal factors are re-estimated, and those revisions are not captured;

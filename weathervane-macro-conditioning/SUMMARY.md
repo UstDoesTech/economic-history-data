@@ -12,7 +12,7 @@ Days on which both the real-time tag and the dating are known. Dating: United St
 |---|---|---|---|---|
 | United States | 1510 of 2061 (73.3%) | 2935 of 15352 (19.1%) | 80.0% | 2753 of 2935 (94%) |
 | United Kingdom | 180 of 571 (31.5%) | 1719 of 6527 (26.3%) | 70.3% | 940 of 1719 (55%) |
-| Euro area | 517 of 846 (61.1%) | 1270 of 5936 (21.4%) | 76.4% | 837 of 1270 (66%) |
+| Euro area | 538 of 846 (63.6%) | 1270 of 5936 (21.4%) | 76.7% | 837 of 1270 (66%) |
 
 Days from each dated recession's first day to the first real-time recessionary tag (negative: before it):
 
