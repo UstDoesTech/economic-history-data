@@ -1,0 +1,5 @@
+file,url,extract
+FM.D.U2.EUR.4F.KR.DFR.LEV.csv,https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?format=csvdata&detail=dataonly,
+FM.D.U2.EUR.4F.KR.MRR_FR.LEV.csv,https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.MRR_FR.LEV?format=csvdata&detail=dataonly,
+FM.M.U2.EUR.4F.BB.U2_10Y.YLD.csv,https://data-api.ecb.europa.eu/service/data/FM/M.U2.EUR.4F.BB.U2_10Y.YLD?format=csvdata&detail=dataonly,
+FM.M.U2.EUR.RT.MM.EURIBOR3MD_.HSTA.csv,https://data-api.ecb.europa.eu/service/data/FM/M.U2.EUR.RT.MM.EURIBOR3MD_.HSTA?format=csvdata&detail=dataonly,

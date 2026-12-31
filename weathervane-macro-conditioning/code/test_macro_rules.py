@@ -4,7 +4,7 @@ import unittest
 
 import pandas as pd
 
-from macro_rules import evaluate_rule, in_scope, regime, state_date
+from macro_rules import economy_of, evaluate_rule, in_scope, regime, state_date
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -53,6 +53,12 @@ class Evaluation(unittest.TestCase):
         p = panel([2, float("nan"), 2, 2])
         self.assertTrue(evaluate_rule(p, RULE, p.index[3], before=False)["fired"])
 
+    def test_economy_of(self):
+        cfg = dict(default="us", economies=dict(us=dict(regions=["us"]), uk=dict(regions=["uk"]), ea=dict(regions=["europe"])))
+        self.assertEqual(economy_of(cfg, "uk"), "uk")
+        self.assertEqual(economy_of(cfg, "europe"), "ea")
+        self.assertEqual(economy_of(cfg, "em_asia"), "us")
+
     def test_scope(self):
         self.assertTrue(in_scope(dict(scope=dict(edge_ids=["E-1"])), dict(edge_id="E-1", mechanism_type="m")))
         self.assertFalse(in_scope(dict(scope=dict(edge_ids=["E-1"])), dict(edge_id="E-2", mechanism_type="m")))
@@ -62,13 +68,16 @@ class Evaluation(unittest.TestCase):
 class Fixtures(unittest.TestCase):
     def test_fixtures_reproduce(self):
         import yaml
-        P = pd.read_csv(os.path.join(HERE, "realtime_panel.csv"), parse_dates=["date"], index_col="date")
+        eco = yaml.safe_load(open(os.path.join(HERE, "economies.yaml")))["economies"]
+        panels = {k: pd.read_csv(os.path.join(HERE, e["panel"]), parse_dates=["date"], index_col="date") for k, e in eco.items()}
         rules = {r["rule_id"]: r for r in yaml.safe_load(open(os.path.join(HERE, "cascade_rules.yaml")))["rules"]}
         fx = pd.read_csv(os.path.join(HERE, "fixtures", "rule_evaluations.csv"))
+        self.assertEqual(set(fx.economy), set(eco))
         for r in fx.itertuples():
+            P = panels[r.economy]
             got = evaluate_rule(P, rules[r.rule_id], r.date, before=bool(r.before))
             want = None if pd.isna(r.fired) else str(r.fired) == "True"
-            self.assertEqual(got["fired"], want, (r.rule_id, r.date, r.before))
+            self.assertEqual(got["fired"], want, (r.economy, r.rule_id, r.date, r.before))
             sd = state_date(P, r.date, before=bool(r.before))
             self.assertEqual("unknown" if sd is None else P.at[sd, "regime_realtime"], r.regime)
 

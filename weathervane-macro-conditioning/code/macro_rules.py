@@ -4,8 +4,14 @@ The engine (UstDoesTech/weathervane, src/weathervane/macro.py) ports these funct
 against fixtures/ in this folder. Both read realtime_panel.csv: one row per business day, each value as
 it was known at the end of that day.
 
-Regime tag (role 1). Recessionary when the real-time Sahm indicator is at least 0.5 or real-time payrolls
-fell over the last three months; non-recessionary when both are known and neither holds; unknown otherwise.
+Regime tag (role 1). Recessionary when the real-time Sahm-type indicator (the three-month average
+unemployment rate against its low of the previous twelve months) is at least 0.5, or the economy's
+activity reading is negative: US payrolls over three months, UK and euro-area GDP over the last quarter
+(economies.yaml). Non-recessionary when both are known and neither holds; unknown otherwise.
+
+Economies. Each corpus event belongs to one economy by its region (economy_of). An edge's rules are
+evaluated in the economy of the event it leads to: whether a secondary shock follows depends on the
+state of the economy that receives it.
 
 Rule evaluation (role 2). A rule names an indicator column of the panel, a comparison and a threshold,
 and a confirmation window in calendar days. It fires at a date when the indicator is known on that date
@@ -20,11 +26,10 @@ SAHM_THRESHOLD = 0.5
 OPS = {"<": lambda x, t: x < t, "<=": lambda x, t: x <= t, ">": lambda x, t: x > t, ">=": lambda x, t: x >= t}
 
 
-def regime(sahm, payems_3m_change):
-    """'recessionary', 'non_recessionary' or 'unknown' from the two real-time labour-market readings."""
+def regime(sahm, activity):
+    """'recessionary', 'non_recessionary' or 'unknown' from the Sahm-type reading and the activity reading."""
     s = None if sahm is None or (isinstance(sahm, float) and math.isnan(sahm)) else float(sahm)
-    p = None if payems_3m_change is None or (isinstance(payems_3m_change, float) and math.isnan(payems_3m_change)) \
-        else float(payems_3m_change)
+    p = None if activity is None or (isinstance(activity, float) and math.isnan(activity)) else float(activity)
     if (s is not None and s >= SAHM_THRESHOLD) or (p is not None and p < 0):
         return "recessionary"
     if s is not None and p is not None:
@@ -61,6 +66,14 @@ def evaluate_rule(panel, rule, date, before=True):
     w = panel.loc[lo:sd, ind].dropna()
     out["fired"] = bool(all(OPS[op](float(x), thr) for x in w))
     return out
+
+
+def economy_of(cfg, region):
+    """The economy (key of economies.yaml) a corpus region belongs to; the default for unlisted regions."""
+    for k, e in cfg["economies"].items():
+        if region in e.get("regions", []):
+            return k
+    return cfg["default"]
 
 
 def in_scope(rule, edge):

@@ -10,6 +10,8 @@ on:
   pull_request:
     paths:
       - "weathervane-macro-conditioning/**"
+      - "oecd-ecb-real-time-macro/**"
+      - "ecb-data-portal-euro-area-rates/**"
       - "weathervane-event-corpus/events.csv"
       - "weathervane-event-corpus/edges.csv"
       - "weathervane-event-corpus/near_misses.csv"

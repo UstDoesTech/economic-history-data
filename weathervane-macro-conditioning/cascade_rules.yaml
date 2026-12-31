@@ -1,7 +1,9 @@
 # Cascade-detection rules (corpus graph addendum B.3).
 #
 # Each rule flags whether corpus edges in its scope should be considered active for a scenario run,
-# from the US macro state known at the run's as-of date (realtime_panel.csv). The indicators and
+# from the macro state known at the run's as-of date in the economy each edge leads to (economies.yaml:
+# the United States, the United Kingdom or the euro area). A rule runs in every economy unless it lists
+# `economies`. The indicators and
 # thresholds were chosen from the economics of each mechanism before the validation below was run;
 # they are not fitted to the corpus.
 #
@@ -18,26 +20,35 @@ gate:
   max_false_alarm_rate: 1/3  # share of negatives at which it fires
 
 # Addendum B.3 ingestion gate: the real-time regime tag must reproduce these before any rule can be
-# validated. One recessionary and one non-recessionary corpus event.
+# validated. One recessionary and one non-recessionary corpus event in each economy, each in its
+# economy (economies.yaml).
 reconciliation:
   - event_id: evt_lehman_2008
     expected_regime: recessionary
   - event_id: evt_abqaiq_2019
+    expected_regime: non_recessionary
+  - event_id: evt_uk_blue_monday_2009      # January 2009: UK output and jobs falling
+    expected_regime: recessionary
+  - event_id: evt_brexit_2016              # June 2016: UK growth steady, unemployment falling
+    expected_regime: non_recessionary
+  - event_id: evt_cyprus_2013              # March 2013: inside the CEPR-dated 2011-2013 recession
+    expected_regime: recessionary
+  - event_id: evt_french_election_2017     # April 2017: euro-area expansion
     expected_regime: non_recessionary
 
 rules:
   - rule_id: CR-0001
     scope: {mechanism_type: funding_channel_contagion}
     trigger_type: threshold
-    indicator: t10y3m_min_18m
+    indicator: curve_min_18m
     condition: {op: "<", value: 0}
     confirmation_window_days: 21
     status: candidate
-    vintage_source: FRED daily (not revised)
+    vintage_source: not revised (US 10y-3m Treasury, daily; UK 10y gilt less Bank Rate, daily; euro-area 10y yield less 3m Euribor, monthly averages)
     rationale: >
       Funding strain passes from one institution to the next when policy has been tight: an inverted
-      10-year to 3-month Treasury curve at any point in the last 18 months squeezes maturity
-      transformation and marks the funding market as fragile.
+      yield curve (10-year yield below the short rate) at any point in the last 18 months squeezes
+      maturity transformation and marks the funding market as fragile.
 
   - rule_id: CR-0002
     scope: {mechanism_type: confidence_sentiment_contagion}
@@ -45,6 +56,7 @@ rules:
     indicator: claims_4wk_change_z
     condition: {op: ">", value: 1.5}
     confirmation_window_days: 21
+    economies: [us]                # weekly claims exist for the United States only
     status: candidate
     vintage_source: FRED current vintage (ALFRED vintages not fetched for ICSA)
     rationale: >
@@ -59,7 +71,7 @@ rules:
     condition: {op: "<", value: 0}
     confirmation_window_days: 30
     status: candidate
-    vintage_source: ALFRED
+    vintage_source: ALFRED (US), OECD editions (UK), ECB RTD and OECD editions (euro area)
     rationale: >
       A supply or trade disruption turns into a second shock when industry is already contracting:
       real-time industrial production below its level a year earlier.
@@ -71,20 +83,20 @@ rules:
     condition: {op: ">", value: 4}
     confirmation_window_days: 30
     status: candidate
-    vintage_source: ALFRED
+    vintage_source: ALFRED (US), OECD editions (UK), ECB RTD and OECD editions (euro area)
     rationale: >
       An energy supply shock becomes an inflation shock when inflation is already high: real-time CPI
-      inflation above 4 per cent.
+      (euro area: HICP) inflation above 4 per cent.
 
   - rule_id: CR-0005
     scope: {mechanism_type: correlated_collateral_channel}
     trigger_type: threshold
-    indicator: fedfunds_change_24m
+    indicator: policy_rate_change_24m
     condition: {op: ">", value: 1.5}
     confirmation_window_days: 21
     status: candidate
-    vintage_source: FRED daily (not revised)
+    vintage_source: not revised (effective fed funds rate, Bank Rate, ECB deposit facility rate; daily)
     rationale: >
       Leveraged positions financed against the same collateral unwind together after a fast rise in
-      funding costs: the effective federal funds rate more than 1.5 percentage points above its level
-      24 months earlier.
+      funding costs: the policy rate more than 1.5 percentage points above its level 24 months
+      earlier.
