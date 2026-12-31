@@ -82,6 +82,13 @@ jobs:
           python -m pip install --quiet -r weathervane-persistence/code/requirements.txt
           python weathervane-persistence/code/build_persistence.py
           python weathervane-retrieval/code/build_retrieval.py
+      - name: Build the Weathervane real-time macro conditioning
+        id: macro
+        if: steps.corpus.outcome == 'success'
+        continue-on-error: true
+        run: |
+          python -m pip install --quiet -r weathervane-macro-conditioning/code/requirements.txt
+          python weathervane-macro-conditioning/code/build_macro.py
       - name: Build the Weathervane hindcast
         id: hindcast
         if: steps.covariances.outcome == 'success'
@@ -105,6 +112,7 @@ jobs:
           if [ "${{ steps.tails.outcome }}" = "success" ]; then git add weathervane-tail-asymmetry; fi
           if [ "${{ steps.hindcast.outcome }}" = "success" ]; then git add weathervane-hindcast; fi
           if [ "${{ steps.gh_uplifts.outcome }}" = "success" ]; then git add weathervane-persistence weathervane-retrieval; fi
+          if [ "${{ steps.macro.outcome }}" = "success" ]; then git add weathervane-macro-conditioning; fi
           echo "::group::Left unstaged (not committed)"
           git status --short | grep -v '^[AMDR] ' || true
           echo "::endgroup::"
@@ -113,7 +121,7 @@ jobs:
             exit 0
           fi
           git diff --cached --stat
-          git commit -m "Refresh open sources and rebuild the Weathervane panel, corpus, covariance references, tail asymmetry, sector connectedness, persistence, retrieval and hindcast"
+          git commit -m "Refresh open sources and rebuild the Weathervane panel, corpus, covariance references, tail asymmetry, sector connectedness, persistence, retrieval, macro conditioning and hindcast"
           git pull --rebase --autostash
           git push
       - name: Report failures
